@@ -22,111 +22,38 @@ DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(ROOT, "site", "data")
 os.makedirs(OUT, exist_ok=True)
 
-SEASON = "2026-27"
-MODEL_VERSION = "1.0"
-PRIOR_GAMES = 2.5          # pseudo-game weight of the prior at 0 rated games
-PRIOR_FADE_GAMES = 8       # prior weight reaches zero at this many rated games
-RIDGE = 0.4                # small shrink toward the prior/target for every team
-RECENCY_HALF_LIFE = 45     # days; old games keep at least 50% weight
-BLOWOUT_START = 20         # margins above this get down-weighted
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import core
+
+SEASON = core.SEASON
+MODEL_VERSION = "1.1"
 MIN_GAMES_RANKED = 4
 
 today = dt.date.fromisoformat(os.environ.get("COPOM_TODAY", dt.date.today().isoformat()))
 
-teams = json.load(open(os.path.join(DATA, "teams.json")))
-games = json.load(open(os.path.join(DATA, f"games_{SEASON}.json")))
-prior_raw = json.load(open(os.path.join(DATA, "prior_2025-26.json")))
+teams, games, prior_raw = core.load()
+R = core.Rater(teams, games, prior_raw)
+ids, idx, N = R.ids, R.idx, R.N
+PARAMS, TUNE = core.load_params()
+is_final = core.is_final
+rated = R.rated
 
-ids = sorted(teams)
-idx = {t: i for i, t in enumerate(ids)}
-N = len(ids)
-
-
-def is_final(g):
-    return g["state"] == "boxscore" and g["away"]["score"] is not None and g["home"]["score"] is not None
-
-
-def rated(g):
-    return is_final(g) and g["away"]["sid"] in idx and g["home"]["sid"] in idx and g["away"]["sid"] != g["home"]["sid"]
-
-
-rated_games = [g for g in games if rated(g) and dt.date.fromisoformat(g["date"]) <= today]
-n_rated = np.zeros(N)
-for g in rated_games:
-    n_rated[idx[g["away"]["sid"]]] += 1
-    n_rated[idx[g["home"]["sid"]]] += 1
-
-
-def game_weight(g):
-    age = (today - dt.date.fromisoformat(g["date"])).days
-    w = 0.5 + 0.5 * 0.5 ** (age / RECENCY_HALF_LIFE)
-    m = abs(g["home"]["score"] - g["away"]["score"])
-    if m > BLOWOUT_START:
-        w *= max(0.35, BLOWOUT_START / m)
-    return w
-
-
-def fit(prior_em):
-    """Unknowns: [O_0..O_N-1, D_0..D_N-1, mu, h]."""
-    P = 2 * N + 2
-    rows, ys, ws = [], [], []
-
-    def add(coefs, y, w):
-        rows.append(coefs); ys.append(y); ws.append(w)
-
-    for g in rated_games:
-        a, h = idx[g["away"]["sid"]], idx[g["home"]["sid"]]
-        w = game_weight(g)
-        # home points
-        add({h: 1, N + a: -1, 2 * N: 1, 2 * N + 1: 0.5}, g["home"]["score"], w)
-        # away points
-        add({a: 1, N + h: -1, 2 * N: 1, 2 * N + 1: -0.5}, g["away"]["score"], w)
-    for i in range(N):
-        target = prior_em[i] / 2
-        pw = PRIOR_GAMES * max(0.0, 1 - n_rated[i] / PRIOR_FADE_GAMES) + RIDGE
-        add({i: 1}, target, pw)
-        add({N + i: 1}, target, pw)
-    A = np.zeros((len(rows), P))
-    for r, c in enumerate(rows):
-        for k, v in c.items():
-            A[r, k] = v
-    y = np.array(ys); w = np.sqrt(np.array(ws))
-    x, *_ = np.linalg.lstsq(A * w[:, None], y * w, rcond=None)
-    O, D, mu, hca = x[:N], x[N:2 * N], x[2 * N], x[2 * N + 1]
-    return O, D, mu, hca
-
-
-# --- pass 1: no prior, to calibrate last season's MaxPreps rating onto our margin scale
-zero = np.zeros(N)
-O1, D1, _, _ = fit(zero)
-em1 = O1 + D1
-pr = np.array([prior_raw.get(t, {}).get("rating") if prior_raw.get(t, {}).get("rating") is not None else np.nan for t in ids])
-mask = (~np.isnan(pr)) & (n_rated >= 5)
-pr_mean = np.nanmean(pr)
-slope = float(np.polyfit(pr[mask] - pr_mean, em1[mask], 1)[0]) if mask.sum() > 30 else 0.5
-slope = min(max(slope, 0.3), 1.5)
-# teams with no prior start at their class's median prior
-prior_em = np.where(np.isnan(pr), np.nan, (pr - pr_mean) * slope)
-cls_med = {}
-for c in sorted({t["cls"] for t in teams.values()}):
-    vals = [prior_em[idx[t]] for t in ids if teams[t]["cls"] == c and not np.isnan(prior_em[idx[t]])]
-    cls_med[c] = float(np.median(vals)) if vals else 0.0
-prior_em = np.array([prior_em[i] if not np.isnan(prior_em[i]) else cls_med[teams[t]["cls"]] for i, t in enumerate(ids)])
-prior_em -= prior_em.mean()
-
-# --- pass 2: real fit
-O, D, mu, hca = fit(prior_em)
+fit = R.fit(today, PARAMS)
+O, D, mu, hca = fit["O"], fit["D"], fit["mu"], fit["hca"]
+prior_em, slope, n_rated = fit["prior_em"], fit["slope"], fit["n_rated"].astype(float)
+rated_games = [g for g in R.rg if dt.date.fromisoformat(g["date"]) <= today]
 adjO, adjD = mu + O, mu - D
 em = adjO - adjD
+cls_med = {c: None for c in sorted({t["cls"] for t in teams.values()})}
 
-# residual sd for win probability
-res = []
-for g in rated_games:
-    a, h = idx[g["away"]["sid"]], idx[g["home"]["sid"]]
-    pred = (em[h] - em[a]) + hca
-    res.append((g["home"]["score"] - g["away"]["score"]) - pred)
-sigma = float(np.sqrt(np.mean(np.square(res)))) if res else 11.0
-sigma = max(sigma, 8.0)
+# win-probability spread: the tuned out-of-sample value when available (in-sample residuals are too optimistic)
+if TUNE and TUNE.get("sigma"):
+    sigma = float(TUNE["sigma"])
+else:
+    res = [(g["home"]["score"] - g["away"]["score"]) - ((em[idx[g["home"]["sid"]]] - em[idx[g["away"]["sid"]]]) + hca)
+           for g in rated_games]
+    sigma = max(float(np.sqrt(np.mean(np.square(res)))) if res else core.DEFAULT_SIGMA, 8.0)
 
 
 def ncdf(z):
@@ -239,6 +166,7 @@ meta = {
     "priorSlope": round(slope, 3), "ratedGames": len(rated_games),
     "teamsRated": int((n_rated > 0).sum()), "teams4": int((n_rated >= MIN_GAMES_RANKED).sum()),
     "teamsTotal": N, "minGames": MIN_GAMES_RANKED,
+    "params": PARAMS, "tune": ({k: TUNE.get(k) for k in ("tuned", "accepted", "metrics", "metrics4", "default", "tried")} if TUNE else None),
     "graded": len(graded), "correct": correct, "gradedAll": len(graded_all), "correctAll": correct_all,
     # model params the browser needs for the matchup tool
     "O": {t: round(float(O[idx[t]]), 3) for t in ids}, "D": {t: round(float(D[idx[t]]), 3) for t in ids},

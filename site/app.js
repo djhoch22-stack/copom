@@ -24,6 +24,7 @@
   function teamLink(id, name) {
     return id && T[id] ? '<a href="/?team=' + id + '" data-nav>' + esc(T[id].name) + "</a>" : esc(name);
   }
+  function fade() { var pr = D.meta.params; return pr ? Math.round(pr.prior_fade) : 8; }
   function prov(t) { return t.n < D.meta.minGames; }
   function go(url) { history.pushState(null, "", url); route(); window.scrollTo(0, 0); }
   function setTitle(s) { document.title = s ? s + " · " + SITE : SITE + " · Colorado basketball ratings"; }
@@ -68,7 +69,7 @@
       '<div class="stat-line"><span><b>' + m.teamsRated + "</b> of " + m.teamsTotal + " teams rated</span><span><b>" + m.ratedGames + "</b> rated games</span><span><b>" + m.teams4 + "</b> teams with " + m.minGames + "+ games</span>" +
       (m.graded ? "<span>Favorites won <b>" + pct(m.correct / m.graded) + "</b> of " + m.graded + " projected games</span>" : "") +
       "<span>" + fmtDate(m.asof, true) + " snapshot</span></div>" +
-      (early ? '<div class="note"><b>Early-season ratings.</b> Treat a team’s rank as provisional until it has played ' + m.minGames + " rated games. Last season’s rating sets each team’s starting point and fades out completely by 8 rated games.</div>" : "") +
+      (early ? '<div class="note"><b>Early-season ratings.</b> Treat a team’s rank as provisional until it has played ' + m.minGames + " rated games. Last season’s rating sets each team’s starting point and fades out completely by " + fade() + " rated games.</div>" : "") +
       '<div class="card"><div class="controls">' +
       '<div class="seg" id="clsSeg"><button data-c="">All</button>' + CLASSES.map(function (c) { return '<button data-c="' + c + '">' + c + "</button>"; }).join("") + "</div>" +
       '<div class="seg" id="rkSeg" title="Which ranking to show"></div>' +
@@ -283,10 +284,10 @@
     main.innerHTML = '<div class="prose"><p class="kicker">Methodology</p><h1>How the ratings work</h1><p class="meta">Model v' + esc(m.version) + " · " + fmtDate(m.asof, true) + " snapshot</p>" +
       "<h2>Efficiency ratings</h2>" +
       "<p><b>AdjO</b> and <b>AdjD</b> estimate the points a team would score and allow per game against an average Colorado team on a neutral floor. <b>AdjEM</b> is the difference: the expected margin against that average team.</p>" +
-      "<p>Every final between two CHSAA-classified Colorado schools is used. The model solves for every team at once, so beating a strong opponent counts for more than beating a weak one, and a team’s numbers move when its past opponents keep winning or losing. Recent games get more weight than older ones, and lopsided results above 20 points are down-weighted so running up a score against a weak team doesn’t inflate a rating.</p>" +
+      "<p>Every final between two CHSAA-classified Colorado schools is used. The model solves for every team at once, so beating a strong opponent counts for more than beating a weak one, and a team’s numbers move when its past opponents keep winning or losing. Recent games get more weight than older ones, and lopsided results above " + Math.round(m.params ? m.params.blowout : 20) + " points are down-weighted so running up a score against a weak team doesn’t inflate a rating.</p>" +
       "<p>The ratings use final scores only. Box scores (and therefore possessions and pace) are not available for most Colorado games, so ratings are per game rather than per 100 possessions.</p>" +
       "<h2>Early-season prior</h2>" +
-      "<p>Each team starts from last season’s final rating, rescaled to this model (currently ×" + m.priorSlope.toFixed(2) + "). Its weight falls as the team plays rated games and reaches zero at 8. Teams without a rating last season start at the median of their class. Treat any rank as provisional until a team has " + m.minGames + " rated games (marked <span class=\"prov-tag\">P</span>).</p>" +
+      "<p>Each team starts from last season’s final rating, rescaled to this model (currently ×" + m.priorSlope.toFixed(2) + "). Its weight falls as the team plays rated games and reaches zero at " + fade() + ". Teams without a rating last season start at the median of their class. Treat any rank as provisional until a team has " + m.minGames + " rated games (marked <span class=\"prov-tag\">P</span>).</p>" +
       "<h2>Game and record projections</h2>" +
       "<p>A projected score combines both teams’ AdjO and AdjD with home-court advantage, currently estimated at <b>" + m.hca.toFixed(1) + " points</b>. The average team scores " + m.mu.toFixed(1) + " points a game. Win chances use the unrounded projected margin and the spread of past results around projections (standard deviation " + m.sigma.toFixed(1) + " points). When both projected scores round to the same number, the favorite gets an extra point.</p>" +
       "<p>Finals keep the last projection made before game day. Projections for games before the site launched were recomputed using only games played before each game day. " +
@@ -294,6 +295,10 @@
       "<p>Projected records combine completed results with the sum of win chances for remaining games against rated opponents.</p>" +
       "<h2>Team page statistics</h2>" +
       "<p>PPG and points allowed are raw per-game averages across all completed games. Strength of schedule (SOS) averages the AdjEM of opponents already played and still to play; the toughest schedule ranks first. Home and away come from the MaxPreps listing; neutral-site tournament games cannot be identified and are treated as home games for the second-listed team.</p>" +
+      "<h2>Self-tuning</h2>" +
+      (m.tune ? "<p>Once a week the model replays the season one day at a time, predicting each day’s games using only games played before it, and searches for the settings (how fast old games lose weight, how much blowouts are discounted, how long last season’s rating counts, how much small samples are shrunk) that would have predicted best. Win chances are calibrated on the same replay. Last tuned " + fmtDate(m.tune.tuned, true) + " on " + m.tune.metrics.games + " games (" + m.tune.tried + " settings tried): the tuned settings miss the final margin by " + m.tune.metrics.mae.toFixed(1) + " points on average, versus " + m.tune.default.mae.toFixed(1) + " for the original settings, and favorites won " + pct(m.tune.metrics.accuracy) + ".</p>" +
+        "<p class=\"meta\">Current settings: recency half-life " + Math.round(m.params.half_life) + " days · blowout discount above " + Math.round(m.params.blowout) + " points · prior fades out at " + fade() + " games · win-chance spread " + m.sigma.toFixed(1) + " points.</p>"
+        : "<p>Once enough games have been played, the model will tune its own settings weekly by replaying the season and keeping whatever would have predicted best.</p>") +
       "<h2>Data</h2>" +
       "<p>Schedules, scores and CHSAA class and league assignments come from public MaxPreps scoreboards and standings. Games with no reported score are skipped. Missing or wrong scores should be fixed on MaxPreps by the school; corrections flow through on the next update.</p></div>";
   }

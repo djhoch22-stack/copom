@@ -6,6 +6,11 @@ on:
     - cron: "15 10 * * *"
     - cron: "15 18 * * *"
   workflow_dispatch:
+    inputs:
+      tune:
+        description: "Also re-tune model settings now"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -17,17 +22,27 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install numpy
-      - name: Scrape MaxPreps + rebuild ratings
+      - name: Scrape MaxPreps
         env:
           TZ: America/Denver
-        run: ./update.sh
+        run: python3 scripts/scrape.py 2026-27
+      - name: Weekly self-tuning (Monday early run, or on request)
+        env:
+          TZ: America/Denver
+        if: ${{ inputs.tune || github.event.schedule == '15 10 * * *' }}
+        run: |
+          if [ "${{ inputs.tune }}" = "true" ] || [ "$(date +%u)" = "1" ]; then python3 scripts/tune.py; else echo "not Monday; skip"; fi
+      - name: Rebuild ratings
+        env:
+          TZ: America/Denver
+        run: python3 scripts/model.py
       - name: Commit if changed
         run: |
           git config user.name "copom-bot"
