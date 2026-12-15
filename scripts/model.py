@@ -218,7 +218,7 @@ for g in games:
     if rec_g["a"] and rec_g["h"]:
         if is_final(g):
             rec_g["rated"] = rated(g)
-            if g["id"] in hist:
+            if g["id"] in hist and hist[g["id"]].get("asof", "") < g["date"]:
                 rec_g["pj"] = hist[g["id"]]
         elif g["state"] == "pregame":
             if n_rated[idx[h]] >= 1 and n_rated[idx[a]] >= 1:
