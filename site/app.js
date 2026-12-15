@@ -1,9 +1,14 @@
-/* COPom — Colorado boys basketball ratings. No build step; plain JS. */
+/* COPom — Colorado boys and girls basketball ratings. No build step; plain JS.
+   Girls pages live under /girls (same app, data from /data/girls/). */
 (function () {
   "use strict";
-  var SITE = "COPom";
+  var SITE = /^\/girls(\/|$)/.test(location.pathname) ? "COPom Girls" : "COPom";
   var D, T = {}, byRank = [], main = document.getElementById("main");
   var CLASSES = ["6A", "5A", "4A", "3A", "2A", "1A"];
+  var GIRLS = /^\/girls(\/|$)/.test(location.pathname);
+  var P = GIRLS ? "/girls" : "";                       // URL prefix for this gender's pages
+  var DATA = GIRLS ? "/data/girls/" : "/data/";
+  var GLABEL = GIRLS ? "Girls" : "Boys";
 
   // ---------- helpers ----------
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -22,7 +27,7 @@
     return t && t.mascot ? '<img class="logo ' + (cls || "") + '" loading="lazy" alt="" src="' + esc(t.mascot) + '?width=64&height=64&fit=bounds">' : '<span class="logo ph ' + (cls || "") + '"></span>';
   }
   function teamLink(id, name) {
-    return id && T[id] ? '<a href="/?team=' + id + '" data-nav>' + esc(T[id].name) + "</a>" : esc(name);
+    return id && T[id] ? '<a href="' + P + '/?team=' + id + '" data-nav>' + esc(T[id].name) + "</a>" : esc(name);
   }
   function fade() { var pr = D.meta.params; return pr ? Math.round(pr.prior_fade) : 8; }
   function prov(t) { return t.n < D.meta.minGames; }
@@ -31,7 +36,7 @@
 
   document.addEventListener("click", function (e) {
     var a = e.target.closest("a");
-    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || a.target) return;
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || a.target || a.hasAttribute("data-reload")) return;
     var href = a.getAttribute("href");
     if (href && href.charAt(0) === "/" && href.indexOf("//") !== 0 && !/\.(json|css|js)$/.test(href)) { e.preventDefault(); go(href); }
   });
@@ -96,7 +101,7 @@
     var leagues = Array.from(new Set(D.teams.map(function (t) { return t.league; }).filter(Boolean))).sort();
     var early = m.teams4 < m.teamsRated * 0.9;
     main.innerHTML =
-      '<p class="kicker">Boys varsity basketball · ' + esc(m.season.replace("-", "–")) + "</p>" +
+      '<p class="kicker">' + GLABEL + ' varsity basketball · ' + esc(m.season.replace("-", "–")) + "</p>" +
       "<h1>Colorado basketball ratings</h1>" +
       '<p class="sub">Opponent-adjusted team ratings, projections and schedules for every CHSAA school.</p>' +
       '<div class="stat-line"><span><b>' + m.teamsRated + "</b> of " + m.teamsTotal + " teams rated</span><span><b>" + m.ratedGames + "</b> rated games</span><span><b>" + m.teams4 + "</b> teams with " + m.minGames + "+ games</span>" +
@@ -123,7 +128,7 @@
       syncUrl(); draw();
     });
     function syncUrl() {
-      history.replaceState(null, "", R.cls ? "/?class=" + R.cls + (R.rankMode === "class" ? "&rank=class" : "") : "/");
+      history.replaceState(null, "", R.cls ? P + "/?class=" + R.cls + (R.rankMode === "class" ? "&rank=class" : "") : P + "/");
     }
     document.getElementById("lg").addEventListener("change", function (e) { R.league = e.target.value; R.page = 0; draw(); });
     document.getElementById("qs").addEventListener("input", function (e) { R.qs = e.target.value; R.page = 0; draw(); });
@@ -179,7 +184,7 @@
 
   function viewTeam(id) {
     var t = T[id];
-    if (!t) { main.innerHTML = '<p class="empty">Team not found. <a href="/">Back to rankings</a></p>'; return; }
+    if (!t) { main.innerHTML = '<p class="empty">Team not found. <a href="' + P + '/">Back to rankings</a></p>'; return; }
     setTitle(t.name);
     var gs = D.games.filter(function (g) { return g.a === id || g.h === id; }).sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
     var clsCount = D.teams.filter(function (x) { return x.cls === t.cls; }).length;
@@ -189,7 +194,7 @@
     }
     var tile = function (k, v, r) { return '<div class="tile"><div class="k">' + k + '</div><div class="v">' + v + '</div><div class="r">' + (r || "&nbsp;") + "</div></div>"; };
     main.innerHTML =
-      '<p class="kicker"><a href="/" data-nav>Rankings</a> · ' + esc(t.league || "Class " + t.cls) + "</p>" +
+      '<p class="kicker"><a href="' + P + '/" data-nav>Rankings</a> · ' + esc(t.league || "Class " + t.cls) + "</p>" +
       '<div class="team-head">' + logo(t) + "<div><h1>" + esc(t.name) + '</h1><div class="meta"><span class="cls">' + t.cls + "</span> &nbsp;#" + t.rank + " in Colorado · #" + t.crank + " of " + clsCount + " in " + t.cls +
       (t.link ? ' · <a href="' + esc(t.link) + '" target="_blank" rel="noopener">MaxPreps</a>' : "") + "</div></div></div>" +
       (prov(t) ? '<div class="note"><b>Provisional.</b> ' + esc(t.name) + " has " + t.n + " rated game" + (t.n === 1 ? "" : "s") + "; its rating still leans on last season (prior " + sgn(t.prior) + ").</div>" : "") +
@@ -251,7 +256,7 @@
     if (!date) { date = dates.filter(function (d) { return d >= today; })[0] || dates[dates.length - 1]; }
     var cls = CLASSES.indexOf(p.get("class")) >= 0 ? p.get("class") : "";
     function inCls(id) { return !cls || (T[id] && T[id].cls === cls); }
-    function url(d, c) { return "/?view=scoreboard&date=" + d + (c ? "&class=" + c : ""); }
+    function url(d, c) { return P + "/?view=scoreboard&date=" + d + (c ? "&class=" + c : ""); }
     var dayAll = D.games.filter(function (g) { return g.date === date && g.a && g.h; });
     var gs = dayAll.filter(function (g) { return inCls(g.a) || inCls(g.h); });
     // order: best-ranked team in the game (state rank; within the selected class when filtering)
@@ -292,7 +297,7 @@
     site.value = p.get("site") || "h";
     function draw() {
       var A = T[ta.value], H = T[th.value], s = site.value;
-      history.replaceState(null, "", "/?view=matchups" + (A ? "&a=" + A.id : "") + (H ? "&h=" + H.id : "") + (A || H ? "&site=" + s : ""));
+      history.replaceState(null, "", P + "/?view=matchups" + (A ? "&a=" + A.id : "") + (H ? "&h=" + H.id : "") + (A || H ? "&site=" + s : ""));
       if (!A || !H) { document.getElementById("mo").innerHTML = '<p class="empty">Choose ' + (!A && !H ? "two teams" : "a second team") + " to see the projection.</p>"; return; }
       if (A === H) { document.getElementById("mo").innerHTML = '<p class="empty">Pick two different teams.</p>'; return; }
       var r = s === "a" ? project(A.id, H.id, false) : project(H.id, A.id, s === "n");
@@ -338,8 +343,26 @@
       "<p>The State Tournament tab simulates the rest of the regular season and the CHSAA bracket thousands of times from the current ratings. Each remaining game is played out using its projected margin, plus a random error in each team’s rating for that simulation and game-to-game randomness. Together these match how far real results land from projections.</p>" +
       "<p>After each simulated season, outright league champions of leagues with five or more teams get an automatic berth, per the CHSAA basketball bulletin. The rest of each field is filled and seeded by an approximation of the <b>CHSAA Rankings</b>, which CHSAA uses to select and seed brackets starting this season. Those rankings run on the MaxPreps engine with margin of victory capped at 20, so the approximation is a schedule-adjusted margin rating over the full simulated season with margins capped at 20. Against the published CHSAA ratings it correlates at about 0.9.</p>" +
       "<p>Brackets follow CHSAA’s most recent published format. 6A and 5A have 40 teams: seeds 25–40 play in, and the higher seed hosts until the Great 8. 4A–1A have 32 teams in eight four-team regionals hosted by seeds 1–8. The Great 8 and later rounds are on neutral floors. CHSAA’s small seeding adjustments to avoid first-round league rematches are not modeled. Once the real brackets are released, the odds should be read against them.</p>" +
+      '<h2 id="compare">How COPom compares</h2>' +
+      "<p>Starting December 15, 2026, every game between two Colorado teams is also predicted by the <a href=\"https://packardpowerrankings.com/\" target=\"_blank\" rel=\"noopener\">Packard Power Rankings</a>, a long-running Colorado computer ranking. Packard’s prediction is saved on game day before tip-off; COPom’s is its last projection before game day. Both are scored on the same finished games. (Massey Ratings can’t be collected automatically, so it isn’t included.)</p>" +
+      '<div id="cmp"><p class="meta">Loading…</p></div>' +
       "<h2>Data</h2>" +
       "<p>Schedules, scores and CHSAA class and league assignments come from public MaxPreps scoreboards and standings. Games with no reported score are skipped. Missing or wrong scores should be fixed on MaxPreps by the school; corrections flow through on the next update.</p></div>";
+    fillCompare();
+  }
+
+  function fillCompare() {
+    var el = document.getElementById("cmp"); if (!el) return;
+    fetch(DATA + "compare.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (c) {
+      if (!document.body.contains(el)) return;
+      if (!c.copom || !c.packard || c.copom.games < 1) { el.innerHTML = '<p class="meta">No finished games to compare yet. Results appear here once the first tracked games are final.</p>'; return; }
+      function row(name, x) {
+        return "<tr><td>" + name + "</td><td class=\"num\">" + x.correct + "/" + x.games + " (" + Math.round(100 * x.correct / x.games) + "%)</td><td class=\"num\">" + x.mae.toFixed(1) + "</td><td class=\"num\">" + x.brier.toFixed(3) + "</td></tr>";
+      }
+      el.innerHTML = '<div class="tbl-wrap"><table class="cmp"><thead><tr><th>Model</th><th class="num">Picks right</th><th class="num">Avg. miss</th><th class="num">Brier</th></tr></thead><tbody>' +
+        row("COPom", c.copom) + row("Packard", c.packard) + "</tbody></table></div>" +
+        '<p class="meta">' + c.copom.games + " games since " + fmtDate(c.since) + ". Picks right: the predicted favorite won (higher is better). Avg. miss: average points between the predicted and actual margin (lower is better). Brier: how accurate the win chances were (lower is better; 0.25 = coin flip).</p>";
+    }).catch(function () { el.innerHTML = '<p class="meta">Comparison data not available yet.</p>'; });
   }
 
   // ---------- state tournament outlook ----------
@@ -366,18 +389,18 @@
     setTitle("State Tournament");
     if (!TN) {
       main.innerHTML = '<p class="loading">Loading tournament outlook…</p>';
-      fetch("/data/tourney.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) { TN = d; viewTournament(); })
+      fetch(DATA + "tourney.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) { TN = d; viewTournament(); })
         .catch(function (e) { main.innerHTML = '<p class="empty">Could not load the tournament outlook. ' + esc(e.message) + "</p>"; });
       return;
     }
     var p = q();
     if (p.get("class") && TN.classes[p.get("class")]) TS.cls = p.get("class");
     main.innerHTML =
-      '<p class="kicker">Boys varsity basketball · ' + esc(D.meta.season.replace("-", "–")) + "</p>" +
+      '<p class="kicker">' + GLABEL + ' varsity basketball · ' + esc(D.meta.season.replace("-", "–")) + "</p>" +
       "<h1>State Tournament</h1>" +
       '<p class="sub">Each team’s path to a state title before the brackets are drawn.</p>' +
       '<div class="note"><b>Pre-draw outlook.</b> Ratings through ' + fmtDate(TN.asof, true) + ". " + TN.sims.toLocaleString() +
-      " simulations of the rest of the regular season and the CHSAA bracket. Updated with every ratings refresh. <a href=\"/?view=method#tourney\">How these odds are calculated</a></div>" +
+      " simulations of the rest of the regular season and the CHSAA bracket. Updated with every ratings refresh. <a href=\"" + P + "/?view=method#tourney\">How these odds are calculated</a></div>" +
       '<div class="card"><div class="controls">' +
       '<div class="seg" id="tnSeg">' + CLASSES.map(function (c) { return '<button data-c="' + c + '">' + c + "</button>"; }).join("") + "</div>" +
       '<input type="search" id="tnq" placeholder="Find a team" aria-label="Find a team">' +
@@ -389,7 +412,7 @@
     document.getElementById("tnAll").checked = TS.all;
     document.getElementById("tnSeg").addEventListener("click", function (e) {
       var b = e.target.closest("button"); if (!b) return; TS.cls = b.dataset.c;
-      history.replaceState(null, "", "/?view=tournament&class=" + TS.cls); draw();
+      history.replaceState(null, "", P + "/?view=tournament&class=" + TS.cls); draw();
     });
     document.getElementById("tnq").addEventListener("input", function (e) { TS.qs = e.target.value; draw(); });
     document.getElementById("tnAll").addEventListener("change", function (e) { TS.all = e.target.checked; draw(); });
@@ -433,8 +456,27 @@
     draw();
   }
 
+  // Boys/Girls switch + nav links point at this gender; the switch keeps the current view
+  (function () {
+    Array.prototype.forEach.call(document.querySelectorAll(".nav a, .brand, .foot a"), function (a) {
+      a.setAttribute("href", P + a.getAttribute("href"));
+    });
+    var fg = document.getElementById("footGender"); if (fg) fg.textContent = GLABEL.toLowerCase();
+    var cur = document.querySelector('.gsw a[data-g="' + (GIRLS ? "girls" : "boys") + '"]');
+    if (cur) { cur.classList.add("on"); cur.setAttribute("aria-current", "page"); }
+  })();
+  function genderLinks() {
+    var p = q(), keep = new URLSearchParams();
+    ["view", "class", "rank", "date"].forEach(function (k) { if (p.get(k)) keep.set(k, p.get(k)); });
+    var qs = keep.toString() ? "?" + keep.toString() : "";
+    Array.prototype.forEach.call(document.querySelectorAll(".gsw a"), function (a) {
+      a.setAttribute("href", (a.dataset.g === "girls" ? "/girls/" : "/") + qs);
+    });
+  }
+
   function route() {
     var p = q(), v = p.get("view") || (p.get("team") ? "team" : "rankings");
+    genderLinks();
     Array.prototype.forEach.call(document.querySelectorAll(".nav a"), function (a) { a.classList.toggle("on", a.dataset.view === v); });
     if (v === "team") viewTeam(p.get("team"));
     else if (v === "scoreboard") viewScoreboard();
@@ -445,7 +487,7 @@
     if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
   }
 
-  fetch("/data/data.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
+  fetch(DATA + "data.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
     D = d;
     D.teams.forEach(function (t) { T[t.id] = t; });
     byRank = D.teams.slice().sort(function (a, b) { return a.rank - b.rank; });
