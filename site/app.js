@@ -53,6 +53,32 @@
     return { hs: hs, as: as, hp: p, m: margin };
   }
 
+  // ---------- tooltips (hover on desktop, tap on phones) ----------
+  var TIPS = {
+    em: "Adjusted Efficiency Margin: how many points this team would beat an average Colorado team by on a neutral floor, after adjusting for opponent strength. 0 = average, +20 = good, top teams +45 or more. The gap between two teams' AdjEM ≈ the expected margin between them."
+  };
+  var tipBox = document.createElement("div");
+  tipBox.className = "tipbox"; tipBox.setAttribute("role", "tooltip"); tipBox.hidden = true;
+  document.body.appendChild(tipBox);
+  var tipFor = null;
+  function showTip(el) {
+    tipFor = el; tipBox.textContent = el.dataset.tip; tipBox.hidden = false;
+    var r = el.getBoundingClientRect(), w = Math.min(300, window.innerWidth - 24);
+    tipBox.style.width = w + "px";
+    tipBox.style.left = Math.max(12, Math.min(r.left + r.width / 2 - w / 2, window.innerWidth - w - 12)) + "px";
+    tipBox.style.top = (r.bottom + 8) + "px";
+  }
+  function hideTip() { tipBox.hidden = true; tipFor = null; }
+  document.addEventListener("mouseover", function (e) { var el = e.target.closest && e.target.closest("[data-tip]"); if (el) showTip(el); else if (tipFor && !e.target.closest(".tipbox")) hideTip(); });
+  document.addEventListener("click", function (e) {
+    var el = e.target.closest && e.target.closest("[data-tip]");
+    if (el) { e.stopPropagation(); e.preventDefault(); if (tipFor === el && !tipBox.hidden && e.pointerType !== "mouse") hideTip(); else showTip(el); return; }
+    hideTip();
+  }, true);
+  document.addEventListener("focusin", function (e) { if (e.target.dataset && e.target.dataset.tip) showTip(e.target); });
+  document.addEventListener("focusout", hideTip);
+  window.addEventListener("scroll", hideTip, { passive: true });
+
   // ---------- views ----------
   var R = { cls: "", league: "", qs: "", sort: "rank", dir: 1, page: 0, rankMode: "state" };
   var PAGE = 50;
@@ -125,7 +151,7 @@
       var slice = rows.slice(R.page * PAGE, R.page * PAGE + PAGE);
       document.querySelector("#rk thead").innerHTML = "<tr>" + cols.map(function (c) {
         var on = R.sort === c[0];
-        return '<th data-k="' + c[0] + '" data-d="' + c[2] + '" class="' + (c[3] || "") + (on ? " sorted" : "") + '">' + c[1] + (on ? '<span class="arr">' + (R.dir === c[2] ? "▼" : "▲") + "</span>" : "") + "</th>";
+        return '<th data-k="' + c[0] + '" data-d="' + c[2] + '" class="' + (c[3] || "") + (on ? " sorted" : "") + '">' + c[1] + (TIPS[c[0]] ? '<span class="tip" tabindex="0" role="button" aria-label="What is ' + c[1] + '?" data-tip="' + esc(TIPS[c[0]]) + '">i</span>' : "") + (on ? '<span class="arr">' + (R.dir === c[2] ? "▼" : "▲") + "</span>" : "") + "</th>";
       }).join("") + "</tr>";
       document.querySelector("#rk tbody").innerHTML = slice.map(function (t) {
         var pv = prov(t);
