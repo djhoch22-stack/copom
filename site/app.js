@@ -55,7 +55,12 @@
 
   // ---------- tooltips (hover on desktop, tap on phones) ----------
   var TIPS = {
-    em: "Adjusted Efficiency Margin: how many points this team would beat an average Colorado team by on a neutral floor, after adjusting for opponent strength. 0 = average, +20 = good, top teams +45 or more. The gap between two teams' AdjEM ≈ the expected margin between them."
+    em: "Adjusted Efficiency Margin: how many points this team would beat an average Colorado team by on a neutral floor, after adjusting for opponent strength. 0 = average, +20 = good, top teams +45 or more. The gap between two teams' AdjEM ≈ the expected margin between them.",
+    o: "Adjusted Offense: points per game this team would score against an average Colorado defense on a neutral floor. Higher is better.",
+    d: "Adjusted Defense: points per game this team would allow against an average Colorado offense on a neutral floor. Lower is better.",
+    sos: "Strength of Schedule: the average AdjEM of every opponent, both already played and still to play. Higher = tougher schedule.",
+    xw: "Projected final record: wins so far plus the summed win chances of every remaining game against a rated opponent.",
+    n: "Rated games played (finals against Colorado or rated out-of-state opponents). Ranks are provisional (P) until a team has 4."
   };
   var tipBox = document.createElement("div");
   tipBox.className = "tipbox"; tipBox.setAttribute("role", "tooltip"); tipBox.hidden = true;
