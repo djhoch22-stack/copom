@@ -17,6 +17,8 @@ DEFAULT_PARAMS = {
     "prior_games": 2.5,     # pseudo-game weight of last season's rating at 0 rated games
     "prior_fade": 8.0,      # prior weight reaches zero at this many rated games
     "ridge": 0.4,           # shrink every team toward its prior target
+    "oos_weight": 4.0,      # pseudo-games anchoring outside opponents to their MaxPreps rating
+    "mode": "pts",          # "pts" = points per game; "eff" = per 100 possessions + tempo
 }
 DEFAULT_SIGMA = 12.5
 
@@ -48,19 +50,42 @@ def is_final(g):
     return g["state"] == "boxscore" and g["away"]["score"] is not None and g["home"]["score"] is not None
 
 
+def load_json(name, default):
+    p = os.path.join(DATA, name)
+    return json.load(open(p)) if os.path.exists(p) else default
+
+
 class Rater:
-    """Holds the team index + last-season ratings; fits ratings as of any date."""
+    """Holds the team index + last-season ratings; fits ratings as of any date.
+
+    Teams 0..n_co-1 are classified Colorado schools (ranked). Teams after that are
+    outside opponents (out-of-state / unclassified) that have a MaxPreps rating; they
+    are fit too, anchored to that rating, so games against them count.
+
+    mode "pts": ratings are points per game.  mode "eff": ratings are points per 100
+    possessions plus a separate tempo fit (possessions from box scores where posted,
+    otherwise estimated from the final score).
+    """
 
     def __init__(self, teams, games, prior_raw):
         self.teams = teams
-        self.ids = sorted(teams)
+        self.co_ids = sorted(teams)
+        self.n_co = len(self.co_ids)
+        outside = load_json("outside.json", {"opponents": {}, "co_current": {}})
+        self.outside = outside.get("opponents", {})
+        self.co_current = outside.get("co_current", {})
+        self.ids = self.co_ids + sorted(k for k in self.outside if k not in teams)
         self.idx = {t: i for i, t in enumerate(self.ids)}
         self.N = len(self.ids)
+        self.is_co = np.arange(self.N) < self.n_co
         self.games = games
         self.sites = load_sites()
+        box = load_json("boxscores.json", {})
         self.pr = np.array([prior_raw.get(t, {}).get("rating") if prior_raw.get(t, {}).get("rating") is not None else np.nan
-                            for t in self.ids], dtype=float)
-        self.cls = [teams[t]["cls"] for t in self.ids]
+                            for t in self.co_ids], dtype=float)
+        self.cls = [teams[t]["cls"] for t in self.co_ids]
+        self.out_rating = np.array([self.outside[t]["rating"] for t in self.ids[self.n_co:]], dtype=float)
+        self.co_cur = np.array([self.co_current.get(t, np.nan) for t in self.co_ids], dtype=float)
         # all rated finals as arrays, sorted by date
         rg = [g for g in games if self.rated(g)]
         rg.sort(key=lambda g: g["date"])
@@ -71,6 +96,18 @@ class Rater:
         self.g_as = np.array([g["away"]["score"] for g in rg], dtype=float)
         self.g_hs = np.array([g["home"]["score"] for g in rg], dtype=float)
         self.g_neu = np.array([self.neutral(g) for g in rg], dtype=float)
+        self.g_co = self.is_co[self.g_a] & self.is_co[self.g_h]          # both teams classified CO
+        # possessions: observed where a box score exists, else estimated from the score
+        obs = np.array([(box.get(g["id"]) or {}).get("poss") or np.nan for g in rg], dtype=float)
+        self.g_obs = ~np.isnan(obs)
+        tot = self.g_hs + self.g_as; mar = np.abs(self.g_hs - self.g_as)
+        X = np.column_stack([np.ones(len(rg)), tot, mar])
+        if self.g_obs.sum() >= 30:
+            self.poss_coef = np.linalg.lstsq(X[self.g_obs], obs[self.g_obs], rcond=None)[0]
+        else:
+            self.poss_coef = np.array([20.0, 0.38, -0.05])
+        est = X @ self.poss_coef
+        self.g_poss = np.clip(np.where(self.g_obs, obs, est), 35, 100)
 
     def neutral(self, g):
         return 1 if self.sites.get(g["id"], {}).get("n") else 0
@@ -79,17 +116,24 @@ class Rater:
         return is_final(g) and g["away"]["sid"] in self.idx and g["home"]["sid"] in self.idx \
             and g["away"]["sid"] != g["home"]["sid"]
 
-    def _solve(self, sel, asof_ord, params, prior_em, n_rated):
-        N = self.N
-        P = 2 * N + 2
-        a, h = self.g_a[sel], self.g_h[sel]
+    def _weights(self, sel, asof_ord, params):
         hs, as_ = self.g_hs[sel], self.g_as[sel]
-        home = 1.0 - self.g_neu[sel]          # 0 for neutral-site games: no home-court term
         age = asof_ord - self.g_date[sel]
         w = 0.5 + 0.5 * 0.5 ** (age / params["half_life"])
         m = np.abs(hs - as_)
         b = params["blowout"]
-        w = np.where(m > b, w * np.maximum(0.35, b / np.maximum(m, 1e-9)), w)
+        return np.where(m > b, w * np.maximum(0.35, b / np.maximum(m, 1e-9)), w)
+
+    def _solve(self, sel, asof_ord, params, prior_em, n_rated, eff):
+        N = self.N
+        P = 2 * N + 2
+        a, h = self.g_a[sel], self.g_h[sel]
+        hs, as_ = self.g_hs[sel], self.g_as[sel]
+        if eff:
+            poss = self.g_poss[sel]
+            hs, as_ = 100 * hs / poss, 100 * as_ / poss
+        home = 1.0 - self.g_neu[sel]          # 0 for neutral-site games: no home-court term
+        w = self._weights(sel, asof_ord, params)
         M = np.zeros((P, P)); r = np.zeros(P)
         MU, HC = 2 * N, 2 * N + 1
 
@@ -105,6 +149,7 @@ class Rater:
         add_rows(h, a, home, hs, w)
         add_rows(a, h, -home, as_, w)
         pw = params["prior_games"] * np.maximum(0.0, 1 - n_rated / params["prior_fade"]) + params["ridge"]
+        pw = np.where(self.is_co, pw, params.get("oos_weight", 4.0) + params["ridge"])   # outside teams: fixed anchor
         target = prior_em / 2
         di = np.arange(N)
         M[di, di] += pw; r[di] += pw * target
@@ -113,46 +158,123 @@ class Rater:
         x = np.linalg.solve(M, r)
         return x[:N], x[N:2 * N], x[MU], x[HC]
 
+    def _tempo(self, sel, asof_ord, params):
+        """poss = t0 + T_a + T_h; observed possessions weigh 1, score-estimated 0.3."""
+        N = self.N
+        a, h = self.g_a[sel], self.g_h[sel]
+        y = self.g_poss[sel]
+        w = self._weights(sel, asof_ord, params) * np.where(self.g_obs[sel], 1.0, 0.3)
+        M = np.zeros((N + 1, N + 1)); r = np.zeros(N + 1)
+        cols = [a, h, np.full_like(a, N)]
+        for ci in cols:
+            for cj in cols:
+                np.add.at(M, (ci, cj), w)
+            np.add.at(r, ci, w * y)
+        di = np.arange(N)
+        M[di, di] += 1.5            # shrink tempo toward average
+        M[N, N] += 1e-6
+        x = np.linalg.solve(M, r)
+        return x[:N], float(x[N])
+
     def fit(self, asof, params):
         """Ratings using only rated finals dated <= asof (a date)."""
+        eff = params.get("mode", "pts") == "eff"
         asof_ord = asof.toordinal()
         sel = self.g_date <= asof_ord
         n_rated = np.bincount(self.g_a[sel], minlength=self.N) + np.bincount(self.g_h[sel], minlength=self.N)
-        # pass 1 (no prior) calibrates last season's MaxPreps rating onto this margin scale
-        O1, D1, _, _ = self._solve(sel, asof_ord, params, np.zeros(self.N), n_rated)
-        em1 = O1 + D1
-        mask = (~np.isnan(self.pr)) & (n_rated >= 5)
+        nc = self.n_co
+        # pass 1 (no prior; outside teams loosely held at 0) calibrates MaxPreps' scale onto ours
+        p1 = dict(params, oos_weight=0.0)
+        O1, D1, _, _ = self._solve(sel, asof_ord, p1, np.zeros(self.N), n_rated, eff)
+        em1 = (O1 + D1)[:nc]
+        n_co = n_rated[:nc]
+        mask = (~np.isnan(self.pr)) & (n_co >= 5)
         pr_mean = np.nanmean(self.pr)
-        slope = float(np.polyfit(self.pr[mask] - pr_mean, em1[mask], 1)[0]) if mask.sum() > 30 else 0.5
-        slope = min(max(slope, 0.3), 1.5)
+        dflt = 0.5 * (1.8 if eff else 1.0)
+        slope = float(np.polyfit(self.pr[mask] - pr_mean, em1[mask], 1)[0]) if mask.sum() > 30 else dflt
+        slope = min(max(slope, 0.3 * (1.8 if eff else 1)), 1.5 * (1.8 if eff else 1))
         prior_em = np.where(np.isnan(self.pr), np.nan, (self.pr - pr_mean) * slope)
         med = {}
         for c in set(self.cls):
-            v = [prior_em[i] for i in range(self.N) if self.cls[i] == c and not np.isnan(prior_em[i])]
+            v = [prior_em[i] for i in range(nc) if self.cls[i] == c and not np.isnan(prior_em[i])]
             med[c] = float(np.median(v)) if v else 0.0
-        prior_em = np.array([prior_em[i] if not np.isnan(prior_em[i]) else med[self.cls[i]] for i in range(self.N)])
-        prior_em -= prior_em.mean()
-        O, D, mu, hca = self._solve(sel, asof_ord, params, prior_em, n_rated)
-        return {"O": O, "D": D, "mu": float(mu), "hca": float(hca), "prior_em": prior_em,
-                "slope": slope, "n_rated": n_rated, "n_games": int(sel.sum())}
+        prior_em = np.array([prior_em[i] if not np.isnan(prior_em[i]) else med[self.cls[i]] for i in range(nc)])
+        shift = prior_em.mean()
+        prior_em -= shift
+        # outside teams: their MaxPreps rating, mapped via CO teams' current MaxPreps ratings vs our pass-1 fit
+        if self.N > nc:
+            m2 = (~np.isnan(self.co_cur)) & (n_co >= 3)
+            if m2.sum() > 30:
+                cm = np.nanmean(self.co_cur[m2])
+                k, c0 = np.polyfit(self.co_cur[m2] - cm, em1[m2], 1)
+                out_em = (self.out_rating - cm) * k + c0 - em1[m2].mean()
+            else:
+                out_em = (self.out_rating - pr_mean) * slope
+            prior_em = np.concatenate([prior_em, out_em])
+        O, D, mu, hca = self._solve(sel, asof_ord, params, prior_em, n_rated, eff)
+        res = {"O": O, "D": D, "mu": float(mu), "hca": float(hca), "prior_em": prior_em, "eff": eff,
+               "slope": slope, "n_rated": n_rated, "n_games": int(sel.sum())}
+        if eff:
+            res["T"], res["t0"] = self._tempo(sel, asof_ord, params)
+            res["avg_total"] = 2 * float(mu) * (res["t0"] + 2 * float(np.mean(res["T"][:nc]))) / 100
+        else:
+            res["avg_total"] = 2 * float(mu)
+        res["total_shrink"] = float(params.get("total_shrink", 1.0))
+        return res
 
-    def backtest(self, params, start=None, min_games=1):
+    def predict(self, f, h, a, neutral, shrink=None):
+        """Projected (home points, away points) for team index arrays/ints h, a.
+        The margin is used as fit; the combined total is pulled toward the average total by
+        total_shrink (fit out of sample by tune.py: raw totals overshoot in high-scoring matchups)."""
+        hp, ap = self._raw_predict(f, h, a, neutral)
+        k = f.get("total_shrink", 1.0) if shrink is None else shrink
+        tot = f["avg_total"] + k * (hp + ap - f["avg_total"])
+        mar = hp - ap
+        return (tot + mar) / 2, (tot - mar) / 2
+
+    def totals_backtest(self, params):
+        """Out-of-sample (raw predicted total, actual total) for CO-vs-CO games."""
+        pt, at = [], []
+        for d in sorted(set(self.g_date.tolist())):
+            day = (self.g_date == d) & self.g_co
+            if not day.any():
+                continue
+            f = self.fit(dt.date.fromordinal(d - 1), params)
+            hp, ap = self.predict(f, self.g_h[day], self.g_a[day], self.g_neu[day], shrink=1.0)
+            pt.extend((hp + ap - f["avg_total"]).tolist()); at.extend((self.g_hs[day] + self.g_as[day] - f["avg_total"]).tolist())
+        return np.array(pt), np.array(at)
+
+    def _raw_predict(self, f, h, a, neutral):
+        hc = f["hca"] * (1 - np.asarray(neutral, dtype=float))
+        he = f["mu"] + f["O"][h] - f["D"][a] + hc / 2
+        ae = f["mu"] + f["O"][a] - f["D"][h] - hc / 2
+        if f["eff"]:
+            poss = f["t0"] + f["T"][h] + f["T"][a]
+            return he * poss / 100, ae * poss / 100
+        return he, ae
+
+    def backtest(self, params, start=None, min_games=1, co_only=True):
         """Out-of-sample: for each game day, fit on games before it and predict that day's games.
-        Returns arrays of (predicted home margin, actual home margin, min games of the two teams)."""
+        Returns arrays of (predicted home margin, actual home margin, min games of the two teams).
+        co_only scores only games between two classified CO teams, so settings that add
+        outside games are compared on the same set of games."""
         days = sorted(set(self.g_date.tolist()))
         if start is not None:
             days = [d for d in days if d >= start.toordinal()]
         pm, am, ng = [], [], []
         for d in days:
-            prev = dt.date.fromordinal(d - 1)
-            f = self.fit(prev, params)
             day = self.g_date == d
+            if co_only:
+                day &= self.g_co
+            if not day.any():
+                continue
+            f = self.fit(dt.date.fromordinal(d - 1), params)
             a, h = self.g_a[day], self.g_h[day]
-            hc = f["hca"] * (1 - self.g_neu[day])
-            pred = (f["mu"] + f["O"][h] - f["D"][a] + hc / 2) - (f["mu"] + f["O"][a] - f["D"][h] - hc / 2)
-            pm.extend(pred.tolist())
+            hp, ap = self.predict(f, h, a, self.g_neu[day])
+            pm.extend((hp - ap).tolist())
             am.extend((self.g_hs[day] - self.g_as[day]).tolist())
-            ng.extend(np.minimum(f["n_rated"][a], f["n_rated"][h]).tolist())
+            nr = np.where(self.is_co, f["n_rated"], 99)
+            ng.extend(np.minimum(nr[a], nr[h]).tolist())
         pm, am, ng = np.array(pm), np.array(am), np.array(ng)
         keep = ng >= min_games
         return pm[keep], am[keep], ng[keep]
