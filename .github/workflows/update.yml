@@ -30,7 +30,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,30 +40,39 @@ jobs:
       - name: Scrape MaxPreps
         env:
           TZ: America/Denver
-        run: python3 scripts/scrape.py 2026-27
+        run: for g in boys girls; do COPOM_GENDER=$g python3 scripts/scrape.py 2026-27; done
       - name: Game sites + outside opponents (6am run only)
         env:
           TZ: America/Denver
         if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '0 13 * * *' }}
         run: |
-          python3 scripts/sites.py
-          python3 scripts/outside.py
+          for g in boys girls; do
+            COPOM_GENDER=$g python3 scripts/sites.py
+            COPOM_GENDER=$g python3 scripts/outside.py
+          done
       - name: Box scores (every run; only games still missing one)
         env:
           TZ: America/Denver
-        run: python3 scripts/boxscores.py
+        run: for g in boys girls; do COPOM_GENDER=$g python3 scripts/boxscores.py; done
       - name: Weekly self-tuning (Monday 6am run, or on request)
         env:
           TZ: America/Denver
         if: ${{ inputs.tune || github.event.schedule == '0 13 * * *' }}
         run: |
-          if [ "${{ inputs.tune }}" = "true" ] || [ "$(date +%u)" = "1" ]; then python3 scripts/tune.py; else echo "not Monday; skip"; fi
+          if [ "${{ inputs.tune }}" = "true" ] || [ "$(date +%u)" = "1" ]; then for g in boys girls; do COPOM_GENDER=$g python3 scripts/tune.py; done; else echo "not Monday; skip"; fi
       - name: Rebuild ratings
         env:
           TZ: America/Denver
         run: |
-          python3 scripts/model.py
-          python3 scripts/tourney.py
+          for g in boys girls; do
+            COPOM_GENDER=$g python3 scripts/model.py
+            COPOM_GENDER=$g python3 scripts/tourney.py
+          done
+      - name: Head-to-head vs Packard (never fails the run)
+        env:
+          TZ: America/Denver
+        run: |
+          for g in boys girls; do COPOM_GENDER=$g python3 scripts/compare.py || echo "compare ($g) failed; skipped"; done
       - name: Commit if changed
         run: |
           git config user.name "copom-bot"
