@@ -8,7 +8,7 @@ page through that state's MaxPreps rankings (this season, then last season) unti
 """
 import json, os, re, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from scrape import get, next_data, DATA, SEASON
+from scrape import get, next_data, DATA, SEASON, mp
 
 PLACEHOLDER = {"varsity opponent", "tba", "opponent", "lprc"}
 
@@ -21,7 +21,7 @@ def rankings(st, season_path, want, max_pages=80):
     """Page a state's rankings; stop once every wanted school is found. Returns {schoolId: rating}."""
     found, page = {}, 1
     while page <= max_pages:
-        url = f"https://www.maxpreps.com/{st}/basketball/{season_path}rankings/{page}/"
+        url = mp(st, f"{season_path}rankings/{page}/")
         try:
             pp = next_data(get(url))
         except Exception as e:
