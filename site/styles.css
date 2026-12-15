@@ -15,6 +15,10 @@ a:hover { text-decoration: underline; }
 .top-in { display: flex; align-items: center; gap: 28px; height: 56px; }
 .brand { color: #fff; font-weight: 800; font-size: 19px; letter-spacing: -.01em; display: flex; align-items: center; gap: 8px; }
 .brand:hover { text-decoration: none; }
+.gsw { display: flex; background: rgba(0,0,0,.18); border-radius: 8px; padding: 2px; margin-left: -12px; flex-shrink: 0; }
+.gsw a { color: #d6e2f2; padding: 4px 10px; border-radius: 6px; font-weight: 700; font-size: 13px; }
+.gsw a:hover { text-decoration: none; color: #fff; }
+.gsw a.on { background: #fff; color: var(--accent); }
 .nav { display: flex; gap: 4px; overflow-x: auto; }
 .nav a { color: #d6e2f2; padding: 6px 10px; border-radius: 6px; font-weight: 600; font-size: 14px; white-space: nowrap; }
 .nav a:hover { background: rgba(255,255,255,.1); text-decoration: none; }
@@ -122,6 +126,8 @@ tbody tr:last-child td { border-bottom: 0; }
   h1 { font-size: 24px; }
   .top-in { gap: 8px 12px; height: auto; min-height: 56px; padding: 8px 20px; flex-wrap: wrap; }
   .brand span { display: none; }
+  .gsw { margin-left: 0; }
+  .gsw a { padding: 3px 8px; font-size: 12px; }
   .nav { flex-wrap: wrap; overflow: visible; gap: 2px; }
   .nav a { padding: 5px 8px; font-size: 13px; }
   #tn .team-cell a { max-width: 120px; overflow: hidden; text-overflow: ellipsis; display: inline-block; vertical-align: middle; }
@@ -155,3 +161,6 @@ tbody tr:last-child td { border-bottom: 0; }
   #tn .prov-tag { flex: none; }
   #tn .logo { width: 18px; height: 18px; }
 }
+.cmp { max-width: 620px; }
+.cmp td:first-child { font-weight: 600; }
+.cmp .num { text-align: right; }
