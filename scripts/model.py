@@ -17,14 +17,11 @@ shows the last projection made before game day.
 import json, os, math, datetime as dt
 import numpy as np
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "data")
-OUT = os.path.join(ROOT, "site", "data")
-os.makedirs(OUT, exist_ok=True)
 
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import core
+from config import DATA, OUT, GENDER
 
 SEASON = core.SEASON
 MODEL_VERSION = "1.2"
@@ -175,7 +172,7 @@ correct_all = sum(1 for g in graded_all if (g["pj"]["hp"] >= 0.5) == (g["hs"] > 
 correct = sum(1 for g in graded if (g["pj"]["hp"] >= 0.5) == (g["hs"] > g["as"]))
 
 meta = {
-    "season": SEASON, "version": MODEL_VERSION, "asof": today.isoformat(),
+    "season": SEASON, "gender": GENDER, "version": MODEL_VERSION, "asof": today.isoformat(),
     "mu": round(float(mu), 1), "hca": round(float(hca), 2), "sigma": round(sigma, 1),
     "priorSlope": round(slope, 3), "ratedGames": len(rated_games),
     "teamsRated": int((n_rated[:N] > 0).sum()), "teams4": int((n_rated[:N] >= MIN_GAMES_RANKED).sum()),
