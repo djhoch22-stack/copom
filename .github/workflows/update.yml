@@ -2,9 +2,17 @@ name: Update ratings
 
 on:
   schedule:
-    # 10:15 UTC = 3:15am Denver (MST) — after the night's scores are in. Second pass at 18:15 UTC for late-reported scores.
-    - cron: "15 10 * * *"
-    - cron: "15 18 * * *"
+    # Denver times (MST = UTC-7; after DST starts in March each runs an hour later):
+    #   13:00 UTC = 6am     overnight scores/box scores; also schedules, outside ratings, Monday tune
+    #   21:00 UTC = 2pm     late-entered box scores, schedule changes
+    #   03:00 UTC = 8pm     early games' finals
+    #   05:00 UTC = 10pm    most of the night's finals
+    #   06:30 UTC = 11:30pm last sweep of the night
+    - cron: "0 13 * * *"
+    - cron: "0 21 * * *"
+    - cron: "0 3 * * *"
+    - cron: "0 5 * * *"
+    - cron: "30 6 * * *"
   workflow_dispatch:
     inputs:
       tune:
@@ -22,7 +30,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,15 +41,21 @@ jobs:
         env:
           TZ: America/Denver
         run: python3 scripts/scrape.py 2026-27
-      - name: Game sites from team schedules (early run only)
+      - name: Game sites + outside opponents (6am run only)
         env:
           TZ: America/Denver
-        if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '15 10 * * *' }}
-        run: python3 scripts/sites.py
-      - name: Weekly self-tuning (Monday early run, or on request)
+        if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '0 13 * * *' }}
+        run: |
+          python3 scripts/sites.py
+          python3 scripts/outside.py
+      - name: Box scores (every run; only games still missing one)
         env:
           TZ: America/Denver
-        if: ${{ inputs.tune || github.event.schedule == '15 10 * * *' }}
+        run: python3 scripts/boxscores.py
+      - name: Weekly self-tuning (Monday 6am run, or on request)
+        env:
+          TZ: America/Denver
+        if: ${{ inputs.tune || github.event.schedule == '0 13 * * *' }}
         run: |
           if [ "${{ inputs.tune }}" = "true" ] || [ "$(date +%u)" = "1" ]; then python3 scripts/tune.py; else echo "not Monday; skip"; fi
       - name: Rebuild ratings
