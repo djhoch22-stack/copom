@@ -16362,6 +16362,24 @@
   }
  },
  {
+  "id": "57ae1650-0971-4fb9-baef-e049cd3c8300",
+  "date": "2026-12-14",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/co/basketball/game/colorado-christian-denver-vs-longmont-christian/12-14-2026/?c=57ae1650-0971-4fb9-baef-e049cd3c8300",
+  "interstate": false,
+  "away": {
+   "sid": "2a98cbcb-ab47-4daf-97fc-b2c439d6d79e",
+   "name": "Colorado Christian",
+   "score": 81
+  },
+  "home": {
+   "sid": "c203425d-eb81-46ea-b1a1-5b2e2b1a97a4",
+   "name": "Longmont Christian",
+   "score": 56
+  }
+ },
+ {
   "id": "5e70f0f5-0c01-4a74-b13e-82251e436ae3",
   "date": "2026-12-14",
   "state": "boxscore",
@@ -16521,6 +16539,24 @@
    "sid": "e165a8d3-8dc1-458e-b048-ec31bc286813",
    "name": "AWCPA",
    "score": 35
+  }
+ },
+ {
+  "id": "d430fda3-bb53-401d-982b-1efae6d73ec9",
+  "date": "2026-12-14",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/co/basketball/game/colorado-legacy-sports-colorado-springs-vs-jim-elliot-christian-englewood/12-14-2026/?c=d430fda3-bb53-401d-982b-1efae6d73ec9",
+  "interstate": false,
+  "away": {
+   "sid": "e2ef1b1c-6195-4d8f-89a8-c7e000586a38",
+   "name": "Colorado Legacy Sports",
+   "score": 21
+  },
+  "home": {
+   "sid": "de698e3c-ec57-4258-ab1b-8a3c7f6a83c5",
+   "name": "Jim Elliot Christian",
+   "score": 49
   }
  },
  {
@@ -17816,6 +17852,24 @@
   "home": {
    "sid": "15008d05-c55e-4b9a-837d-93733ee4036a",
    "name": "Sedgwick County",
+   "score": null
+  }
+ },
+ {
+  "id": "8969d15e-1623-43e5-a065-4d9676a8dc78",
+  "date": "2026-12-17",
+  "state": "pregame",
+  "details": "7p",
+  "url": "https://www.maxpreps.com/co/basketball/game/colorado-christian-denver-vs-victory-prep-academy-commerce-city/12-17-2026/?c=8969d15e-1623-43e5-a065-4d9676a8dc78",
+  "interstate": false,
+  "away": {
+   "sid": "2a98cbcb-ab47-4daf-97fc-b2c439d6d79e",
+   "name": "Colorado Christian",
+   "score": null
+  },
+  "home": {
+   "sid": "26c83600-2889-40a1-beac-18b7b0d216dc",
+   "name": "Victory Prep Academy",
    "score": null
   }
  },
@@ -20840,6 +20894,24 @@
   "home": {
    "sid": "ecc8f3e5-0ffa-4bbb-be06-b20da6c5fa45",
    "name": "Thompson Valley",
+   "score": null
+  }
+ },
+ {
+  "id": "7cc65650-861c-40e4-8193-d5065ee314dc",
+  "date": "2026-12-24",
+  "state": "pregame",
+  "details": "2:55p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/colorado-christian-denver-co-vs-victory-prep-houston-tx/12-24-2026/?c=7cc65650-861c-40e4-8193-d5065ee314dc",
+  "interstate": true,
+  "away": {
+   "sid": "2a98cbcb-ab47-4daf-97fc-b2c439d6d79e",
+   "name": "Colorado Christian",
+   "score": null
+  },
+  "home": {
+   "sid": "d3069892-9507-48f1-b052-c16d16e254d0",
+   "name": "Victory Prep",
    "score": null
   }
  },
@@ -66783,7 +66855,7 @@
   "id": "2f8e9920-038a-42c4-8557-cdce90dbbd8c",
   "date": "2027-03-15",
   "state": "pregame",
-  "details": "7p",
+  "details": "7:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/cherokee-trail-cougar-aurora-vs-vista-peak-prep-aurora/12-15-2026/?c=2f8e9920-038a-42c4-8557-cdce90dbbd8c",
   "interstate": false,
   "away": {
