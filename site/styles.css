@@ -131,3 +131,4 @@ tbody tr:last-child td { border-bottom: 0; }
 .tip { display: inline-flex; align-items: center; justify-content: center; width: 14px; height: 14px; margin-left: 4px; border-radius: 50%; border: 1px solid currentColor; font: italic 700 10px/1 Georgia, serif; text-transform: none; color: var(--ink3); cursor: help; vertical-align: 1px; }
 .tip:hover, .tip:focus { color: var(--accent); outline: none; }
 .tipbox { position: fixed; z-index: 50; padding: 10px 12px; background: #111827; color: #fff; font-size: 13px; line-height: 1.45; font-weight: 400; text-transform: none; letter-spacing: 0; white-space: normal; text-align: left; border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.18); pointer-events: none; }
+.foot .disclaim { display: inline-block; margin-top: 4px; font-size: 12px; opacity: .8; }
