@@ -102,12 +102,13 @@ tbody tr:last-child td { border-bottom: 0; }
 .mu-pick label { display: block; font-size: 12px; font-weight: 700; color: var(--ink3); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 4px; }
 .mu-pick select { width: 100%; }
 .mu-out { padding: 6px 16px 20px; }
-.mu-score { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; text-align: center; margin: 8px 0 12px; }
+.mu-score { display: grid; grid-template-columns: 2fr 1fr 2fr; align-items: center; gap: 10px; text-align: center; margin: 8px 0 12px; }
 .mu-score .big { font-size: 44px; font-weight: 800; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
 .mu-score .nm { font-weight: 700; }
 .wpbar { display: flex; height: 12px; border-radius: 6px; overflow: hidden; background: var(--line); }
 .wpbar i { display: block; height: 100%; }
-.cmp { width: 100%; margin-top: 18px; }
+.cmp { width: 100%; margin-top: 18px; table-layout: fixed; }
+.cmp td:first-child, .cmp td:last-child { width: 40%; }
 .cmp td { text-align: center; }
 .cmp td.k { color: var(--ink3); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; font-weight: 700; }
 .cmp td.better { font-weight: 800; color: var(--accent); }
@@ -161,6 +162,6 @@ tbody tr:last-child td { border-bottom: 0; }
   #tn .prov-tag { flex: none; }
   #tn .logo { width: 18px; height: 18px; }
 }
-.cmp { max-width: 620px; }
-.cmp td:first-child { font-weight: 600; }
-.cmp .num { text-align: right; }
+.h2h { max-width: 620px; }
+.h2h td:first-child { font-weight: 600; }
+.h2h .num { text-align: right; }

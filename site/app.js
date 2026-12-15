@@ -359,7 +359,7 @@
       function row(name, x) {
         return "<tr><td>" + name + "</td><td class=\"num\">" + x.correct + "/" + x.games + " (" + Math.round(100 * x.correct / x.games) + "%)</td><td class=\"num\">" + x.mae.toFixed(1) + "</td><td class=\"num\">" + x.brier.toFixed(3) + "</td></tr>";
       }
-      el.innerHTML = '<div class="tbl-wrap"><table class="cmp"><thead><tr><th>Model</th><th class="num">Picks right</th><th class="num">Avg. miss</th><th class="num">Brier</th></tr></thead><tbody>' +
+      el.innerHTML = '<div class="tbl-wrap"><table class="h2h"><thead><tr><th>Model</th><th class="num">Picks right</th><th class="num">Avg. miss</th><th class="num">Brier</th></tr></thead><tbody>' +
         row("COPom", c.copom) + row("Packard", c.packard) + "</tbody></table></div>" +
         '<p class="meta">' + c.copom.games + " games since " + fmtDate(c.since) + ". Picks right: the predicted favorite won (higher is better). Avg. miss: average points between the predicted and actual margin (lower is better). Brier: how accurate the win chances were (lower is better; 0.25 = coin flip).</p>";
     }).catch(function () { el.innerHTML = '<p class="meta">Comparison data not available yet.</p>'; });
