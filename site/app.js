@@ -248,16 +248,17 @@
     var p = q(), sorted = D.teams.slice().sort(function (a, b) { return a.name.localeCompare(b.name); });
     var opts = sorted.map(function (t) { return '<option value="' + t.id + '">' + esc(t.name) + " (" + t.cls + ")</option>"; }).join("");
     main.innerHTML = '<p class="kicker">Matchups</p><h1>Project any game</h1><p class="sub">Pick two Colorado teams to see a projected score and win chance from current ratings.</p>' +
-      '<div class="card"><div class="mu-pick"><div><label for="ta">Away / team 1</label><select id="ta">' + opts + '</select></div>' +
+      '<div class="card"><div class="mu-pick"><div><label for="ta">Away / team 1</label><select id="ta"><option value="">Select a team…</option>' + opts + '</select></div>' +
       '<div><label for="site">Site</label><select id="site"><option value="h">Team 2 home</option><option value="n">Neutral</option><option value="a">Team 1 home</option></select></div>' +
-      '<div><label for="th">Home / team 2</label><select id="th">' + opts + '</select></div></div><div class="mu-out" id="mo"></div></div>';
+      '<div><label for="th">Home / team 2</label><select id="th"><option value="">Select a team…</option>' + opts + '</select></div></div><div class="mu-out" id="mo"></div></div>';
     var ta = document.getElementById("ta"), th = document.getElementById("th"), site = document.getElementById("site");
-    ta.value = p.get("a") && T[p.get("a")] ? p.get("a") : byRank[0].id;
-    th.value = p.get("h") && T[p.get("h")] ? p.get("h") : byRank[1].id;
+    ta.value = p.get("a") && T[p.get("a")] ? p.get("a") : "";
+    th.value = p.get("h") && T[p.get("h")] ? p.get("h") : "";
     site.value = p.get("site") || "h";
     function draw() {
       var A = T[ta.value], H = T[th.value], s = site.value;
-      history.replaceState(null, "", "/?view=matchups&a=" + A.id + "&h=" + H.id + "&site=" + s);
+      history.replaceState(null, "", "/?view=matchups" + (A ? "&a=" + A.id : "") + (H ? "&h=" + H.id : "") + (A || H ? "&site=" + s : ""));
+      if (!A || !H) { document.getElementById("mo").innerHTML = '<p class="empty">Choose ' + (!A && !H ? "two teams" : "a second team") + " to see the projection.</p>"; return; }
       if (A === H) { document.getElementById("mo").innerHTML = '<p class="empty">Pick two different teams.</p>'; return; }
       var r = s === "a" ? project(A.id, H.id, false) : project(H.id, A.id, s === "n");
       var pa = s === "a" ? r.hp : 1 - r.hp, sa = s === "a" ? r.hs : r.as, sh = s === "a" ? r.as : r.hs;
