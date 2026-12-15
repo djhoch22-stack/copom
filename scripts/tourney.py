@@ -27,7 +27,7 @@ FIELD = {"6A": 40, "5A": 40, "4A": 32, "3A": 32, "2A": 32, "1A": 32}
 MOV_CAP = 20
 TEAM_SD = 5.0          # per-sim rating uncertainty (points)
 MIN_LEAGUE = 5
-OUT = os.path.join(core.ROOT, "site", "data", "tourney.json")
+OUT = os.path.join(core.OUT, "tourney.json")
 
 
 def bracket_order(n):
