@@ -4,6 +4,11 @@
 "checks": 1,
 "poss": null
 },
+"02c85071-2c50-42b6-b652-dbdf2a9fa1b8": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "02eca480-c007-4b39-95d4-ca39662a32c7": {
 "checked": "2026-12-15",
 "checks": 1,
@@ -14,7 +19,27 @@
 "checks": 1,
 "poss": 66.3
 },
+"046efb0e-b1e3-45c7-9e88-7842ba6643de": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 48.8
+},
+"04af4c49-020a-433d-8e80-3a67565e63a1": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 61.0
+},
 "05709f90-d5b6-4e72-adf5-32b65ecd9361": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"066f9653-7f9f-48a4-8fe3-f49d69bcadd6": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 59.7
+},
+"06b71007-2e5d-4738-b717-7a48c22f760a": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
@@ -29,6 +54,16 @@
 "checks": 1,
 "poss": 66.9
 },
+"088fe231-7de0-4b9a-a812-aec0c2e5dfc6": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 68.2
+},
+"0ae2fb8b-4e03-4c92-8c57-097dbddbb731": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 71.8
+},
 "0d0402da-e46d-4c01-a83d-3901084539ef": {
 "checked": "2026-12-15",
 "checks": 1,
@@ -40,6 +75,21 @@
 "poss": 52.5
 },
 "0e55ecc2-2b1f-4bbb-8253-741e733c3746": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"0e8520f0-faa2-49fd-9dae-707dcb3d8e84": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 60.0
+},
+"0fb0263d-8d14-4bde-83f6-019339c5c944": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"109fd644-58b5-4209-a3d6-045c5ce2cafd": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
@@ -59,6 +109,26 @@
 "checks": 1,
 "poss": null
 },
+"12dbf581-91ae-4674-847e-a37ac67a344a": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 66.9
+},
+"1523116d-fb5c-4a2a-9081-f8fc2e670e1b": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"15bf8147-266b-4ecd-b599-09ea3db8cec3": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 68.8
+},
+"16e5fb32-419a-4681-ab17-e8064a06a546": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 65.6
+},
 "1869f03f-078d-49ab-9064-03ad4f49778b": {
 "checked": "2026-12-15",
 "checks": 1,
@@ -69,12 +139,72 @@
 "checks": 1,
 "poss": 69.6
 },
+"1a5c8454-83c4-4ff9-ab35-481848e26f98": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"1c1f0863-1b55-423b-936e-7d7a9cebd218": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"1c9fa4bd-1610-48e4-88af-6d441670d4ea": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 60.9
+},
+"1d52d3b4-5a24-4259-8ac5-e764bc3be8f3": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"1df9d450-6985-4e30-a45f-1a8033fbb6a3": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 65.4
+},
 "1e563fc6-7049-4a55-abd9-da2572175127": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
 },
+"1fe2e6ae-31dd-493e-8ac6-6c046e0f5cf3": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 88.8
+},
+"2096231a-4c88-4aeb-870c-32650a497715": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"23436996-9f45-4b3a-8717-0f9512d8248f": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 59.4
+},
+"23db2417-4e5a-47d0-a6e7-942c14c322c2": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 57.5
+},
+"23e44abe-9d0b-4bfd-ba0b-a280599778e1": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 81.7
+},
 "24af1d71-0d90-4a6d-a80c-e5b72052f788": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"25bac013-547d-4f88-9177-315b4ca5c5d5": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 68.7
+},
+"2677d4dc-483b-44f4-839f-b383227b69de": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
@@ -89,6 +219,11 @@
 "checks": 1,
 "poss": null
 },
+"2a98d835-1181-4975-a98f-41693f001965": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "2c8eb8e6-d354-4f6b-8d02-1d45d52b1a06": {
 "checked": "2026-12-15",
 "checks": 1,
@@ -98,6 +233,16 @@
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 62.6
+},
+"2daaf8d8-d9d0-47fb-a52a-a8408c4c64f2": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 66.2
+},
+"2e1ec271-46ca-4eea-9fa1-2193a584cd42": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 81.2
 },
 "30ad9c68-a53c-4e39-a2a7-af002a557c37": {
 "checked": "2026-12-15",
@@ -109,6 +254,11 @@
 "checks": 1,
 "poss": 68.6
 },
+"33d6a00a-0406-496f-bd2a-dfbaf9512571": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "33efcbf4-808d-42f3-94d6-bb9d84efd9d8": {
 "checked": "2026-12-15",
 "checks": 1,
@@ -119,7 +269,22 @@
 "checks": 1,
 "poss": 48.6
 },
+"344bed2f-7db9-41f9-8dbf-1f30a7175247": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"350cac50-71fa-4a5c-b3f5-07ae58623e34": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "35631096-efb8-40c1-b963-fd2b3da5dc6d": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"366846f1-f8db-455a-9f12-15538f28c71f": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
@@ -134,15 +299,65 @@
 "checks": 1,
 "poss": null
 },
+"37945370-8bd5-4418-afec-aa283d8fa7a5": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"38793897-cf45-47f3-b70b-e78a9c15f77a": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "38a88fa7-112c-468a-a427-a36c7d350de0": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 69.2
 },
+"399b1485-4342-4760-ac2b-f073c3c14c39": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "3a8b13de-2d7e-492a-9d9b-5a0ff8a1947a": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
+},
+"3a8ff26c-f7fc-4e51-9df9-596762311a2d": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 69.4
+},
+"3b51ecf1-06fc-4194-a0b8-81de8ea85e1f": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"3b67748d-b6a0-4dad-a701-7fe87c20c89d": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 68.9
+},
+"3c373759-6ebe-485e-8821-0ec81e129ece": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 68.9
+},
+"3daa8dd8-1cb8-4068-9973-f77c5bc28708": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"3e367e9a-5eb4-400a-b57f-18e4126c27ae": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 77.0
+},
+"3f5e4363-c96d-4637-b1a5-0a73033fdc92": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 92.6
 },
 "40c80022-75fd-4335-aec8-8a1ee38d94fe": {
 "checked": "2026-12-15",
@@ -153,6 +368,26 @@
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 57.8
+},
+"41b64060-d489-497b-ae0f-1a27e5f71157": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 57.3
+},
+"436c97fa-1bbc-4ee8-b19c-32f70e6423d6": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"45a98610-7da5-4d53-bfb5-940b7efba3e2": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 62.3
+},
+"46864a4e-a1f0-4de5-9bc1-57c4e7f67948": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 66.8
 },
 "474b66e4-fe2d-42bb-9850-587eb5f53c8b": {
 "checked": "2026-12-15",
@@ -174,6 +409,26 @@
 "checks": 1,
 "poss": null
 },
+"4827e645-89b3-4264-a673-4227ca4dc047": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 87.4
+},
+"48e25d2c-9a6b-4e77-9390-ef70752314f6": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"4a703cd9-8245-4c40-bd19-6ec7481636b3": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"4a7bfc00-e44a-421a-8785-da987500718c": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 64.4
+},
 "4aaf7bc5-ad57-4d95-83ae-56afcc0c1bd4": {
 "checked": "2026-12-15",
 "checks": 1,
@@ -184,7 +439,47 @@
 "checks": 1,
 "poss": null
 },
+"4bca3fa2-d2b7-4049-9ba7-ec8e0fb7da5c": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"4bce63b1-97f4-4818-820d-16b76600c63e": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"4c7463a9-d99f-476f-a2c1-27e86d755590": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 63.0
+},
 "4c896e35-75e5-4bfa-9d84-2556c0f7efca": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"4d06dde8-3342-4f83-b743-127696daa672": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 62.5
+},
+"4dae0a54-f867-4f2f-95e9-24f61db0d23e": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"4e62d38f-64f1-4a02-a8db-9651ad898e0f": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 63.6
+},
+"4ec18ce5-5512-413c-813d-3df0a3ea2adb": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 65.4
+},
+"4f83ed12-1824-4099-9317-0028ff31169a": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
@@ -199,15 +494,55 @@
 "checks": 1,
 "poss": 57.0
 },
+"506adc97-9bc8-4a7c-9e05-38f202401734": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"51b8374e-4caa-4bed-b6cc-a74cad5d2a98": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 63.8
+},
+"52e0205c-a532-4a9a-bbf6-a4ca0ef2d49e": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 89.6
+},
+"5468924f-eb6f-4621-92db-d0557f5c4980": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"5471bb8d-41f5-4325-b019-c1e033beb2fe": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 98.5
+},
+"558978cb-61f0-49f7-9330-3d5d44579699": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 78.8
+},
 "55c0b600-edd6-4ed6-a206-3d05692eede6": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 72.2
 },
+"57c05ab5-b842-4f2d-b1ba-854572e1b50b": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "583dfaaa-8ba7-4526-ae47-b1315a6ed7ff": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
+},
+"5871871b-ccc5-4292-9afc-0df96ca5722b": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 65.3
 },
 "59c126c4-baac-413e-aa5d-0a74073c88a1": {
 "checked": "2026-12-15",
@@ -224,7 +559,52 @@
 "checks": 1,
 "poss": null
 },
+"5bbf4f2a-f53f-4605-9738-9c070939af2e": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 66.0
+},
+"5bd46d84-3d5a-4ce8-916f-7240f48f8e80": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"5c7eb960-9634-461f-8e85-1268b188a88c": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"5c868ac9-a9a4-47c8-bac0-a9af554069de": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"5faacdcb-5cbb-486f-8579-1721ea5c1b85": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"60b8fdd2-177d-4454-a779-521ddd41e5a7": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"621de789-44be-47ac-87ff-856aa0bdacc0": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 61.3
+},
+"62255039-bd8c-40e4-b73b-513d183c8636": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "62610fdc-c508-43c7-90d7-46dabaebb75e": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"638cbbc6-1460-4f15-946f-448537e8d688": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
@@ -234,7 +614,47 @@
 "checks": 1,
 "poss": 78.6
 },
+"643b2a73-4130-4634-9f44-901fe41ce3f7": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"64b98775-67b3-4f9b-b805-995e71168179": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"65bcb252-5364-432d-9e01-a85c00dc9ae2": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"667d3314-c28d-41c7-9e92-0411cf922597": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"66acd02c-55fe-482a-a91b-a4f342c4ce33": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 54.2
+},
+"67850c41-9ccc-405b-8c26-889a6281286d": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"67b559c8-b4d4-4312-a15d-f1a31c3415dc": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "6846a2f9-c9b6-43fa-9ed1-bdc60406fcd8": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"6939b00c-893d-4cf5-beb2-e741c1d5503c": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
@@ -259,7 +679,32 @@
 "checks": 1,
 "poss": null
 },
+"6d91bdb8-e6ce-4eab-9f14-1b6bc4e4c4ae": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 68.8
+},
+"6da36ce6-0513-46a1-9a87-abe74bde6dfb": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 70.5
+},
 "6dcd3446-9559-4c52-8442-a2d4f62048c4": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"6eb8a891-2d08-4f50-acf0-ac53aa584df1": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 71.2
+},
+"6f20f618-6ae1-46ea-a310-e26b91353ffb": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 73.4
+},
+"706bcd8d-610b-4626-b58e-9a3f209a007b": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
@@ -274,10 +719,55 @@
 "checks": 1,
 "poss": null
 },
+"7118ddd2-e0b0-482f-aa6d-d81296b78902": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"73acecdc-74ef-4d5f-838b-034d70c1c9e9": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 71.3
+},
+"73c1a9af-821d-4486-b856-d15d1b481cba": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 58.3
+},
+"7458fa44-1a00-417b-be64-543fadf7526f": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 75.4
+},
+"758e2661-24ef-41d1-a70f-a09d66a7259c": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 62.8
+},
 "75a47a4d-556e-40a1-a745-0428124ee582": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 67.7
+},
+"76cd81a3-549c-4556-9c53-70bdc008bec5": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 70.9
+},
+"787d4b00-8ba5-43bc-a242-aba10c6511fb": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 87.2
+},
+"7918a879-c93c-45a2-8569-a7d863d97db0": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 52.8
+},
+"7930635f-14a8-43d1-8c9a-b40b9c5f854c": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 87.2
 },
 "7a547d01-51b5-4a2b-833a-312799595ed7": {
 "checked": "2026-12-15",
@@ -289,27 +779,77 @@
 "checks": 1,
 "poss": 44.2
 },
+"7e65c48a-425d-41de-94af-58f8f92478df": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "81dbee84-3835-4708-8ea5-622df5225d7b": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 43.3
+},
+"824745d9-ed0e-4814-bde3-e61b74c11330": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 66.1
+},
+"855531fe-22cf-4391-abe6-0d268a3ff387": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
 },
 "864ed6fc-c889-4d2b-ad97-020e1b78e4d6": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
 },
+"8739f659-ff5b-4ad6-a557-5495ac69ec85": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 68.8
+},
+"878b4e0a-9bbf-4ab4-a084-583d2ca407bf": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 64.5
+},
 "88c2f07a-00e0-46c5-855c-6bd64df5f719": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 48.0
+},
+"893e1ca5-26c0-492f-b417-96390e2f7dfc": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 61.5
 },
 "8a1dfe49-c4e7-45c5-a396-a949291cea43": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
 },
+"8b75c042-e76f-4215-af0e-2b5d9dca1aad": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 78.2
+},
 "8c62be19-8a8d-4e05-ad1c-1382a1f5aa29": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"8db87a58-326f-4c41-ba83-3acc77fe220a": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"8e9cd841-833c-4cae-b6ac-4819c3781c01": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 89.1
+},
+"9046851f-b9c7-4ffc-85a5-f72b35fb3720": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
@@ -324,52 +864,272 @@
 "checks": 1,
 "poss": 75.9
 },
+"91f8a3d8-74d8-4366-a47e-c7325a325621": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 55.6
+},
+"921f90cb-67da-497d-b16e-51b172307789": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 98.8
+},
+"93036995-13b5-4424-83ff-ca420eb3a058": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 70.8
+},
+"93436369-ca8a-4006-a20a-920ccc5ee7b7": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"945eada3-83cb-4f7c-b6b3-82084dbcb19d": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "95f8811d-2e76-4453-8fc4-597c3b8d3e5b": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 55.8
+},
+"965b5248-46ad-45e6-b5ca-1c223dc8d050": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 68.4
+},
+"96fc4751-1e21-4c95-873c-1b7faee0d450": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 83.2
+},
+"97aab47d-aca5-436b-9dca-ba07d267dae2": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 67.0
+},
+"97fad051-82df-4732-80aa-4f3b76b400ba": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 52.8
 },
 "997fff35-6ac7-43cf-ada3-553b0ab51560": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 40.6
 },
+"9ce8d332-793d-4ad7-8685-8e8ab0a18ab0": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 62.4
+},
+"9d2f0401-d885-4d0c-9db5-50170f983f57": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 66.1
+},
+"9fab87ab-2236-4403-8d41-2e5181dd47ab": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 66.4
+},
+"9fee449b-225a-496e-8b5f-4c9772a52ac9": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 58.5
+},
 "a0ddc89b-8e9d-47eb-9ec8-17386ee91bfe": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 80.4
+},
+"a25548b1-e295-435e-93e3-344f77920271": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 85.4
+},
+"a25e3c02-4196-4b44-95e9-ae9a0e3a7f12": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 73.2
 },
 "a2aa5275-8344-4cb0-8d77-8c374e38a14f": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 70.0
 },
+"a34ae24e-514a-45a0-a0e0-a6e4e6b50ff2": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "a37e2468-f240-4fc1-8016-ae45d06afbad": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 69.4
+},
+"a43ab185-9716-457c-86d4-b879e1fc9883": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"a4d8a5ea-dba6-495b-9a61-ba0c251d2f9e": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"a5521977-d7fe-484a-9b97-b69773da1a7f": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"a7f5695d-8e7b-4736-b9d0-b1eaadb03e13": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"aa849f24-0bb1-4b3c-892c-fe5fd74774c6": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 58.6
+},
+"ab588692-10ef-419b-bc80-fcb545f64831": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"ac1ce72b-a2c3-498b-93c5-5f4270a17a89": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"ac61fe0b-3418-418f-a471-951315f1a22c": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"ac8057fd-d2f6-4779-9a88-e841d2ada692": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 70.3
+},
+"adaee8d6-8084-4b4f-a7a0-86b0a38d4f3a": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"ae28f19b-c28b-41b8-8fda-e073eeb8956e": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 77.2
+},
+"af8e4d19-3c50-4507-b301-c9cdfd6ccaf5": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"aface6da-1767-40a8-b91b-d0cc98a9d049": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"afcfe22c-fd89-4ec5-9104-246691ac01b4": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 64.8
 },
 "b0922bd6-7319-4065-bab6-b893cd2558f4": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 59.3
 },
+"b0c9361d-1c80-4e5f-8a83-90009b3de08e": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 61.8
+},
 "b0ecc6f9-0d97-496d-b426-1b919c813f52": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 76.7
+},
+"b21c92aa-5496-42dc-b173-bbb515a2b980": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 59.3
 },
 "b2c39806-fd91-4413-b9b6-679f99e4bab8": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 82.2
 },
+"b32b5556-89d5-4a69-8f56-564220c205c6": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 64.3
+},
+"b5338acb-777a-4820-91c3-6d0f1426598a": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 56.8
+},
 "b62db1e9-ef50-45dd-a545-1aecd3462f95": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 72.2
 },
+"b6dcbfd6-a50a-41d5-a304-e5e5249ec6f1": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 66.2
+},
+"b73b4b12-6a9c-42e9-9391-71e766546134": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 63.0
+},
+"b766030d-50d4-483f-ba5b-519790a743d0": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "b7eaee8a-4d37-4858-be4f-ef05ac3fd379": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"b85651fe-d654-4c7f-aed1-c6c0a99a93da": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"b97967d5-6778-4c50-90ce-0d61bdeea995": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 45.2
+},
+"b9e776af-cc08-47fc-9fa6-fa623a37f33e": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"bac7e59c-4e7f-4702-bf53-18f1b6de7ad6": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 73.3
+},
+"bac8ec60-9b93-4c32-80f1-2978de3cb17f": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"bd5895df-01f2-4703-b97f-1d6263a4e21b": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 85.7
+},
+"bfb2be79-7f41-4e33-b460-440affb9c7f2": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
@@ -384,27 +1144,102 @@
 "checks": 1,
 "poss": 75.0
 },
+"c23b7cd4-33c6-416b-a341-98a0c021fb10": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "c25c3650-05f4-44eb-8bf6-46900d5ab1a5": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 83.7
+},
+"c2d8861b-2901-4b0b-b471-07afb2768b6c": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 60.2
 },
 "c2fc1025-2303-4a59-9dc2-b1fb1275e33c": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 65.6
 },
+"c340e239-4382-4802-9de4-dcf8abc63cdc": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 61.3
+},
+"c34de494-ef19-4b3c-af76-f09e9f35aec9": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 70.0
+},
+"c5935aa2-1d60-418d-a711-044ae84280ea": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "c7598030-8713-45fb-96cc-92901ec9fa59": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 94.7
+},
+"c8a21974-207a-40a8-8f88-0fc3b7e10f47": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 37.5
+},
+"c9d3f11a-a2f0-42ce-9927-a6db0b080448": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 59.5
+},
+"ca8e81f0-3854-4b62-8dee-e4089e21a3a3": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 65.7
 },
 "cac228df-e893-4038-a24f-93aa4efc5bb2": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 62.6
 },
+"cd2ea268-4c83-4a7e-a787-97503f413aac": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 62.7
+},
+"d0989c49-a6b3-4689-9c4c-9579f5aa1fba": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 74.3
+},
+"d0d3fd0c-811f-476e-a0f7-64c40514817d": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"d0f80776-96d0-4378-bc0e-afcd4fc57d91": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 69.2
+},
 "d213e2f2-d4cb-4378-9c0e-dc3684d99c2f": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"d415837a-e284-4931-824c-57e51ea1e7f3": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 69.3
+},
+"d4b9bf6d-976c-4e39-b255-ffce20fbaae6": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 66.8
+},
+"d4df74d5-19a3-4a0c-8fb8-51e55a15692b": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
@@ -419,10 +1254,40 @@
 "checks": 1,
 "poss": 60.5
 },
+"d6a86344-2ab2-4f7e-9e4b-28b66354c6d9": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "d7fe6ff0-e6a6-4744-a007-5dd772126061": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 63.0
+},
+"d9b582aa-1a46-4c0c-802f-079690038dc6": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 52.9
+},
+"da5e8f23-c453-4e98-bd90-c24ce97d1f14": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"da911655-130d-4a15-a2c1-60fa572d6899": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"db7698b7-0408-43da-9c27-43850f2f8b25": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 60.1
+},
+"db77fea1-7de6-4946-a7bf-31d89dd32aeb": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
 },
 "dbbc90b4-8548-49cf-82d1-06d674b357b3": {
 "checked": "2026-12-15",
@@ -439,6 +1304,41 @@
 "checks": 1,
 "poss": null
 },
+"dcd691bd-a8b1-4ea8-9c54-2c4180d71cd7": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"df35ab69-67b2-4fa1-bef9-1397bb8b8342": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 79.2
+},
+"dfb5e1b8-4f24-484e-94c5-edf9bf77e8d4": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"e0677dc7-27d5-40fa-b1ec-62b492ae7523": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 55.1
+},
+"e0bd6174-9926-413c-8c8f-4e3a58700e9a": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"e1d539ac-3b41-4ec4-886f-e541230c181a": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"e32f8efc-2816-4460-a1d4-9055eed49748": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 70.4
+},
 "e33bdfd2-e344-40d2-80f4-49dc78dfc865": {
 "checked": "2026-12-15",
 "checks": 1,
@@ -449,20 +1349,65 @@
 "checks": 1,
 "poss": null
 },
+"e5d28088-7f27-49c6-82a4-a54e58e32cf8": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 81.9
+},
 "e5f3f9df-86ad-4fe2-a1d9-753385967beb": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 60.3
+},
+"e83ed367-c421-4bda-9d11-9325a7abccfd": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 60.5
+},
+"e85e3730-7eb1-494a-b292-4e40c6aed080": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"e9fd6121-31f6-4a3e-bc3f-6135d0619385": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"eaf48d7f-ced4-4606-ae27-b8d718cedf80": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
 },
 "eba350e8-4258-44ce-8277-c69ea5e8f819": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 68.0
 },
+"ebc97293-c660-4e74-807e-be0894abef2b": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 59.4
+},
+"ec07bc5e-9c8e-4fd3-a0bc-072e7cc76750": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"eca2fc4c-f7c5-4de4-9410-772673da8827": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "ed30508e-7d36-4b8e-bc24-b2fa9a655778": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
+},
+"eee7a6f4-1ccf-4c8d-b54c-2c6f785740f7": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 77.6
 },
 "ef080b72-b662-4683-b6f3-ea13ff74e968": {
 "checked": "2026-12-15",
@@ -473,6 +1418,41 @@
 "checked": "2026-12-15",
 "checks": 1,
 "poss": 75.4
+},
+"efdbce1a-67fa-4756-89fb-3182fb2ac97c": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"f069dfd7-f87a-4fd5-b68a-412232c05d56": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 68.4
+},
+"f0a4915f-7132-4409-9cdf-80c406731d60": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 93.8
+},
+"f0df6f41-d9ae-44d1-8575-ce5c53914cf8": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"f1827b5c-58d7-4ae2-9868-3d6aab288c7d": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"f1e47294-e640-4ed9-a8f1-7a47949c1b2c": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 75.8
+},
+"f365db0b-2ebc-4fa2-a5bd-cbd18ca6a3da": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
 },
 "f754877b-2a6b-49be-975c-02b48bd96a89": {
 "checked": "2026-12-15",
@@ -499,9 +1479,29 @@
 "checks": 1,
 "poss": 60.9
 },
+"f8e2dd5c-a263-4f64-8771-33bca14468de": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
+"f9892ad8-20e5-429a-9a6e-b4a5a3f32964": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 79.1
+},
+"fa70f530-610c-403a-be1d-b568361d2428": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": null
+},
 "fbb10fdd-e79d-4f41-abe0-8754ab1351fe": {
 "checked": "2026-12-15",
 "checks": 1,
 "poss": null
+},
+"fe8d145e-a34d-4eae-ae6f-25dd599e6af7": {
+"checked": "2026-12-15",
+"checks": 1,
+"poss": 78.0
 }
 }
