@@ -345,9 +345,8 @@
   // ---------- state tournament outlook ----------
   var TN = null, TS = { cls: "3A", qs: "", all: false, sort: "champ" };
   function tpct(p) {
-    if (p == null) return "—";
-    if (p >= 0.9995) return ">99.9%";
-    if (p <= 0) return "—";
+    if (p == null || p <= 0) return "—";
+    if (p >= 0.995) return ">99%";
     if (p < 0.001) return "<0.1%";
     return (p * 100).toFixed(p < 0.1 ? 1 : 0) + "%";
   }
@@ -397,8 +396,8 @@
     function draw() {
       Array.prototype.forEach.call(document.querySelectorAll("#tnSeg button"), function (b) { b.classList.toggle("on", b.dataset.c === TS.cls); });
       var C = TN.classes[TS.cls], big = C.field === 40;
-      var cols = [["seed", "Avg seed", "hide-sm"], ["lg", "League title", "hide-sm"], ["field", "Make field"], big ? ["r16", "Sweet 16"] : ["top8", "Host regional", "hide-sm"],
-        ["g8", "Great 8"], ["f4", "Final 4"], ["final", "Final", "hide-sm"], ["champ", "Champion"]];
+      var cols = [["seed", "Seed", "hide-sm"], ["lg", "League", "hide-sm"], ["field", "Field"], big ? ["r16", "Sweet 16", "hide-sm"] : ["top8", "Host", "hide-sm"],
+        ["g8", "Great 8"], ["f4", "Final 4"], ["final", "Final", "hide-sm"], ["champ", "Champ"]];
       var needle = TS.qs.trim().toLowerCase();
       var rows = C.teams.filter(function (r) {
         var t = T[r.id]; if (!t) return false;

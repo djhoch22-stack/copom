@@ -135,5 +135,23 @@ tbody tr:last-child td { border-bottom: 0; }
 .tip:hover, .tip:focus { color: var(--accent); outline: none; }
 .tipbox { position: fixed; z-index: 50; padding: 10px 12px; background: #111827; color: #fff; font-size: 13px; line-height: 1.45; font-weight: 400; text-transform: none; letter-spacing: 0; white-space: normal; text-align: left; border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.18); pointer-events: none; }
 .foot .disclaim { display: inline-block; margin-top: 4px; font-size: 12px; opacity: .8; }
-td.pc { min-width: 62px; }
 .chk { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink2); cursor: pointer; }
+/* tournament table: fit without horizontal scrolling */
+#tn { table-layout: auto; width: 100%; }
+#tn th { white-space: normal; line-height: 1.2; vertical-align: bottom; padding: 8px 6px; }
+#tn td { padding: 7px 6px; }
+#tn td.pc { min-width: 0; font-size: 13px; }
+#tn .team-cell a { max-width: 220px; overflow: hidden; text-overflow: ellipsis; display: inline-block; vertical-align: middle; }
+@media (max-width: 640px) {
+  #tn th, #tn td { padding: 6px 3px; font-size: 12px; }
+  #tn th { letter-spacing: 0; }
+  #tn td:first-child, #tn th:first-child { padding-left: 8px; }
+  #tn th .tip { display: none; }
+  #tn .team-cell { gap: 6px; }
+  #tn { table-layout: fixed; }
+  #tn th:first-child { width: 40%; }
+  #tn .team-cell { min-width: 0; overflow: hidden; }
+  #tn .team-cell a { max-width: none; min-width: 0; flex: 0 1 auto; white-space: nowrap; }
+  #tn .prov-tag { flex: none; }
+  #tn .logo { width: 18px; height: 18px; }
+}
