@@ -27,14 +27,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import core
 
 SEASON = core.SEASON
-MODEL_VERSION = "1.1"
+MODEL_VERSION = "1.2"
 MIN_GAMES_RANKED = 4
 
 today = dt.date.fromisoformat(os.environ.get("COPOM_TODAY", dt.date.today().isoformat()))
 
 teams, games, prior_raw = core.load()
 R = core.Rater(teams, games, prior_raw)
-ids, idx, N = R.ids, R.idx, R.N
+ids, idx = R.co_ids, R.idx            # ids = classified CO teams (ranked); idx also covers outside opponents
+N = len(ids)
 PARAMS, TUNE = core.load_params()
 is_final = core.is_final
 rated = R.rated
@@ -43,7 +44,15 @@ fit = R.fit(today, PARAMS)
 O, D, mu, hca = fit["O"], fit["D"], fit["mu"], fit["hca"]
 prior_em, slope, n_rated = fit["prior_em"], fit["slope"], fit["n_rated"].astype(float)
 rated_games = [g for g in R.rg if dt.date.fromisoformat(g["date"]) <= today]
-adjO, adjD = mu + O, mu - D
+EFF = fit["eff"]
+if EFF:
+    T, t0 = fit["T"], fit["t0"]
+    # display AdjO/AdjD as points per game at an average pace so they read like scores
+    pace = t0 + 2 * float(np.mean(T[:N]))
+    scale = pace / 100
+else:
+    scale = 1.0
+adjO, adjD = (mu + O) * scale, (mu - D) * scale
 em = adjO - adjD
 cls_med = {c: None for c in sorted({t["cls"] for t in teams.values()})}
 
@@ -51,8 +60,10 @@ cls_med = {c: None for c in sorted({t["cls"] for t in teams.values()})}
 if TUNE and TUNE.get("sigma"):
     sigma = float(TUNE["sigma"])
 else:
-    res = [(g["home"]["score"] - g["away"]["score"]) - ((em[idx[g["home"]["sid"]]] - em[idx[g["away"]["sid"]]]) + hca * (1 - R.neutral(g)))
-           for g in rated_games]
+    res = []
+    for g in rated_games:
+        hp_, ap_ = R.predict(fit, idx[g["home"]["sid"]], idx[g["away"]["sid"]], R.neutral(g))
+        res.append((g["home"]["score"] - g["away"]["score"]) - (hp_ - ap_))
     sigma = max(float(np.sqrt(np.mean(np.square(res)))) if res else core.DEFAULT_SIGMA, 8.0)
 
 
@@ -61,10 +72,8 @@ def ncdf(z):
 
 
 def project(hid, aid, neutral=False):
-    h, a = idx[hid], idx[aid]
-    hc = 0 if neutral else hca
-    hp = mu + O[h] - D[a] + hc / 2
-    ap = mu + O[a] - D[h] - hc / 2
+    hp, ap = R.predict(fit, idx[hid], idx[aid], 1 if neutral else 0)
+    hp, ap = float(hp), float(ap)
     margin = hp - ap
     p = ncdf(margin / sigma)
     hs, as_ = round(hp), round(ap)
@@ -86,7 +95,7 @@ for g in games:
 json.dump(hist, open(hist_path, "w"), indent=0)
 
 # --- per-team aggregates
-order = np.argsort(-em)
+order = np.argsort(-em[:N])
 state_rank = {ids[i]: r + 1 for r, i in enumerate(order)}
 cls_rank = {}
 for c in cls_med:
@@ -98,7 +107,7 @@ rec = {t: {"w": 0, "l": 0, "pf": 0, "pa": 0, "gp": 0, "xw": 0.0, "xl": 0.0, "opp
 for g in games:
     for side, other in (("home", "away"), ("away", "home")):
         t = g[side]["sid"]
-        if t not in rec:
+        if t not in rec or t not in teams:
             continue
         o = g[other]["sid"]
         if is_final(g):
@@ -127,7 +136,7 @@ for t in ids:
         "papg": round(r["pa"] / r["gp"], 1) if r["gp"] else None,
         "xw": round(r["xw"], 1), "xl": round(r["xl"], 1),
         "sos": round(sos, 1) if sos is not None else None,
-        "prior": round(float(prior_em[i]), 1),
+        "prior": round(float(prior_em[i] * scale), 1),
     })
 # SOS ranks (toughest = 1)
 sos_sorted = sorted([t for t in out_teams if t["sos"] is not None], key=lambda t: -t["sos"])
@@ -139,15 +148,15 @@ for g in games:
     a, h = g["away"]["sid"], g["home"]["sid"]
     rec_g = {"id": g["id"], "date": g["date"], "st": "F" if is_final(g) else ("S" if g["state"] == "pregame" else "X"),
              "t": g["details"] if g["state"] == "pregame" else "",
-             "a": a if a in idx else None, "an": g["away"]["name"], "as": g["away"]["score"],
-             "h": h if h in idx else None, "hn": g["home"]["name"], "hs": g["home"]["score"],
+             "a": a if a in teams else None, "an": g["away"]["name"], "as": g["away"]["score"],
+             "h": h if h in teams else None, "hn": g["home"]["name"], "hs": g["home"]["score"],
              "url": g["url"]}
     site = R.sites.get(g["id"], {})
     if site.get("n"):
         rec_g["n"] = 1
     if site.get("t"):
         rec_g["tn"] = site["t"]
-    if rec_g["a"] and rec_g["h"]:
+    if a in idx and h in idx:
         if is_final(g):
             rec_g["rated"] = rated(g)
             if g["id"] in hist and hist[g["id"]].get("asof", "") < g["date"]:
@@ -169,12 +178,16 @@ meta = {
     "season": SEASON, "version": MODEL_VERSION, "asof": today.isoformat(),
     "mu": round(float(mu), 1), "hca": round(float(hca), 2), "sigma": round(sigma, 1),
     "priorSlope": round(slope, 3), "ratedGames": len(rated_games),
-    "teamsRated": int((n_rated > 0).sum()), "teams4": int((n_rated >= MIN_GAMES_RANKED).sum()),
+    "teamsRated": int((n_rated[:N] > 0).sum()), "teams4": int((n_rated[:N] >= MIN_GAMES_RANKED).sum()),
+    "outsideTeams": int(R.N - R.n_co), "outsideGames": int(sum(1 for g in rated_games if not (g["away"]["sid"] in teams and g["home"]["sid"] in teams))),
+    "eff": EFF, "possGames": int(R.g_obs.sum()), "pace": round(float(t0 + 2 * np.mean(T[:N])), 1) if EFF else None,
+    "avgTotal": round(fit["avg_total"], 2), "totalShrink": round(fit["total_shrink"], 3),
     "teamsTotal": N, "minGames": MIN_GAMES_RANKED,
     "params": PARAMS, "tune": ({k: TUNE.get(k) for k in ("tuned", "accepted", "metrics", "metrics4", "default", "tried")} if TUNE else None),
     "graded": len(graded), "correct": correct, "gradedAll": len(graded_all), "correctAll": correct_all,
     # model params the browser needs for the matchup tool
     "O": {t: round(float(O[idx[t]]), 3) for t in ids}, "D": {t: round(float(D[idx[t]]), 3) for t in ids},
+    **({"T": {t: round(float(T[idx[t]]), 2) for t in ids}, "t0": round(t0, 2)} if EFF else {}),
 }
 json.dump({"meta": meta, "teams": out_teams, "games": out_games},
           open(os.path.join(OUT, "data.json"), "w"), separators=(",", ":"))
