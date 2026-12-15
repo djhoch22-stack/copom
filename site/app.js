@@ -214,23 +214,33 @@
     var p = q(), dates = Array.from(new Set(D.games.map(function (g) { return g.date; }))).sort();
     var today = D.meta.asof, date = p.get("date");
     if (!date) { date = dates.filter(function (d) { return d >= today; })[0] || dates[dates.length - 1]; }
-    var gs = D.games.filter(function (g) { return g.date === date && g.a && g.h; });
-    gs.sort(function (x, y) {
-      var rx = Math.min((T[x.a] || {}).rank || 999, (T[x.h] || {}).rank || 999), ry = Math.min((T[y.a] || {}).rank || 999, (T[y.h] || {}).rank || 999);
-      return rx - ry;
-    });
-    var other = D.games.filter(function (g) { return g.date === date && !(g.a && g.h); }).length;
+    var cls = CLASSES.indexOf(p.get("class")) >= 0 ? p.get("class") : "";
+    function inCls(id) { return !cls || (T[id] && T[id].cls === cls); }
+    function url(d, c) { return "/?view=scoreboard&date=" + d + (c ? "&class=" + c : ""); }
+    var dayAll = D.games.filter(function (g) { return g.date === date && g.a && g.h; });
+    var gs = dayAll.filter(function (g) { return inCls(g.a) || inCls(g.h); });
+    // order: best-ranked team in the game (state rank; within the selected class when filtering)
+    function key(g) {
+      return Math.min.apply(null, [g.a, g.h].map(function (id) { var t = T[id]; return t && inCls(id) ? (cls ? t.crank : t.rank) : 999; }));
+    }
+    gs.sort(function (x, y) { return key(x) - key(y); });
+    var other = cls ? 0 : D.games.filter(function (g) { return g.date === date && !(g.a && g.h); }).length;
     var i = dates.indexOf(date);
     var prev = i > 0 ? dates[i - 1] : null, next = i >= 0 && i < dates.length - 1 ? dates[i + 1] : null;
     if (i < 0) { prev = dates.filter(function (d) { return d < date; }).pop(); next = dates.filter(function (d) { return d > date; })[0]; }
     var fins = gs.filter(function (g) { return g.st === "F" && g.pj; }), right = fins.filter(function (g) { return (g.pj.hp >= 0.5) === (g.hs > g.as); }).length;
     main.innerHTML = '<p class="kicker">Scoreboard</p><h1>' + fmtDate(date, true) + "</h1>" +
       '<div class="date-nav"><button id="pv"' + (prev ? "" : " disabled") + '>‹ Prev</button><input type="date" id="dp" value="' + date + '"><button id="nx"' + (next ? "" : " disabled") + '>Next ›</button>' +
-      '<span class="meta">' + gs.length + " Colorado matchup" + (gs.length === 1 ? "" : "s") + (other ? " · " + other + " vs out-of-state/unclassified" : "") + (fins.length ? " · favorites " + right + "–" + (fins.length - right) : "") + "</span></div>" +
-      (gs.length ? '<div class="games">' + gs.map(gameCard).join("") + "</div>" : '<p class="empty">No games between Colorado teams on this date.</p>');
-    document.getElementById("pv").onclick = function () { if (prev) go("/?view=scoreboard&date=" + prev); };
-    document.getElementById("nx").onclick = function () { if (next) go("/?view=scoreboard&date=" + next); };
-    document.getElementById("dp").onchange = function (e) { if (e.target.value) go("/?view=scoreboard&date=" + e.target.value); };
+      '<div class="seg" id="sbCls"><button data-c=""' + (cls ? "" : ' class="on"') + '>All</button>' + CLASSES.map(function (c) { return '<button data-c="' + c + '"' + (c === cls ? ' class="on"' : "") + ">" + c + "</button>"; }).join("") + "</div>" +
+      '<span class="meta">' + gs.length + (cls ? " game" + (gs.length === 1 ? "" : "s") + " involving " + cls + " teams" : " Colorado matchup" + (gs.length === 1 ? "" : "s")) + (other ? " · " + other + " vs out-of-state/unclassified" : "") + (fins.length ? " · favorites " + right + "–" + (fins.length - right) : "") + "</span></div>" +
+      (gs.length ? '<div class="games">' + gs.map(gameCard).join("") + "</div>" : '<p class="empty">' + (cls && dayAll.length ? "No " + cls + " games on this date." : "No games between Colorado teams on this date.") + "</p>");
+    document.getElementById("pv").onclick = function () { if (prev) go(url(prev, cls)); };
+    document.getElementById("nx").onclick = function () { if (next) go(url(next, cls)); };
+    document.getElementById("dp").onchange = function (e) { if (e.target.value) go(url(e.target.value, cls)); };
+    document.getElementById("sbCls").onclick = function (e) {
+      var b = e.target.closest("button"); if (!b) return;
+      history.replaceState(null, "", url(date, b.dataset.c)); viewScoreboard();
+    };
   }
 
   function viewMatchups() {
