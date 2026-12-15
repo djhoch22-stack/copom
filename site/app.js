@@ -186,9 +186,9 @@
             wp = pct(p) + '<span class="pbar"><i style="width:' + Math.round(p * 100) + '%"></i></span>';
           } else res = '<span class="dim">' + esc(g.t || "Scheduled") + "</span>";
         } else res = '<span class="dim">No score reported</span>';
-        return '<tr><td class="l">' + fmtDate(g.date) + '</td><td class="l"><span class="team-cell">' + (home ? "vs" : "@") + " " + logo(o) + teamLink(oid, on) + '</span></td><td class="hide-sm">' + (o ? o.rank : "—") + '</td><td class="l">' + res + "</td><td>" + wp + "</td></tr>";
+        return '<tr><td class="l">' + fmtDate(g.date) + '</td><td class="l"><span class="team-cell">' + (g.n ? '<span title="Neutral site' + (g.tn ? ": " + esc(g.tn) : "") + '">n</span>' : home ? "vs" : "@") + " " + logo(o) + teamLink(oid, on) + '</span></td><td class="hide-sm">' + (o ? o.rank : "—") + '</td><td class="l">' + res + "</td><td>" + wp + "</td></tr>";
       }).join("") + "</tbody></table></div></div>" +
-      '<p class="meta" style="margin-top:10px">Projections assume the second-listed team is home. Finals show the last projection made before game day. Games against out-of-state or unclassified opponents are unrated.</p>';
+      '<p class="meta" style="margin-top:10px">“n” marks a neutral site (no home-court edge); a tournament host keeps home court. Finals show the last projection made before game day. Games against out-of-state or unclassified opponents are unrated.</p>';
   }
 
   function gameCard(g) {
@@ -199,6 +199,7 @@
         (pj ? '<span class="wp">' + pct(p) + "</span>" : "") + '<span class="sc">' + (fin ? sc : pj ? (id === g.h ? pj.hs : pj.as) : "") + "</span></div>";
     }
     var foot = fin ? "Final" : g.st === "S" ? esc(g.t || "Scheduled") : "No score reported";
+    if (g.n || g.tn) foot += ' <span class="site" title="' + esc(g.tn || "") + '">· ' + (g.n ? "Neutral" : "") + (g.n && g.tn ? " · " : "") + esc(g.tn || "") + "</span>";
     var right = "";
     if (pj) {
       var favHome = pj.hp >= 0.5;
@@ -289,12 +290,12 @@
       "<h2>Early-season prior</h2>" +
       "<p>Each team starts from last season’s final rating, rescaled to this model (currently ×" + m.priorSlope.toFixed(2) + "). Its weight falls as the team plays rated games and reaches zero at " + fade() + ". Teams without a rating last season start at the median of their class. Treat any rank as provisional until a team has " + m.minGames + " rated games (marked <span class=\"prov-tag\">P</span>).</p>" +
       "<h2>Game and record projections</h2>" +
-      "<p>A projected score combines both teams’ AdjO and AdjD with home-court advantage, currently estimated at <b>" + m.hca.toFixed(1) + " points</b>. The average team scores " + m.mu.toFixed(1) + " points a game. Win chances use the unrounded projected margin and the spread of past results around projections (standard deviation " + m.sigma.toFixed(1) + " points). When both projected scores round to the same number, the favorite gets an extra point.</p>" +
+      "<p>A projected score combines both teams’ AdjO and AdjD with home-court advantage (none at neutral sites), currently estimated at <b>" + m.hca.toFixed(1) + " points</b>. The average team scores " + m.mu.toFixed(1) + " points a game. Win chances use the unrounded projected margin and the spread of past results around projections (standard deviation " + m.sigma.toFixed(1) + " points). When both projected scores round to the same number, the favorite gets an extra point.</p>" +
       "<p>Finals keep the last projection made before game day. Projections for games before the site launched were recomputed using only games played before each game day. " +
       (m.graded ? "When both teams had " + m.minGames + "+ rated games, the favorite won <b>" + m.correct + " of " + m.graded + "</b> (" + pct(m.correct / m.graded) + "). Across all " + m.gradedAll + " projected games, favorites won " + pct(m.correctAll / m.gradedAll) + "." : "") + "</p>" +
       "<p>Projected records combine completed results with the sum of win chances for remaining games against rated opponents.</p>" +
       "<h2>Team page statistics</h2>" +
-      "<p>PPG and points allowed are raw per-game averages across all completed games. Strength of schedule (SOS) averages the AdjEM of opponents already played and still to play; the toughest schedule ranks first. Home and away come from the MaxPreps listing; neutral-site tournament games cannot be identified and are treated as home games for the second-listed team.</p>" +
+      "<p>PPG and points allowed are raw per-game averages across all completed games. Strength of schedule (SOS) averages the AdjEM of opponents already played and still to play; the toughest schedule ranks first. Home, away and neutral sites come from each team’s MaxPreps schedule: a game both teams list as “vs” (typically a tournament at a third school’s gym) is neutral and gets no home-court adjustment, while a tournament host keeps home court.</p>" +
       "<h2>Self-tuning</h2>" +
       (m.tune ? "<p>Once a week the model replays the season one day at a time, predicting each day’s games using only games played before it, and searches for the settings (how fast old games lose weight, how much blowouts are discounted, how long last season’s rating counts, how much small samples are shrunk) that would have predicted best. Win chances are calibrated on the same replay. Last tuned " + fmtDate(m.tune.tuned, true) + " on " + m.tune.metrics.games + " games (" + m.tune.tried + " settings tried): the tuned settings miss the final margin by " + m.tune.metrics.mae.toFixed(1) + " points on average, versus " + m.tune.default.mae.toFixed(1) + " for the original settings, and favorites won " + pct(m.tune.metrics.accuracy) + ".</p>" +
         "<p class=\"meta\">Current settings: recency half-life " + Math.round(m.params.half_life) + " days · blowout discount above " + Math.round(m.params.blowout) + " points · prior fades out at " + fade() + " games · win-chance spread " + m.sigma.toFixed(1) + " points.</p>"

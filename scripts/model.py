@@ -51,7 +51,7 @@ cls_med = {c: None for c in sorted({t["cls"] for t in teams.values()})}
 if TUNE and TUNE.get("sigma"):
     sigma = float(TUNE["sigma"])
 else:
-    res = [(g["home"]["score"] - g["away"]["score"]) - ((em[idx[g["home"]["sid"]]] - em[idx[g["away"]["sid"]]]) + hca)
+    res = [(g["home"]["score"] - g["away"]["score"]) - ((em[idx[g["home"]["sid"]]] - em[idx[g["away"]["sid"]]]) + hca * (1 - R.neutral(g)))
            for g in rated_games]
     sigma = max(float(np.sqrt(np.mean(np.square(res)))) if res else core.DEFAULT_SIGMA, 8.0)
 
@@ -82,7 +82,7 @@ for g in games:
         if dt.date.fromisoformat(g["date"]) > today:
             q = bool(min(n_rated[idx[g["home"]["sid"]]], n_rated[idx[g["away"]["sid"]]]) >= MIN_GAMES_RANKED)
             if q or not hist.get(g["id"], {}).get("q"):
-                hist[g["id"]] = dict(project(g["home"]["sid"], g["away"]["sid"]), asof=today.isoformat(), q=q)
+                hist[g["id"]] = dict(project(g["home"]["sid"], g["away"]["sid"], R.neutral(g)), asof=today.isoformat(), q=q)
 json.dump(hist, open(hist_path, "w"), indent=0)
 
 # --- per-team aggregates
@@ -108,7 +108,7 @@ for g in games:
             elif s < os_: r["l"] += 1; r["xl"] += 1
             if o in idx: r["opp"].append(o)
         elif g["state"] == "pregame" and o in idx and dt.date.fromisoformat(g["date"]) >= today:
-            pj = project(g["home"]["sid"], g["away"]["sid"])
+            pj = project(g["home"]["sid"], g["away"]["sid"], R.neutral(g))
             p = pj["hp"] if side == "home" else 1 - pj["hp"]
             rec[t]["xw"] += p; rec[t]["xl"] += 1 - p
             rec[t]["opp"].append(o)
@@ -142,6 +142,11 @@ for g in games:
              "a": a if a in idx else None, "an": g["away"]["name"], "as": g["away"]["score"],
              "h": h if h in idx else None, "hn": g["home"]["name"], "hs": g["home"]["score"],
              "url": g["url"]}
+    site = R.sites.get(g["id"], {})
+    if site.get("n"):
+        rec_g["n"] = 1
+    if site.get("t"):
+        rec_g["tn"] = site["t"]
     if rec_g["a"] and rec_g["h"]:
         if is_final(g):
             rec_g["rated"] = rated(g)
@@ -149,7 +154,7 @@ for g in games:
                 rec_g["pj"] = hist[g["id"]]
         elif g["state"] == "pregame":
             if n_rated[idx[h]] >= 1 and n_rated[idx[a]] >= 1:
-                rec_g["pj"] = project(h, a)
+                rec_g["pj"] = project(h, a, R.neutral(g))
     if not (rec_g["a"] or rec_g["h"]):
         continue
     out_games.append(rec_g)

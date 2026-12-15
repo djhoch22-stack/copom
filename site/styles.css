@@ -127,3 +127,4 @@ tbody tr:last-child td { border-bottom: 0; }
   th, td { padding: 7px 6px; }
   #rk .team-cell a { max-width: 128px; overflow: hidden; text-overflow: ellipsis; display: inline-block; vertical-align: middle; }
 }
+.game .ft .site { max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: inline-block; vertical-align: bottom; }

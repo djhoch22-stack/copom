@@ -33,6 +33,11 @@ jobs:
         env:
           TZ: America/Denver
         run: python3 scripts/scrape.py 2026-27
+      - name: Game sites from team schedules (early run only)
+        env:
+          TZ: America/Denver
+        if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '15 10 * * *' }}
+        run: python3 scripts/sites.py
       - name: Weekly self-tuning (Monday early run, or on request)
         env:
           TZ: America/Denver

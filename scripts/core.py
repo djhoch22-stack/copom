@@ -28,6 +28,12 @@ def load():
     return teams, games, prior_raw
 
 
+def load_sites():
+    """{contest_id: {"n": 1 if neutral site, "t": tournament name}} from sites.py (may be missing)."""
+    p = os.path.join(DATA, "sites.json")
+    return json.load(open(p)) if os.path.exists(p) else {}
+
+
 def load_params():
     """Tuned settings if tune.py has produced them, else defaults."""
     p = os.path.join(DATA, "params.json")
@@ -51,6 +57,7 @@ class Rater:
         self.idx = {t: i for i, t in enumerate(self.ids)}
         self.N = len(self.ids)
         self.games = games
+        self.sites = load_sites()
         self.pr = np.array([prior_raw.get(t, {}).get("rating") if prior_raw.get(t, {}).get("rating") is not None else np.nan
                             for t in self.ids], dtype=float)
         self.cls = [teams[t]["cls"] for t in self.ids]
@@ -63,6 +70,10 @@ class Rater:
         self.g_h = np.array([self.idx[g["home"]["sid"]] for g in rg], dtype=int)
         self.g_as = np.array([g["away"]["score"] for g in rg], dtype=float)
         self.g_hs = np.array([g["home"]["score"] for g in rg], dtype=float)
+        self.g_neu = np.array([self.neutral(g) for g in rg], dtype=float)
+
+    def neutral(self, g):
+        return 1 if self.sites.get(g["id"], {}).get("n") else 0
 
     def rated(self, g):
         return is_final(g) and g["away"]["sid"] in self.idx and g["home"]["sid"] in self.idx \
@@ -73,6 +84,7 @@ class Rater:
         P = 2 * N + 2
         a, h = self.g_a[sel], self.g_h[sel]
         hs, as_ = self.g_hs[sel], self.g_as[sel]
+        home = 1.0 - self.g_neu[sel]          # 0 for neutral-site games: no home-court term
         age = asof_ord - self.g_date[sel]
         w = 0.5 + 0.5 * 0.5 ** (age / params["half_life"])
         m = np.abs(hs - as_)
@@ -84,14 +96,14 @@ class Rater:
         def add_rows(o_idx, d_idx, hsign, y, ww):
             # row: O[o] - D[d] + mu + hsign*0.5*hca = y, weight ww
             cols = [o_idx, N + d_idx, np.full_like(o_idx, MU), np.full_like(o_idx, HC)]
-            vals = [np.ones(len(o_idx)), -np.ones(len(o_idx)), np.ones(len(o_idx)), np.full(len(o_idx), 0.5 * hsign)]
+            vals = [np.ones(len(o_idx)), -np.ones(len(o_idx)), np.ones(len(o_idx)), 0.5 * hsign]
             for ci, vi in zip(cols, vals):
                 for cj, vj in zip(cols, vals):
                     np.add.at(M, (ci, cj), ww * vi * vj)
                 np.add.at(r, ci, ww * vi * y)
 
-        add_rows(h, a, 1.0, hs, w)
-        add_rows(a, h, -1.0, as_, w)
+        add_rows(h, a, home, hs, w)
+        add_rows(a, h, -home, as_, w)
         pw = params["prior_games"] * np.maximum(0.0, 1 - n_rated / params["prior_fade"]) + params["ridge"]
         target = prior_em / 2
         di = np.arange(N)
@@ -136,7 +148,8 @@ class Rater:
             f = self.fit(prev, params)
             day = self.g_date == d
             a, h = self.g_a[day], self.g_h[day]
-            pred = (f["mu"] + f["O"][h] - f["D"][a] + f["hca"] / 2) - (f["mu"] + f["O"][a] - f["D"][h] - f["hca"] / 2)
+            hc = f["hca"] * (1 - self.g_neu[day])
+            pred = (f["mu"] + f["O"][h] - f["D"][a] + hc / 2) - (f["mu"] + f["O"][a] - f["D"][h] - hc / 2)
             pm.extend(pred.tolist())
             am.extend((self.g_hs[day] - self.g_as[day]).tolist())
             ng.extend(np.minimum(f["n_rated"][a], f["n_rated"][h]).tolist())
