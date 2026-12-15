@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>COPom · Colorado basketball ratings</title>
-<meta name="description" content="Opponent-adjusted ratings, projections and schedules for every Colorado high school boys basketball team.">
-<link rel="stylesheet" href="/styles.css?v=14">
+<meta name="description" content="Opponent-adjusted ratings, projections and schedules for every Colorado high school boys and girls basketball team.">
+<link rel="stylesheet" href="/styles.css?v=15">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M2 28 L12 10 L17 18 L21 12 L30 28 Z' fill='%23234a7d'/><path d='M12 10 L14.5 14.5 L12 13.5 L9.8 14 Z' fill='white'/></svg>">
 </head>
 <body>
@@ -16,6 +16,9 @@
       <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M2 28 L12 10 L17 18 L21 12 L30 28 Z" fill="currentColor"/><path d="M12 10 L14.5 14.5 L12 13.5 L9.8 14 Z" fill="#fff"/></svg>
       <span id="brandName">COPom</span>
     </a>
+    <div class="gsw" role="group" aria-label="Boys or girls">
+      <a href="/" data-g="boys" data-reload>Boys</a><a href="/girls/" data-g="girls" data-reload>Girls</a>
+    </div>
     <nav class="nav" aria-label="Main">
       <a href="/" data-view="rankings">Rankings</a>
       <a href="/?view=scoreboard" data-view="scoreboard">Scoreboard</a>
@@ -27,10 +30,10 @@
 </header>
 <main id="main" class="wrap"><p class="loading">Loading season data…</p></main>
 <footer class="foot wrap">
-  <span id="footName">COPom</span> · Colorado boys varsity basketball · scores via public MaxPreps results ·
+  <span id="footName">COPom</span> · Colorado <span id="footGender">boys</span> varsity basketball · scores via public MaxPreps results ·
   <a href="/?view=method">Methodology</a>
   <br><span class="disclaim">Independent project. Not affiliated with or endorsed by KenPom, MaxPreps or CHSAA.</span>
 </footer>
-<script src="/app.js?v=14"></script>
+<script src="/app.js?v=15"></script>
 </body>
 </html>
