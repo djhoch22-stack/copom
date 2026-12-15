@@ -21,8 +21,10 @@ GRID = {
     "prior_games": [0.5, 1.5, 2.5, 4, 6, 9],
     "prior_fade": [4, 6, 8, 11, 15],
     "ridge": [0.1, 0.25, 0.4, 0.7, 1.2, 2.0],
+    "oos_weight": [1, 2, 4, 8, 16],
+    "mode": ["pts", "eff"],
 }
-LIMITS = {k: (min(v), max(v)) for k, v in GRID.items()}
+LIMITS = {k: (min(v), max(v)) for k, v in GRID.items() if not isinstance(v[0], str)}
 
 
 def ncdf(z):
@@ -85,14 +87,14 @@ def main():
         improved = False
         for name, vals in GRID.items():
             for v in vals:
-                cand = dict(best, **{name: float(v)})
+                cand = dict(best, **{name: v if isinstance(v, str) else float(v)})
                 ll = ev(cand)
                 if ll < best_ll - 1e-6:
                     best, best_ll, improved = cand, ll, True
         print(f"round {rnd + 1}: log loss {best_ll:.4f} {best}")
         if not improved:
             break
-    for name in GRID:
+    for name in LIMITS:
         lo, hi = LIMITS[name]
         for f in (0.8, 0.9, 1.1, 1.25):
             v = min(max(best[name] * f, lo), hi)
@@ -107,10 +109,15 @@ def main():
     ll, sigma, pm2, am2, ng2 = score(R, chosen)
     d_ll, d_sigma, pmd, amd, _ = score(R, core.DEFAULT_PARAMS)
     q = ng2 >= 4
+    # projected totals: shrink toward the average (margins/win chances are unaffected)
+    pt, at = R.totals_backtest(chosen)
+    k = float(np.clip(np.sum(pt * at) / max(np.sum(pt * pt), 1e-9), 0.4, 1.0)) if len(pt) >= 50 else 1.0
+    chosen = dict(chosen, total_shrink=round(k, 3))
+    print(f"total-points shrink {k:.2f} (from {len(pt)} games)")
     out = {
         "tuned": dt.date.today().isoformat(),
         "accepted": bool(accept),
-        "params": {k: round(float(v), 3) for k, v in chosen.items()},
+        "params": {k: (v if isinstance(v, str) else round(float(v), 3)) for k, v in chosen.items()},
         "sigma": round(sigma, 2),
         "metrics": metrics(pm2, am2, sigma),
         "metrics4": metrics(pm2[q], am2[q], sigma) if q.sum() >= 30 else None,
