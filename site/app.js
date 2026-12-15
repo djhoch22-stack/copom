@@ -51,13 +51,14 @@
   }
 
   // ---------- views ----------
-  var R = { cls: "", league: "", qs: "", sort: "rank", dir: 1, page: 0 };
+  var R = { cls: "", league: "", qs: "", sort: "rank", dir: 1, page: 0, rankMode: "state" };
   var PAGE = 50;
 
   function viewRankings() {
     setTitle("");
     var m = D.meta, p = q();
     R.cls = p.get("class") || R.cls;
+    if (p.get("rank") === "class") { R.rankMode = "class"; if (R.sort === "rank") R.sort = "crank"; }
     var leagues = Array.from(new Set(D.teams.map(function (t) { return t.league; }).filter(Boolean))).sort();
     var early = m.teams4 < m.teamsRated * 0.9;
     main.innerHTML =
@@ -70,6 +71,7 @@
       (early ? '<div class="note"><b>Early-season ratings.</b> Treat a team’s rank as provisional until it has played ' + m.minGames + " rated games. Last season’s rating sets each team’s starting point and fades out completely by 8 rated games.</div>" : "") +
       '<div class="card"><div class="controls">' +
       '<div class="seg" id="clsSeg"><button data-c="">All</button>' + CLASSES.map(function (c) { return '<button data-c="' + c + '">' + c + "</button>"; }).join("") + "</div>" +
+      '<div class="seg" id="rkSeg" title="Which ranking to show"></div>' +
       '<select id="lg" aria-label="League"><option value="">All leagues</option>' + leagues.map(function (l) { return '<option value="' + esc(l) + '">' + esc(l) + "</option>"; }).join("") + "</select>" +
       '<input type="search" id="qs" placeholder="Search schools" aria-label="Search schools">' +
       '<span class="spacer"></span><span class="count" id="cnt"></span></div>' +
@@ -77,15 +79,31 @@
       '<p class="meta" style="margin-top:10px">AdjO/AdjD: points scored/allowed per game against an average Colorado team on a neutral floor. AdjEM = AdjO − AdjD. SOS: average AdjEM of opponents played and still to play. Click a team for its schedule.</p>';
     document.getElementById("lg").value = R.league;
     document.getElementById("qs").value = R.qs;
-    document.getElementById("clsSeg").addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; R.cls = b.dataset.c; R.page = 0; history.replaceState(null, "", R.cls ? "/?class=" + R.cls : "/"); draw(); });
+    document.getElementById("clsSeg").addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; R.cls = b.dataset.c; R.page = 0;
+      if (R.sort === "rank" || R.sort === "crank") { R.sort = R.cls && R.rankMode === "class" ? "crank" : "rank"; R.dir = 1; }
+      syncUrl(); draw(); });
+    document.getElementById("rkSeg").addEventListener("click", function (e) {
+      var b = e.target.closest("button"); if (!b) return;
+      R.rankMode = b.dataset.m;
+      if (R.sort === "rank" || R.sort === "crank") { R.sort = R.rankMode === "class" ? "crank" : "rank"; R.dir = 1; }
+      syncUrl(); draw();
+    });
+    function syncUrl() {
+      history.replaceState(null, "", R.cls ? "/?class=" + R.cls + (R.rankMode === "class" ? "&rank=class" : "") : "/");
+    }
     document.getElementById("lg").addEventListener("change", function (e) { R.league = e.target.value; R.page = 0; draw(); });
     document.getElementById("qs").addEventListener("input", function (e) { R.qs = e.target.value; R.page = 0; draw(); });
     draw();
 
     function draw() {
       Array.prototype.forEach.call(document.querySelectorAll("#clsSeg button"), function (b) { b.classList.toggle("on", b.dataset.c === R.cls); });
+      var byClass = !!R.cls && R.rankMode === "class";
+      var rkSeg = document.getElementById("rkSeg");
+      rkSeg.style.display = R.cls ? "" : "none";
+      rkSeg.innerHTML = R.cls ? '<button data-m="state" class="' + (byClass ? "" : "on") + '">State rank</button><button data-m="class" class="' + (byClass ? "on" : "") + '">' + R.cls + " rank</button>" : "";
       var cols = [
-        ["rank", "State", 1], ["name", "Team", 1, "l"], ["cls", "Class", 1, "hide-sm"], ["crank", "Class rk", 1, "hide-sm"], ["w", "W–L", -1],
+        byClass ? ["crank", R.cls, 1] : ["rank", "State", 1], ["name", "Team", 1, "l"], ["cls", "Class", 1, "hide-sm"],
+        byClass ? ["rank", "State rk", 1, "hide-sm"] : ["crank", "Class rk", 1, "hide-sm"], ["w", "W–L", -1],
         ["em", "AdjEM", -1], ["o", "AdjO", -1], ["d", "AdjD", 1], ["sos", "SOS", -1, "hide-sm"], ["xw", "Proj", -1, "hide-sm"], ["n", "Games", -1, "hide-sm"]
       ];
       var needle = R.qs.trim().toLowerCase();
@@ -108,8 +126,8 @@
       }).join("") + "</tr>";
       document.querySelector("#rk tbody").innerHTML = slice.map(function (t) {
         var pv = prov(t);
-        return "<tr" + (pv ? ' class="prov"' : "") + "><td>" + t.rank + '</td><td class="l"><span class="team-cell">' + logo(t) + teamLink(t.id) + (pv ? '<span class="prov-tag" title="Fewer than ' + D.meta.minGames + ' rated games">P</span>' : "") + "</span></td>" +
-          '<td class="hide-sm"><span class="cls">' + t.cls + '</span></td><td class="hide-sm">' + t.crank + "</td><td>" + t.w + "–" + t.l + "</td>" +
+        return "<tr" + (pv ? ' class="prov"' : "") + "><td>" + (byClass ? t.crank : t.rank) + '</td><td class="l"><span class="team-cell">' + logo(t) + teamLink(t.id) + (pv ? '<span class="prov-tag" title="Fewer than ' + D.meta.minGames + ' rated games">P</span>' : "") + "</span></td>" +
+          '<td class="hide-sm"><span class="cls">' + t.cls + '</span></td><td class="hide-sm">' + (byClass ? t.rank : t.crank) + "</td><td>" + t.w + "–" + t.l + "</td>" +
           '<td class="em ' + emCls(t.em) + '">' + sgn(t.em) + "</td><td>" + f1(t.o) + "</td><td>" + f1(t.d) + "</td>" +
           '<td class="hide-sm">' + sgn(t.sos) + '</td><td class="hide-sm">' + Math.round(t.xw) + "–" + Math.round(t.xl) + '</td><td class="hide-sm">' + t.n + "</td></tr>";
       }).join("") || '<tr><td colspan="11" class="l dim">No teams match.</td></tr>';
