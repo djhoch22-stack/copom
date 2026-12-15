@@ -441,8 +441,8 @@
     else if (v === "matchups") viewMatchups();
     else if (v === "method") viewMethod();
     else if (v === "tournament") viewTournament();
-    if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
     else viewRankings();
+    if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
   }
 
   fetch("/data/data.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
