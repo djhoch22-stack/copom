@@ -334,8 +334,104 @@
       (m.tune ? "<p>Once a week the model replays the season one day at a time, predicting each day’s games using only games played before it, and searches for the settings (how fast old games lose weight, how much blowouts are discounted, how long last season’s rating counts, how much small samples are shrunk, how firmly out-of-state opponents are anchored, and whether to rate per game or per possession) that would have predicted best. Win chances are calibrated on the same replay. Last tuned " + fmtDate(m.tune.tuned, true) + " on " + m.tune.metrics.games + " games (" + m.tune.tried + " settings tried): the tuned settings miss the final margin by " + m.tune.metrics.mae.toFixed(1) + " points on average, versus " + m.tune.default.mae.toFixed(1) + " for the original settings, and favorites won " + pct(m.tune.metrics.accuracy) + ".</p>" +
         "<p class=\"meta\">Current settings: recency half-life " + Math.round(m.params.half_life) + " days · blowout discount above " + Math.round(m.params.blowout) + " points · prior fades out at " + fade() + " games · win-chance spread " + m.sigma.toFixed(1) + " points.</p>"
         : "<p>Once enough games have been played, the model will tune its own settings weekly by replaying the season and keeping whatever would have predicted best.</p>") +
+      '<h2 id="tourney">State tournament outlook</h2>' +
+      "<p>The State Tournament tab simulates the rest of the regular season and the CHSAA bracket thousands of times from the current ratings. Each remaining game is played out using its projected margin, plus a random error in each team’s rating for that simulation and game-to-game randomness. Together these match how far real results land from projections.</p>" +
+      "<p>After each simulated season, outright league champions of leagues with five or more teams get an automatic berth, per the CHSAA basketball bulletin. The rest of each field is filled and seeded by an approximation of the <b>CHSAA Rankings</b>, which CHSAA uses to select and seed brackets starting this season. Those rankings run on the MaxPreps engine with margin of victory capped at 20, so the approximation is a schedule-adjusted margin rating over the full simulated season with margins capped at 20. Against the published CHSAA ratings it correlates at about 0.9.</p>" +
+      "<p>Brackets follow CHSAA’s most recent published format. 6A and 5A have 40 teams: seeds 25–40 play in, and the higher seed hosts until the Great 8. 4A–1A have 32 teams in eight four-team regionals hosted by seeds 1–8. The Great 8 and later rounds are on neutral floors. CHSAA’s small seeding adjustments to avoid first-round league rematches are not modeled. Once the real brackets are released, the odds should be read against them.</p>" +
       "<h2>Data</h2>" +
       "<p>Schedules, scores and CHSAA class and league assignments come from public MaxPreps scoreboards and standings. Games with no reported score are skipped. Missing or wrong scores should be fixed on MaxPreps by the school; corrections flow through on the next update.</p></div>";
+  }
+
+  // ---------- state tournament outlook ----------
+  var TN = null, TS = { cls: "3A", qs: "", all: false, sort: "champ" };
+  function tpct(p) {
+    if (p == null) return "—";
+    if (p >= 0.9995) return ">99.9%";
+    if (p <= 0) return "—";
+    if (p < 0.001) return "<0.1%";
+    return (p * 100).toFixed(p < 0.1 ? 1 : 0) + "%";
+  }
+  function heat(p) { return p > 0 ? ' style="background:rgba(35,74,125,' + (0.06 + 0.5 * Math.sqrt(p)).toFixed(3) + ");" + (p > 0.45 ? "color:#fff;" : "") + '"' : ""; }
+  var TTIPS = {
+    seed: "Average projected seed in the simulations where the team makes the field.",
+    lg: "Chance to win its league outright. In a league of 5+ teams that earns an automatic berth.",
+    field: "Chance to make the state bracket, through an automatic berth or the CHSAA Rankings.",
+    top8: "Chance to be a top-8 seed, which hosts a four-team regional (first two rounds).",
+    r16: "Chance to reach the round of 16.",
+    g8: "Chance to reach the Great 8.",
+    f4: "Chance to reach the Final 4.",
+    final: "Chance to reach the state championship game.",
+    champ: "Chance to win the state title."
+  };
+  function viewTournament() {
+    setTitle("State Tournament");
+    if (!TN) {
+      main.innerHTML = '<p class="loading">Loading tournament outlook…</p>';
+      fetch("/data/tourney.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) { TN = d; viewTournament(); })
+        .catch(function (e) { main.innerHTML = '<p class="empty">Could not load the tournament outlook. ' + esc(e.message) + "</p>"; });
+      return;
+    }
+    var p = q();
+    if (p.get("class") && TN.classes[p.get("class")]) TS.cls = p.get("class");
+    main.innerHTML =
+      '<p class="kicker">Boys varsity basketball · ' + esc(D.meta.season.replace("-", "–")) + "</p>" +
+      "<h1>State Tournament</h1>" +
+      '<p class="sub">Each team’s path to a state title before the brackets are drawn.</p>' +
+      '<div class="note"><b>Pre-draw outlook.</b> Ratings through ' + fmtDate(TN.asof, true) + ". " + TN.sims.toLocaleString() +
+      " simulations of the rest of the regular season and the CHSAA bracket. Updated with every ratings refresh. <a href=\"/?view=method#tourney\">How these odds are calculated</a></div>" +
+      '<div class="card"><div class="controls">' +
+      '<div class="seg" id="tnSeg">' + CLASSES.map(function (c) { return '<button data-c="' + c + '">' + c + "</button>"; }).join("") + "</div>" +
+      '<input type="search" id="tnq" placeholder="Find a team" aria-label="Find a team">' +
+      '<label class="chk"><input type="checkbox" id="tnAll"> Show long shots</label>' +
+      '<span class="spacer"></span><span class="count" id="tnCnt"></span></div>' +
+      '<div class="tbl-wrap"><table id="tn"><thead></thead><tbody></tbody></table></div></div>' +
+      '<p class="meta" id="tnFoot" style="margin-top:10px"></p>';
+    document.getElementById("tnq").value = TS.qs;
+    document.getElementById("tnAll").checked = TS.all;
+    document.getElementById("tnSeg").addEventListener("click", function (e) {
+      var b = e.target.closest("button"); if (!b) return; TS.cls = b.dataset.c;
+      history.replaceState(null, "", "/?view=tournament&class=" + TS.cls); draw();
+    });
+    document.getElementById("tnq").addEventListener("input", function (e) { TS.qs = e.target.value; draw(); });
+    document.getElementById("tnAll").addEventListener("change", function (e) { TS.all = e.target.checked; draw(); });
+    function draw() {
+      Array.prototype.forEach.call(document.querySelectorAll("#tnSeg button"), function (b) { b.classList.toggle("on", b.dataset.c === TS.cls); });
+      var C = TN.classes[TS.cls], big = C.field === 40;
+      var cols = [["seed", "Avg seed", "hide-sm"], ["lg", "League title", "hide-sm"], ["field", "Make field"], big ? ["r16", "Sweet 16"] : ["top8", "Host regional", "hide-sm"],
+        ["g8", "Great 8"], ["f4", "Final 4"], ["final", "Final", "hide-sm"], ["champ", "Champion"]];
+      var needle = TS.qs.trim().toLowerCase();
+      var rows = C.teams.filter(function (r) {
+        var t = T[r.id]; if (!t) return false;
+        if (needle) return t.name.toLowerCase().indexOf(needle) >= 0;
+        return TS.all || r.field >= 0.01;
+      });
+      rows.sort(function (a, b) {
+        var k = TS.sort;
+        if (k === "seed") return (a.seed == null) - (b.seed == null) || a.seed - b.seed;
+        return b[k] - a[k] || b.champ - a.champ || b.field - a.field;
+      });
+      document.querySelector("#tn thead").innerHTML = '<tr><th class="l nosort">Team</th><th class="nosort hide-sm">Rk</th>' + cols.map(function (c) {
+        return '<th data-k="' + c[0] + '" class="' + (c[2] || "") + (TS.sort === c[0] ? " sorted" : "") + '">' + c[1] + '<span class="tip" tabindex="0" role="button" aria-label="What is ' + c[1] + '?" data-tip="' + esc(TTIPS[c[0]]) + '">i</span></th>';
+      }).join("") + "</tr>";
+      document.querySelector("#tn tbody").innerHTML = rows.map(function (r) {
+        var t = T[r.id];
+        return '<tr><td class="l"><span class="team-cell">' + logo(t) + teamLink(r.id) + (prov(t) ? '<span class="prov-tag" title="Fewer than ' + D.meta.minGames + ' rated games">P</span>' : "") + "</span></td>" +
+          '<td class="hide-sm">' + t.crank + "</td>" +
+          cols.map(function (c) {
+            var v = r[c[0]];
+            if (c[0] === "seed") return '<td class="hide-sm">' + (v == null ? "—" : v.toFixed(1)) + "</td>";
+            return '<td class="' + (c[2] || "") + ' pc"' + (c[0] === "lg" ? "" : heat(v)) + ">" + tpct(v) + "</td>";
+          }).join("") + "</tr>";
+      }).join("") || '<tr><td colspan="10" class="empty">No teams match.</td></tr>';
+      document.getElementById("tnCnt").textContent = rows.length + " of " + C.teams.length + " teams";
+      Array.prototype.forEach.call(document.querySelectorAll("#tn th[data-k]"), function (th) {
+        th.onclick = function () { TS.sort = th.dataset.k; draw(); };
+      });
+      document.getElementById("tnFoot").innerHTML = "Class " + TS.cls + ": " + C.field + "-team bracket" +
+        (big ? " (seeds 25–40 play in; higher seed hosts until the Great 8)" : " (eight four-team regionals hosted by seeds 1–8, then the Great 8)") +
+        ". Automatic berths go to outright champions of leagues with 5+ teams. Rk = current " + TS.cls + " rank. Teams under 1% to make the field are hidden unless you tick “Show long shots.”";
+    }
+    draw();
   }
 
   function route() {
@@ -345,6 +441,8 @@
     else if (v === "scoreboard") viewScoreboard();
     else if (v === "matchups") viewMatchups();
     else if (v === "method") viewMethod();
+    else if (v === "tournament") viewTournament();
+    if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
     else viewRankings();
   }
 

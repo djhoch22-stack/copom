@@ -120,8 +120,11 @@ tbody tr:last-child td { border-bottom: 0; }
 
 @media (max-width: 640px) {
   h1 { font-size: 24px; }
-  .top-in { gap: 12px; }
+  .top-in { gap: 8px 12px; height: auto; min-height: 56px; padding: 8px 20px; flex-wrap: wrap; }
   .brand span { display: none; }
+  .nav { flex-wrap: wrap; overflow: visible; gap: 2px; }
+  .nav a { padding: 5px 8px; font-size: 13px; }
+  #tn .team-cell a { max-width: 120px; overflow: hidden; text-overflow: ellipsis; display: inline-block; vertical-align: middle; }
   .mu-pick { grid-template-columns: 1fr; }
   .hide-sm { display: none; }
   th, td { padding: 7px 6px; }
@@ -132,3 +135,5 @@ tbody tr:last-child td { border-bottom: 0; }
 .tip:hover, .tip:focus { color: var(--accent); outline: none; }
 .tipbox { position: fixed; z-index: 50; padding: 10px 12px; background: #111827; color: #fff; font-size: 13px; line-height: 1.45; font-weight: 400; text-transform: none; letter-spacing: 0; white-space: normal; text-align: left; border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.18); pointer-events: none; }
 .foot .disclaim { display: inline-block; margin-top: 4px; font-size: 12px; opacity: .8; }
+td.pc { min-width: 62px; }
+.chk { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink2); cursor: pointer; }

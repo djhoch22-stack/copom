@@ -9,3 +9,4 @@ python3 scripts/outside.py
 python3 scripts/boxscores.py
 [ "$1" = "--tune" ] && python3 scripts/tune.py
 python3 scripts/model.py
+python3 scripts/tourney.py

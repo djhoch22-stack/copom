@@ -61,7 +61,9 @@ jobs:
       - name: Rebuild ratings
         env:
           TZ: America/Denver
-        run: python3 scripts/model.py
+        run: |
+          python3 scripts/model.py
+          python3 scripts/tourney.py
       - name: Commit if changed
         run: |
           git config user.name "copom-bot"
