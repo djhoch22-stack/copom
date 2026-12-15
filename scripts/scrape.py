@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Scrape Colorado boys varsity basketball teams (by class) and every game
+"""Scrape Colorado boys or girls (COPOM_GENDER) varsity basketball teams (by class) and every game
 (final + scheduled) for a season from MaxPreps' public pages.
 
 Writes data/raw_teams.json and data/raw_games.json. Date pages are cached in
@@ -7,28 +7,16 @@ data/cache/ so re-runs only refetch recent/future days.
 """
 import json, os, re, sys, time, html, base64, uuid, datetime as dt, urllib.request
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "data")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from config import ROOT, DATA, SEASONS, CLASSES, GENDER, mp
 CACHE = os.path.join(DATA, "cache")
 os.makedirs(CACHE, exist_ok=True)
 
-SEASONS = {
-    "2026-27": dict(ssid="a5dadf08-21fb-4889-bd84-1d0c6816e29a", start=dt.date(2026, 11, 20), end=dt.date(2027, 3, 15)),
-    "2025-26": dict(ssid="ee7cf537-7394-4430-88ca-becaabda286c", start=dt.date(2025, 11, 20), end=dt.date(2026, 3, 15)),
-}
 SEASON = sys.argv[1] if len(sys.argv) > 1 else "2026-27"
 SSID = SEASONS[SEASON]["ssid"]
 SEASON_START, SEASON_END = SEASONS[SEASON]["start"], SEASONS[SEASON]["end"]
 SEASON_SLUG = SEASON[2:4] + "-" + SEASON[5:7]     # "26-27"
 SEASON_PREFIX = str(SEASON_START.year)          # cache files for this season start with e.g. "2026-1" / "2027-"
-CLASSES = {
-    "1A": "27f343be-02bb-4827-bf35-61ad8e98e418",
-    "2A": "feedab8c-3c6b-45ce-8bdf-9fbb6858b031",
-    "3A": "16c91f69-dc21-4259-af55-296606c111e5",
-    "4A": "31cfdac1-6c7f-4bfe-b497-b5170ba9d483",
-    "5A": "a761adf1-cacf-4b48-9652-fe5b4ce08e51",
-    "6A": "ad680c25-6629-4d87-aaa1-4a857cd58de5",
-}
 ZERO = "00000000-0000-0000-0000-000000000000"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
 
@@ -54,7 +42,7 @@ def scrape_teams():
     """Class membership from each class standings hub; league membership from each league hub."""
     teams = {}
     for cls, did in CLASSES.items():
-        pp = next_data(get(f"https://www.maxpreps.com/co/basketball/{SEASON_SLUG}/class/x/?statedivisionid={did}"))
+        pp = next_data(get(mp("co", f"{SEASON_SLUG}/class/x/?statedivisionid={did}")))
         rows = pp["layoutProps"]["tableData"]
         for r in rows:
             teams[r["schoolId"]] = {
@@ -74,7 +62,7 @@ def scrape_teams():
     for lid, name in sorted(leagues.items(), key=lambda x: x[1]):
         if name in ("Freelance",):
             continue
-        pp = next_data(get(f"https://www.maxpreps.com/co/basketball/{SEASON_SLUG}/league/x/?leagueid={lid}"))
+        pp = next_data(get(mp("co", f"{SEASON_SLUG}/league/x/?leagueid={lid}")))
         rows = (pp or {}).get("layoutProps", {}).get("tableData") or []
         for r in rows:
             t = teams.get(r["schoolId"])
@@ -100,7 +88,7 @@ def scrape_day(d, use_cache):
     if use_cache and os.path.exists(path):
         h = open(path).read()
     else:
-        h = get(f"https://www.maxpreps.com/co/basketball/scores/?date={d.month}/{d.day}/{d.year}")
+        h = get(mp("co", f"scores/?date={d.month}/{d.day}/{d.year}"))
         open(path, "w").write(h)
         time.sleep(1.2)
     games = []
