@@ -1,0 +1,38 @@
+name: Update ratings
+
+on:
+  schedule:
+    # 10:15 UTC = 3:15am Denver (MST) — after the night's scores are in. Second pass at 18:15 UTC for late-reported scores.
+    - cron: "15 10 * * *"
+    - cron: "15 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - name: Scrape MaxPreps + rebuild ratings
+        env:
+          TZ: America/Denver
+        run: ./update.sh
+      - name: Commit if changed
+        run: |
+          git config user.name "copom-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data site/data
+          git diff --cached --quiet && echo "no changes" && exit 0
+          git commit -m "Ratings update $(TZ=America/Denver date +%Y-%m-%d)"
+          git push
