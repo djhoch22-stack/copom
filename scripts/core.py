@@ -4,11 +4,11 @@ Model: points scored by team A vs team B
     pts = mu + O_A - D_B + hca * (home_A - home_B) / 2
 fit by weighted ridge regression (normal equations) over rated finals before `asof`.
 """
-import json, os, datetime as dt
+import json, os, sys, datetime as dt
 import numpy as np
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "data")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from config import ROOT, DATA, OUT, GENDER
 SEASON = "2026-27"
 
 DEFAULT_PARAMS = {
