@@ -1,12 +1,5 @@
 {
 "opponents": {
-"8048a63e-c32b-4e9d-ac93-f490e9b6ac80": {
-"rating": 33.19,
-"name": "Har-Ber",
-"record": "10-0-0",
-"st": "ar",
-"season": "cur"
-},
 "eac26e69-be33-4bb3-a4c1-199c4fccf536": {
 "rating": 21.1,
 "name": "Farmington",
@@ -14,11 +7,11 @@
 "st": "ar",
 "season": "cur"
 },
-"a9439e73-249d-4e8c-872b-f8f4ffe9252a": {
-"rating": 19.16,
-"name": "Basha",
-"record": "5-0-0",
-"st": "az",
+"8048a63e-c32b-4e9d-ac93-f490e9b6ac80": {
+"rating": 33.19,
+"name": "Har-Ber",
+"record": "10-0-0",
+"st": "ar",
 "season": "cur"
 },
 "92819afd-0a77-4c44-a031-f0d4f286b5a8": {
@@ -35,31 +28,10 @@
 "st": "az",
 "season": "cur"
 },
-"1be22cf3-3727-4809-87f4-ef90c9924011": {
-"rating": 9.3,
-"name": "Canyon View",
-"record": "5-4-0",
-"st": "az",
-"season": "cur"
-},
-"fcab168c-184d-4c62-adfa-4ec794243e38": {
-"rating": 20,
-"name": "Gilbert",
-"record": "8-1-0",
-"st": "az",
-"season": "cur"
-},
 "686b37e1-c7b1-49b4-9858-5000682baf8c": {
 "rating": 13.9,
 "name": "Monument Valley",
 "record": "8-2-0",
-"st": "az",
-"season": "cur"
-},
-"9ceed5a4-e8f9-4229-b89c-0217ec827c27": {
-"rating": 6.8,
-"name": "Page",
-"record": "4-4-0",
 "st": "az",
 "season": "cur"
 },
@@ -70,18 +42,39 @@
 "st": "az",
 "season": "cur"
 },
+"9ceed5a4-e8f9-4229-b89c-0217ec827c27": {
+"rating": 6.8,
+"name": "Page",
+"record": "4-4-0",
+"st": "az",
+"season": "cur"
+},
+"a9439e73-249d-4e8c-872b-f8f4ffe9252a": {
+"rating": 19.16,
+"name": "Basha",
+"record": "5-0-0",
+"st": "az",
+"season": "cur"
+},
+"fcab168c-184d-4c62-adfa-4ec794243e38": {
+"rating": 20,
+"name": "Gilbert",
+"record": "8-1-0",
+"st": "az",
+"season": "cur"
+},
+"1be22cf3-3727-4809-87f4-ef90c9924011": {
+"rating": 9.3,
+"name": "Canyon View",
+"record": "5-4-0",
+"st": "az",
+"season": "cur"
+},
 "38222330-8a18-4e90-99e5-29a545c2ff28": {
 "rating": 20.04,
 "name": "Window Rock",
 "record": "7-2-0",
 "st": "az",
-"season": "cur"
-},
-"f6ea8dc3-690b-4ae3-887a-0093a1b07582": {
-"rating": 14.55,
-"name": "Mater Dei Catholic",
-"record": "6-2-0",
-"st": "ca",
 "season": "cur"
 },
 "5f1c0e07-76f6-465f-aa0f-9c0e7563223d": {
@@ -91,52 +84,10 @@
 "st": "ca",
 "season": "cur"
 },
-"15d5e874-4af2-4d24-8e6b-be895937cb8c": {
-"rating": 4.16,
-"name": "El Capitan",
-"record": "5-4-0",
-"st": "ca",
-"season": "cur"
-},
-"07859ad1-be4e-4969-be8b-28c0871933b0": {
-"rating": 15.14,
-"name": "Lincoln",
-"record": "5-1-0",
-"st": "ca",
-"season": "cur"
-},
-"4da93598-1256-4435-a5ff-9977bc572ea9": {
-"rating": 19.56,
-"name": "Carlsbad",
-"record": "8-2-0",
-"st": "ca",
-"season": "cur"
-},
-"13584969-edd7-4d07-83f3-eff14d696051": {
-"rating": 16.77,
-"name": "Trabuco Hills",
-"record": "8-4-0",
-"st": "ca",
-"season": "cur"
-},
-"42d0ed8f-c1eb-4e73-a80a-c66ed3cb81a5": {
-"rating": 32.91,
-"name": "Ontario Christian",
-"record": "10-0-0",
-"st": "ca",
-"season": "cur"
-},
-"e920cde1-f829-4482-87c4-916697aa30a1": {
-"rating": 20.02,
-"name": "San Clemente",
+"a3a4b4d3-bce3-47b1-a57b-30226feba5e1": {
+"rating": 28.57,
+"name": "JSerra Catholic",
 "record": "9-2-0",
-"st": "ca",
-"season": "cur"
-},
-"b2bf3d36-75c3-454e-8032-ae64e2650135": {
-"rating": 10.52,
-"name": "Murrieta Mesa",
-"record": "6-6-0",
 "st": "ca",
 "season": "cur"
 },
@@ -147,6 +98,20 @@
 "st": "ca",
 "season": "cur"
 },
+"4da93598-1256-4435-a5ff-9977bc572ea9": {
+"rating": 19.56,
+"name": "Carlsbad",
+"record": "8-2-0",
+"st": "ca",
+"season": "cur"
+},
+"e920cde1-f829-4482-87c4-916697aa30a1": {
+"rating": 20.02,
+"name": "San Clemente",
+"record": "9-2-0",
+"st": "ca",
+"season": "cur"
+},
 "4884f297-eefe-4a1b-93a3-7410a87e149b": {
 "rating": 25.55,
 "name": "Dublin",
@@ -154,10 +119,45 @@
 "st": "ca",
 "season": "last"
 },
-"a3a4b4d3-bce3-47b1-a57b-30226feba5e1": {
-"rating": 28.57,
-"name": "JSerra Catholic",
-"record": "9-2-0",
+"13584969-edd7-4d07-83f3-eff14d696051": {
+"rating": 16.77,
+"name": "Trabuco Hills",
+"record": "8-4-0",
+"st": "ca",
+"season": "cur"
+},
+"f6ea8dc3-690b-4ae3-887a-0093a1b07582": {
+"rating": 14.55,
+"name": "Mater Dei Catholic",
+"record": "6-2-0",
+"st": "ca",
+"season": "cur"
+},
+"15d5e874-4af2-4d24-8e6b-be895937cb8c": {
+"rating": 4.16,
+"name": "El Capitan",
+"record": "5-4-0",
+"st": "ca",
+"season": "cur"
+},
+"b2bf3d36-75c3-454e-8032-ae64e2650135": {
+"rating": 10.52,
+"name": "Murrieta Mesa",
+"record": "6-6-0",
+"st": "ca",
+"season": "cur"
+},
+"07859ad1-be4e-4969-be8b-28c0871933b0": {
+"rating": 15.14,
+"name": "Lincoln",
+"record": "5-1-0",
+"st": "ca",
+"season": "cur"
+},
+"42d0ed8f-c1eb-4e73-a80a-c66ed3cb81a5": {
+"rating": 32.91,
+"name": "Ontario Christian",
+"record": "10-0-0",
 "st": "ca",
 "season": "cur"
 },
@@ -175,19 +175,19 @@
 "st": "dc",
 "season": "cur"
 },
-"e15ab772-fb9c-441a-ab66-8967b1d719ab": {
-"rating": 43.9,
-"name": "Montverde Academy",
-"record": "18-4-0",
-"st": "fl",
-"season": "last"
-},
 "838fc96d-66e0-4ab7-889a-b69537883f66": {
 "rating": 7.83,
 "name": "Manatee",
 "record": "6-2-0",
 "st": "fl",
 "season": "cur"
+},
+"e15ab772-fb9c-441a-ab66-8967b1d719ab": {
+"rating": 43.9,
+"name": "Montverde Academy",
+"record": "18-4-0",
+"st": "fl",
+"season": "last"
 },
 "4172a665-7f28-4a7f-9c8c-71a4c0c52350": {
 "rating": 6.11,
@@ -203,12 +203,124 @@
 "st": "il",
 "season": "cur"
 },
+"8620e893-a285-42bc-9012-cadeed738fd0": {
+"rating": 5.41,
+"name": "Hugoton",
+"record": "3-3-0",
+"st": "ks",
+"season": "cur"
+},
 "4b4ca505-72cb-4e56-af15-3d0ccb7d70ad": {
 "rating": 4.48,
 "name": "Syracuse",
 "record": "13-11-0",
 "st": "ks",
 "season": "last"
+},
+"dd4d9238-7f7f-46ac-906d-a06b39f0c43e": {
+"rating": 1.42,
+"name": "Colby",
+"record": "2-4-0",
+"st": "ks",
+"season": "cur"
+},
+"15334d76-8827-4b5f-90ff-85f18830da3f": {
+"rating": 12.59,
+"name": "Ulysses",
+"record": "4-1-0",
+"st": "ks",
+"season": "cur"
+},
+"60f7a689-9322-486b-bd77-cf22fea628ab": {
+"rating": -9.89,
+"name": "Tonganoxie",
+"record": "0-5-0",
+"st": "ks",
+"season": "cur"
+},
+"60aad9cf-1047-400d-8774-12acc1c067e6": {
+"rating": -6.02,
+"name": "Fellowship Baptist Academy",
+"record": "6-2-0",
+"st": "ks",
+"season": "last"
+},
+"c3459357-5cd5-4255-aa8b-cd7c188d805c": {
+"rating": -25.56,
+"name": "Rolla",
+"record": "0-16-0",
+"st": "ks",
+"season": "last"
+},
+"8a493937-f295-4f52-90d1-2378fadc8f10": {
+"rating": -10.95,
+"name": "Sublette",
+"record": "2-6-0",
+"st": "ks",
+"season": "cur"
+},
+"7a7c9d76-c438-4ac8-93d3-4162887d2b4f": {
+"rating": 15.28,
+"name": "Oakley",
+"record": "22-5-0",
+"st": "ks",
+"season": "last"
+},
+"38621565-ca46-4ebe-8169-42c6277ee1d4": {
+"rating": -6.19,
+"name": "Blue Valley Northwest",
+"record": "1-4-0",
+"st": "ks",
+"season": "cur"
+},
+"1b1253a9-a3a6-4eb6-8024-b5d343e2b276": {
+"rating": -10.53,
+"name": "Weskan",
+"record": "2-3-0",
+"st": "ks",
+"season": "cur"
+},
+"cd9da22c-d833-4f0a-9c48-8a464cc563d6": {
+"rating": 11.19,
+"name": "Lakin",
+"record": "4-2-0",
+"st": "ks",
+"season": "cur"
+},
+"f5fb2ece-d3c5-4c1e-973c-eedf38519cd7": {
+"rating": 4.29,
+"name": "Stanton County",
+"record": "3-2-0",
+"st": "ks",
+"season": "cur"
+},
+"4aa069f8-732b-4294-b3ee-25b7e260a4e9": {
+"rating": 15.88,
+"name": "Garden City",
+"record": "5-1-0",
+"st": "ks",
+"season": "cur"
+},
+"7dc580e0-4ff8-406d-b1f4-3d0fa1b409ca": {
+"rating": -16.16,
+"name": "Brewster",
+"record": "2-4-0",
+"st": "ks",
+"season": "cur"
+},
+"7eff3dee-414b-444d-873f-408a1495f5ec": {
+"rating": 10.95,
+"name": "Maize South",
+"record": "3-2-0",
+"st": "ks",
+"season": "cur"
+},
+"b61e8666-c33a-4979-9d14-7faa048d4872": {
+"rating": 7.12,
+"name": "Greeley County",
+"record": "4-1-0",
+"st": "ks",
+"season": "cur"
 },
 "27ff8c00-cc2f-4925-a482-bbc3e9cae781": {
 "rating": 28.05,
@@ -224,136 +336,10 @@
 "st": "ks",
 "season": "cur"
 },
-"cd9da22c-d833-4f0a-9c48-8a464cc563d6": {
-"rating": 11.19,
-"name": "Lakin",
-"record": "4-2-0",
-"st": "ks",
-"season": "cur"
-},
-"bfe2e22d-8f9b-45b2-9c96-a425f94c92b1": {
-"rating": 9.91,
-"name": "Cheylin",
-"record": "3-2-0",
-"st": "ks",
-"season": "cur"
-},
-"778e9aab-0284-4abe-85f9-8c2bb6217a33": {
-"rating": -9.14,
-"name": "Elkhart",
-"record": "6-15-0",
-"st": "ks",
-"season": "last"
-},
-"c3459357-5cd5-4255-aa8b-cd7c188d805c": {
-"rating": -25.56,
-"name": "Rolla",
-"record": "0-16-0",
-"st": "ks",
-"season": "last"
-},
-"1b1253a9-a3a6-4eb6-8024-b5d343e2b276": {
-"rating": -10.53,
-"name": "Weskan",
-"record": "2-3-0",
-"st": "ks",
-"season": "cur"
-},
-"7dc580e0-4ff8-406d-b1f4-3d0fa1b409ca": {
-"rating": -16.16,
-"name": "Brewster",
-"record": "2-4-0",
-"st": "ks",
-"season": "cur"
-},
-"dd4d9238-7f7f-46ac-906d-a06b39f0c43e": {
-"rating": 1.42,
-"name": "Colby",
-"record": "2-4-0",
-"st": "ks",
-"season": "cur"
-},
-"60aad9cf-1047-400d-8774-12acc1c067e6": {
-"rating": -6.02,
-"name": "Fellowship Baptist Academy",
-"record": "6-2-0",
-"st": "ks",
-"season": "last"
-},
-"8620e893-a285-42bc-9012-cadeed738fd0": {
-"rating": 5.41,
-"name": "Hugoton",
-"record": "3-3-0",
-"st": "ks",
-"season": "cur"
-},
-"15334d76-8827-4b5f-90ff-85f18830da3f": {
-"rating": 12.59,
-"name": "Ulysses",
-"record": "4-1-0",
-"st": "ks",
-"season": "cur"
-},
-"b61e8666-c33a-4979-9d14-7faa048d4872": {
-"rating": 7.12,
-"name": "Greeley County",
-"record": "4-1-0",
-"st": "ks",
-"season": "cur"
-},
-"7eff3dee-414b-444d-873f-408a1495f5ec": {
-"rating": 10.95,
-"name": "Maize South",
-"record": "3-2-0",
-"st": "ks",
-"season": "cur"
-},
-"f5fb2ece-d3c5-4c1e-973c-eedf38519cd7": {
-"rating": 4.29,
-"name": "Stanton County",
-"record": "3-2-0",
-"st": "ks",
-"season": "cur"
-},
 "695a5e02-956e-4021-9eda-7d0b250d5801": {
 "rating": 0.49,
 "name": "Wallace County",
 "record": "2-3-0",
-"st": "ks",
-"season": "cur"
-},
-"b9a86c16-68a0-4faa-8894-bbaee70d6667": {
-"rating": -8.67,
-"name": "Moscow",
-"record": "10-9-0",
-"st": "ks",
-"season": "last"
-},
-"38621565-ca46-4ebe-8169-42c6277ee1d4": {
-"rating": -6.19,
-"name": "Blue Valley Northwest",
-"record": "1-4-0",
-"st": "ks",
-"season": "cur"
-},
-"7a7c9d76-c438-4ac8-93d3-4162887d2b4f": {
-"rating": 15.28,
-"name": "Oakley",
-"record": "22-5-0",
-"st": "ks",
-"season": "last"
-},
-"60f7a689-9322-486b-bd77-cf22fea628ab": {
-"rating": -9.89,
-"name": "Tonganoxie",
-"record": "0-5-0",
-"st": "ks",
-"season": "cur"
-},
-"8a493937-f295-4f52-90d1-2378fadc8f10": {
-"rating": -10.95,
-"name": "Sublette",
-"record": "2-6-0",
 "st": "ks",
 "season": "cur"
 },
@@ -364,12 +350,26 @@
 "st": "ks",
 "season": "last"
 },
-"4aa069f8-732b-4294-b3ee-25b7e260a4e9": {
-"rating": 15.88,
-"name": "Garden City",
-"record": "5-1-0",
+"bfe2e22d-8f9b-45b2-9c96-a425f94c92b1": {
+"rating": 9.91,
+"name": "Cheylin",
+"record": "3-2-0",
 "st": "ks",
 "season": "cur"
+},
+"b9a86c16-68a0-4faa-8894-bbaee70d6667": {
+"rating": -8.67,
+"name": "Moscow",
+"record": "10-9-0",
+"st": "ks",
+"season": "last"
+},
+"778e9aab-0284-4abe-85f9-8c2bb6217a33": {
+"rating": -9.14,
+"name": "Elkhart",
+"record": "6-15-0",
+"st": "ks",
+"season": "last"
 },
 "c18eec78-51cb-4dee-a5b1-957d2f0fea59": {
 "rating": 35.11,
@@ -378,26 +378,19 @@
 "st": "mo",
 "season": "last"
 },
-"e0b6b496-1362-4415-997f-344cd61f3ae6": {
-"rating": -12.28,
-"name": "Banner County",
-"record": "1-4-0",
-"st": "ne",
-"season": "cur"
-},
-"cc543395-e2d1-4e68-abcc-6371cf6d2bd1": {
-"rating": -18.73,
-"name": "Potter-Dix",
-"record": "7-19-0",
-"st": "ne",
-"season": "last"
-},
 "d702d125-1839-40ac-b45a-a727306cbf09": {
 "rating": 15.29,
 "name": "Dundy County-Stratton",
 "record": "4-1-0",
 "st": "ne",
 "season": "cur"
+},
+"39db8ff9-6b72-4b30-9dbb-b3eb54923426": {
+"rating": -31.73,
+"name": "Creek Valley",
+"record": "0-18-0",
+"st": "ne",
+"season": "last"
 },
 "7fc5e377-a2d8-454d-9fa5-f09a15bdd021": {
 "rating": 6.68,
@@ -413,26 +406,12 @@
 "st": "ne",
 "season": "last"
 },
-"16070f3d-b41e-4927-8b8e-8b1f5c8e85a4": {
-"rating": 0.67,
-"name": "Chase County",
-"record": "8-16-0",
-"st": "ne",
-"season": "last"
-},
 "56c1ef2c-2bc3-4830-a77f-704d44194420": {
 "rating": -6.82,
 "name": "South Platte",
 "record": "2-3-0",
 "st": "ne",
 "season": "cur"
-},
-"a8513bf2-263c-4f27-9f1b-dfcea460c611": {
-"rating": 3.58,
-"name": "McCook",
-"record": "8-15-0",
-"st": "ne",
-"season": "last"
 },
 "9d89fd6d-22da-40b2-99ff-5cedeb4e0185": {
 "rating": -1.96,
@@ -441,24 +420,24 @@
 "st": "ne",
 "season": "last"
 },
-"39db8ff9-6b72-4b30-9dbb-b3eb54923426": {
-"rating": -31.73,
-"name": "Creek Valley",
-"record": "0-18-0",
+"cc543395-e2d1-4e68-abcc-6371cf6d2bd1": {
+"rating": -18.73,
+"name": "Potter-Dix",
+"record": "7-19-0",
 "st": "ne",
 "season": "last"
 },
-"72e439c0-a283-4ea6-b9af-2e2b9aa62587": {
-"rating": 14.3,
-"name": "Scottsbluff",
-"record": "17-9-0",
+"e0b6b496-1362-4415-997f-344cd61f3ae6": {
+"rating": -12.28,
+"name": "Banner County",
+"record": "1-4-0",
 "st": "ne",
-"season": "last"
+"season": "cur"
 },
-"eb216f83-c48f-47a9-8006-a7a79b4a4033": {
-"rating": -19.93,
-"name": "Leyton",
-"record": "6-15-0",
+"16070f3d-b41e-4927-8b8e-8b1f5c8e85a4": {
+"rating": 0.67,
+"name": "Chase County",
+"record": "8-16-0",
 "st": "ne",
 "season": "last"
 },
@@ -469,17 +448,45 @@
 "st": "ne",
 "season": "last"
 },
-"929e2bff-de9f-409e-8dce-31f06e4062ff": {
-"rating": 11.81,
-"name": "Pojoaque Valley",
-"record": "6-3-0",
+"eb216f83-c48f-47a9-8006-a7a79b4a4033": {
+"rating": -19.93,
+"name": "Leyton",
+"record": "6-15-0",
+"st": "ne",
+"season": "last"
+},
+"72e439c0-a283-4ea6-b9af-2e2b9aa62587": {
+"rating": 14.3,
+"name": "Scottsbluff",
+"record": "17-9-0",
+"st": "ne",
+"season": "last"
+},
+"a8513bf2-263c-4f27-9f1b-dfcea460c611": {
+"rating": 3.58,
+"name": "McCook",
+"record": "8-15-0",
+"st": "ne",
+"season": "last"
+},
+"74008b20-a71b-4fad-ac32-7fd42b4e5d5b": {
+"rating": 12.49,
+"name": "Los Lunas",
+"record": "5-0-0",
 "st": "nm",
 "season": "cur"
 },
-"8a4e0703-7bdc-40b0-ad20-0a863cdb942b": {
-"rating": 17.89,
-"name": "Rio Rancho",
-"record": "6-1-0",
+"7ba1a0c7-54b9-4217-bc9d-f6cef21035cd": {
+"rating": -11.71,
+"name": "Bloomfield",
+"record": "2-7-0",
+"st": "nm",
+"season": "cur"
+},
+"967214ed-761b-47d1-964a-4a28a4feddd8": {
+"rating": 1.76,
+"name": "Farmington",
+"record": "3-4-0",
 "st": "nm",
 "season": "cur"
 },
@@ -490,45 +497,10 @@
 "st": "nm",
 "season": "cur"
 },
-"6f29aff8-7e9f-4c80-b460-07d133fef2af": {
-"rating": -12.73,
-"name": "Raton",
-"record": "1-7-0",
-"st": "nm",
-"season": "cur"
-},
 "6809e7d3-b2fc-44ba-b816-8500780f324f": {
 "rating": -8.01,
 "name": "Cimarron",
 "record": "2-6-0",
-"st": "nm",
-"season": "cur"
-},
-"2ec2de50-c07f-41b0-8e6d-25d63d84a5c7": {
-"rating": 5.76,
-"name": "Piedra Vista",
-"record": "3-3-0",
-"st": "nm",
-"season": "cur"
-},
-"252eb79d-904b-41d0-860a-ebbaa3f200b1": {
-"rating": 12.73,
-"name": "Des Moines",
-"record": "6-2-0",
-"st": "nm",
-"season": "cur"
-},
-"ae1f9d96-5fbd-41fe-ba1d-8c75cde89631": {
-"rating": -5.86,
-"name": "Rehoboth Christian",
-"record": "14-13-0",
-"st": "nm",
-"season": "last"
-},
-"7ba1a0c7-54b9-4217-bc9d-f6cef21035cd": {
-"rating": -11.71,
-"name": "Bloomfield",
-"record": "2-7-0",
 "st": "nm",
 "season": "cur"
 },
@@ -539,6 +511,34 @@
 "st": "nm",
 "season": "cur"
 },
+"69bdcd27-a2bf-4ea9-8e98-bfa4c958010e": {
+"rating": 4.62,
+"name": "Clayton",
+"record": "5-2-0",
+"st": "nm",
+"season": "cur"
+},
+"8a4e0703-7bdc-40b0-ad20-0a863cdb942b": {
+"rating": 17.89,
+"name": "Rio Rancho",
+"record": "6-1-0",
+"st": "nm",
+"season": "cur"
+},
+"929e2bff-de9f-409e-8dce-31f06e4062ff": {
+"rating": 11.81,
+"name": "Pojoaque Valley",
+"record": "6-3-0",
+"st": "nm",
+"season": "cur"
+},
+"6f29aff8-7e9f-4c80-b460-07d133fef2af": {
+"rating": -12.73,
+"name": "Raton",
+"record": "1-7-0",
+"st": "nm",
+"season": "cur"
+},
 "b60e7f5b-56fa-4df4-a2ee-90c019175398": {
 "rating": -2.83,
 "name": "Thoreau",
@@ -546,10 +546,17 @@
 "st": "nm",
 "season": "cur"
 },
-"69bdcd27-a2bf-4ea9-8e98-bfa4c958010e": {
-"rating": 4.62,
-"name": "Clayton",
-"record": "5-2-0",
+"4436a68b-7524-469a-9bb4-701760991cca": {
+"rating": 1.38,
+"name": "Newcomb",
+"record": "5-4-0",
+"st": "nm",
+"season": "cur"
+},
+"252eb79d-904b-41d0-860a-ebbaa3f200b1": {
+"rating": 12.73,
+"name": "Des Moines",
+"record": "6-2-0",
 "st": "nm",
 "season": "cur"
 },
@@ -560,12 +567,12 @@
 "st": "nm",
 "season": "last"
 },
-"967214ed-761b-47d1-964a-4a28a4feddd8": {
-"rating": 1.76,
-"name": "Farmington",
-"record": "3-4-0",
+"ae1f9d96-5fbd-41fe-ba1d-8c75cde89631": {
+"rating": -5.86,
+"name": "Rehoboth Christian",
+"record": "14-13-0",
 "st": "nm",
-"season": "cur"
+"season": "last"
 },
 "966cdae7-d43d-433f-be58-a97c512296be": {
 "rating": -8.47,
@@ -574,13 +581,6 @@
 "st": "nm",
 "season": "last"
 },
-"4436a68b-7524-469a-9bb4-701760991cca": {
-"rating": 1.38,
-"name": "Newcomb",
-"record": "5-4-0",
-"st": "nm",
-"season": "cur"
-},
 "47d27d3c-45a8-4a72-9e96-3244d0597a81": {
 "rating": 7.83,
 "name": "Miyamura",
@@ -588,10 +588,10 @@
 "st": "nm",
 "season": "cur"
 },
-"74008b20-a71b-4fad-ac32-7fd42b4e5d5b": {
-"rating": 12.49,
-"name": "Los Lunas",
-"record": "5-0-0",
+"2ec2de50-c07f-41b0-8e6d-25d63d84a5c7": {
+"rating": 5.76,
+"name": "Piedra Vista",
+"record": "3-3-0",
 "st": "nm",
 "season": "cur"
 },
@@ -616,17 +616,17 @@
 "st": "nv",
 "season": "cur"
 },
-"4ff90ff3-7a16-45e8-ae5b-405dafee2c4a": {
-"rating": 14.44,
-"name": "Felt/Yarbrough",
-"record": "8-0-0",
-"st": "ok",
-"season": "cur"
-},
 "741d42a9-05c6-4f22-baa2-ad22c65b7927": {
 "rating": 10.95,
 "name": "Newcastle",
 "record": "3-3-0",
+"st": "ok",
+"season": "cur"
+},
+"4ff90ff3-7a16-45e8-ae5b-405dafee2c4a": {
+"rating": 14.44,
+"name": "Felt/Yarbrough",
+"record": "8-0-0",
 "st": "ok",
 "season": "cur"
 },
@@ -665,17 +665,10 @@
 "st": "tx",
 "season": "cur"
 },
-"79e597ff-d421-42f3-b9d3-f9c50e5ddd63": {
-"rating": 10.57,
-"name": "Whitehorse",
-"record": "20-6-0",
-"st": "ut",
-"season": "last"
-},
-"d5f51dcb-2d47-42bd-afe3-1c7f09df9d7c": {
-"rating": 1.69,
-"name": "San Juan",
-"record": "5-4-0",
+"594d2f49-40ba-416b-bd15-c2ccbfdfecd2": {
+"rating": -6.01,
+"name": "Altamont",
+"record": "4-5-0",
 "st": "ut",
 "season": "cur"
 },
@@ -693,6 +686,20 @@
 "st": "ut",
 "season": "cur"
 },
+"79e597ff-d421-42f3-b9d3-f9c50e5ddd63": {
+"rating": 10.57,
+"name": "Whitehorse",
+"record": "20-6-0",
+"st": "ut",
+"season": "last"
+},
+"d5f51dcb-2d47-42bd-afe3-1c7f09df9d7c": {
+"rating": 1.69,
+"name": "San Juan",
+"record": "5-4-0",
+"st": "ut",
+"season": "cur"
+},
 "6e96854a-3ca4-44bb-a6b0-899cf84dfa3d": {
 "rating": -20.67,
 "name": "Orem",
@@ -700,31 +707,31 @@
 "st": "ut",
 "season": "cur"
 },
-"594d2f49-40ba-416b-bd15-c2ccbfdfecd2": {
-"rating": -6.01,
-"name": "Altamont",
-"record": "4-5-0",
-"st": "ut",
-"season": "cur"
-},
-"867859e7-05e0-488e-91e4-a0d8071ddd52": {
-"rating": -12.23,
-"name": "Encampment",
-"record": "2-12-0",
-"st": "wy",
-"season": "last"
-},
-"70f18da4-cd44-4aed-bbe8-98b29dba02f0": {
-"rating": 10.28,
-"name": "Little Snake River",
-"record": "23-4-0",
-"st": "wy",
-"season": "last"
-},
 "86cbf8ea-37e1-4174-ac8f-2b51b2e2396c": {
 "rating": -0.21,
 "name": "Glenrock",
 "record": "6-9-0",
+"st": "wy",
+"season": "last"
+},
+"569535d6-73e9-4c83-9234-aadcf6af0510": {
+"rating": 11.1,
+"name": "Wyoming Indian",
+"record": "21-7-0",
+"st": "wy",
+"season": "last"
+},
+"555f0542-ddab-4bc1-a44d-3fc0020f01b4": {
+"rating": 26.04,
+"name": "East",
+"record": "24-3-0",
+"st": "wy",
+"season": "last"
+},
+"bc1888a5-4dbe-4920-8cef-ffe20ac578ef": {
+"rating": 10.1,
+"name": "Central",
+"record": "13-10-0",
 "st": "wy",
 "season": "last"
 },
@@ -742,17 +749,17 @@
 "st": "wy",
 "season": "last"
 },
-"555f0542-ddab-4bc1-a44d-3fc0020f01b4": {
-"rating": 26.04,
-"name": "East",
-"record": "24-3-0",
+"70f18da4-cd44-4aed-bbe8-98b29dba02f0": {
+"rating": 10.28,
+"name": "Little Snake River",
+"record": "23-4-0",
 "st": "wy",
 "season": "last"
 },
-"569535d6-73e9-4c83-9234-aadcf6af0510": {
-"rating": 11.1,
-"name": "Wyoming Indian",
-"record": "21-7-0",
+"867859e7-05e0-488e-91e4-a0d8071ddd52": {
+"rating": -12.23,
+"name": "Encampment",
+"record": "2-12-0",
 "st": "wy",
 "season": "last"
 }

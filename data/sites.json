@@ -1855,6 +1855,10 @@
 "n": 0,
 "t": ""
 },
+"1e6687be-c541-4fb4-97d1-5d51fdfcdeae": {
+"n": 1,
+"t": "Lamar HBT"
+},
 "1ec0b48e-d557-4ff2-8bb6-797a42eee3a7": {
 "n": 1,
 "t": "Highland High Tip Off"
@@ -3607,6 +3611,10 @@
 "n": 0,
 "t": ""
 },
+"3c81998c-e66c-4ef8-9af0-fce24857395a": {
+"n": 1,
+"t": "Games at Fort Lupton High School"
+},
 "3c819dec-59b7-4cdf-b2bd-564dfbce0380": {
 "n": 0,
 "t": ""
@@ -4580,7 +4588,7 @@
 "t": ""
 },
 "4c50b523-ecf8-466e-8d10-a9a4bcc4a778": {
-"n": 1,
+"n": 0,
 "t": "Cherry Creek High School"
 },
 "4c51ea90-0566-421e-b29a-e7832bf4172a": {
@@ -5325,7 +5333,7 @@
 },
 "5955abea-7315-43da-94a8-dda491e46dc5": {
 "n": 1,
-"t": ""
+"t": "Pueblo East Tournament"
 },
 "59b61cd0-f2fe-4154-a313-87f3391b063a": {
 "n": 0,
@@ -7808,7 +7816,7 @@
 "t": ""
 },
 "82949c20-a622-4df0-8ff1-86b0600aadc3": {
-"n": 0,
+"n": 1,
 "t": "Kent Denver Tournament"
 },
 "82b8f84d-300b-4bbd-a87a-66b962731235": {

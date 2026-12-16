@@ -13284,6 +13284,24 @@
   }
  },
  {
+  "id": "12d1ae64-a24b-4e1e-b4bd-50b04e69309f",
+  "date": "2026-12-12",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/lake-county-leadville-vs-telluride/12-12-2026/?c=12d1ae64-a24b-4e1e-b4bd-50b04e69309f",
+  "interstate": false,
+  "away": {
+   "sid": "bdba454a-b153-4374-91d5-34301739927c",
+   "name": "Lake County",
+   "score": 25
+  },
+  "home": {
+   "sid": "5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d",
+   "name": "Telluride",
+   "score": 43
+  }
+ },
+ {
   "id": "14964ce4-a649-4288-83f8-8436cc30c67b",
   "date": "2026-12-12",
   "state": "boxscore",
@@ -15300,6 +15318,24 @@
   }
  },
  {
+  "id": "f702a947-7e47-48c4-b7bb-ea21f6218908",
+  "date": "2026-12-12",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/de-beque-vs-otis/12-12-2026/?c=f702a947-7e47-48c4-b7bb-ea21f6218908",
+  "interstate": false,
+  "away": {
+   "sid": "f357c5a0-ff74-4e44-b3ab-2beb9df9e2da",
+   "name": "Otis",
+   "score": 40
+  },
+  "home": {
+   "sid": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
+   "name": "De Beque",
+   "score": 29
+  }
+ },
+ {
   "id": "fb738f07-bae2-48cf-8200-fdf664b21d09",
   "date": "2026-12-12",
   "state": "boxscore",
@@ -16310,19 +16346,19 @@
  {
   "id": "859b2b9f-38e7-414e-bd9a-76690c538345",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/ascent-classical-academy-northern-colorado-windsor-vs-heritage-christian-fort-collins/12-15-2026/?c=859b2b9f-38e7-414e-bd9a-76690c538345",
   "interstate": false,
   "away": {
    "sid": "d9e79a8a-dd81-4702-9546-9fa11f9122ce",
    "name": "ACANC",
-   "score": null
+   "score": 27
   },
   "home": {
    "sid": "c5bb987d-1071-4d10-9a67-e4d445c28724",
    "name": "Heritage Christian",
-   "score": null
+   "score": 55
   }
  },
  {
@@ -16515,7 +16551,7 @@
   "away": {
    "sid": "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed",
    "name": "Denver West",
-   "score": 28
+   "score": 30
   },
   "home": {
    "sid": "b5ad38cf-8474-4595-b301-2e0121ca8cdf",
@@ -17571,7 +17607,7 @@
   "id": "5d93c38c-3f9e-4615-8863-a8aa8d09b7f7",
   "date": "2026-12-17",
   "state": "pregame",
-  "details": "5:30p",
+  "details": "6p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/frederick-vs-severance/12-17-2026/?c=5d93c38c-3f9e-4615-8863-a8aa8d09b7f7",
   "interstate": false,
   "away": {
@@ -20282,24 +20318,6 @@
   "home": {
    "sid": "2db357ed-5384-4f2c-8cdc-0c45323859a7",
    "name": "Pueblo South",
-   "score": null
-  }
- },
- {
-  "id": "c679ba8a-6397-458a-bf6c-eab94d72b5c9",
-  "date": "2026-12-19",
-  "state": "pregame",
-  "details": "1p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/cripple-creek-victor-vs-kipp-denver-collegiate/12-19-2026/?c=c679ba8a-6397-458a-bf6c-eab94d72b5c9",
-  "interstate": false,
-  "away": {
-   "sid": "28326ec5-1ee1-4e11-b7af-5f8aa0669ff9",
-   "name": "Cripple Creek-Victor",
-   "score": null
-  },
-  "home": {
-   "sid": "d9d833d0-85bb-45fe-a958-18d2050b86ee",
-   "name": "KIPP Denver Collegiate",
    "score": null
   }
  },
@@ -24516,6 +24534,24 @@
   }
  },
  {
+  "id": "b219d221-06f3-4492-a2b9-e0d228752130",
+  "date": "2027-01-08",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/berthoud-co-vs-central-cheyenne-wy/1-8-2027/?c=b219d221-06f3-4492-a2b9-e0d228752130",
+  "interstate": true,
+  "away": {
+   "sid": "120cb071-7331-47df-bd7f-5b01705dff32",
+   "name": "Berthoud",
+   "score": null
+  },
+  "home": {
+   "sid": "bc1888a5-4dbe-4920-8cef-ffe20ac578ef",
+   "name": "Central",
+   "score": null
+  }
+ },
+ {
   "id": "b5ea2131-c164-4091-8a23-e5b617b16c6a",
   "date": "2027-01-08",
   "state": "pregame",
@@ -24663,7 +24699,7 @@
   "id": "cca30498-f73c-48d3-acaf-9cef36a83286",
   "date": "2027-01-08",
   "state": "pregame",
-  "details": "7p",
+  "details": "5:30p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/swallows-charter-academy-pueblo-west-vs-vail-christian-edwards/1-8-2027/?c=cca30498-f73c-48d3-acaf-9cef36a83286",
   "interstate": false,
   "away": {
@@ -26330,24 +26366,6 @@
   "home": {
    "sid": "0490a0f1-bdf3-4fc5-b76d-c3efe98096e1",
    "name": "Fountain-Fort Carson",
-   "score": null
-  }
- },
- {
-  "id": "e1887898-ed7c-4f0e-a31e-a3fafbed1c58",
-  "date": "2027-01-11",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/ascent-classical-academy-northern-colorado-windsor-vs-denver-jewish-day/1-11-2027/?c=e1887898-ed7c-4f0e-a31e-a3fafbed1c58",
-  "interstate": false,
-  "away": {
-   "sid": "160b93d8-0bf3-4cf4-99e2-32454b03eafb",
-   "name": "Denver Jewish Day",
-   "score": null
-  },
-  "home": {
-   "sid": "d9e79a8a-dd81-4702-9546-9fa11f9122ce",
-   "name": "ACANC",
    "score": null
   }
  },
@@ -28155,7 +28173,7 @@
   "id": "07cf192d-34e0-40d8-b5db-f7c07c22a06c",
   "date": "2027-01-13",
   "state": "pregame",
-  "details": "1:30p",
+  "details": "4p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/vail-christian-edwards-vs-vail-mountain/1-13-2027/?c=07cf192d-34e0-40d8-b5db-f7c07c22a06c",
   "interstate": false,
   "away": {
@@ -28472,24 +28490,6 @@
   "home": {
    "sid": "d26d79bd-6c4d-4711-99f3-459a45518e7f",
    "name": "Crested Butte",
-   "score": null
-  }
- },
- {
-  "id": "ce91118f-e446-450c-8349-d5deea47a1f2",
-  "date": "2027-01-13",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/ascent-classical-academy-northern-colorado-windsor-vs-union-colony-prep-greeley/1-13-2027/?c=ce91118f-e446-450c-8349-d5deea47a1f2",
-  "interstate": false,
-  "away": {
-   "sid": "b962b27d-da29-410b-9456-aba59fed2a7a",
-   "name": "Union Colony Prep",
-   "score": null
-  },
-  "home": {
-   "sid": "d9e79a8a-dd81-4702-9546-9fa11f9122ce",
-   "name": "ACANC",
    "score": null
   }
  },
@@ -31629,7 +31629,7 @@
   "id": "5d481678-8f91-47a7-89d1-826054cebdd7",
   "date": "2027-01-16",
   "state": "pregame",
-  "details": "1:30p",
+  "details": "3p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/coal-ridge-new-castle-vs-eagle-valley-gypsum/1-16-2027/?c=5d481678-8f91-47a7-89d1-826054cebdd7",
   "interstate": false,
   "away": {
@@ -33285,7 +33285,7 @@
   "id": "81193927-9829-48eb-88a1-9c205524b914",
   "date": "2027-01-19",
   "state": "pregame",
-  "details": "7p",
+  "details": "6p",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/dove-creek-co-vs-monticello-ut/1-19-2027/?c=81193927-9829-48eb-88a1-9c205524b914",
   "interstate": true,
   "away": {
@@ -39117,7 +39117,7 @@
   "id": "4751057d-b06e-4866-9793-18325e381a60",
   "date": "2027-01-26",
   "state": "pregame",
-  "details": "4:30p",
+  "details": "6p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/hayden-vs-west-grand-kremmling/1-26-2027/?c=4751057d-b06e-4866-9793-18325e381a60",
   "interstate": false,
   "away": {
@@ -52596,24 +52596,6 @@
   }
  },
  {
-  "id": "b3acf5ba-ad38-4c48-8dc6-d7f26d106fa1",
-  "date": "2027-02-09",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/adams-city-commerce-city-vs-skyline-longmont/2-9-2027/?c=b3acf5ba-ad38-4c48-8dc6-d7f26d106fa1",
-  "interstate": false,
-  "away": {
-   "sid": "ff460529-7a6f-407c-a50c-f113563a2420",
-   "name": "Adams City",
-   "score": null
-  },
-  "home": {
-   "sid": "37703556-8ce1-4ad9-838c-30227d9bb15c",
-   "name": "Skyline",
-   "score": null
-  }
- },
- {
   "id": "b3e85be2-0e48-41b9-a2e9-0183a8fae78e",
   "date": "2027-02-09",
   "state": "pregame",
@@ -53420,6 +53402,24 @@
   "home": {
    "sid": "fe7111c3-ab5c-4268-bfc1-954645f6979a",
    "name": "Evergreen",
+   "score": null
+  }
+ },
+ {
+  "id": "b3acf5ba-ad38-4c48-8dc6-d7f26d106fa1",
+  "date": "2027-02-10",
+  "state": "pregame",
+  "details": "5:30p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/adams-city-commerce-city-vs-skyline-longmont/2-10-2027/?c=b3acf5ba-ad38-4c48-8dc6-d7f26d106fa1",
+  "interstate": false,
+  "away": {
+   "sid": "ff460529-7a6f-407c-a50c-f113563a2420",
+   "name": "Adams City",
+   "score": null
+  },
+  "home": {
+   "sid": "37703556-8ce1-4ad9-838c-30227d9bb15c",
+   "name": "Skyline",
    "score": null
   }
  },

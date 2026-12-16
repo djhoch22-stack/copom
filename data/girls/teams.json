@@ -639,6 +639,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/2/b/e/2be929ef-7e3a-4018-9795-1b44c00b272c.gif",
   "link": "https://www.maxpreps.com/co/rangely/rangely-panthers/basketball/girls/"
  },
+ "c5bb987d-1071-4d10-9a67-e4d445c28724": {
+  "id": "c5bb987d-1071-4d10-9a67-e4d445c28724",
+  "name": "Heritage Christian",
+  "cls": "2A",
+  "league": "2A/1A Lower Platte",
+  "mascot": "https://image.maxpreps.io/school-mascot/c/5/b/c5bb987d-1071-4d10-9a67-e4d445c28724.gif",
+  "link": "https://www.maxpreps.com/co/fort-collins/heritage-christian-eagles/basketball/girls/"
+ },
  "661376da-185b-4f38-91c0-e159277b146d": {
   "id": "661376da-185b-4f38-91c0-e159277b146d",
   "name": "Peyton",
@@ -679,14 +687,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/3/e/9/3e90f7f4-1c88-433c-b728-7ac73a6370bd.gif",
   "link": "https://www.maxpreps.com/co/rush/miami-yoder-buffaloes/basketball/girls/"
  },
- "d9e79a8a-dd81-4702-9546-9fa11f9122ce": {
-  "id": "d9e79a8a-dd81-4702-9546-9fa11f9122ce",
-  "name": "Ascent Classical Academy Northern Colorado",
-  "cls": "2A",
-  "league": "4A/3A/2A Foothills",
-  "mascot": "https://image.maxpreps.io/school-mascot/d/9/e/d9e79a8a-dd81-4702-9546-9fa11f9122ce.gif",
-  "link": "https://www.maxpreps.com/co/windsor/ascent-classical-academy-northern-colorado-archers/basketball/girls/"
- },
  "f64ca37d-6116-427d-b10f-9932fe8e07fc": {
   "id": "f64ca37d-6116-427d-b10f-9932fe8e07fc",
   "name": "Mancos",
@@ -694,14 +694,6 @@
   "league": "2A/1A San Juan Basin",
   "mascot": "https://image.maxpreps.io/school-mascot/f/6/4/f64ca37d-6116-427d-b10f-9932fe8e07fc.gif",
   "link": "https://www.maxpreps.com/co/mancos/mancos-bluejays/basketball/girls/"
- },
- "c5bb987d-1071-4d10-9a67-e4d445c28724": {
-  "id": "c5bb987d-1071-4d10-9a67-e4d445c28724",
-  "name": "Heritage Christian",
-  "cls": "2A",
-  "league": "2A/1A Lower Platte",
-  "mascot": "https://image.maxpreps.io/school-mascot/c/5/b/c5bb987d-1071-4d10-9a67-e4d445c28724.gif",
-  "link": "https://www.maxpreps.com/co/fort-collins/heritage-christian-eagles/basketball/girls/"
  },
  "01caee00-bc2d-49b4-9dba-0d0346049493": {
   "id": "01caee00-bc2d-49b4-9dba-0d0346049493",
@@ -759,6 +751,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/4/a/7/4a71c94e-a863-4b9e-bfbb-d066d5831e9c.gif",
   "link": "https://www.maxpreps.com/co/grand-junction/caprock-academy-eagles/basketball/girls/"
  },
+ "d9e79a8a-dd81-4702-9546-9fa11f9122ce": {
+  "id": "d9e79a8a-dd81-4702-9546-9fa11f9122ce",
+  "name": "Ascent Classical Academy Northern Colorado",
+  "cls": "2A",
+  "league": "4A/3A/2A Foothills",
+  "mascot": "https://image.maxpreps.io/school-mascot/d/9/e/d9e79a8a-dd81-4702-9546-9fa11f9122ce.gif",
+  "link": "https://www.maxpreps.com/co/windsor/ascent-classical-academy-northern-colorado-archers/basketball/girls/"
+ },
  "fe288624-de4e-4378-96d2-7dec49472efa": {
   "id": "fe288624-de4e-4378-96d2-7dec49472efa",
   "name": "Lyons",
@@ -790,6 +790,14 @@
   "league": "2A/1A Lower Platte",
   "mascot": "https://image.maxpreps.io/school-mascot/0/c/e/0ce47956-eefe-4f66-8cac-5c00d95a1de6.gif",
   "link": "https://www.maxpreps.com/co/wray/wray-eagles/basketball/girls/"
+ },
+ "5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d": {
+  "id": "5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d",
+  "name": "Telluride",
+  "cls": "2A",
+  "league": "2A/1A San Juan Basin",
+  "mascot": "https://image.maxpreps.io/school-mascot/5/f/5/5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d.gif",
+  "link": "https://www.maxpreps.com/co/telluride/telluride-miners/basketball/girls/"
  },
  "721624e9-8fac-401e-88db-eaad309b6de1": {
   "id": "721624e9-8fac-401e-88db-eaad309b6de1",
@@ -894,14 +902,6 @@
   "league": "2A Black Forest",
   "mascot": "https://image.maxpreps.io/school-mascot/7/c/2/7c213ff7-121f-40e1-a676-5699162520de.gif",
   "link": "https://www.maxpreps.com/co/monument/monument-academy-lynx/basketball/girls/"
- },
- "5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d": {
-  "id": "5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d",
-  "name": "Telluride",
-  "cls": "2A",
-  "league": "2A/1A San Juan Basin",
-  "mascot": "https://image.maxpreps.io/school-mascot/5/f/5/5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d.gif",
-  "link": "https://www.maxpreps.com/co/telluride/telluride-miners/basketball/girls/"
  },
  "f65a891f-44c2-4e99-9cbe-38ba58674134": {
   "id": "f65a891f-44c2-4e99-9cbe-38ba58674134",
@@ -1359,14 +1359,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/6/a/b/6ab502cf-e820-4953-9570-d3ae10ed7930.gif",
   "link": "https://www.maxpreps.com/co/granby/middle-park-panthers/basketball/girls/"
  },
- "bdba454a-b153-4374-91d5-34301739927c": {
-  "id": "bdba454a-b153-4374-91d5-34301739927c",
-  "name": "Lake County",
-  "cls": "3A",
-  "league": "3A/2A/1A West Central",
-  "mascot": "https://image.maxpreps.io/school-mascot/b/d/b/bdba454a-b153-4374-91d5-34301739927c.gif",
-  "link": "https://www.maxpreps.com/co/leadville/lake-county-panthers/basketball/girls/"
- },
  "0c3c3132-1df8-47e8-bcc4-809bdbe9e216": {
   "id": "0c3c3132-1df8-47e8-bcc4-809bdbe9e216",
   "name": "Windsor Charter Academy",
@@ -1390,6 +1382,14 @@
   "league": "3A Patriot Plains",
   "mascot": "https://image.maxpreps.io/school-mascot/2/6/3/263edc98-8d16-4552-b610-75c42db00285.gif",
   "link": "https://www.maxpreps.com/co/gilcrest/valley-vikings/basketball/girls/"
+ },
+ "bdba454a-b153-4374-91d5-34301739927c": {
+  "id": "bdba454a-b153-4374-91d5-34301739927c",
+  "name": "Lake County",
+  "cls": "3A",
+  "league": "3A/2A/1A West Central",
+  "mascot": "https://image.maxpreps.io/school-mascot/b/d/b/bdba454a-b153-4374-91d5-34301739927c.gif",
+  "link": "https://www.maxpreps.com/co/leadville/lake-county-panthers/basketball/girls/"
  },
  "9f2ff6e4-d88c-47d3-8a85-c34261c6c967": {
   "id": "9f2ff6e4-d88c-47d3-8a85-c34261c6c967",
