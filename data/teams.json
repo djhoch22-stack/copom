@@ -223,6 +223,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/f/5/8/f58b6a34-9b40-4cb3-bcee-9bf5ddfc96ad.gif",
   "link": "https://www.maxpreps.com/co/denver/denver-academy-of-torah-wolves/basketball/"
  },
+ "3a1fea54-4bca-4e89-adae-4193b6958941": {
+  "id": "3a1fea54-4bca-4e89-adae-4193b6958941",
+  "name": "Cheraw",
+  "cls": "1A",
+  "league": "1A High Plains",
+  "mascot": "https://image.maxpreps.io/school-mascot/3/a/1/3a1fea54-4bca-4e89-adae-4193b6958941.gif",
+  "link": "https://www.maxpreps.com/co/cheraw/cheraw-wolverines/basketball/"
+ },
  "53bc8be1-e5f1-4012-a932-2b94094b0403": {
   "id": "53bc8be1-e5f1-4012-a932-2b94094b0403",
   "name": "Creede",
@@ -295,14 +303,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/8/c/1/8c11b87c-d7e2-41da-9d18-dda7d955874b.gif",
   "link": "https://www.maxpreps.com/co/stratton/stratton-eagles/basketball/"
  },
- "3a1fea54-4bca-4e89-adae-4193b6958941": {
-  "id": "3a1fea54-4bca-4e89-adae-4193b6958941",
-  "name": "Cheraw",
-  "cls": "1A",
-  "league": "1A High Plains",
-  "mascot": "https://image.maxpreps.io/school-mascot/3/a/1/3a1fea54-4bca-4e89-adae-4193b6958941.gif",
-  "link": "https://www.maxpreps.com/co/cheraw/cheraw-wolverines/basketball/"
- },
  "664dc4ac-b9e6-4afc-931e-5b2b0022938f": {
   "id": "664dc4ac-b9e6-4afc-931e-5b2b0022938f",
   "name": "Kim/Branson",
@@ -335,14 +335,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/4/5/a/45ad47ae-aae5-4420-86a2-9e0d827c9315.gif",
   "link": "https://www.maxpreps.com/co/bethune/bethune-bobcats/basketball/"
  },
- "7071fa44-7ae6-48cd-a82c-fd17d8ffc042": {
-  "id": "7071fa44-7ae6-48cd-a82c-fd17d8ffc042",
-  "name": "Elbert",
-  "cls": "1A",
-  "league": "1A Black Forest",
-  "mascot": "https://image.maxpreps.io/school-mascot/7/0/7/7071fa44-7ae6-48cd-a82c-fd17d8ffc042.gif",
-  "link": "https://www.maxpreps.com/co/elbert/elbert-bulldogs/basketball/"
- },
  "646a705f-574d-4ba7-b033-366309da8364": {
   "id": "646a705f-574d-4ba7-b033-366309da8364",
   "name": "Gilpin County",
@@ -350,14 +342,6 @@
   "league": "3A/2A/1A Mile High",
   "mascot": "https://image.maxpreps.io/school-mascot/6/4/6/646a705f-574d-4ba7-b033-366309da8364.gif",
   "link": "https://www.maxpreps.com/co/black-hawk/gilpin-county/basketball/"
- },
- "0db63b31-efd9-42ec-8690-6d41cfd6c57b": {
-  "id": "0db63b31-efd9-42ec-8690-6d41cfd6c57b",
-  "name": "Ouray",
-  "cls": "1A",
-  "league": "2A/1A San Juan Basin",
-  "mascot": "https://image.maxpreps.io/school-mascot/0/d/b/0db63b31-efd9-42ec-8690-6d41cfd6c57b.gif",
-  "link": "https://www.maxpreps.com/co/ouray/ouray-trojans/basketball/"
  },
  "70639266-8986-4730-9981-f4d9fcf54fa0": {
   "id": "70639266-8986-4730-9981-f4d9fcf54fa0",
@@ -367,6 +351,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/7/0/6/70639266-8986-4730-9981-f4d9fcf54fa0.gif",
   "link": "https://www.maxpreps.com/co/la-veta/la-veta-redhawks/basketball/"
  },
+ "7071fa44-7ae6-48cd-a82c-fd17d8ffc042": {
+  "id": "7071fa44-7ae6-48cd-a82c-fd17d8ffc042",
+  "name": "Elbert",
+  "cls": "1A",
+  "league": "1A Black Forest",
+  "mascot": "https://image.maxpreps.io/school-mascot/7/0/7/7071fa44-7ae6-48cd-a82c-fd17d8ffc042.gif",
+  "link": "https://www.maxpreps.com/co/elbert/elbert-bulldogs/basketball/"
+ },
  "63cba988-8f8e-429e-9cb0-7fb99be9e1d3": {
   "id": "63cba988-8f8e-429e-9cb0-7fb99be9e1d3",
   "name": "North Park",
@@ -374,6 +366,14 @@
   "league": "2A/1A Western Slope",
   "mascot": "https://image.maxpreps.io/school-mascot/6/3/c/63cba988-8f8e-429e-9cb0-7fb99be9e1d3.gif",
   "link": "https://www.maxpreps.com/co/walden/north-park-wildcats/basketball/"
+ },
+ "0db63b31-efd9-42ec-8690-6d41cfd6c57b": {
+  "id": "0db63b31-efd9-42ec-8690-6d41cfd6c57b",
+  "name": "Ouray",
+  "cls": "1A",
+  "league": "2A/1A San Juan Basin",
+  "mascot": "https://image.maxpreps.io/school-mascot/0/d/b/0db63b31-efd9-42ec-8690-6d41cfd6c57b.gif",
+  "link": "https://www.maxpreps.com/co/ouray/ouray-trojans/basketball/"
  },
  "082a8433-9bb4-44f0-aebc-2405d777946b": {
   "id": "082a8433-9bb4-44f0-aebc-2405d777946b",
@@ -735,14 +735,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/1/8/e/18edffff-550c-4764-b1fa-7d36cca9bfaf.gif",
   "link": "https://www.maxpreps.com/co/rye/rye-thunderbolts/basketball/"
  },
- "4a71c94e-a863-4b9e-bfbb-d066d5831e9c": {
-  "id": "4a71c94e-a863-4b9e-bfbb-d066d5831e9c",
-  "name": "Caprock Academy",
-  "cls": "2A",
-  "league": "2A/1A Western Slope",
-  "mascot": "https://image.maxpreps.io/school-mascot/4/a/7/4a71c94e-a863-4b9e-bfbb-d066d5831e9c.gif",
-  "link": "https://www.maxpreps.com/co/grand-junction/caprock-academy-eagles/basketball/"
- },
  "b6d869c1-d16b-4054-aeab-cd7a30fc0a7d": {
   "id": "b6d869c1-d16b-4054-aeab-cd7a30fc0a7d",
   "name": "Hayden",
@@ -750,6 +742,14 @@
   "league": "2A/1A Western Slope",
   "mascot": "https://image.maxpreps.io/school-mascot/b/6/d/b6d869c1-d16b-4054-aeab-cd7a30fc0a7d.gif",
   "link": "https://www.maxpreps.com/co/hayden/hayden-tigers/basketball/"
+ },
+ "4a71c94e-a863-4b9e-bfbb-d066d5831e9c": {
+  "id": "4a71c94e-a863-4b9e-bfbb-d066d5831e9c",
+  "name": "Caprock Academy",
+  "cls": "2A",
+  "league": "2A/1A Western Slope",
+  "mascot": "https://image.maxpreps.io/school-mascot/4/a/7/4a71c94e-a863-4b9e-bfbb-d066d5831e9c.gif",
+  "link": "https://www.maxpreps.com/co/grand-junction/caprock-academy-eagles/basketball/"
  },
  "dd8c6af2-9d94-4216-8858-7dbc1469959f": {
   "id": "dd8c6af2-9d94-4216-8858-7dbc1469959f",
@@ -823,14 +823,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/c/5/b/c5bb987d-1071-4d10-9a67-e4d445c28724.gif",
   "link": "https://www.maxpreps.com/co/fort-collins/heritage-christian-eagles/basketball/"
  },
- "f64ca37d-6116-427d-b10f-9932fe8e07fc": {
-  "id": "f64ca37d-6116-427d-b10f-9932fe8e07fc",
-  "name": "Mancos",
-  "cls": "2A",
-  "league": "2A/1A San Juan Basin",
-  "mascot": "https://image.maxpreps.io/school-mascot/f/6/4/f64ca37d-6116-427d-b10f-9932fe8e07fc.gif",
-  "link": "https://www.maxpreps.com/co/mancos/mancos-bluejays/basketball/"
- },
  "14f5e3fc-9db0-4db0-8250-78912451562f": {
   "id": "14f5e3fc-9db0-4db0-8250-78912451562f",
   "name": "Campion Academy",
@@ -862,6 +854,14 @@
   "league": "2A/1A Lower Platte",
   "mascot": "https://image.maxpreps.io/school-mascot/0/c/d/0cd0a830-fa27-4319-a234-f044e298526e.gif",
   "link": "https://www.maxpreps.com/co/akron/akron-rams/basketball/"
+ },
+ "f64ca37d-6116-427d-b10f-9932fe8e07fc": {
+  "id": "f64ca37d-6116-427d-b10f-9932fe8e07fc",
+  "name": "Mancos",
+  "cls": "2A",
+  "league": "2A/1A San Juan Basin",
+  "mascot": "https://image.maxpreps.io/school-mascot/f/6/4/f64ca37d-6116-427d-b10f-9932fe8e07fc.gif",
+  "link": "https://www.maxpreps.com/co/mancos/mancos-bluejays/basketball/"
  },
  "e698c6fa-4ba4-4dba-840d-fb424be64465": {
   "id": "e698c6fa-4ba4-4dba-840d-fb424be64465",
@@ -959,6 +959,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/6/6/1/661376da-185b-4f38-91c0-e159277b146d.gif",
   "link": "https://www.maxpreps.com/co/peyton/peyton-panthers/basketball/"
  },
+ "f9e97af5-5eca-409a-95e4-078dcf85f684": {
+  "id": "f9e97af5-5eca-409a-95e4-078dcf85f684",
+  "name": "Denver Academy",
+  "cls": "2A",
+  "league": "3A/2A/1A Mile High",
+  "mascot": "https://image.maxpreps.io/school-mascot/f/9/e/f9e97af5-5eca-409a-95e4-078dcf85f684.gif",
+  "link": "https://www.maxpreps.com/co/denver/denver-academy-mustangs/basketball/"
+ },
  "29a6c238-5d46-43fa-9041-4077aa73af4a": {
   "id": "29a6c238-5d46-43fa-9041-4077aa73af4a",
   "name": "Ellicott",
@@ -1054,14 +1062,6 @@
   "league": "2A Southern Peaks",
   "mascot": "https://image.maxpreps.io/school-mascot/3/8/5/385c621e-cdd8-4a34-99fa-c6554b376899.gif",
   "link": "https://www.maxpreps.com/co/del-norte/del-norte-tigers/basketball/"
- },
- "f9e97af5-5eca-409a-95e4-078dcf85f684": {
-  "id": "f9e97af5-5eca-409a-95e4-078dcf85f684",
-  "name": "Denver Academy",
-  "cls": "2A",
-  "league": "3A/2A/1A Mile High",
-  "mascot": "https://image.maxpreps.io/school-mascot/f/9/e/f9e97af5-5eca-409a-95e4-078dcf85f684.gif",
-  "link": "https://www.maxpreps.com/co/denver/denver-academy-mustangs/basketball/"
  },
  "fe288624-de4e-4378-96d2-7dec49472efa": {
   "id": "fe288624-de4e-4378-96d2-7dec49472efa",
@@ -1191,6 +1191,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/6/0/d/60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a.gif",
   "link": "https://www.maxpreps.com/co/broomfield/jefferson-academy-jaguars/basketball/"
  },
+ "1ee87b1e-5f95-4c75-93b2-bf2d4da1123b": {
+  "id": "1ee87b1e-5f95-4c75-93b2-bf2d4da1123b",
+  "name": "Strasburg",
+  "cls": "3A",
+  "league": "3A Patriot Plains",
+  "mascot": "https://image.maxpreps.io/school-mascot/1/e/e/1ee87b1e-5f95-4c75-93b2-bf2d4da1123b.gif",
+  "link": "https://www.maxpreps.com/co/strasburg/strasburg-indians/basketball/"
+ },
  "88bd94be-9944-4d01-b5d5-494208d85d7d": {
   "id": "88bd94be-9944-4d01-b5d5-494208d85d7d",
   "name": "Liberty Common",
@@ -1214,14 +1222,6 @@
   "league": "3A/2A Tri-Peaks",
   "mascot": "https://image.maxpreps.io/school-mascot/a/1/1/a112e9ad-f5f5-4d59-8dbb-5faaa3831208.gif",
   "link": "https://www.maxpreps.com/co/colorado-springs/banning-lewis-academy-stallions/basketball/"
- },
- "1ee87b1e-5f95-4c75-93b2-bf2d4da1123b": {
-  "id": "1ee87b1e-5f95-4c75-93b2-bf2d4da1123b",
-  "name": "Strasburg",
-  "cls": "3A",
-  "league": "3A Patriot Plains",
-  "mascot": "https://image.maxpreps.io/school-mascot/1/e/e/1ee87b1e-5f95-4c75-93b2-bf2d4da1123b.gif",
-  "link": "https://www.maxpreps.com/co/strasburg/strasburg-indians/basketball/"
  },
  "9f2ff6e4-d88c-47d3-8a85-c34261c6c967": {
   "id": "9f2ff6e4-d88c-47d3-8a85-c34261c6c967",
@@ -1367,6 +1367,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/6/0/0/60072bf0-cdce-4dd5-a5b4-7f3be9b6cc74.gif",
   "link": "https://www.maxpreps.com/co/colorado-springs/the-vanguard-school-coursers/basketball/"
  },
+ "263edc98-8d16-4552-b610-75c42db00285": {
+  "id": "263edc98-8d16-4552-b610-75c42db00285",
+  "name": "Valley",
+  "cls": "3A",
+  "league": "3A Patriot Plains",
+  "mascot": "https://image.maxpreps.io/school-mascot/2/6/3/263edc98-8d16-4552-b610-75c42db00285.gif",
+  "link": "https://www.maxpreps.com/co/gilcrest/valley-vikings/basketball/"
+ },
  "1b21f2d3-5afb-48c7-9ee1-ce6ab02b3d6e": {
   "id": "1b21f2d3-5afb-48c7-9ee1-ce6ab02b3d6e",
   "name": "Pagosa Springs",
@@ -1399,14 +1407,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/e/1/6/e165a8d3-8dc1-458e-b048-ec31bc286813.gif",
   "link": "https://www.maxpreps.com/co/aurora/aurora-west-college-prep-academy-spartans/basketball/"
  },
- "263edc98-8d16-4552-b610-75c42db00285": {
-  "id": "263edc98-8d16-4552-b610-75c42db00285",
-  "name": "Valley",
-  "cls": "3A",
-  "league": "3A Patriot Plains",
-  "mascot": "https://image.maxpreps.io/school-mascot/2/6/3/263edc98-8d16-4552-b610-75c42db00285.gif",
-  "link": "https://www.maxpreps.com/co/gilcrest/valley-vikings/basketball/"
- },
  "02a93e15-75ea-44a1-b17c-c8108d19497a": {
   "id": "02a93e15-75ea-44a1-b17c-c8108d19497a",
   "name": "Centauri",
@@ -1430,14 +1430,6 @@
   "league": "3A Western Slope",
   "mascot": "https://image.maxpreps.io/school-mascot/6/a/b/6ab502cf-e820-4953-9570-d3ae10ed7930.gif",
   "link": "https://www.maxpreps.com/co/granby/middle-park-panthers/basketball/"
- },
- "e7f1f792-3649-489e-9f81-62000a6a4d64": {
-  "id": "e7f1f792-3649-489e-9f81-62000a6a4d64",
-  "name": "Bruce Randolph",
-  "cls": "3A",
-  "league": "4A/3A/1A City",
-  "mascot": "https://image.maxpreps.io/school-mascot/e/7/f/e7f1f792-3649-489e-9f81-62000a6a4d64.gif",
-  "link": "https://www.maxpreps.com/co/denver/bruce-randolph-grizzlies/basketball/"
  },
  "bd40fe15-6aea-4079-b9bd-5407d1f746b2": {
   "id": "bd40fe15-6aea-4079-b9bd-5407d1f746b2",
@@ -1487,13 +1479,13 @@
   "mascot": "https://image.maxpreps.io/school-mascot/d/9/d/d9d833d0-85bb-45fe-a958-18d2050b86ee.gif",
   "link": "https://www.maxpreps.com/co/denver/kipp-denver-collegiate-tigers/basketball/"
  },
- "a786fcd0-34de-424c-89d8-52c3f4b3356d": {
-  "id": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
-  "name": "Grand Valley",
+ "e7f1f792-3649-489e-9f81-62000a6a4d64": {
+  "id": "e7f1f792-3649-489e-9f81-62000a6a4d64",
+  "name": "Bruce Randolph",
   "cls": "3A",
-  "league": "3A Western Slope",
-  "mascot": "https://image.maxpreps.io/school-mascot/a/7/8/a786fcd0-34de-424c-89d8-52c3f4b3356d.gif",
-  "link": "https://www.maxpreps.com/co/parachute/grand-valley-cardinals/basketball/"
+  "league": "4A/3A/1A City",
+  "mascot": "https://image.maxpreps.io/school-mascot/e/7/f/e7f1f792-3649-489e-9f81-62000a6a4d64.gif",
+  "link": "https://www.maxpreps.com/co/denver/bruce-randolph-grizzlies/basketball/"
  },
  "f05f1b10-f0fd-4470-8dd6-dd8e02438a68": {
   "id": "f05f1b10-f0fd-4470-8dd6-dd8e02438a68",
@@ -1510,6 +1502,14 @@
   "league": "4A/3A Intermountain",
   "mascot": "https://image.maxpreps.io/school-mascot/a/f/f/aff0ae97-7ab5-4326-8018-dc21cfcc7d38.gif",
   "link": "https://www.maxpreps.com/co/monte-vista/monte-vista-pirates/basketball/"
+ },
+ "a786fcd0-34de-424c-89d8-52c3f4b3356d": {
+  "id": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+  "name": "Grand Valley",
+  "cls": "3A",
+  "league": "3A Western Slope",
+  "mascot": "https://image.maxpreps.io/school-mascot/a/7/8/a786fcd0-34de-424c-89d8-52c3f4b3356d.gif",
+  "link": "https://www.maxpreps.com/co/parachute/grand-valley-cardinals/basketball/"
  },
  "e71bf117-e972-4d79-a73b-45a33bd2c9c4": {
   "id": "e71bf117-e972-4d79-a73b-45a33bd2c9c4",
@@ -1711,14 +1711,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/0/7/c/07cf77d1-0a30-44f3-b2f2-d6b5f13c5055.gif",
   "link": "https://www.maxpreps.com/co/timnath/timnath-cubs/basketball/"
  },
- "a0db72cd-e84f-44b5-be8a-d6d2db433760": {
-  "id": "a0db72cd-e84f-44b5-be8a-d6d2db433760",
-  "name": "Eagle Ridge Academy",
-  "cls": "4A",
-  "league": "4A/3A Metro",
-  "mascot": "https://image.maxpreps.io/school-mascot/a/0/d/a0db72cd-e84f-44b5-be8a-d6d2db433760.gif",
-  "link": "https://www.maxpreps.com/co/brighton/eagle-ridge-academy-warriors/basketball/"
- },
  "821b5e42-b848-4d97-a193-ca8eea4873c0": {
   "id": "821b5e42-b848-4d97-a193-ca8eea4873c0",
   "name": "Delta",
@@ -1751,13 +1743,13 @@
   "mascot": "https://image.maxpreps.io/school-mascot/a/a/a/aaa035d1-2aca-477c-8b67-2bf63aa1307c.gif",
   "link": "https://www.maxpreps.com/co/englewood/kent-denver-sun-devils/basketball/"
  },
- "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075": {
-  "id": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-  "name": "The Pinnacle",
+ "a0db72cd-e84f-44b5-be8a-d6d2db433760": {
+  "id": "a0db72cd-e84f-44b5-be8a-d6d2db433760",
+  "name": "Eagle Ridge Academy",
   "cls": "4A",
-  "league": "4A/3A/2A Pioneer",
-  "mascot": "https://image.maxpreps.io/school-mascot/0/9/1/0912615e-bbf7-4a1b-9d7a-10d8a0ff6075.gif",
-  "link": "https://www.maxpreps.com/co/federal-heights/the-pinnacle-timberwolves/basketball/"
+  "league": "4A/3A Metro",
+  "mascot": "https://image.maxpreps.io/school-mascot/a/0/d/a0db72cd-e84f-44b5-be8a-d6d2db433760.gif",
+  "link": "https://www.maxpreps.com/co/brighton/eagle-ridge-academy-warriors/basketball/"
  },
  "17f4c2fc-6fc7-42b8-bf85-9c5b00ba732c": {
   "id": "17f4c2fc-6fc7-42b8-bf85-9c5b00ba732c",
@@ -1766,6 +1758,14 @@
   "league": "4A/3A Metro",
   "mascot": "https://image.maxpreps.io/school-mascot/1/7/f/17f4c2fc-6fc7-42b8-bf85-9c5b00ba732c.gif",
   "link": "https://www.maxpreps.com/co/broomfield/prospect-ridge-academy-miners/basketball/"
+ },
+ "0f61a56f-8252-471a-b04e-b8f139050ec0": {
+  "id": "0f61a56f-8252-471a-b04e-b8f139050ec0",
+  "name": "DSST: Conservatory Green",
+  "cls": "4A",
+  "league": "4A/3A/1A City",
+  "mascot": "https://image.maxpreps.io/school-mascot/0/f/6/0f61a56f-8252-471a-b04e-b8f139050ec0.gif",
+  "link": "https://www.maxpreps.com/co/denver/dsst-conservatory-green-hornets/basketball/"
  },
  "9cbf4e97-16ec-4381-a0a9-e78cb8bb8b53": {
   "id": "9cbf4e97-16ec-4381-a0a9-e78cb8bb8b53",
@@ -1799,6 +1799,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/b/f/1/bf13b20b-c4ce-44e0-b0e9-3167c62fe62f.gif",
   "link": "https://www.maxpreps.com/co/colorado-springs/sierra-stallions/basketball/"
  },
+ "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075": {
+  "id": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
+  "name": "The Pinnacle",
+  "cls": "4A",
+  "league": "4A/3A/2A Pioneer",
+  "mascot": "https://image.maxpreps.io/school-mascot/0/9/1/0912615e-bbf7-4a1b-9d7a-10d8a0ff6075.gif",
+  "link": "https://www.maxpreps.com/co/federal-heights/the-pinnacle-timberwolves/basketball/"
+ },
  "0d597fcb-3cac-4bd0-b23f-6b3c208b41de": {
   "id": "0d597fcb-3cac-4bd0-b23f-6b3c208b41de",
   "name": "Aurora Science & Tech",
@@ -1806,14 +1814,6 @@
   "league": "4A/3A/2A Foothills",
   "mascot": "https://image.maxpreps.io/school-mascot/0/d/5/0d597fcb-3cac-4bd0-b23f-6b3c208b41de.gif",
   "link": "https://www.maxpreps.com/co/aurora/aurora-science-and-tech-owls/basketball/"
- },
- "0f61a56f-8252-471a-b04e-b8f139050ec0": {
-  "id": "0f61a56f-8252-471a-b04e-b8f139050ec0",
-  "name": "DSST: Conservatory Green",
-  "cls": "4A",
-  "league": "4A/3A/1A City",
-  "mascot": "https://image.maxpreps.io/school-mascot/0/f/6/0f61a56f-8252-471a-b04e-b8f139050ec0.gif",
-  "link": "https://www.maxpreps.com/co/denver/dsst-conservatory-green-hornets/basketball/"
  },
  "2ffb2809-94ad-4f52-9425-b918046fbeaf": {
   "id": "2ffb2809-94ad-4f52-9425-b918046fbeaf",
@@ -1830,14 +1830,6 @@
   "league": "6A/5A/4A Continental",
   "mascot": "https://image.maxpreps.io/school-mascot/2/1/4/214c93ce-c79b-495e-be95-f3e97c550794.gif",
   "link": "https://www.maxpreps.com/co/elizabeth/elizabeth-cardinals/basketball/"
- },
- "c011b60f-c696-4c79-ab40-0398291d8e7b": {
-  "id": "c011b60f-c696-4c79-ab40-0398291d8e7b",
-  "name": "DSST: College View",
-  "cls": "4A",
-  "league": "4A/3A/1A City",
-  "mascot": "https://image.maxpreps.io/school-mascot/c/0/1/c011b60f-c696-4c79-ab40-0398291d8e7b.gif",
-  "link": "https://www.maxpreps.com/co/denver/dsst-college-view-college-view/basketball/"
  },
  "50ae4f98-6f32-4a0c-984c-9048782fd06a": {
   "id": "50ae4f98-6f32-4a0c-984c-9048782fd06a",
@@ -1887,14 +1879,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/a/b/7/ab7b3032-0711-446b-9e98-61879e397f86.gif",
   "link": "https://www.maxpreps.com/co/westminster/the-academy-wildcats/basketball/"
  },
- "361e978c-7308-4786-bc31-6d1b5102cc1b": {
-  "id": "361e978c-7308-4786-bc31-6d1b5102cc1b",
-  "name": "Coal Ridge",
-  "cls": "4A",
-  "league": "5A/4A Western Slope",
-  "mascot": "https://image.maxpreps.io/school-mascot/3/6/1/361e978c-7308-4786-bc31-6d1b5102cc1b.gif",
-  "link": "https://www.maxpreps.com/co/new-castle/coal-ridge-titans/basketball/"
- },
  "39d045c4-e9d3-4481-9dcb-de5bf3e30eb1": {
   "id": "39d045c4-e9d3-4481-9dcb-de5bf3e30eb1",
   "name": "Colorado Academy",
@@ -1902,6 +1886,22 @@
   "league": "4A/3A Metro",
   "mascot": "https://image.maxpreps.io/school-mascot/3/9/d/39d045c4-e9d3-4481-9dcb-de5bf3e30eb1.gif",
   "link": "https://www.maxpreps.com/co/denver/colorado-academy-mustangs/basketball/"
+ },
+ "c011b60f-c696-4c79-ab40-0398291d8e7b": {
+  "id": "c011b60f-c696-4c79-ab40-0398291d8e7b",
+  "name": "DSST: College View",
+  "cls": "4A",
+  "league": "4A/3A/1A City",
+  "mascot": "https://image.maxpreps.io/school-mascot/c/0/1/c011b60f-c696-4c79-ab40-0398291d8e7b.gif",
+  "link": "https://www.maxpreps.com/co/denver/dsst-college-view-college-view/basketball/"
+ },
+ "361e978c-7308-4786-bc31-6d1b5102cc1b": {
+  "id": "361e978c-7308-4786-bc31-6d1b5102cc1b",
+  "name": "Coal Ridge",
+  "cls": "4A",
+  "league": "5A/4A Western Slope",
+  "mascot": "https://image.maxpreps.io/school-mascot/3/6/1/361e978c-7308-4786-bc31-6d1b5102cc1b.gif",
+  "link": "https://www.maxpreps.com/co/new-castle/coal-ridge-titans/basketball/"
  },
  "b8645bc1-d4d9-46d3-bffc-83efa91ecbd4": {
   "id": "b8645bc1-d4d9-46d3-bffc-83efa91ecbd4",
@@ -2663,14 +2663,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/2/8/2/2827c0df-5e4f-477c-89d1-aa83ebae3fb1.gif",
   "link": "https://www.maxpreps.com/co/littleton/chatfield-chargers/basketball/"
  },
- "16b78082-e049-4de1-a3dd-1c7ccf08f683": {
-  "id": "16b78082-e049-4de1-a3dd-1c7ccf08f683",
-  "name": "Heritage",
-  "cls": "6A",
-  "league": "6A/5A/4A Continental",
-  "mascot": "https://image.maxpreps.io/school-mascot/1/6/b/16b78082-e049-4de1-a3dd-1c7ccf08f683.gif",
-  "link": "https://www.maxpreps.com/co/littleton/heritage-eagles/basketball/"
- },
  "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d": {
   "id": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
   "name": "Grandview",
@@ -2735,6 +2727,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/d/1/4/d140cb1e-e89a-4b60-a916-1b131fb5465c.gif",
   "link": "https://www.maxpreps.com/co/aurora/vista-peak-prep-bison/basketball/"
  },
+ "16b78082-e049-4de1-a3dd-1c7ccf08f683": {
+  "id": "16b78082-e049-4de1-a3dd-1c7ccf08f683",
+  "name": "Heritage",
+  "cls": "6A",
+  "league": "6A/5A/4A Continental",
+  "mascot": "https://image.maxpreps.io/school-mascot/1/6/b/16b78082-e049-4de1-a3dd-1c7ccf08f683.gif",
+  "link": "https://www.maxpreps.com/co/littleton/heritage-eagles/basketball/"
+ },
  "df7b70c1-0f2f-4bdd-9408-dfe5d2cc7168": {
   "id": "df7b70c1-0f2f-4bdd-9408-dfe5d2cc7168",
   "name": "Denver North",
@@ -2783,6 +2783,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/8/8/c/88c3c3b5-826c-4d83-9ea7-7e41d69dd2f1.gif",
   "link": "https://www.maxpreps.com/co/littleton/columbine-rebels/basketball/"
  },
+ "5bab759e-429a-4293-9d62-a4a99c8afbc2": {
+  "id": "5bab759e-429a-4293-9d62-a4a99c8afbc2",
+  "name": "Brighton",
+  "cls": "6A",
+  "league": "6A/5A Rocky Mountain",
+  "mascot": "https://image.maxpreps.io/school-mascot/5/b/a/5bab759e-429a-4293-9d62-a4a99c8afbc2.gif",
+  "link": "https://www.maxpreps.com/co/brighton/brighton-bulldogs/basketball/"
+ },
  "b3fb649f-94af-446b-8c4b-07d010bce7f9": {
   "id": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
   "name": "Pine Creek",
@@ -2806,14 +2814,6 @@
   "league": "6A/5A Rocky Mountain",
   "mascot": "https://image.maxpreps.io/school-mascot/b/e/d/beda9b76-2528-4fe5-9232-71f6fbc07cdb.gif",
   "link": "https://www.maxpreps.com/co/thornton/riverdale-ridge-ravens/basketball/"
- },
- "5bab759e-429a-4293-9d62-a4a99c8afbc2": {
-  "id": "5bab759e-429a-4293-9d62-a4a99c8afbc2",
-  "name": "Brighton",
-  "cls": "6A",
-  "league": "6A/5A Rocky Mountain",
-  "mascot": "https://image.maxpreps.io/school-mascot/5/b/a/5bab759e-429a-4293-9d62-a4a99c8afbc2.gif",
-  "link": "https://www.maxpreps.com/co/brighton/brighton-bulldogs/basketball/"
  },
  "7f68b41e-9a7f-41a7-bacf-3986f84af52d": {
   "id": "7f68b41e-9a7f-41a7-bacf-3986f84af52d",

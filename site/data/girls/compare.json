@@ -1,8 +1,18 @@
 {
 "since": "2026-12-15",
 "asof": "2026-12-15",
-"copom": null,
-"packard": null,
+"copom": {
+"games": 26,
+"correct": 18,
+"mae": 15.24,
+"brier": 0.1912
+},
+"packard": {
+"games": 26,
+"correct": 17,
+"mae": 16.48,
+"brier": 0.2642
+},
 "unmatched": [
 "Chesterton Academy of Our Lady of Victory",
 "Colorado Springs Christian",
