@@ -15674,7 +15674,7 @@
   "home": {
    "sid": "7f68b41e-9a7f-41a7-bacf-3986f84af52d",
    "name": "Greeley West",
-   "score": 40
+   "score": 39
   }
  },
  {
@@ -15968,19 +15968,19 @@
  {
   "id": "29c24dc4-8952-46d9-89ef-f2d656944bba",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/broomfield-bald-eagle-vs-ralston-valley-arvada/12-15-2026/?c=29c24dc4-8952-46d9-89ef-f2d656944bba",
   "interstate": false,
   "away": {
    "sid": "9c2ddb14-73fb-4d93-a72a-edafd7305932",
    "name": "Ralston Valley",
-   "score": null
+   "score": 56
   },
   "home": {
    "sid": "e7b8ecd0-c030-4884-a63a-4fe4ff55b783",
    "name": "Broomfield",
-   "score": null
+   "score": 77
   }
  },
  {
@@ -16400,19 +16400,19 @@
  {
   "id": "929939d9-ee6c-4838-b82f-d3249dd5fcb9",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/lakewood-vs-prairie-view-henderson/12-15-2026/?c=929939d9-ee6c-4838-b82f-d3249dd5fcb9",
   "interstate": false,
   "away": {
    "sid": "2a6a942e-1eb4-438a-89f7-959f555cca5c",
    "name": "Lakewood",
-   "score": null
+   "score": 67
   },
   "home": {
    "sid": "b4dfd3de-45e6-4074-97fd-d65bfff1e6e5",
    "name": "Prairie View",
-   "score": null
+   "score": 37
   }
  },
  {
@@ -16526,19 +16526,19 @@
  {
   "id": "b86d0f79-1f7b-4e0c-a3e5-40ae368e1228",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/estes-park-vs-rocky-mountain-lutheran-denver/12-15-2026/?c=b86d0f79-1f7b-4e0c-a3e5-40ae368e1228",
   "interstate": false,
   "away": {
    "sid": "b0467b55-20fc-4853-bfaf-b16fdf08da3c",
    "name": "Rocky Mountain Lutheran",
-   "score": null
+   "score": 27
   },
   "home": {
    "sid": "1181bc80-fd66-40e1-813e-5ee0ea8e9e07",
    "name": "Estes Park",
-   "score": null
+   "score": 37
   }
  },
  {
@@ -17949,7 +17949,7 @@
   "id": "872db9ae-73d3-4c04-9ab9-dbf56d1c3954",
   "date": "2026-12-17",
   "state": "pregame",
-  "details": "7p",
+  "details": "12p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/akron-vs-holyoke/12-17-2026/?c=872db9ae-73d3-4c04-9ab9-dbf56d1c3954",
   "interstate": false,
   "away": {

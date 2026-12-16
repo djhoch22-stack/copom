@@ -1831,14 +1831,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/c/1/3/c13e9385-38a9-4d2d-b1df-c5421e0e6f5d.gif",
   "link": "https://www.maxpreps.com/co/lakewood/alameda-pirates/basketball/"
  },
- "214c93ce-c79b-495e-be95-f3e97c550794": {
-  "id": "214c93ce-c79b-495e-be95-f3e97c550794",
-  "name": "Elizabeth",
-  "cls": "4A",
-  "league": "6A/5A/4A Continental",
-  "mascot": "https://image.maxpreps.io/school-mascot/2/1/4/214c93ce-c79b-495e-be95-f3e97c550794.gif",
-  "link": "https://www.maxpreps.com/co/elizabeth/elizabeth-cardinals/basketball/"
- },
  "0516fbd0-7738-4c13-8b0c-9a879d14d648": {
   "id": "0516fbd0-7738-4c13-8b0c-9a879d14d648",
   "name": "Englewood",
@@ -1846,6 +1838,14 @@
   "league": "4A/3A/2A Pioneer",
   "mascot": "https://image.maxpreps.io/school-mascot/0/5/1/0516fbd0-7738-4c13-8b0c-9a879d14d648.gif",
   "link": "https://www.maxpreps.com/co/englewood/englewood-pirates/basketball/"
+ },
+ "b8645bc1-d4d9-46d3-bffc-83efa91ecbd4": {
+  "id": "b8645bc1-d4d9-46d3-bffc-83efa91ecbd4",
+  "name": "Kennedy",
+  "cls": "4A",
+  "league": "4A/3A/1A City",
+  "mascot": "https://image.maxpreps.io/school-mascot/b/8/6/b8645bc1-d4d9-46d3-bffc-83efa91ecbd4.gif",
+  "link": "https://www.maxpreps.com/co/denver/kennedy-commanders/basketball/"
  },
  "50ae4f98-6f32-4a0c-984c-9048782fd06a": {
   "id": "50ae4f98-6f32-4a0c-984c-9048782fd06a",
@@ -1887,6 +1887,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/a/b/7/ab7b3032-0711-446b-9e98-61879e397f86.gif",
   "link": "https://www.maxpreps.com/co/westminster/the-academy-wildcats/basketball/"
  },
+ "214c93ce-c79b-495e-be95-f3e97c550794": {
+  "id": "214c93ce-c79b-495e-be95-f3e97c550794",
+  "name": "Elizabeth",
+  "cls": "4A",
+  "league": "6A/5A/4A Continental",
+  "mascot": "https://image.maxpreps.io/school-mascot/2/1/4/214c93ce-c79b-495e-be95-f3e97c550794.gif",
+  "link": "https://www.maxpreps.com/co/elizabeth/elizabeth-cardinals/basketball/"
+ },
  "c011b60f-c696-4c79-ab40-0398291d8e7b": {
   "id": "c011b60f-c696-4c79-ab40-0398291d8e7b",
   "name": "DSST: College View",
@@ -1926,14 +1934,6 @@
   "league": "4A/3A Metro",
   "mascot": "https://image.maxpreps.io/school-mascot/3/9/d/39d045c4-e9d3-4481-9dcb-de5bf3e30eb1.gif",
   "link": "https://www.maxpreps.com/co/denver/colorado-academy-mustangs/basketball/"
- },
- "b8645bc1-d4d9-46d3-bffc-83efa91ecbd4": {
-  "id": "b8645bc1-d4d9-46d3-bffc-83efa91ecbd4",
-  "name": "Kennedy",
-  "cls": "4A",
-  "league": "4A/3A/1A City",
-  "mascot": "https://image.maxpreps.io/school-mascot/b/8/6/b8645bc1-d4d9-46d3-bffc-83efa91ecbd4.gif",
-  "link": "https://www.maxpreps.com/co/denver/kennedy-commanders/basketball/"
  },
  "9f24de51-b44b-4c94-a932-a672f9cc03a8": {
   "id": "9f24de51-b44b-4c94-a932-a672f9cc03a8",

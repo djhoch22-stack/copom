@@ -16454,19 +16454,19 @@
  {
   "id": "08e5d4ce-47f9-4605-a540-ec874bed01f7",
   "date": "2026-12-14",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/frontier-academy-greeley-vs-lyons/12-14-2026/?c=08e5d4ce-47f9-4605-a540-ec874bed01f7",
   "interstate": false,
   "away": {
    "sid": "fe288624-de4e-4378-96d2-7dec49472efa",
    "name": "Lyons",
-   "score": null
+   "score": 32
   },
   "home": {
    "sid": "b8047003-bcb9-4966-b8f0-b3ce4e57e0cb",
    "name": "Frontier Academy",
-   "score": null
+   "score": 79
   }
  },
  {
@@ -17426,19 +17426,19 @@
  {
   "id": "8456dfd6-2d03-4a21-b795-18dc0a4a3817",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/elizabeth-vs-kennedy-denver/12-15-2026/?c=8456dfd6-2d03-4a21-b795-18dc0a4a3817",
   "interstate": false,
   "away": {
    "sid": "214c93ce-c79b-495e-be95-f3e97c550794",
    "name": "Elizabeth",
-   "score": null
+   "score": 68
   },
   "home": {
    "sid": "b8645bc1-d4d9-46d3-bffc-83efa91ecbd4",
    "name": "Kennedy",
-   "score": null
+   "score": 71
   }
  },
  {
@@ -17678,19 +17678,19 @@
  {
   "id": "bc76b849-e33f-46d8-ae65-84b5eb2c965b",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/berthoud-vs-thompson-valley-loveland/12-15-2026/?c=bc76b849-e33f-46d8-ae65-84b5eb2c965b",
   "interstate": false,
   "away": {
    "sid": "120cb071-7331-47df-bd7f-5b01705dff32",
    "name": "Berthoud",
-   "score": null
+   "score": 59
   },
   "home": {
    "sid": "ecc8f3e5-0ffa-4bbb-be06-b20da6c5fa45",
    "name": "Thompson Valley",
-   "score": null
+   "score": 42
   }
  },
  {
@@ -17703,7 +17703,7 @@
   "away": {
    "sid": "9ef4b280-6838-43fa-81ce-ba7a716ed44c",
    "name": "Florence",
-   "score": 43
+   "score": 40
   },
   "home": {
    "sid": "d2d05fda-8739-4ef7-a735-797b91450c95",
@@ -19299,7 +19299,7 @@
   "id": "96283862-fed6-435d-9f8d-2dd821455279",
   "date": "2026-12-17",
   "state": "pregame",
-  "details": "7p",
+  "details": "5:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/the-pinnacle-federal-heights-vs-valley-gilcrest/12-17-2026/?c=96283862-fed6-435d-9f8d-2dd821455279",
   "interstate": false,
   "away": {
