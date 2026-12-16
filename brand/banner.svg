@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500">
+  <rect width="1500" height="500" fill="#002868"/>
+  <!-- faint court, true NFHS proportions (84x50 ft), zoomed so the 50-ft width overflows top/bottom -->
+  <clipPath id="ct"><rect x="40" y="0" width="1420" height="500"/></clipPath>
+  <g fill="none" stroke="#0f3a7a" stroke-width="6" clip-path="url(#ct)">
+    <line x1="750" y1="0" x2="750" y2="500"/>
+    <circle cx="750" cy="250" r="101.4"/>
+    <g>
+      <line x1="40" y1="-200" x2="40" y2="700"/>
+      <line x1="107.6" y1="199.3" x2="107.6" y2="300.7"/>
+      <circle cx="128.8" cy="250" r="12.7"/>
+      <rect x="40" y="148.6" width="321.2" height="202.9"/>
+      <path d="M361.2 148.6 A101.4 101.4 0 0 1 361.2 351.4"/>
+      <path d="M361.2 148.6 A101.4 101.4 0 0 0 361.2 351.4" stroke-dasharray="14 12"/>
+      <circle cx="128.8" cy="250" r="333.9"/>
+    </g>
+    <g transform="translate(1500,0) scale(-1,1)">
+      <line x1="40" y1="-200" x2="40" y2="700"/>
+      <line x1="107.6" y1="199.3" x2="107.6" y2="300.7"/>
+      <circle cx="128.8" cy="250" r="12.7"/>
+      <rect x="40" y="148.6" width="321.2" height="202.9"/>
+      <path d="M361.2 148.6 A101.4 101.4 0 0 1 361.2 351.4"/>
+      <path d="M361.2 148.6 A101.4 101.4 0 0 0 361.2 351.4" stroke-dasharray="14 12"/>
+      <circle cx="128.8" cy="250" r="333.9"/>
+    </g>
+  </g>
+  <!-- flag stripe -->
+  <rect x="0" y="0" width="1500" height="10" fill="#bf0a30"/>
+  <rect x="0" y="490" width="1500" height="10" fill="#ffd100"/>
+  <g transform="translate(434,140) scale(0.8)">
+    <clipPath id="st"><rect x="0" y="0" width="210" height="156" rx="6"/></clipPath>
+    <rect x="0" y="0" width="210" height="156" rx="6" fill="#ffd100"/>
+    <g clip-path="url(#st)">
+    <g fill="none" stroke="#002868" stroke-width="8">
+      <!-- half-court line + center circle -->
+      <line x1="105" y1="0" x2="105" y2="156"/>
+      <circle cx="105" cy="78" r="33" fill="#ffd100" stroke="none"/>
+      <!-- Colorado C wrapped around a basketball -->
+      <path d="M125.5 62.0 A26 26 0 1 0 125.5 94.0" stroke="#bf0a30" stroke-width="13" stroke-linecap="butt"/>
+      <g stroke-width="3.5">
+        <circle cx="105" cy="78" r="13" fill="#ffd100"/>
+        <line x1="105" y1="65" x2="105" y2="91"/>
+        <line x1="92" y1="78" x2="118" y2="78"/>
+        <path d="M97 68 Q102 78 97 88"/>
+        <path d="M113 68 Q108 78 113 88"/>
+      </g>
+      <!-- left: lane + three-point arc -->
+      <rect x="-4" y="58" width="40" height="40"/>
+      <path d="M0 30 H12 A48 48 0 0 1 12 126 H0"/>
+      <!-- right -->
+      <rect x="174" y="58" width="40" height="40"/>
+      <path d="M210 30 H198 A48 48 0 0 0 198 126 H210"/>
+    </g>
+    </g>
+  
+  </g>
+  <text x="628" y="245" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="700" font-size="120" letter-spacing="-2" fill="#ffffff">COPom</text>
+  <text x="750" y="340" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="600" font-size="38" fill="#ffd100">Colorado high school basketball ratings</text>
+  <text x="750" y="390" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial" font-weight="500" font-size="29" fill="#c9d6ea">Boys &amp; Girls · Updated daily · copom-teal.vercel.app</text>
+</svg>
