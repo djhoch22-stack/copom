@@ -15,6 +15,9 @@ from scrape import get, DATA, SEASON
 EVERY_RUN_DAYS = 2      # game this recent: re-check on every run
 GIVE_UP_DAYS = 14       # stop looking after this
 POSS_RANGE = (35, 100)
+# Bump when the reader learns to find more box scores: every game still without one is then
+# re-checked once, whatever its age. v2 = also reads the second team's stats (Dec 2026).
+READER_VERSION = 2
 
 
 def team_totals(h):
@@ -104,7 +107,7 @@ def main(limit=None):
         b = box.get(g["id"])
         if b and b.get("poss"):
             continue
-        if b:
+        if b and b.get("v") == READER_VERSION:
             age = (today - dt.date.fromisoformat(g["date"])).days
             last = dt.date.fromisoformat(b["checked"][:10])
             if age > GIVE_UP_DAYS or (age > EVERY_RUN_DAYS and last >= today):
@@ -122,7 +125,8 @@ def main(limit=None):
             print(f"  {g['id'][:8]}: {e}", file=sys.stderr)
             continue
         prev = box.get(g["id"], {})
-        box[g["id"]] = {"poss": p, "checked": today.isoformat(), "checks": prev.get("checks", 0) + 1}
+        box[g["id"]] = {"poss": p, "checked": today.isoformat(), "checks": prev.get("checks", 0) + 1,
+                        "v": READER_VERSION}
         got += p is not None
         if i % 100 == 0:
             print(f"  {i}/{len(todo)} ({got} with possessions)", file=sys.stderr)
