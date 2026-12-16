@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Possessions per game from MaxPreps box scores. Each final's Stats tab usually has one
-team's totals; possessions are ~equal for both teams, so one side is enough:
+team's totals (either side; both are averaged when present); possessions are ~equal for both
+teams, so one side is enough:
     poss = FGA - OReb + TO + 0.44 * FTA
 Results are cached in data/boxscores.json. Every final is fetched once; one with no
 usable box score yet is re-checked on every run (5 a day) for its first 2 days,
@@ -32,6 +33,51 @@ def team_totals(h):
                 except ValueError:
                     pass
     return stats
+
+
+KEYS = ("FGA", "FTA", "OReb", "TO", "Pts")
+
+
+def _walk_totals(o, out):
+    """Collect each stat column's team total ("overallValue") from MaxPreps' stats JSON."""
+    if isinstance(o, dict):
+        k, v = o.get("header"), o.get("overallValue")
+        if k in KEYS and k not in out and v not in (None, ""):
+            try:
+                out[k] = float(v)
+            except (TypeError, ValueError):
+                pass
+        for x in o.values():
+            _walk_totals(x, out)
+    elif isinstance(o, list):
+        for x in o:
+            _walk_totals(x, out)
+    return out
+
+
+def teams_totals(h):
+    """Totals for EVERY team that has stats on the page. The page's table only shows the first
+    team; the second team's box score (e.g. home team blank, visitors entered theirs) lives in
+    the embedded statsByTeamId data and is only displayed after clicking that team."""
+    out = []
+    s = h.replace('\\"', '"')
+    i = s.find('"statsByTeamId":')
+    if i >= 0:
+        try:
+            d, _ = json.JSONDecoder().raw_decode(s, i + len('"statsByTeamId":'))
+            out = [t for t in (_walk_totals(v, {}) for v in d.values() if v) if t]
+        except ValueError:
+            pass
+    if not out:
+        t = team_totals(h)
+        out = [t] if t else []
+    return out
+
+
+def game_possessions(h):
+    """Possessions from whichever teams have usable totals (averaged if both do)."""
+    ps = [p for p in map(possessions, teams_totals(h)) if p]
+    return round(sum(ps) / len(ps), 1) if ps else None
 
 
 def possessions(s):
@@ -71,11 +117,10 @@ def main(limit=None):
     got = 0
     for i, g in enumerate(todo):
         try:
-            s = team_totals(get(g["url"] + "&tab=Stats"))
+            p = game_possessions(get(g["url"] + "&tab=Stats"))
         except Exception as e:
             print(f"  {g['id'][:8]}: {e}", file=sys.stderr)
             continue
-        p = possessions(s)
         prev = box.get(g["id"], {})
         box[g["id"]] = {"poss": p, "checked": today.isoformat(), "checks": prev.get("checks", 0) + 1}
         got += p is not None
