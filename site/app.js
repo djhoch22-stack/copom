@@ -120,7 +120,7 @@
       '<input type="search" id="qs" placeholder="Search schools" aria-label="Search schools">' +
       '<span class="spacer"></span><span class="count" id="cnt"></span></div>' +
       '<div class="tbl-wrap"><table id="rk"><thead></thead><tbody></tbody></table></div><div class="pager" id="pg"></div></div>' +
-      '<p class="meta" style="margin-top:10px">AdjO/AdjD: points scored/allowed per game against an average Colorado team on a neutral floor. AdjEM = AdjO − AdjD. AdjT: possessions per game. Luck: wins above what the ratings expect. SOS, Opp O, Opp D: average AdjEM, AdjO and AdjD of opponents played; NC SOS counts only non-league opponents. Small numbers are statewide ranks (next to the class, the class rank). Click a team for its schedule.</p>';
+      '<p class="meta" style="margin-top:10px">AdjO/AdjD: points scored/allowed per game against an average Colorado team on a neutral floor. AdjEM = AdjO − AdjD. AdjT: possessions per game. Luck: wins above what the ratings expect. Strength of schedule: average AdjEM, AdjO and AdjD of opponents played; non-league SOS counts only opponents outside the team’s league. Projected records are on each team’s page. Small numbers are statewide ranks (next to the class, the class rank). Click a team for its schedule.</p>';
     document.getElementById("lg").value = R.league;
     document.getElementById("qs").value = R.qs;
     document.getElementById("clsSeg").addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; R.cls = b.dataset.c; R.page = 0;
@@ -148,9 +148,10 @@
       var cols = [
         byClass ? ["crank", R.cls, 1] : ["rank", "State", 1], ["name", "Team", 1, "l"], ["cls", "Class", 1, "hide-sm"],
         ["w", "W–L", -1],
-        ["em", "AdjEM", -1], ["o", "AdjO", -1], ["d", "AdjD", 1], ["t", "AdjT", -1, "hide-sm"], ["luck", "Luck", -1, "hide-sm"],
-        ["sos", "SOS", -1, "hide-sm sep"], ["soso", "Opp O", -1, "hide-sm"], ["sosd", "Opp D", 1, "hide-sm"], ["ncsos", "NC SOS", -1, "hide-sm"],
-        ["xw", "Proj", -1, "hide-sm sep"], ["n", "Games", -1, "hide-sm"]
+        // same order and vertical rules as KenPom's main table; c[4] = group header above the column
+        ["em", "AdjEM", -1], ["o", "AdjO", -1, "sep"], ["d", "AdjD", 1], ["t", "AdjT", -1, "hide-sm sep"], ["luck", "Luck", -1, "hide-sm sep"],
+        ["sos", "AdjEM", -1, "hide-sm sep", "Strength of schedule"], ["soso", "AdjO", -1, "hide-sm", "Strength of schedule"], ["sosd", "AdjD", 1, "hide-sm", "Strength of schedule"],
+        ["ncsos", "AdjEM", -1, "hide-sm sep", "Non-league SOS"]
       ];
       // value with its statewide rank in small type, as on KenPom
       function rv(v, r, fmt) { return v == null ? "–" : fmt(v) + (r ? '<span class="srk">' + r + "</span>" : ""); }
@@ -169,7 +170,14 @@
       var pages = Math.max(1, Math.ceil(rows.length / PAGE));
       R.page = Math.min(R.page, pages - 1);
       var slice = rows.slice(R.page * PAGE, R.page * PAGE + PAGE);
-      document.querySelector("#rk thead").innerHTML = "<tr>" + cols.map(function (c) {
+      var grp = "", gi = 0;
+      while (gi < cols.length) {
+        var c0 = cols[gi], g = c0[4], span = 1;
+        while (g && gi + span < cols.length && cols[gi + span][4] === g) span++;
+        grp += '<th class="grp nosort ' + (c0[3] || "") + '"' + (span > 1 ? ' colspan="' + span + '"' : "") + ">" + (g || "") + "</th>";
+        gi += span;
+      }
+      document.querySelector("#rk thead").innerHTML = '<tr class="grp-row">' + grp + "</tr><tr>" + cols.map(function (c) {
         var on = R.sort === c[0];
         return '<th data-k="' + c[0] + '" data-d="' + c[2] + '" class="' + (c[3] || "") + (on ? " sorted" : "") + '">' + c[1] + (TIPS[c[0]] ? '<span class="tip" tabindex="0" role="button" aria-label="What is ' + c[1] + '?" data-tip="' + esc(TIPS[c[0]]) + '">i</span>' : "") + (on ? '<span class="arr">' + (R.dir === c[2] ? "▼" : "▲") + "</span>" : "") + "</th>";
       }).join("") + "</tr>";
@@ -177,18 +185,18 @@
         var pv = prov(t);
         return "<tr" + (pv ? ' class="prov"' : "") + "><td>" + (byClass ? t.crank : t.rank) + '</td><td class="l"><span class="team-cell">' + logo(t) + teamLink(t.id) + (pv ? '<span class="prov-tag" title="Fewer than ' + D.meta.minGames + ' rated games">P</span>' : "") + "</span></td>" +
           '<td class="hide-sm"><span class="cls">' + t.cls + (byClass ? "" : '<span class="srk">' + t.crank + "</span>") + "</span></td><td>" + t.w + "–" + t.l + "</td>" +
-          '<td class="em ' + emCls(t.em) + '">' + sgn(t.em) + "</td><td>" + rv(t.o, t.or, f1) + "</td><td>" + rv(t.d, t.dr, f1) + "</td>" +
-          '<td class="hide-sm">' + rv(t.t, t.tr, f1) + '</td><td class="hide-sm">' + rv(t.luck, t.luckr, lk) + "</td>" +
-          '<td class="hide-sm sep">' + rv(t.sos, t.sosr, sgn) + '</td><td class="hide-sm">' + rv(t.soso, t.sosor, f1) + '</td><td class="hide-sm">' + rv(t.sosd, t.sosdr, f1) + '</td><td class="hide-sm">' + rv(t.ncsos, t.ncsosr, sgn) + "</td>" +
-          '<td class="hide-sm sep">' + Math.round(t.xw) + "–" + Math.round(t.xl) + '</td><td class="hide-sm">' + t.n + "</td></tr>";
-      }).join("") || '<tr><td colspan="15" class="l dim">No teams match.</td></tr>';
+          '<td class="em ' + emCls(t.em) + '">' + sgn(t.em) + '</td><td class="sep">' + rv(t.o, t.or, f1) + "</td><td>" + rv(t.d, t.dr, f1) + "</td>" +
+          '<td class="hide-sm sep">' + rv(t.t, t.tr, f1) + '</td><td class="hide-sm sep">' + rv(t.luck, t.luckr, lk) + "</td>" +
+          '<td class="hide-sm sep">' + rv(t.sos, t.sosr, sgn) + '</td><td class="hide-sm">' + rv(t.soso, t.sosor, f1) + '</td><td class="hide-sm">' + rv(t.sosd, t.sosdr, f1) + "</td>" +
+          '<td class="hide-sm sep">' + rv(t.ncsos, t.ncsosr, sgn) + "</td></tr>";
+      }).join("") || '<tr><td colspan="13" class="l dim">No teams match.</td></tr>';
       document.getElementById("cnt").textContent = rows.length + " teams";
       document.getElementById("pg").innerHTML = rows.length > PAGE ?
         "<span>" + (R.page * PAGE + 1) + "–" + Math.min(rows.length, (R.page + 1) * PAGE) + " of " + rows.length + '</span><span><button id="pv"' + (R.page ? "" : " disabled") + '>Previous</button> <button id="nx"' + (R.page < pages - 1 ? "" : " disabled") + ">Next</button></span>" : "<span>" + rows.length + " teams</span>";
       var pv = document.getElementById("pv"), nx = document.getElementById("nx");
       if (pv) pv.onclick = function () { R.page--; draw(); };
       if (nx) nx.onclick = function () { R.page++; draw(); };
-      Array.prototype.forEach.call(document.querySelectorAll("#rk th"), function (th) {
+      Array.prototype.forEach.call(document.querySelectorAll("#rk th[data-k]"), function (th) {
         th.onclick = function () { var k = th.dataset.k; if (R.sort === k) R.dir = -R.dir; else { R.sort = k; R.dir = +th.dataset.d; } draw(); };
       });
     }
