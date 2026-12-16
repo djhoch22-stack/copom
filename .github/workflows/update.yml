@@ -80,8 +80,10 @@ jobs:
           for g in boys girls; do COPOM_GENDER=$g python3 scripts/compare.py || echo "compare ($g) failed; skipped"; done
       - name: Commit if changed
         run: |
-          git config user.name "copom-bot"
-          git config user.email "actions@users.noreply.github.com"
+          # Commit as the repo owner (GitHub's private noreply address): Vercel's free plan blocks
+          # deployments of commits by anyone else, so "copom-bot" data commits never went live.
+          git config user.name "djhoch22-stack"
+          git config user.email "289909922+djhoch22-stack@users.noreply.github.com"
           git add data site/data
           git diff --cached --quiet && echo "no changes" && exit 0
           git commit -m "Ratings update $(TZ=America/Denver date +%Y-%m-%d)"
