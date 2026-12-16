@@ -15644,19 +15644,19 @@
  {
   "id": "004e3021-77c3-49b0-bab7-c04766b702cf",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/adams-city-commerce-city-vs-conifer/12-15-2026/?c=004e3021-77c3-49b0-bab7-c04766b702cf",
   "interstate": false,
   "away": {
    "sid": "96068b35-992b-45d1-920e-7d8ae6136466",
    "name": "Conifer",
-   "score": null
+   "score": 47
   },
   "home": {
    "sid": "ff460529-7a6f-407c-a50c-f113563a2420",
    "name": "Adams City",
-   "score": null
+   "score": 30
   }
  },
  {
@@ -15752,19 +15752,19 @@
  {
   "id": "0a924d4b-5175-4025-94e5-98dffb6c9c08",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/boulder-vs-centaurus-lafayette/12-15-2026/?c=0a924d4b-5175-4025-94e5-98dffb6c9c08",
   "interstate": false,
   "away": {
    "sid": "5fce7c6a-0528-4e37-a8d8-f94b4e2ec5ff",
    "name": "Boulder",
-   "score": null
+   "score": 64
   },
   "home": {
    "sid": "68c1b979-4b85-4953-80e8-6fdfa82d7908",
    "name": "Centaurus",
-   "score": null
+   "score": 35
   }
  },
  {
@@ -16094,19 +16094,19 @@
  {
   "id": "360a18a5-b376-4d89-a7a8-86a35ea9e0dd",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/northfield-denver-vs-overland-aurora/12-15-2026/?c=360a18a5-b376-4d89-a7a8-86a35ea9e0dd",
   "interstate": false,
   "away": {
    "sid": "eaaa5e10-049b-498f-bcbf-4d69d988928d",
    "name": "Overland",
-   "score": null
+   "score": 55
   },
   "home": {
    "sid": "5692308f-6390-46e8-aea4-7ed60acd84b1",
    "name": "Northfield",
-   "score": null
+   "score": 75
   }
  },
  {
@@ -16580,19 +16580,19 @@
  {
   "id": "de2663f7-4eef-406f-a797-c95ce67b2f61",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/aguilar-vs-south-baca-campo-vilas-pritchett/12-15-2026/?c=de2663f7-4eef-406f-a797-c95ce67b2f61",
   "interstate": false,
   "away": {
    "sid": "2e3a4d5d-71ef-4bca-b01f-98619c692a3a",
    "name": "Aguilar",
-   "score": null
+   "score": 15
   },
   "home": {
    "sid": "fc87fc0c-d32a-4747-9e81-6f3a2cda10ab",
    "name": "SB (CO-OP)",
-   "score": null
+   "score": 61
   }
  },
  {
@@ -16659,12 +16659,12 @@
   "away": {
    "sid": "df7b70c1-0f2f-4bdd-9408-dfe5d2cc7168",
    "name": "Denver North",
-   "score": 21
+   "score": 19
   },
   "home": {
    "sid": "fe7111c3-ab5c-4268-bfc1-954645f6979a",
    "name": "Evergreen",
-   "score": 64
+   "score": 50
   }
  },
  {
