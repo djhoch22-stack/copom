@@ -60,15 +60,15 @@
 
   // ---------- tooltips (hover on desktop, tap on phones) ----------
   var TIPS = {
-    em: "Adjusted Efficiency Margin: how many points this team would beat an average Colorado team by on a neutral floor, after adjusting for opponent strength. 0 = average, +20 = good, top teams +45 or more. The gap between two teams' AdjEM ≈ the expected margin between them.",
-    o: "Adjusted Offense: points per game this team would score against an average Colorado defense on a neutral floor. Higher is better.",
-    d: "Adjusted Defense: points per game this team would allow against an average Colorado offense on a neutral floor. Lower is better.",
-    sos: "Strength of Schedule: the average AdjEM of the opponents a team has played. Higher = tougher schedule.",
+    em: "Net Rating (adjusted efficiency margin): how many points this team would beat an average Colorado team by on a neutral floor, after adjusting for opponent strength. 0 = average, +20 = good, top teams +45 or more. The gap between two teams' NetRtg ≈ the expected margin between them.",
+    o: "Offensive Rating (adjusted): points per game this team would score against an average Colorado defense on a neutral floor. Higher is better.",
+    d: "Defensive Rating (adjusted): points per game this team would allow against an average Colorado offense on a neutral floor. Lower is better.",
+    sos: "Strength of Schedule: the average NetRtg of the opponents a team has played. Higher = tougher schedule.",
     t: "Adjusted Tempo: possessions per game this team would play against an average-tempo Colorado opponent. Higher = faster. Uses box-score possessions where posted and estimates the rest from final scores.",
     luck: "Luck: actual win rate minus the win rate this team's current ratings expect from the same games. Positive = won more than its play suggests (usually close games going its way). +.100 is about one extra win per 10 games.",
-    soso: "Opponents' offense: the average AdjO of the opponents a team has played. Higher = faced better offenses.",
-    sosd: "Opponents' defense: the average AdjD of the opponents a team has played. Lower = faced better defenses.",
-    ncsos: "Non-league SOS: the average AdjEM of opponents played outside the team's own league (out-of-state opponents included).",
+    soso: "Opponents' offense: the average ORtg of the opponents a team has played. Higher = faced better offenses.",
+    sosd: "Opponents' defense: the average DRtg of the opponents a team has played. Lower = faced better defenses.",
+    ncsos: "NCSOS (non-conference strength of schedule): the average NetRtg of opponents played outside the team's own league (out-of-state opponents included).",
     xw: "Projected final record: wins so far plus the summed win chances of every remaining game against a rated opponent.",
     n: "Rated games played (finals against Colorado or rated out-of-state opponents). Ranks are provisional (P) until a team has 4."
   };
@@ -120,7 +120,7 @@
       '<input type="search" id="qs" placeholder="Search schools" aria-label="Search schools">' +
       '<span class="spacer"></span><span class="count" id="cnt"></span></div>' +
       '<div class="tbl-wrap"><table id="rk"><thead></thead><tbody></tbody></table></div><div class="pager" id="pg"></div></div>' +
-      '<p class="meta" style="margin-top:10px">AdjO/AdjD: points scored/allowed per game against an average Colorado team on a neutral floor. AdjEM = AdjO − AdjD. AdjT: possessions per game. Luck: wins above what the ratings expect. Strength of schedule: average AdjEM, AdjO and AdjD of opponents played; non-league SOS counts only opponents outside the team’s league. Projected records are on each team’s page. Small numbers are statewide ranks (next to the class, the class rank). Click a team for its schedule.</p>';
+      '<p class="meta" style="margin-top:10px">ORtg/DRtg: points scored/allowed per game against an average Colorado team on a neutral floor. NetRtg = ORtg − DRtg. AdjT: possessions per game. Luck: wins above what the ratings expect. Strength of schedule: average NetRtg, ORtg and DRtg of opponents played; NCSOS counts only opponents outside the team’s league. Projected records are on each team’s page. Small numbers are statewide ranks (next to the class, the class rank). Click a team for its schedule.</p>';
     document.getElementById("lg").value = R.league;
     document.getElementById("qs").value = R.qs;
     document.getElementById("clsSeg").addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; R.cls = b.dataset.c; R.page = 0;
@@ -146,12 +146,12 @@
       rkSeg.style.display = R.cls ? "" : "none";
       rkSeg.innerHTML = R.cls ? '<button data-m="state" class="' + (byClass ? "" : "on") + '">State rank</button><button data-m="class" class="' + (byClass ? "on" : "") + '">' + R.cls + " rank</button>" : "";
       var cols = [
-        byClass ? ["crank", R.cls, 1] : ["rank", "State", 1], ["name", "Team", 1, "l"], ["cls", "Class", 1, "hide-sm"],
+        byClass ? ["crank", R.cls, 1] : ["rank", "Rk", 1], ["name", "Team", 1, "l"], ["cls", "Class", 1, "hide-sm"],
         ["w", "W–L", -1],
         // same order and vertical rules as KenPom's main table; c[4] = group header above the column
-        ["em", "AdjEM", -1], ["o", "AdjO", -1, "sep"], ["d", "AdjD", 1], ["t", "AdjT", -1, "hide-sm sep"], ["luck", "Luck", -1, "hide-sm sep"],
-        ["sos", "AdjEM", -1, "hide-sm sep", "Strength of schedule"], ["soso", "AdjO", -1, "hide-sm", "Strength of schedule"], ["sosd", "AdjD", 1, "hide-sm", "Strength of schedule"],
-        ["ncsos", "AdjEM", -1, "hide-sm sep", "Non-league SOS"]
+        ["em", "NetRtg", -1], ["o", "ORtg", -1, "sep"], ["d", "DRtg", 1], ["t", "AdjT", -1, "hide-sm sep"], ["luck", "Luck", -1, "hide-sm sep"],
+        ["sos", "NetRtg", -1, "hide-sm sep", "Strength of Schedule"], ["soso", "ORtg", -1, "hide-sm", "Strength of Schedule"], ["sosd", "DRtg", 1, "hide-sm", "Strength of Schedule"],
+        ["ncsos", "NetRtg", -1, "hide-sm sep", "NCSOS"]
       ];
       // value with its statewide rank in small type, as on KenPom
       function rv(v, r, fmt) { return v == null ? "–" : fmt(v) + (r ? '<span class="srk">' + r + "</span>" : ""); }
@@ -220,14 +220,14 @@
       (prov(t) ? '<div class="note"><b>Provisional.</b> ' + esc(t.name) + " has " + t.n + " rated game" + (t.n === 1 ? "" : "s") + "; its rating still leans on last season (prior " + sgn(t.prior) + ").</div>" : "") +
       '<div class="tiles">' +
       tile("Record", t.w + "–" + t.l, "Projected " + Math.round(t.xw) + "–" + Math.round(t.xl)) +
-      tile("AdjEM", '<span class="' + emCls(t.em) + '">' + sgn(t.em) + "</span>", "#" + t.rank + " statewide") +
-      tile("AdjO", f1(t.o), "#" + (t.or || rankOf("o", -1)) + " statewide") +
-      tile("AdjD", f1(t.d), "#" + (t.dr || rankOf("d", 1)) + " statewide") +
+      tile("NetRtg", '<span class="' + emCls(t.em) + '">' + sgn(t.em) + "</span>", "#" + t.rank + " statewide") +
+      tile("ORtg", f1(t.o), "#" + (t.or || rankOf("o", -1)) + " statewide") +
+      tile("DRtg", f1(t.d), "#" + (t.dr || rankOf("d", 1)) + " statewide") +
       (t.t != null ? tile("AdjT", f1(t.t), "#" + t.tr + " fastest") : "") +
       (t.luck != null ? tile("Luck", (t.luck > 0 ? "+" : t.luck < 0 ? "−" : "") + Math.abs(t.luck).toFixed(3).replace(/^0/, ""), "#" + t.luckr + " luckiest") : "") +
       tile("PPG", f1(t.ppg), "Allowed " + f1(t.papg)) +
       tile("SOS", sgn(t.sos), t.sosr ? "#" + t.sosr + " toughest" : "") +
-      (t.ncsos != null ? tile("NC SOS", sgn(t.ncsos), "#" + t.ncsosr + " toughest") : "") +
+      (t.ncsos != null ? tile("NCSOS", sgn(t.ncsos), "#" + t.ncsosr + " toughest") : "") +
       "</div>" +
       "<h2>Schedule</h2>" +
       '<div class="card"><div class="tbl-wrap"><table><thead><tr><th class="l nosort">Date</th><th class="l nosort">Opponent</th><th class="nosort hide-sm">Opp rk</th><th class="l nosort">Result / projection</th><th class="nosort">Win %</th></tr></thead><tbody>' +
@@ -325,7 +325,7 @@
       if (A === H) { document.getElementById("mo").innerHTML = '<p class="empty">Pick two different teams.</p>'; return; }
       var r = s === "a" ? project(A.id, H.id, false) : project(H.id, A.id, s === "n");
       var pa = s === "a" ? r.hp : 1 - r.hp, sa = s === "a" ? r.hs : r.as, sh = s === "a" ? r.as : r.hs;
-      var cmp = [["AdjEM", "em", -1, sgn], ["AdjO", "o", -1, f1], ["AdjD", "d", 1, f1], ["SOS", "sos", -1, sgn], ["Record", null]];
+      var cmp = [["NetRtg", "em", -1, sgn], ["ORtg", "o", -1, f1], ["DRtg", "d", 1, f1], ["SOS", "sos", -1, sgn], ["Record", null]];
       document.getElementById("mo").innerHTML =
         '<div class="mu-score"><div>' + logo(A) + '<div class="nm">' + teamLink(A.id) + '</div><div class="big">' + sa + '</div><div class="meta">' + pct(pa) + '</div></div><div class="meta">' + (s === "n" ? "neutral" : "") + '</div><div>' + logo(H) + '<div class="nm">' + teamLink(H.id) + '</div><div class="big">' + sh + '</div><div class="meta">' + pct(1 - pa) + "</div></div></div>" +
         '<div class="wpbar"><i style="width:' + (pa * 100).toFixed(1) + '%;background:var(--accent)"></i><i style="width:' + ((1 - pa) * 100).toFixed(1) + '%;background:#9db6d6"></i></div>' +
@@ -345,19 +345,19 @@
     var m = D.meta;
     main.innerHTML = '<div class="prose"><p class="kicker">Methodology</p><h1>How the ratings work</h1><p class="meta">Model v' + esc(m.version) + " · " + fmtDate(m.asof, true) + " snapshot</p>" +
       "<h2>Efficiency ratings</h2>" +
-      "<p><b>AdjO</b> and <b>AdjD</b> estimate the points a team would score and allow per game against an average Colorado team on a neutral floor. <b>AdjEM</b> is the difference: the expected margin against that average team.</p>" +
+      "<p><b>ORtg</b> and <b>DRtg</b> estimate the points a team would score and allow per game against an average Colorado team on a neutral floor. <b>NetRtg</b> is the difference: the expected margin against that average team.</p>" +
       "<p>Every final between two CHSAA-classified Colorado schools is used" + (m.outsideGames ? ", plus " + m.outsideGames + " games against " + m.outsideTeams + " out-of-state or unclassified opponents. Those opponents are anchored to their own MaxPreps rating (mapped onto this scale using how Colorado teams’ MaxPreps ratings line up with these ratings), so a road win in Kansas or Utah counts like any other game" : "") + ". The model solves for every team at once, so beating a strong opponent counts for more than beating a weak one, and a team’s numbers move when its past opponents keep winning or losing. Recent games get more weight than older ones, and lopsided results above " + Math.round(m.params ? m.params.blowout : 20) + " points are down-weighted so running up a score against a weak team doesn’t inflate a rating.</p>" +
       (m.eff ? "<p>Ratings are fit per 100 possessions and shown as points per game at an average pace (" + m.pace.toFixed(0) + " possessions), so a slow, efficient team isn’t underrated for scoring less. Possessions come from MaxPreps box scores (FGA − offensive rebounds + turnovers + 0.44 × FTA) for the " + m.possGames + " games where one is posted, and are estimated from the final score for the rest. Each team also gets a <b>tempo</b> rating, and projected scores use both teams’ tempo.</p>"
         : "<p>The ratings use final scores only" + (m.possGames ? ". Possession counts from posted box scores (" + m.possGames + " games) were tested and did not improve predictions yet, so ratings are per game" : "; ratings are per game rather than per 100 possessions") + ".</p>") +
       "<h2>Early-season prior</h2>" +
       "<p>Each team starts from last season’s final rating, rescaled to this model (currently ×" + m.priorSlope.toFixed(2) + "). Its weight falls as the team plays rated games and reaches zero at " + fade() + ". Teams without a rating last season start at the median of their class. Treat any rank as provisional until a team has " + m.minGames + " rated games (marked <span class=\"prov-tag\">P</span>).</p>" +
       "<h2>Game and record projections</h2>" +
-      "<p>A projected score combines both teams’ AdjO and AdjD with home-court advantage (none at neutral sites), currently estimated at <b>" + (m.hca * (m.eff ? m.pace / 100 : 1)).toFixed(1) + " points</b>. The average team scores " + (m.eff ? (m.avgTotal / 2).toFixed(1) : m.mu.toFixed(1)) + " points a game" + (m.eff ? " (" + m.mu.toFixed(1) + " per 100 possessions)" : "") + ". Projected totals are pulled " + Math.round((1 - (m.totalShrink || 1)) * 100) + "% of the way toward that average, because extreme scoring projections overshoot in practice; this does not change the margin or win chance. " + "Win chances use the unrounded projected margin and the spread of past results around projections (standard deviation " + m.sigma.toFixed(1) + " points). When both projected scores round to the same number, the favorite gets an extra point.</p>" +
+      "<p>A projected score combines both teams’ ORtg and DRtg with home-court advantage (none at neutral sites), currently estimated at <b>" + (m.hca * (m.eff ? m.pace / 100 : 1)).toFixed(1) + " points</b>. The average team scores " + (m.eff ? (m.avgTotal / 2).toFixed(1) : m.mu.toFixed(1)) + " points a game" + (m.eff ? " (" + m.mu.toFixed(1) + " per 100 possessions)" : "") + ". Projected totals are pulled " + Math.round((1 - (m.totalShrink || 1)) * 100) + "% of the way toward that average, because extreme scoring projections overshoot in practice; this does not change the margin or win chance. " + "Win chances use the unrounded projected margin and the spread of past results around projections (standard deviation " + m.sigma.toFixed(1) + " points). When both projected scores round to the same number, the favorite gets an extra point.</p>" +
       "<p>Finals keep the last projection made before game day. Projections for games before the site launched were recomputed using only games played before each game day. " +
       (m.graded ? "When both teams had " + m.minGames + "+ rated games, the favorite won <b>" + m.correct + " of " + m.graded + "</b> (" + pct(m.correct / m.graded) + "). Across all " + m.gradedAll + " projected games, favorites won " + pct(m.correctAll / m.gradedAll) + "." : "") + "</p>" +
       "<p>Projected records combine completed results with the sum of win chances for remaining games against rated opponents.</p>" +
       "<h2>Team page statistics</h2>" +
-      "<p>PPG and points allowed are raw per-game averages across all completed games. Strength of schedule (SOS) averages the AdjEM of opponents already played; the toughest schedule ranks first. Opp O and Opp D split that into the average offense and defense faced, and non-league SOS counts only opponents from outside the team’s league. <b>Tempo</b> (AdjT) is possessions per game against an average-tempo opponent. <b>Luck</b> is a team’s actual win rate minus the win rate its current ratings expect from the same games: lucky teams have usually won their close games, and tend to come back to earth. Home, away and neutral sites come from each team’s MaxPreps schedule: a game both teams list as “vs” (typically a tournament at a third school’s gym) is neutral and gets no home-court adjustment, while a tournament host keeps home court.</p>" +
+      "<p>PPG and points allowed are raw per-game averages across all completed games. Strength of schedule (SOS) averages the NetRtg of opponents already played; the toughest schedule ranks first. The ORtg and DRtg columns under Strength of Schedule split that into the average offense and defense faced, and non-league SOS counts only opponents from outside the team’s league. <b>Tempo</b> (AdjT) is possessions per game against an average-tempo opponent. <b>Luck</b> is a team’s actual win rate minus the win rate its current ratings expect from the same games: lucky teams have usually won their close games, and tend to come back to earth. Home, away and neutral sites come from each team’s MaxPreps schedule: a game both teams list as “vs” (typically a tournament at a third school’s gym) is neutral and gets no home-court adjustment, while a tournament host keeps home court.</p>" +
       "<h2>Self-tuning</h2>" +
       (m.tune ? "<p>Once a week the model replays the season one day at a time, predicting each day’s games using only games played before it, and searches for the settings (how fast old games lose weight, how much blowouts are discounted, how long last season’s rating counts, how much small samples are shrunk, how firmly out-of-state opponents are anchored, and whether to rate per game or per possession) that would have predicted best. Win chances are calibrated on the same replay. Last tuned " + fmtDate(m.tune.tuned, true) + " on " + m.tune.metrics.games + " games (" + m.tune.tried + " settings tried): the tuned settings miss the final margin by " + m.tune.metrics.mae.toFixed(1) + " points on average, versus " + m.tune.default.mae.toFixed(1) + " for the original settings, and favorites won " + pct(m.tune.metrics.accuracy) + ".</p>" +
         "<p class=\"meta\">Current settings: recency half-life " + Math.round(m.params.half_life) + " days · blowout discount above " + Math.round(m.params.blowout) + " points · prior fades out at " + fade() + " games · win-chance spread " + m.sigma.toFixed(1) + " points.</p>"
