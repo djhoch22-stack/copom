@@ -17102,19 +17102,19 @@
  {
   "id": "42dad6d5-a62c-4742-b3dd-d4392600314c",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/dsst-montview-denver-vs-westminster/12-15-2026/?c=42dad6d5-a62c-4742-b3dd-d4392600314c",
   "interstate": false,
   "away": {
    "sid": "65e08729-f100-4847-9ac1-57bef8eaea0a",
    "name": "Westminster",
-   "score": null
+   "score": 44
   },
   "home": {
    "sid": "a90d79b3-1aa1-4e61-8602-15f16d3dd2ca",
    "name": "DSST: Montview",
-   "score": null
+   "score": 79
   }
  },
  {
@@ -17348,7 +17348,7 @@
   "home": {
    "sid": "c011b60f-c696-4c79-ab40-0398291d8e7b",
    "name": "DSST: College View",
-   "score": 61
+   "score": 62
   }
  },
  {
@@ -17570,19 +17570,19 @@
  {
   "id": "a42816dc-5721-43c5-bcfc-bd6543c1c6c5",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/lotus-school-for-excellence-aurora-vs-sterling/12-15-2026/?c=a42816dc-5721-43c5-bcfc-bd6543c1c6c5",
   "interstate": false,
   "away": {
    "sid": "2efe1823-fcb8-4445-a7af-bda14223bb97",
    "name": "Sterling",
-   "score": null
+   "score": 46
   },
   "home": {
    "sid": "0b84427a-f5a6-4f16-a2b9-6b25336becd5",
    "name": "Lotus School For Excellence",
-   "score": null
+   "score": 43
   }
  },
  {
@@ -17685,12 +17685,12 @@
   "away": {
    "sid": "120cb071-7331-47df-bd7f-5b01705dff32",
    "name": "Berthoud",
-   "score": 59
+   "score": 58
   },
   "home": {
    "sid": "ecc8f3e5-0ffa-4bbb-be06-b20da6c5fa45",
    "name": "Thompson Valley",
-   "score": 42
+   "score": 41
   }
  },
  {
@@ -17912,19 +17912,19 @@
  {
   "id": "ecf0cf0c-b9f2-4bf2-9d01-ca1a76dd8cd5",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/arvada-vs-dmlk-denver/12-15-2026/?c=ecf0cf0c-b9f2-4bf2-9d01-ca1a76dd8cd5",
   "interstate": false,
   "away": {
    "sid": "9226a496-2bd0-40ec-bf36-ce78a7d8401d",
    "name": "Arvada",
-   "score": null
+   "score": 55
   },
   "home": {
    "sid": "0520b647-41a1-40f7-bae1-d294906715ea",
    "name": "DMLK",
-   "score": null
+   "score": 54
   }
  },
  {
@@ -18507,7 +18507,7 @@
   "id": "2bb901e7-609a-4dc9-a40c-c4fa1988fa8b",
   "date": "2026-12-17",
   "state": "pregame",
-  "details": "7:30p",
+  "details": "6:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/loveland-vs-summit-frisco/12-17-2026/?c=2bb901e7-609a-4dc9-a40c-c4fa1988fa8b",
   "interstate": false,
   "away": {

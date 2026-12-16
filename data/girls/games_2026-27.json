@@ -15842,19 +15842,19 @@
  {
   "id": "168764ab-5f46-4779-bf09-1814d87e8cc9",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/chaparral-parker-vs-eaglecrest-centennial/12-15-2026/?c=168764ab-5f46-4779-bf09-1814d87e8cc9",
   "interstate": false,
   "away": {
    "sid": "5e89b8d7-695a-48de-9914-1f5de4af3f2f",
    "name": "Chaparral",
-   "score": null
+   "score": 60
   },
   "home": {
    "sid": "d63c2c97-a95a-43eb-9516-4eabaa7c67b0",
    "name": "Eaglecrest",
-   "score": null
+   "score": 31
   }
  },
  {
