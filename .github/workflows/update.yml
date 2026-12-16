@@ -20,6 +20,10 @@ on:
         description: "Also re-tune model settings now"
         type: boolean
         default: false
+      full:
+        description: "Also refresh neutral sites + out-of-state opponents (slow, adds ~20 min; the 6am run always does this)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -42,10 +46,10 @@ jobs:
         env:
           TZ: America/Denver
         run: for g in boys girls; do COPOM_GENDER=$g python3 scripts/scrape.py 2026-27; done
-      - name: Game sites + outside opponents (6am run only)
+      - name: Game sites + outside opponents (6am run, or when checked on a manual run)
         env:
           TZ: America/Denver
-        if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '7 13 * * *' }}
+        if: ${{ inputs.full || github.event.schedule == '7 13 * * *' }}
         run: |
           for g in boys girls; do
             COPOM_GENDER=$g python3 scripts/sites.py
