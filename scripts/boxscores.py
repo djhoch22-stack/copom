@@ -3,17 +3,18 @@
 team's totals (either side; both are averaged when present); possessions are ~equal for both
 teams, so one side is enough:
     poss = FGA - OReb + TO + 0.44 * FTA
-Results are cached in data/boxscores.json. Every final is fetched once; one with no
-usable box score yet is re-checked on every run (5 a day) for its first 2 days,
-then once a day until it is 14 days old, since scorekeepers often enter stats late.
+Results are cached in data/boxscores.json. Every final is fetched once. A game that does
+not yet have usable stats for BOTH teams is re-checked on every run (5 a day) until it is
+10 days old, then once a week for the rest of the season, since scorekeepers often enter
+stats late (or only one side does).
 Values outside a plausible range or with unrecorded (zero) columns are discarded.
 """
 import json, os, re, sys, time, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from scrape import get, DATA, SEASON
 
-EVERY_RUN_DAYS = 2      # game this recent: re-check on every run
-GIVE_UP_DAYS = 14       # stop looking after this
+EVERY_RUN_DAYS = 10     # game this recent and missing a team's stats: re-check every run
+WEEKLY_DAYS = 7         # older than that: re-check once a week
 POSS_RANGE = (35, 100)
 # Bump when the reader learns to find more box scores: every game still without one is then
 # re-checked once, whatever its age. v2 = also reads the second team's stats (Dec 2026).
@@ -78,9 +79,9 @@ def teams_totals(h):
 
 
 def game_possessions(h):
-    """Possessions from whichever teams have usable totals (averaged if both do)."""
+    """(possessions, number of teams with usable totals); possessions averaged if both do."""
     ps = [p for p in map(possessions, teams_totals(h)) if p]
-    return round(sum(ps) / len(ps), 1) if ps else None
+    return (round(sum(ps) / len(ps), 1) if ps else None), len(ps)
 
 
 def possessions(s):
@@ -105,12 +106,12 @@ def main(limit=None):
         if g["away"]["sid"] not in teams and g["home"]["sid"] not in teams:
             continue
         b = box.get(g["id"])
-        if b and b.get("poss"):
-            continue
+        if b and b.get("teams", 0) >= 2:
+            continue                                   # both teams' stats in: done
         if b and b.get("v") == READER_VERSION:
             age = (today - dt.date.fromisoformat(g["date"])).days
             last = dt.date.fromisoformat(b["checked"][:10])
-            if age > GIVE_UP_DAYS or (age > EVERY_RUN_DAYS and last >= today):
+            if age > EVERY_RUN_DAYS and (today - last).days < WEEKLY_DAYS:
                 continue
         todo.append(g)
     todo.sort(key=lambda g: g["date"])
@@ -120,21 +121,25 @@ def main(limit=None):
     got = 0
     for i, g in enumerate(todo):
         try:
-            p = game_possessions(get(g["url"] + "&tab=Stats"))
+            p, n = game_possessions(get(g["url"] + "&tab=Stats"))
         except Exception as e:
             print(f"  {g['id'][:8]}: {e}", file=sys.stderr)
             continue
         prev = box.get(g["id"], {})
-        box[g["id"]] = {"poss": p, "checked": today.isoformat(), "checks": prev.get("checks", 0) + 1,
-                        "v": READER_VERSION}
-        got += p is not None
+        if p is None and prev.get("poss"):              # never lose a value we already had
+            p, n = prev["poss"], max(prev.get("teams", 1), 1)
+        got += p is not None and not prev.get("poss")
+        box[g["id"]] = {"poss": p, "teams": n, "checked": today.isoformat(),
+                        "checks": prev.get("checks", 0) + 1, "v": READER_VERSION}
         if i % 100 == 0:
             print(f"  {i}/{len(todo)} ({got} with possessions)", file=sys.stderr)
             json.dump(box, open(path, "w"), indent=0, sort_keys=True)
         time.sleep(1.0)
     json.dump(box, open(path, "w"), indent=0, sort_keys=True)
     have = sum(1 for v in box.values() if v.get("poss"))
-    print(f"fetched {len(todo)}, {got} new with possessions; {have}/{len(box)} games have possessions")
+    both = sum(1 for v in box.values() if v.get("teams", 0) >= 2)
+    print(f"fetched {len(todo)}, {got} new with possessions; {have}/{len(box)} games have possessions"
+          f" ({both} with both teams)")
 
 
 if __name__ == "__main__":
