@@ -81,4 +81,6 @@ jobs:
           git add data site/data
           git diff --cached --quiet && echo "no changes" && exit 0
           git commit -m "Ratings update $(TZ=America/Denver date +%Y-%m-%d)"
-          git push
+          # Someone may have pushed code while this ran; replay the data commit on top and retry.
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && exit 0; sleep 10; done
+          exit 1
