@@ -51,6 +51,13 @@ else:
     scale = 1.0
 adjO, adjD = (mu + O) * scale, (mu - D) * scale
 em = adjO - adjD
+# AdjT: possessions per game vs an average-tempo Colorado opponent. Boys get it from the fit;
+# girls (points mode) fit the same tempo model on its own just for display.
+if EFF:
+    Tt, tt0 = T, t0
+else:
+    Tt, tt0 = R._tempo(R.g_date <= today.toordinal(), today.toordinal(), PARAMS)
+adjT = tt0 + Tt + float(np.mean(Tt[:N]))
 cls_med = {c: None for c in sorted({t["cls"] for t in teams.values()})}
 
 # win-probability spread: the tuned out-of-sample value when available (in-sample residuals are too optimistic)
@@ -100,7 +107,7 @@ for c in cls_med:
     for r, i in enumerate(members):
         cls_rank[ids[i]] = r + 1
 
-rec = {t: {"w": 0, "l": 0, "pf": 0, "pa": 0, "gp": 0, "xw": 0.0, "xl": 0.0, "opp": []} for t in ids}
+rec = {t: {"w": 0, "l": 0, "pf": 0, "pa": 0, "gp": 0, "xw": 0.0, "xl": 0.0, "opp": [], "played": [], "lw": 0.0, "lx": 0.0, "lg": 0} for t in ids}
 for g in games:
     for side, other in (("home", "away"), ("away", "home")):
         t = g[side]["sid"]
@@ -112,7 +119,14 @@ for g in games:
             r = rec[t]; r["gp"] += 1; r["pf"] += s; r["pa"] += os_
             if s > os_: r["w"] += 1; r["xw"] += 1
             elif s < os_: r["l"] += 1; r["xl"] += 1
-            if o in idx: r["opp"].append(o)
+            if o in idx:
+                r["opp"].append(o); r["played"].append(o)
+                if rated(g):
+                    # luck: actual wins minus the wins these final ratings expect from the same games
+                    pj = project(g["home"]["sid"], g["away"]["sid"], R.neutral(g))
+                    r["lx"] += pj["hp"] if side == "home" else 1 - pj["hp"]
+                    r["lw"] += 1 if s > os_ else 0
+                    r["lg"] += 1
         elif g["state"] == "pregame" and o in idx and dt.date.fromisoformat(g["date"]) >= today:
             pj = project(g["home"]["sid"], g["away"]["sid"], R.neutral(g))
             p = pj["hp"] if side == "home" else 1 - pj["hp"]
@@ -122,7 +136,10 @@ for g in games:
 out_teams = []
 for t in ids:
     i = idx[t]; r = rec[t]; tm = teams[t]
-    sos = float(np.mean([em[idx[o]] for o in r["opp"]])) if r["opp"] else None
+    pl = [idx[o] for o in r["played"]]
+    sos = float(np.mean(em[pl])) if pl else None
+    nc = [idx[o] for o in r["played"] if not (tm.get("league") and teams.get(o, {}).get("league") == tm.get("league"))]
+    r1 = lambda v: round(float(v), 1)
     out_teams.append({
         "id": t, "name": tm["name"], "cls": tm["cls"], "league": tm.get("league"),
         "mascot": tm.get("mascot", ""), "link": tm.get("link", ""),
@@ -133,12 +150,16 @@ for t in ids:
         "papg": round(r["pa"] / r["gp"], 1) if r["gp"] else None,
         "xw": round(r["xw"], 1), "xl": round(r["xl"], 1),
         "sos": round(sos, 1) if sos is not None else None,
+        "soso": r1(np.mean(adjO[pl])) if pl else None, "sosd": r1(np.mean(adjD[pl])) if pl else None,
+        "ncsos": r1(np.mean(em[nc])) if nc else None,
+        "t": r1(adjT[i]),
+        "luck": round((r["lw"] - r["lx"]) / r["lg"], 3) if r["lg"] else None,
         "prior": round(float(prior_em[i] * scale), 1),
     })
-# SOS ranks (toughest = 1)
-sos_sorted = sorted([t for t in out_teams if t["sos"] is not None], key=lambda t: -t["sos"])
-for r, t in enumerate(sos_sorted):
-    t["sosr"] = r + 1
+# a rank for every stat, KenPom style (1 = best / toughest / fastest / luckiest)
+for k, sign in (("o", -1), ("d", 1), ("t", -1), ("luck", -1), ("sos", -1), ("soso", -1), ("sosd", 1), ("ncsos", -1)):
+    for r, t in enumerate(sorted([t for t in out_teams if t[k] is not None], key=lambda t: sign * t[k])):
+        t[k + "r"] = r + 1
 
 out_games = []
 for g in games:
@@ -177,7 +198,7 @@ meta = {
     "priorSlope": round(slope, 3), "ratedGames": len(rated_games),
     "teamsRated": int((n_rated[:N] > 0).sum()), "teams4": int((n_rated[:N] >= MIN_GAMES_RANKED).sum()),
     "outsideTeams": int(R.N - R.n_co), "outsideGames": int(sum(1 for g in rated_games if not (g["away"]["sid"] in teams and g["home"]["sid"] in teams))),
-    "eff": EFF, "possGames": int(R.g_obs.sum()), "pace": round(float(t0 + 2 * np.mean(T[:N])), 1) if EFF else None,
+    "eff": EFF, "possGames": int(R.g_obs.sum()), "pace": round(float(tt0 + 2 * np.mean(Tt[:N])), 1),
     "avgTotal": round(fit["avg_total"], 2), "totalShrink": round(fit["total_shrink"], 3),
     "teamsTotal": N, "minGames": MIN_GAMES_RANKED,
     "params": PARAMS, "tune": ({k: TUNE.get(k) for k in ("tuned", "accepted", "metrics", "metrics4", "default", "tried")} if TUNE else None),
