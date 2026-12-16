@@ -21,7 +21,7 @@ import numpy as np
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import core
-from config import DATA, OUT, GENDER
+from config import DATA, OUT, GENDER, ROOT
 
 SEASON = core.SEASON
 MODEL_VERSION = "1.2"
@@ -133,6 +133,11 @@ for g in games:
             rec[t]["xw"] += p; rec[t]["xl"] += 1 - p
             rec[t]["opp"].append(o)
 
+# hand-set logos: site/logos/<school id>.<ext> fills in teams MaxPreps has no logo for
+LOGO_DIR = os.path.join(ROOT, "site", "logos")
+LOGOS = {os.path.splitext(f)[0]: "/logos/" + f for f in (os.listdir(LOGO_DIR) if os.path.isdir(LOGO_DIR) else [])
+         if f.lower().endswith((".webp", ".png", ".jpg", ".gif", ".svg"))}
+
 out_teams = []
 for t in ids:
     i = idx[t]; r = rec[t]; tm = teams[t]
@@ -142,7 +147,7 @@ for t in ids:
     r1 = lambda v: round(float(v), 1)
     out_teams.append({
         "id": t, "name": tm["name"], "cls": tm["cls"], "league": tm.get("league"),
-        "mascot": tm.get("mascot", ""), "link": tm.get("link", ""),
+        "mascot": tm.get("mascot") or LOGOS.get(t, ""), "link": tm.get("link", ""),
         "rank": state_rank[t], "crank": cls_rank[t],
         "em": round(float(em[i]), 1), "o": round(float(adjO[i]), 1), "d": round(float(adjD[i]), 1),
         "w": r["w"], "l": r["l"], "n": int(n_rated[i]),
