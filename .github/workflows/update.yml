@@ -2,17 +2,18 @@ name: Update ratings
 
 on:
   schedule:
-    # Denver times (MST = UTC-7; after DST starts in March each runs an hour later):
-    #   13:00 UTC = 6am     overnight scores/box scores; also schedules, outside ratings, Monday tune
-    #   21:00 UTC = 2pm     late-entered box scores, schedule changes
-    #   03:00 UTC = 8pm     early games' finals
-    #   05:00 UTC = 10pm    most of the night's finals
-    #   06:30 UTC = 11:30pm last sweep of the night
-    - cron: "0 13 * * *"
-    - cron: "0 21 * * *"
-    - cron: "0 3 * * *"
-    - cron: "0 5 * * *"
-    - cron: "30 6 * * *"
+    # Denver times (MST = UTC-7; after DST starts in March each runs an hour later).
+    # Minutes are off the hour on purpose: GitHub delays or drops many :00 runs when it's busy.
+    #   13:07 UTC = 6am     overnight scores/box scores; also schedules, outside ratings, Monday tune
+    #   21:07 UTC = 2pm     late-entered box scores, schedule changes
+    #   03:07 UTC = 8pm     early games' finals
+    #   05:07 UTC = 10pm    most of the night's finals
+    #   06:37 UTC = 11:37pm last sweep of the night
+    - cron: "7 13 * * *"
+    - cron: "7 21 * * *"
+    - cron: "7 3 * * *"
+    - cron: "7 5 * * *"
+    - cron: "37 6 * * *"
   workflow_dispatch:
     inputs:
       tune:
@@ -44,7 +45,7 @@ jobs:
       - name: Game sites + outside opponents (6am run only)
         env:
           TZ: America/Denver
-        if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '0 13 * * *' }}
+        if: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '7 13 * * *' }}
         run: |
           for g in boys girls; do
             COPOM_GENDER=$g python3 scripts/sites.py
@@ -57,7 +58,7 @@ jobs:
       - name: Weekly self-tuning (Monday 6am run, or on request)
         env:
           TZ: America/Denver
-        if: ${{ inputs.tune || github.event.schedule == '0 13 * * *' }}
+        if: ${{ inputs.tune || github.event.schedule == '7 13 * * *' }}
         run: |
           if [ "${{ inputs.tune }}" = "true" ] || [ "$(date +%u)" = "1" ]; then for g in boys girls; do COPOM_GENDER=$g python3 scripts/tune.py; done; else echo "not Monday; skip"; fi
       - name: Rebuild ratings
