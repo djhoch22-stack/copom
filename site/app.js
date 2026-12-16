@@ -120,7 +120,7 @@
       '<input type="search" id="qs" placeholder="Search schools" aria-label="Search schools">' +
       '<span class="spacer"></span><span class="count" id="cnt"></span></div>' +
       '<div class="tbl-wrap"><table id="rk"><thead></thead><tbody></tbody></table></div><div class="pager" id="pg"></div></div>' +
-      '<p class="meta" style="margin-top:10px">ORtg/DRtg: points scored/allowed per game against an average Colorado team on a neutral floor. NetRtg = ORtg − DRtg. AdjT: possessions per game. Luck: wins above what the ratings expect. Strength of schedule: average NetRtg, ORtg and DRtg of opponents played; NCSOS counts only opponents outside the team’s league. Projected records are on each team’s page. Small numbers are statewide ranks (next to the class, the class rank). Click a team for its schedule.</p>';
+      '<p class="meta" style="margin-top:10px">ORtg/DRtg: points scored/allowed per game against an average Colorado team on a neutral floor. NetRtg = ORtg − DRtg. AdjT: possessions per game. Luck: wins above what the ratings expect. Strength of schedule: average NetRtg, ORtg and DRtg of opponents played; NCSOS counts only opponents outside the team’s league. Projected records are on each team’s page. Small numbers are statewide ranks (next to the class, the class rank); in a class’s own ranking they rank within that class. Click a team for its schedule.</p>';
     document.getElementById("lg").value = R.league;
     document.getElementById("qs").value = R.qs;
     document.getElementById("clsSeg").addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; R.cls = b.dataset.c; R.page = 0;
@@ -154,6 +154,18 @@
         ["ncsos", "NetRtg", -1, "hide-sm sep", "NCSOS"]
       ];
       // value with its statewide rank in small type, as on KenPom
+      // in class-rank view, every small rank is within that class instead of statewide
+      var CR = null;
+      if (byClass) {
+        CR = {};
+        var inCls = D.teams.filter(function (t) { return t.cls === R.cls; });
+        [["o", -1], ["d", 1], ["t", -1], ["luck", -1], ["sos", -1], ["soso", -1], ["sosd", 1], ["ncsos", -1]].forEach(function (kd) {
+          var k = kd[0], dir = kd[1];
+          inCls.filter(function (t) { return t[k] != null; }).sort(function (a, b) { return dir * (a[k] - b[k]); })
+            .forEach(function (t, i) { (CR[t.id] = CR[t.id] || {})[k] = i + 1; });
+        });
+      }
+      function rk(t, k) { return CR ? (CR[t.id] || {})[k] : t[k + "r"]; }
       function rv(v, r, fmt) { return v == null ? "–" : fmt(v) + (r ? '<span class="srk">' + r + "</span>" : ""); }
       function lk(v) { return (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(3).replace(/^0/, ""); }
       var needle = R.qs.trim().toLowerCase();
@@ -185,10 +197,10 @@
         var pv = prov(t);
         return "<tr" + (pv ? ' class="prov"' : "") + "><td>" + (byClass ? t.crank : t.rank) + '</td><td class="l"><span class="team-cell">' + logo(t) + teamLink(t.id) + (pv ? '<span class="prov-tag" title="Fewer than ' + D.meta.minGames + ' rated games">P</span>' : "") + "</span></td>" +
           '<td class="hide-sm"><span class="cls">' + t.cls + (byClass ? "" : '<span class="srk">' + t.crank + "</span>") + "</span></td><td>" + t.w + "–" + t.l + "</td>" +
-          '<td class="em ' + emCls(t.em) + '">' + sgn(t.em) + '</td><td class="sep">' + rv(t.o, t.or, f1) + "</td><td>" + rv(t.d, t.dr, f1) + "</td>" +
-          '<td class="hide-sm sep">' + rv(t.t, t.tr, f1) + '</td><td class="hide-sm sep">' + rv(t.luck, t.luckr, lk) + "</td>" +
-          '<td class="hide-sm sep">' + rv(t.sos, t.sosr, sgn) + '</td><td class="hide-sm">' + rv(t.soso, t.sosor, f1) + '</td><td class="hide-sm">' + rv(t.sosd, t.sosdr, f1) + "</td>" +
-          '<td class="hide-sm sep">' + rv(t.ncsos, t.ncsosr, sgn) + "</td></tr>";
+          '<td class="em ' + emCls(t.em) + '">' + sgn(t.em) + '</td><td class="sep">' + rv(t.o, rk(t, "o"), f1) + "</td><td>" + rv(t.d, rk(t, "d"), f1) + "</td>" +
+          '<td class="hide-sm sep">' + rv(t.t, rk(t, "t"), f1) + '</td><td class="hide-sm sep">' + rv(t.luck, rk(t, "luck"), lk) + "</td>" +
+          '<td class="hide-sm sep">' + rv(t.sos, rk(t, "sos"), sgn) + '</td><td class="hide-sm">' + rv(t.soso, rk(t, "soso"), f1) + '</td><td class="hide-sm">' + rv(t.sosd, rk(t, "sosd"), f1) + "</td>" +
+          '<td class="hide-sm sep">' + rv(t.ncsos, rk(t, "ncsos"), sgn) + "</td></tr>";
       }).join("") || '<tr><td colspan="13" class="l dim">No teams match.</td></tr>';
       document.getElementById("cnt").textContent = rows.length + " teams";
       document.getElementById("pg").innerHTML = rows.length > PAGE ?
