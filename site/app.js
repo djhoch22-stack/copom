@@ -154,18 +154,17 @@
         ["ncsos", "NetRtg", -1, "hide-sm sep", "NCSOS"]
       ];
       // value with its statewide rank in small type, as on KenPom
-      // in class-rank view, every small rank is within that class instead of statewide
-      var CR = null;
-      if (byClass) {
-        CR = {};
-        var inCls = D.teams.filter(function (t) { return t.cls === R.cls; });
+      // small ranks: statewide, or within the class in a class's own ranking (computed here so they never depend on the data file)
+      var CR = {};
+      {
+        var inCls = byClass ? D.teams.filter(function (t) { return t.cls === R.cls; }) : D.teams;
         [["o", -1], ["d", 1], ["t", -1], ["luck", -1], ["sos", -1], ["soso", -1], ["sosd", 1], ["ncsos", -1]].forEach(function (kd) {
           var k = kd[0], dir = kd[1];
           inCls.filter(function (t) { return t[k] != null; }).sort(function (a, b) { return dir * (a[k] - b[k]); })
             .forEach(function (t, i) { (CR[t.id] = CR[t.id] || {})[k] = i + 1; });
         });
       }
-      function rk(t, k) { return CR ? (CR[t.id] || {})[k] : t[k + "r"]; }
+      function rk(t, k) { return (CR[t.id] || {})[k]; }
       function rv(v, r, fmt) { return v == null ? "–" : fmt(v) + (r ? '<span class="srk">' + r + "</span>" : ""); }
       function lk(v) { return (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(3).replace(/^0/, ""); }
       var needle = R.qs.trim().toLowerCase();
