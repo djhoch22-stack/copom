@@ -85,6 +85,12 @@ jobs:
           git add data site/data
           git diff --cached --quiet && echo "no changes" && exit 0
           git commit -m "Ratings update $(TZ=America/Denver date +%Y-%m-%d)"
-          # Someone may have pushed code while this ran; replay the data commit on top and retry.
-          for i in 1 2 3; do git pull --rebase -q origin main && git push && exit 0; sleep 10; done
+          # Someone may have pushed code (or an earlier run saved data) while this ran: replay this
+          # run's data commit on top. It only touches generated data, so on a conflict this run's
+          # newer data wins (-X theirs = the commit being replayed). Then retry the push.
+          for i in 1 2 3; do
+            git pull --rebase -X theirs -q origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
           exit 1
