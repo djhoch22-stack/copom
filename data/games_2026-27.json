@@ -13250,19 +13250,19 @@
  {
   "id": "97b163ad-d841-4693-89ad-dcd10a3d99b1",
   "date": "2026-12-11",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/aguilar-vs-south-baca-campo-vilas-pritchett/12-11-2026/?c=97b163ad-d841-4693-89ad-dcd10a3d99b1",
   "interstate": false,
   "away": {
    "sid": "2e3a4d5d-71ef-4bca-b01f-98619c692a3a",
    "name": "Aguilar",
-   "score": null
+   "score": 39
   },
   "home": {
    "sid": "fc87fc0c-d32a-4747-9e81-6f3a2cda10ab",
    "name": "SB (CO-OP)",
-   "score": null
+   "score": 43
   }
  },
  {
@@ -13641,24 +13641,6 @@
    "sid": "b4fb4e50-ba2a-4e59-91c9-f43eaeb684d1",
    "name": "Valley Vista",
    "score": 33
-  }
- },
- {
-  "id": "cc9c547f-630b-4181-8672-1e66e8a5acb5",
-  "date": "2026-12-11",
-  "state": "boxscore",
-  "details": "Final",
-  "url": "https://www.maxpreps.com/co/basketball/game/colorado-christian-denver-vs-stead-commerce-city/12-11-2026/?c=cc9c547f-630b-4181-8672-1e66e8a5acb5",
-  "interstate": false,
-  "away": {
-   "sid": "2a98cbcb-ab47-4daf-97fc-b2c439d6d79e",
-   "name": "Colorado Christian",
-   "score": 65
-  },
-  "home": {
-   "sid": "2b5f90cf-f16d-434e-9683-d37da40ee5ab",
-   "name": "STEAD",
-   "score": 45
   }
  },
  {
@@ -16832,19 +16814,19 @@
  {
   "id": "0d1f9297-07e6-435c-9132-337146c21416",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/canon-city-vs-sierra-colorado-springs/12-15-2026/?c=0d1f9297-07e6-435c-9132-337146c21416",
   "interstate": false,
   "away": {
    "sid": "0426e15b-6cbb-4fdd-a847-2ce6d75e232a",
    "name": "Canon City",
-   "score": null
+   "score": 47
   },
   "home": {
    "sid": "bf13b20b-c4ce-44e0-b0e9-3167c62fe62f",
    "name": "Sierra",
-   "score": null
+   "score": 44
   }
  },
  {
@@ -17001,7 +16983,7 @@
   "away": {
    "sid": "a7dc1163-695f-4a68-8049-ef8bd630c21b",
    "name": "Eaton",
-   "score": 42
+   "score": 43
   },
   "home": {
    "sid": "7c49b7e0-0e59-47db-ba29-127d1676aa25",
@@ -17138,19 +17120,19 @@
  {
   "id": "437db59b-ec62-423d-9272-1a0e7c97a983",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/alameda-lakewood-vs-rocky-mountain-prep-smart-denver/12-15-2026/?c=437db59b-ec62-423d-9272-1a0e7c97a983",
   "interstate": false,
   "away": {
    "sid": "635d8faf-c5f5-4861-a4e0-e6c189142eee",
    "name": "Rocky Mountain Prep SMART",
-   "score": null
+   "score": 56
   },
   "home": {
    "sid": "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d",
    "name": "Alameda",
-   "score": null
+   "score": 69
   }
  },
  {
@@ -17804,19 +17786,19 @@
  {
   "id": "d79a96ce-aa9b-44ec-a2bc-cabcc539ff06",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/colorado-academy-denver-vs-dakota-ridge-littleton/12-15-2026/?c=d79a96ce-aa9b-44ec-a2bc-cabcc539ff06",
   "interstate": false,
   "away": {
    "sid": "39d045c4-e9d3-4481-9dcb-de5bf3e30eb1",
    "name": "Colorado Academy",
-   "score": null
+   "score": 60
   },
   "home": {
    "sid": "8d23186b-e9ea-4300-8d7e-2f12709a11fd",
    "name": "Dakota Ridge",
-   "score": null
+   "score": 66
   }
  },
  {
@@ -17894,19 +17876,19 @@
  {
   "id": "e6a7e369-11f2-407a-aea5-0da6477078cf",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/falcon-vs-fountain-fort-carson/12-15-2026/?c=e6a7e369-11f2-407a-aea5-0da6477078cf",
   "interstate": false,
   "away": {
    "sid": "c74faed9-428d-42ef-ba10-5b1586e37620",
    "name": "Falcon",
-   "score": null
+   "score": 59
   },
   "home": {
    "sid": "0490a0f1-bdf3-4fc5-b76d-c3efe98096e1",
    "name": "Fountain-Fort Carson",
-   "score": null
+   "score": 73
   }
  },
  {
@@ -17966,19 +17948,19 @@
  {
   "id": "fd246bf1-13bb-457e-b888-1dbcfa3942a9",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/buena-vista-vs-gunnison/12-15-2026/?c=fd246bf1-13bb-457e-b888-1dbcfa3942a9",
   "interstate": false,
   "away": {
    "sid": "ab4be2fa-87a9-40bd-9da4-f0b6e9d121d9",
    "name": "Buena Vista",
-   "score": null
+   "score": 55
   },
   "home": {
    "sid": "1f20d8b0-d95d-4849-a162-486747a00231",
    "name": "Gunnison",
-   "score": null
+   "score": 32
   }
  },
  {

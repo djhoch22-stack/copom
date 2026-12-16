@@ -15662,19 +15662,19 @@
  {
   "id": "01ff691f-53f7-4c7c-bc3c-784343ae0c50",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/greeley-west-vs-thornton/12-15-2026/?c=01ff691f-53f7-4c7c-bc3c-784343ae0c50",
   "interstate": false,
   "away": {
    "sid": "de0c0cd6-d503-4120-8840-a79993c4ac89",
    "name": "Thornton",
-   "score": null
+   "score": 46
   },
   "home": {
    "sid": "7f68b41e-9a7f-41a7-bacf-3986f84af52d",
    "name": "Greeley West",
-   "score": null
+   "score": 40
   }
  },
  {
@@ -15860,19 +15860,19 @@
  {
   "id": "172f29f2-788f-4139-8927-7b437dad153d",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/florence-vs-swallows-charter-academy-pueblo-west/12-15-2026/?c=172f29f2-788f-4139-8927-7b437dad153d",
   "interstate": false,
   "away": {
    "sid": "9ef4b280-6838-43fa-81ce-ba7a716ed44c",
    "name": "Florence",
-   "score": null
+   "score": 43
   },
   "home": {
    "sid": "d2d05fda-8739-4ef7-a735-797b91450c95",
    "name": "Swallows Charter Academy",
-   "score": null
+   "score": 3
   }
  },
  {
@@ -16101,12 +16101,12 @@
   "away": {
    "sid": "eaaa5e10-049b-498f-bcbf-4d69d988928d",
    "name": "Overland",
-   "score": 55
+   "score": 57
   },
   "home": {
    "sid": "5692308f-6390-46e8-aea4-7ed60acd84b1",
    "name": "Northfield",
-   "score": 75
+   "score": 73
   }
  },
  {
@@ -16184,19 +16184,19 @@
  {
   "id": "5f93217b-de33-4441-9e95-b65a58d5428b",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/alameda-lakewood-vs-rocky-mountain-prep-smart-denver/12-15-2026/?c=5f93217b-de33-4441-9e95-b65a58d5428b",
   "interstate": false,
   "away": {
    "sid": "635d8faf-c5f5-4861-a4e0-e6c189142eee",
    "name": "Rocky Mountain Prep SMART",
-   "score": null
+   "score": 31
   },
   "home": {
    "sid": "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d",
    "name": "Alameda",
-   "score": null
+   "score": 34
   }
  },
  {
@@ -16328,19 +16328,19 @@
  {
   "id": "8677dca0-e925-485f-bbb7-86adb8609a73",
   "date": "2026-12-15",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/canon-city-vs-vista-ridge-colorado-springs/12-15-2026/?c=8677dca0-e925-485f-bbb7-86adb8609a73",
   "interstate": false,
   "away": {
    "sid": "505c4d42-803d-482e-a4ad-f1cb519d3dac",
    "name": "Vista Ridge",
-   "score": null
+   "score": 34
   },
   "home": {
    "sid": "0426e15b-6cbb-4fdd-a847-2ce6d75e232a",
    "name": "Canon City",
-   "score": null
+   "score": 22
   }
  },
  {
@@ -16569,12 +16569,12 @@
   "away": {
    "sid": "6ab502cf-e820-4953-9570-d3ae10ed7930",
    "name": "Middle Park",
-   "score": 12
+   "score": 55
   },
   "home": {
    "sid": "bdba454a-b153-4374-91d5-34301739927c",
    "name": "Lake County",
-   "score": 99
+   "score": 11
   }
  },
  {
@@ -20750,24 +20750,6 @@
   "home": {
    "sid": "5fce7c6a-0528-4e37-a8d8-f94b4e2ec5ff",
    "name": "Boulder",
-   "score": null
-  }
- },
- {
-  "id": "1fce77b6-308b-43a7-b029-7a751016778d",
-  "date": "2027-01-05",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/northridge-greeley-vs-weld-central-keenesburg/1-5-2027/?c=1fce77b6-308b-43a7-b029-7a751016778d",
-  "interstate": false,
-  "away": {
-   "sid": "f05f1b10-f0fd-4470-8dd6-dd8e02438a68",
-   "name": "Weld Central",
-   "score": null
-  },
-  "home": {
-   "sid": "121b539c-2bfb-4f56-8037-a9676862edf6",
-   "name": "Northridge",
    "score": null
   }
  },
@@ -32378,6 +32360,24 @@
   "home": {
    "sid": "1b21f2d3-5afb-48c7-9ee1-ce6ab02b3d6e",
    "name": "Pagosa Springs",
+   "score": null
+  }
+ },
+ {
+  "id": "1fce77b6-308b-43a7-b029-7a751016778d",
+  "date": "2027-01-18",
+  "state": "pregame",
+  "details": "5:30p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/northridge-greeley-vs-weld-central-keenesburg/1-18-2027/?c=1fce77b6-308b-43a7-b029-7a751016778d",
+  "interstate": false,
+  "away": {
+   "sid": "f05f1b10-f0fd-4470-8dd6-dd8e02438a68",
+   "name": "Weld Central",
+   "score": null
+  },
+  "home": {
+   "sid": "121b539c-2bfb-4f56-8037-a9676862edf6",
+   "name": "Northridge",
    "score": null
   }
  },
@@ -49878,6 +49878,24 @@
   }
  },
  {
+  "id": "d8985a59-edb3-48a4-a98c-7366c8972408",
+  "date": "2027-02-05",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/loveland-classical-vs-loveland-protestant-reformed-christian/2-5-2027/?c=d8985a59-edb3-48a4-a98c-7366c8972408",
+  "interstate": false,
+  "away": {
+   "sid": "bc5c8332-38f2-4db3-b6cc-d49683710e2b",
+   "name": "Loveland Classical",
+   "score": null
+  },
+  "home": {
+   "sid": "9901e767-135a-41b3-adb6-ccd35f9d1805",
+   "name": "LPRC",
+   "score": null
+  }
+ },
+ {
   "id": "da92eba0-c2d1-4866-b66a-12c823f840c8",
   "date": "2027-02-05",
   "state": "pregame",
@@ -62708,6 +62726,24 @@
   "home": {
    "sid": "f28d1355-ffc2-4574-ad71-0592ea580298",
    "name": "Primero",
+   "score": null
+  }
+ },
+ {
+  "id": "5a39ce03-8eec-4454-9db3-15e4d39ab36d",
+  "date": "2027-02-25",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/campion-academy-loveland-vs-loveland-classical/2-25-2027/?c=5a39ce03-8eec-4454-9db3-15e4d39ab36d",
+  "interstate": false,
+  "away": {
+   "sid": "bc5c8332-38f2-4db3-b6cc-d49683710e2b",
+   "name": "Loveland Classical",
+   "score": null
+  },
+  "home": {
+   "sid": "14f5e3fc-9db0-4db0-8250-78912451562f",
+   "name": "Campion Academy",
    "score": null
   }
  },
