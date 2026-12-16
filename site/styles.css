@@ -171,4 +171,7 @@ tbody tr:last-child td { border-bottom: 0; }
 .cls .srk { min-width: 0; }
 #rk th, #rk td { padding: 8px 5px; font-size: 13px; }
 #rk th { font-size: 11px; letter-spacing: .02em; }
-#rk .sep { border-left: 1px solid var(--line); }
+#rk .sep { border-left: 1px solid #c9d1dc; }
+#rk .grp-row th { position: static; text-align: center; color: var(--accent); font-size: 11px; padding: 6px 5px 0; border-bottom: 0; cursor: default; }
+#rk .grp-row th:not(:empty) { border-bottom: 1px solid #c9d1dc; }
+#rk tbody tr:nth-child(10n):not(:last-child) td { border-bottom: 2px solid #b5bfcc; }
