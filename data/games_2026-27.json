@@ -17325,12 +17325,12 @@
   "away": {
    "sid": "41e13505-bf11-49af-8819-ae2754b20ffc",
    "name": "Harrison",
-   "score": 93
+   "score": 39
   },
   "home": {
    "sid": "c5e7c30d-ed08-4786-91b7-86fbf05ff98c",
    "name": "Thomas Jefferson",
-   "score": 108
+   "score": 44
   }
  },
  {
@@ -18002,19 +18002,19 @@
  {
   "id": "08443491-72c1-4f28-bb65-bc0b9cbd1e3a",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "4:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/highlands-ranch-vs-lutheran-parker/12-16-2026/?c=08443491-72c1-4f28-bb65-bc0b9cbd1e3a",
   "interstate": false,
   "away": {
    "sid": "240db584-e76c-4398-85bd-6b3301ce194e",
    "name": "Lutheran",
-   "score": null
+   "score": 53
   },
   "home": {
    "sid": "a7da089f-993f-4fe0-876a-1d2e4d4d139b",
    "name": "Highlands Ranch",
-   "score": null
+   "score": 51
   }
  },
  {
@@ -18038,8 +18038,8 @@
  {
   "id": "2c9f0af6-180c-4798-9f0e-9f88854fb0ba",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "6:30p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/denver-academy-of-torah-vs-two-roads-charter-school-arvada/12-16-2026/?c=2c9f0af6-180c-4798-9f0e-9f88854fb0ba",
   "interstate": false,
   "away": {
@@ -18074,8 +18074,8 @@
  {
   "id": "4d53054c-a655-4864-b027-208954dbc573",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "7p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/timnath-vs-university-greeley/12-16-2026/?c=4d53054c-a655-4864-b027-208954dbc573",
   "interstate": false,
   "away": {
@@ -18092,8 +18092,8 @@
  {
   "id": "54f752c4-69fe-43ac-9f4a-2919d4ab8420",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "5p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/crescent-view-academy-aurora-vs-vanguard-classical-east-aurora/12-16-2026/?c=54f752c4-69fe-43ac-9f4a-2919d4ab8420",
   "interstate": false,
   "away": {
@@ -18110,19 +18110,19 @@
  {
   "id": "5927399a-f6fb-4f29-b56f-674dd49f593a",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "3p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/aurora-central-vs-standley-lake-westminster/12-16-2026/?c=5927399a-f6fb-4f29-b56f-674dd49f593a",
   "interstate": false,
   "away": {
    "sid": "7a22b55e-b14c-4cbc-b6df-d8b71ca4f984",
    "name": "Aurora Central",
-   "score": null
+   "score": 33
   },
   "home": {
    "sid": "d5c99992-c3b6-4e47-bf39-5d671f822a8f",
    "name": "Standley Lake",
-   "score": null
+   "score": 67
   }
  },
  {
@@ -18164,8 +18164,8 @@
  {
   "id": "9800f776-f4d2-4410-b9fc-f91f4e29613d",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "5p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/george-washington-denver-vs-mountain-view-loveland/12-16-2026/?c=9800f776-f4d2-4410-b9fc-f91f4e29613d",
   "interstate": false,
   "away": {
@@ -18182,8 +18182,8 @@
  {
   "id": "aec4907d-fa67-4b17-b55f-c2e3f8bb5f3b",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "6p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/kent-denver-englewood-vs-monarch-louisville/12-16-2026/?c=aec4907d-fa67-4b17-b55f-c2e3f8bb5f3b",
   "interstate": false,
   "away": {
@@ -18200,19 +18200,19 @@
  {
   "id": "b860ce62-ea40-4e3a-8947-56346cfcfdc2",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "6p",
+  "state": "contest-in-progress",
+  "details": "Live",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/apollo-glendale-az-vs-doherty-colorado-springs-co/12-16-2026/?c=b860ce62-ea40-4e3a-8947-56346cfcfdc2",
   "interstate": true,
   "away": {
    "sid": "467c56fe-e9ac-4214-90c1-ac4d55460cd0",
    "name": "Doherty",
-   "score": null
+   "score": 24
   },
   "home": {
    "sid": "3e720568-19d5-43a7-8484-8143bf3ec01f",
    "name": "Apollo",
-   "score": null
+   "score": 31
   }
  },
  {
@@ -18254,8 +18254,8 @@
  {
   "id": "e1e7cfde-570f-40ff-9d69-bbbdb7d8dcf9",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "5:30p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/jefferson-edgewater-vs-sheridan-denver/12-16-2026/?c=e1e7cfde-570f-40ff-9d69-bbbdb7d8dcf9",
   "interstate": false,
   "away": {

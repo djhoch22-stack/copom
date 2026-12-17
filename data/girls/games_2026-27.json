@@ -16250,7 +16250,7 @@
   "home": {
    "sid": "65e08729-f100-4847-9ac1-57bef8eaea0a",
    "name": "Westminster",
-   "score": 19
+   "score": 17
   }
  },
  {
@@ -16796,8 +16796,8 @@
  {
   "id": "2beaee0a-96bc-47e4-b1e8-9d827f6621f6",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "6p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/mitchell-colorado-springs-vs-pueblo-south/12-16-2026/?c=2beaee0a-96bc-47e4-b1e8-9d827f6621f6",
   "interstate": false,
   "away": {
@@ -16814,26 +16814,26 @@
  {
   "id": "3d630ca5-7a5f-4ceb-be42-35920e7f60ae",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "5:30p",
+  "state": "contest-in-progress",
+  "details": "Live",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/banning-lewis-academy-colorado-springs-vs-sand-creek-colorado-springs/12-16-2026/?c=3d630ca5-7a5f-4ceb-be42-35920e7f60ae",
   "interstate": false,
   "away": {
    "sid": "a112e9ad-f5f5-4d59-8dbb-5faaa3831208",
    "name": "Banning Lewis Academy",
-   "score": null
+   "score": 50
   },
   "home": {
    "sid": "849cef7b-1f6b-4b69-8bed-8c9a07bcbdb1",
    "name": "Sand Creek",
-   "score": null
+   "score": 34
   }
  },
  {
   "id": "3f04acdb-a52c-4fe0-8f60-489f9ca3ac85",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "5:30p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/crested-butte-vs-ouray/12-16-2026/?c=3f04acdb-a52c-4fe0-8f60-489f9ca3ac85",
   "interstate": false,
   "away": {
@@ -16850,8 +16850,8 @@
  {
   "id": "4aef787a-f5d1-49e9-9539-66cabc5eb9fc",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "6p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/central-warriors-grand-junction-vs-delta/12-16-2026/?c=4aef787a-f5d1-49e9-9539-66cabc5eb9fc",
   "interstate": false,
   "away": {
@@ -16868,8 +16868,8 @@
  {
   "id": "4b0713e5-eead-49b8-93aa-9017583dd205",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "6p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/aurora-central-vs-northglenn/12-16-2026/?c=4b0713e5-eead-49b8-93aa-9017583dd205",
   "interstate": false,
   "away": {
@@ -16886,8 +16886,8 @@
  {
   "id": "6b40c521-3e2a-4a83-892c-90e42076a457",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "6p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/dsst-college-view-college-view-denver-vs-hinkley-aurora/12-16-2026/?c=6b40c521-3e2a-4a83-892c-90e42076a457",
   "interstate": false,
   "away": {
@@ -16922,8 +16922,8 @@
  {
   "id": "9fdb9740-700d-4c5d-9821-e549f13cc00b",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "5:30p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/addenbrooke-classical-academy-lakewood-vs-stem-school-highlands-ranch/12-16-2026/?c=9fdb9740-700d-4c5d-9821-e549f13cc00b",
   "interstate": false,
   "away": {
@@ -16940,8 +16940,8 @@
  {
   "id": "a20c19de-80d3-4a39-985f-c1b84444601c",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "6p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/denver-north-vs-mead-longmont/12-16-2026/?c=a20c19de-80d3-4a39-985f-c1b84444601c",
   "interstate": false,
   "away": {
@@ -16994,8 +16994,8 @@
  {
   "id": "bb7134d5-9eda-4f43-91a5-01709dfb5799",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "6:30p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/bear-creek-lakewood-vs-longmont/12-16-2026/?c=bb7134d5-9eda-4f43-91a5-01709dfb5799",
   "interstate": false,
   "away": {
@@ -17012,8 +17012,8 @@
  {
   "id": "c0738b19-6f79-43c0-9b0b-ad22b7503694",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "3:30p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/montbello-denver-vs-mountain-view-loveland/12-16-2026/?c=c0738b19-6f79-43c0-9b0b-ad22b7503694",
   "interstate": false,
   "away": {
@@ -17030,8 +17030,8 @@
  {
   "id": "c45b0424-13d2-401b-bc0c-cc82d2f8431a",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "5p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/denver-academy-of-torah-vs-two-roads-charter-school-arvada/12-16-2026/?c=c45b0424-13d2-401b-bc0c-cc82d2f8431a",
   "interstate": false,
   "away": {
@@ -17048,8 +17048,8 @@
  {
   "id": "cc6e4992-b8bb-43e0-b60e-b74441f5f9fe",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "5:30p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/timnath-vs-university-greeley/12-16-2026/?c=cc6e4992-b8bb-43e0-b60e-b74441f5f9fe",
   "interstate": false,
   "away": {
@@ -17066,8 +17066,8 @@
  {
   "id": "d3b80a51-d00a-4c51-aa3f-75a84987efeb",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "4:30p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/cripple-creek-victor-co-vs-non-varsity-opponent-intl/12-16-2026/?c=d3b80a51-d00a-4c51-aa3f-75a84987efeb",
   "interstate": false,
   "away": {
@@ -17084,8 +17084,8 @@
  {
   "id": "e576267e-015f-400a-84b3-ad3855133ee0",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "5:30p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/aurora-west-college-prep-academy-vs-stargate-school-thornton/12-16-2026/?c=e576267e-015f-400a-84b3-ad3855133ee0",
   "interstate": false,
   "away": {
@@ -17102,8 +17102,8 @@
  {
   "id": "f6a50560-5761-4183-b227-9893f1374f90",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "6p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/heritage-littleton-vs-kennedy-denver/12-16-2026/?c=f6a50560-5761-4183-b227-9893f1374f90",
   "interstate": false,
   "away": {
