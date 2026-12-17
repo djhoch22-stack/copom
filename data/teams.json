@@ -1079,6 +1079,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/d/2/d/d2d05fda-8739-4ef7-a735-797b91450c95.gif",
   "link": "https://www.maxpreps.com/co/pueblo-west/swallows-charter-academy-spartans/basketball/"
  },
+ "26c83600-2889-40a1-beac-18b7b0d216dc": {
+  "id": "26c83600-2889-40a1-beac-18b7b0d216dc",
+  "name": "Victory Prep Academy",
+  "cls": "2A",
+  "league": "2A/1A 5280",
+  "mascot": "https://image.maxpreps.io/school-mascot/2/6/c/26c83600-2889-40a1-beac-18b7b0d216dc.gif",
+  "link": "https://www.maxpreps.com/co/commerce-city/victory-prep-academy-knights/basketball/"
+ },
  "fe288624-de4e-4378-96d2-7dec49472efa": {
   "id": "fe288624-de4e-4378-96d2-7dec49472efa",
   "name": "Lyons",
@@ -1134,14 +1142,6 @@
   "league": null,
   "mascot": "https://image.maxpreps.io/school-mascot/2/8/f/28f890ca-d904-4cc8-81ff-8b304492195a.gif",
   "link": "https://www.maxpreps.com/co/denver/bishop-machebeuf-buffaloes/basketball/"
- },
- "26c83600-2889-40a1-beac-18b7b0d216dc": {
-  "id": "26c83600-2889-40a1-beac-18b7b0d216dc",
-  "name": "Victory Prep Academy",
-  "cls": "2A",
-  "league": "2A/1A 5280",
-  "mascot": "https://image.maxpreps.io/school-mascot/2/6/c/26c83600-2889-40a1-beac-18b7b0d216dc.gif",
-  "link": "https://www.maxpreps.com/co/commerce-city/victory-prep-academy-knights/basketball/"
  },
  "0c3c3132-1df8-47e8-bcc4-809bdbe9e216": {
   "id": "0c3c3132-1df8-47e8-bcc4-809bdbe9e216",
@@ -1975,14 +1975,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/9/f/2/9f24de51-b44b-4c94-a932-a672f9cc03a8.gif",
   "link": "https://www.maxpreps.com/co/aurora/hinkley-thunder/basketball/"
  },
- "baf83c18-b293-464f-9ff1-5166115d1e31": {
-  "id": "baf83c18-b293-464f-9ff1-5166115d1e31",
-  "name": "The Village",
-  "cls": "4A",
-  "league": null,
-  "mascot": "",
-  "link": "https://www.maxpreps.com/co/colorado-springs/the-village-mountaineers/basketball/"
- },
  "dc75169e-8bdf-440f-9401-b16f51719e21": {
   "id": "dc75169e-8bdf-440f-9401-b16f51719e21",
   "name": "Peak to Peak",
@@ -1990,6 +1982,14 @@
   "league": "4A/3A Metro",
   "mascot": "https://image.maxpreps.io/school-mascot/d/c/7/dc75169e-8bdf-440f-9401-b16f51719e21.gif",
   "link": "https://www.maxpreps.com/co/lafayette/peak-to-peak-pumas/basketball/"
+ },
+ "baf83c18-b293-464f-9ff1-5166115d1e31": {
+  "id": "baf83c18-b293-464f-9ff1-5166115d1e31",
+  "name": "The Village",
+  "cls": "4A",
+  "league": null,
+  "mascot": "",
+  "link": "https://www.maxpreps.com/co/colorado-springs/the-village-mountaineers/basketball/"
  },
  "635d8faf-c5f5-4861-a4e0-e6c189142eee": {
   "id": "635d8faf-c5f5-4861-a4e0-e6c189142eee",
@@ -2055,13 +2055,13 @@
   "mascot": "https://image.maxpreps.io/school-mascot/8/1/c/81c99f04-fdb3-4cba-b311-de9a0a30c1a7.gif",
   "link": "https://www.maxpreps.com/co/fruita/fruita-monument-wildcats/basketball/"
  },
- "64cfb957-0139-45b5-a4ad-ef6c601e7482": {
-  "id": "64cfb957-0139-45b5-a4ad-ef6c601e7482",
-  "name": "Longmont",
+ "609a6fa4-9a46-44fc-81e4-cec788948b22": {
+  "id": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+  "name": "Pueblo East",
   "cls": "5A",
-  "league": "6A/5A Granite Peaks",
-  "mascot": "https://image.maxpreps.io/school-mascot/6/4/c/64cfb957-0139-45b5-a4ad-ef6c601e7482.gif",
-  "link": "https://www.maxpreps.com/co/longmont/longmont-trojans/basketball/"
+  "league": "5A/4A/3A South Central",
+  "mascot": "https://image.maxpreps.io/school-mascot/6/0/9/609a6fa4-9a46-44fc-81e4-cec788948b22.gif",
+  "link": "https://www.maxpreps.com/co/pueblo/pueblo-east-eagles/basketball/"
  },
  "b546dc91-9e87-490c-888f-53ffb790475e": {
   "id": "b546dc91-9e87-490c-888f-53ffb790475e",
@@ -2103,14 +2103,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/8/e/9/8e944855-07c8-41bf-96b0-e836232e3f21.gif",
   "link": "https://www.maxpreps.com/co/denver/regis-groff-fusion/basketball/"
  },
- "609a6fa4-9a46-44fc-81e4-cec788948b22": {
-  "id": "609a6fa4-9a46-44fc-81e4-cec788948b22",
-  "name": "Pueblo East",
-  "cls": "5A",
-  "league": "5A/4A/3A South Central",
-  "mascot": "https://image.maxpreps.io/school-mascot/6/0/9/609a6fa4-9a46-44fc-81e4-cec788948b22.gif",
-  "link": "https://www.maxpreps.com/co/pueblo/pueblo-east-eagles/basketball/"
- },
  "0b513515-8577-4c6d-bb8f-1c270417f4bf": {
   "id": "0b513515-8577-4c6d-bb8f-1c270417f4bf",
   "name": "Mead",
@@ -2127,6 +2119,22 @@
   "mascot": "https://image.maxpreps.io/school-mascot/5/8/d/58d3f76e-6759-44d4-81b6-618acf95086c.gif",
   "link": "https://www.maxpreps.com/co/longmont/silver-creek-raptors/basketball/"
  },
+ "b1243bb8-19b0-44dd-b02b-13dd58eee073": {
+  "id": "b1243bb8-19b0-44dd-b02b-13dd58eee073",
+  "name": "Bear Creek",
+  "cls": "5A",
+  "league": "Jeffco Gold",
+  "mascot": "https://image.maxpreps.io/school-mascot/b/1/2/b1243bb8-19b0-44dd-b02b-13dd58eee073.gif",
+  "link": "https://www.maxpreps.com/co/lakewood/bear-creek-bears/basketball/"
+ },
+ "64cfb957-0139-45b5-a4ad-ef6c601e7482": {
+  "id": "64cfb957-0139-45b5-a4ad-ef6c601e7482",
+  "name": "Longmont",
+  "cls": "5A",
+  "league": "6A/5A Granite Peaks",
+  "mascot": "https://image.maxpreps.io/school-mascot/6/4/c/64cfb957-0139-45b5-a4ad-ef6c601e7482.gif",
+  "link": "https://www.maxpreps.com/co/longmont/longmont-trojans/basketball/"
+ },
  "a004a0e7-e21c-427d-af42-9d396202839f": {
   "id": "a004a0e7-e21c-427d-af42-9d396202839f",
   "name": "Montrose",
@@ -2142,14 +2150,6 @@
   "league": "6A/5A/4A Colorado",
   "mascot": "https://image.maxpreps.io/school-mascot/3/7/7/37703556-8ce1-4ad9-838c-30227d9bb15c.gif",
   "link": "https://www.maxpreps.com/co/longmont/skyline-falcons/basketball/"
- },
- "b1243bb8-19b0-44dd-b02b-13dd58eee073": {
-  "id": "b1243bb8-19b0-44dd-b02b-13dd58eee073",
-  "name": "Bear Creek",
-  "cls": "5A",
-  "league": "Jeffco Gold",
-  "mascot": "https://image.maxpreps.io/school-mascot/b/1/2/b1243bb8-19b0-44dd-b02b-13dd58eee073.gif",
-  "link": "https://www.maxpreps.com/co/lakewood/bear-creek-bears/basketball/"
  },
  "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d": {
   "id": "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d",
@@ -2695,6 +2695,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/5/6/9/5692308f-6390-46e8-aea4-7ed60acd84b1.gif",
   "link": "https://www.maxpreps.com/co/denver/northfield-nighthawks/basketball/"
  },
+ "88c3c3b5-826c-4d83-9ea7-7e41d69dd2f1": {
+  "id": "88c3c3b5-826c-4d83-9ea7-7e41d69dd2f1",
+  "name": "Columbine",
+  "cls": "6A",
+  "league": "Jeffco Platinum",
+  "mascot": "https://image.maxpreps.io/school-mascot/8/8/c/88c3c3b5-826c-4d83-9ea7-7e41d69dd2f1.gif",
+  "link": "https://www.maxpreps.com/co/littleton/columbine-rebels/basketball/"
+ },
  "b9758cb8-26af-464c-a57a-42b874a4ec4f": {
   "id": "b9758cb8-26af-464c-a57a-42b874a4ec4f",
   "name": "Northglenn",
@@ -2782,14 +2790,6 @@
   "league": "Jeffco Platinum",
   "mascot": "https://image.maxpreps.io/school-mascot/8/4/c/84cca0c4-525c-4db8-bf1f-e1647ab540c2.gif",
   "link": "https://www.maxpreps.com/co/highlands-ranch/valor-christian-eagles/basketball/"
- },
- "88c3c3b5-826c-4d83-9ea7-7e41d69dd2f1": {
-  "id": "88c3c3b5-826c-4d83-9ea7-7e41d69dd2f1",
-  "name": "Columbine",
-  "cls": "6A",
-  "league": "Jeffco Platinum",
-  "mascot": "https://image.maxpreps.io/school-mascot/8/8/c/88c3c3b5-826c-4d83-9ea7-7e41d69dd2f1.gif",
-  "link": "https://www.maxpreps.com/co/littleton/columbine-rebels/basketball/"
  },
  "467c56fe-e9ac-4214-90c1-ac4d55460cd0": {
   "id": "467c56fe-e9ac-4214-90c1-ac4d55460cd0",
