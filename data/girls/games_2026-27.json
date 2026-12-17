@@ -12782,19 +12782,19 @@
  {
   "id": "c9fc26b2-1183-46cc-bddb-62580e7feef4",
   "date": "2026-12-11",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/dsst-cedar-denver-vs-dsst-elevate-northeast-denver/12-11-2026/?c=c9fc26b2-1183-46cc-bddb-62580e7feef4",
   "interstate": false,
   "away": {
    "sid": "043936f9-8b35-4585-92a0-9096ab595a1a",
    "name": "DSST: Elevate Northeast",
-   "score": null
+   "score": 35
   },
   "home": {
    "sid": "09e0002c-a37b-44a2-ad59-de82d9c707fe",
    "name": "DSST: Cedar",
-   "score": null
+   "score": 38
   }
  },
  {
@@ -16958,19 +16958,19 @@
  {
   "id": "a4914e75-277d-47e0-b7de-b159e3953275",
   "date": "2026-12-16",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/arrupe-jesuit-denver-vs-dsst-cedar-denver/12-16-2026/?c=a4914e75-277d-47e0-b7de-b159e3953275",
   "interstate": false,
   "away": {
    "sid": "09e0002c-a37b-44a2-ad59-de82d9c707fe",
    "name": "DSST: Cedar",
-   "score": null
+   "score": 34
   },
   "home": {
    "sid": "9f2ff6e4-d88c-47d3-8a85-c34261c6c967",
    "name": "Arrupe Jesuit",
-   "score": null
+   "score": 28
   }
  },
  {
@@ -17139,7 +17139,7 @@
   "id": "0560f8d9-dfa4-45cb-ac86-021ffc88b887",
   "date": "2026-12-17",
   "state": "pregame",
-  "details": "6p",
+  "details": "5:30p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/lewis-palmer-monument-vs-the-classical-academy-colorado-springs/12-17-2026/?c=0560f8d9-dfa4-45cb-ac86-021ffc88b887",
   "interstate": false,
   "away": {

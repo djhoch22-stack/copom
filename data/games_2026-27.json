@@ -18279,12 +18279,12 @@
   "away": {
    "sid": "9b9cb33a-422b-4ad5-ab60-c66466884453",
    "name": "Jefferson",
-   "score": 24
+   "score": 19
   },
   "home": {
    "sid": "dc4ca9fb-cc15-46a5-bb87-66f6fae6755e",
    "name": "Sheridan",
-   "score": 77
+   "score": 69
   }
  },
  {
@@ -24933,7 +24933,7 @@
   "id": "a0293b11-4b9c-41e4-bf9e-68e0be06cc16",
   "date": "2027-01-07",
   "state": "pregame",
-  "details": "7p",
+  "details": "6p",
   "url": "https://www.maxpreps.com/co/basketball/game/alameda-lakewood-vs-dsst-college-view-college-view-denver/1-7-2027/?c=a0293b11-4b9c-41e4-bf9e-68e0be06cc16",
   "interstate": false,
   "away": {
@@ -36756,6 +36756,24 @@
   }
  },
  {
+  "id": "e49c048d-997c-4fa9-b703-19706af7a0b7",
+  "date": "2027-01-19",
+  "state": "pregame",
+  "details": "7:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/alameda-lakewood-vs-st-john-paul-the-great-denver/1-19-2027/?c=e49c048d-997c-4fa9-b703-19706af7a0b7",
+  "interstate": false,
+  "away": {
+   "sid": "348e72c4-07e4-4fa2-98e3-5534077b1538",
+   "name": "St. John Paul the Great",
+   "score": null
+  },
+  "home": {
+   "sid": "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d",
+   "name": "Alameda",
+   "score": null
+  }
+ },
+ {
   "id": "e72e1805-671f-4e7b-ba8f-fc33d0bb5e7d",
   "date": "2027-01-19",
   "state": "pregame",
@@ -38552,24 +38570,6 @@
   "home": {
    "sid": "afb45009-4018-45bd-80de-944f4df92977",
    "name": "Manzanola",
-   "score": null
-  }
- },
- {
-  "id": "e49c048d-997c-4fa9-b703-19706af7a0b7",
-  "date": "2027-01-21",
-  "state": "pregame",
-  "details": "7p",
-  "url": "https://www.maxpreps.com/co/basketball/game/alameda-lakewood-vs-st-john-paul-the-great-denver/1-21-2027/?c=e49c048d-997c-4fa9-b703-19706af7a0b7",
-  "interstate": false,
-  "away": {
-   "sid": "348e72c4-07e4-4fa2-98e3-5534077b1538",
-   "name": "St. John Paul the Great",
-   "score": null
-  },
-  "home": {
-   "sid": "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d",
-   "name": "Alameda",
    "score": null
   }
  },
@@ -52686,24 +52686,6 @@
   }
  },
  {
-  "id": "63e8629d-5837-4603-bca9-e2edfdb72df2",
-  "date": "2027-02-05",
-  "state": "pregame",
-  "details": "7:30p",
-  "url": "https://www.maxpreps.com/co/basketball/game/alameda-lakewood-vs-dsst-conservatory-green-denver/2-5-2027/?c=63e8629d-5837-4603-bca9-e2edfdb72df2",
-  "interstate": false,
-  "away": {
-   "sid": "0f61a56f-8252-471a-b04e-b8f139050ec0",
-   "name": "DSST: Conservatory Green",
-   "score": null
-  },
-  "home": {
-   "sid": "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d",
-   "name": "Alameda",
-   "score": null
-  }
- },
- {
   "id": "679d94b3-0cd7-4657-ac63-b457beee193b",
   "date": "2027-02-05",
   "state": "pregame",
@@ -61614,24 +61596,6 @@
   }
  },
  {
-  "id": "2f8b837e-9e5d-4cee-99dd-22107ac2ee02",
-  "date": "2027-02-16",
-  "state": "pregame",
-  "details": "7:30p",
-  "url": "https://www.maxpreps.com/co/basketball/game/alameda-lakewood-vs-dsst-elevate-northeast-denver/2-16-2027/?c=2f8b837e-9e5d-4cee-99dd-22107ac2ee02",
-  "interstate": false,
-  "away": {
-   "sid": "043936f9-8b35-4585-92a0-9096ab595a1a",
-   "name": "DSST: Elevate Northeast",
-   "score": null
-  },
-  "home": {
-   "sid": "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d",
-   "name": "Alameda",
-   "score": null
-  }
- },
- {
   "id": "2f9dee43-8e6d-42df-af71-f28ada8495da",
   "date": "2027-02-16",
   "state": "pregame",
@@ -63410,24 +63374,6 @@
   "home": {
    "sid": "e60114a8-dadb-4ba9-b3ee-c2bf4c8b6e30",
    "name": "Briggsdale",
-   "score": null
-  }
- },
- {
-  "id": "565cd4e9-2cda-4f7a-bc77-2deb6938fc9a",
-  "date": "2027-02-18",
-  "state": "pregame",
-  "details": "7:30p",
-  "url": "https://www.maxpreps.com/co/basketball/game/alameda-lakewood-vs-bennett/2-18-2027/?c=565cd4e9-2cda-4f7a-bc77-2deb6938fc9a",
-  "interstate": false,
-  "away": {
-   "sid": "0fbcf7fe-0f63-4a16-adf4-7a31ca35d1da",
-   "name": "Bennett",
-   "score": null
-  },
-  "home": {
-   "sid": "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d",
-   "name": "Alameda",
    "score": null
   }
  },
