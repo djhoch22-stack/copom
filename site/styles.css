@@ -175,3 +175,17 @@ tbody tr:last-child td { border-bottom: 0; }
 #rk .grp-row th { position: static; text-align: center; color: var(--accent); font-size: 11px; padding: 6px 5px 0; border-bottom: 0; cursor: default; }
 #rk .grp-row th:not(:empty) { border-bottom: 1px solid #c9d1dc; }
 #rk tbody tr:nth-child(10n):not(:last-child) td { border-bottom: 2px solid #b5bfcc; }
+
+/* rankings on phones: show every stat column and keep rank + team pinned on the left while the stats scroll */
+@media (max-width: 640px) {
+  #rk .hide-sm { display: table-cell; }
+  #rk th, #rk td { padding: 7px 5px; }
+  #rk tr > :nth-child(1) { position: sticky; left: 0; z-index: 2; box-sizing: border-box; width: 38px; min-width: 38px; max-width: 38px; padding: 7px 4px 7px 8px; background: var(--card); }
+  #rk tr > :nth-child(2) { position: sticky; left: 38px; z-index: 2; background: var(--card); box-shadow: 1px 0 0 var(--line), 4px 0 6px -4px rgba(0,0,0,.18); }
+  #rk thead th:nth-child(1), #rk thead th:nth-child(2) { z-index: 3; background: #fafbfd; }
+  #rk tbody tr:hover > :nth-child(1), #rk tbody tr:hover > :nth-child(2) { background: var(--tint); }
+  #rk .team-cell { gap: 6px; }
+  #rk .logo { width: 18px; height: 18px; }
+  #rk .team-cell a { max-width: 104px; }
+  #rk thead th:nth-child(1) .tip { display: none; }
+}
