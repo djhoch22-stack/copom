@@ -15822,6 +15822,24 @@
   }
  },
  {
+  "id": "c0849ce3-b26d-401d-ac75-503e8ba03ffe",
+  "date": "2026-12-12",
+  "state": "score-not-reported",
+  "details": "Missing score",
+  "url": "https://www.maxpreps.com/co/basketball/game/dove-creek-vs-soroco-oak-creek/12-12-2026/?c=c0849ce3-b26d-401d-ac75-503e8ba03ffe",
+  "interstate": false,
+  "away": {
+   "sid": "50f01791-7b80-4e83-8cd9-203c8f046ac4",
+   "name": "Soroco",
+   "score": null
+  },
+  "home": {
+   "sid": "5acbfcf9-3e61-4d32-a75d-41bc48731b52",
+   "name": "Dove Creek",
+   "score": null
+  }
+ },
+ {
   "id": "c08a201b-d29b-44b2-be3b-5ffeeb91a78b",
   "date": "2026-12-12",
   "state": "boxscore",
@@ -18092,8 +18110,8 @@
  {
   "id": "54f752c4-69fe-43ac-9f4a-2919d4ab8420",
   "date": "2026-12-16",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/crescent-view-academy-aurora-vs-vanguard-classical-east-aurora/12-16-2026/?c=54f752c4-69fe-43ac-9f4a-2919d4ab8420",
   "interstate": false,
   "away": {
@@ -18146,8 +18164,8 @@
  {
   "id": "9270ec5c-ee85-4064-91d4-4a2895419e75",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "7p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/aurora-west-college-prep-academy-vs-stargate-school-thornton/12-16-2026/?c=9270ec5c-ee85-4064-91d4-4a2895419e75",
   "interstate": false,
   "away": {
@@ -18164,8 +18182,8 @@
  {
   "id": "9800f776-f4d2-4410-b9fc-f91f4e29613d",
   "date": "2026-12-16",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/george-washington-denver-vs-mountain-view-loveland/12-16-2026/?c=9800f776-f4d2-4410-b9fc-f91f4e29613d",
   "interstate": false,
   "away": {
@@ -18207,19 +18225,19 @@
   "away": {
    "sid": "467c56fe-e9ac-4214-90c1-ac4d55460cd0",
    "name": "Doherty",
-   "score": 24
+   "score": 38
   },
   "home": {
    "sid": "3e720568-19d5-43a7-8484-8143bf3ec01f",
    "name": "Apollo",
-   "score": 31
+   "score": 42
   }
  },
  {
   "id": "cc5af898-3f7d-48c2-9dab-55bcb17a332e",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "7p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/crested-butte-vs-ouray/12-16-2026/?c=cc5af898-3f7d-48c2-9dab-55bcb17a332e",
   "interstate": false,
   "away": {
@@ -18236,8 +18254,8 @@
  {
   "id": "cca43ed6-2708-427c-a1c4-e3a97b01c28a",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "7p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/addenbrooke-classical-academy-lakewood-vs-stem-school-highlands-ranch/12-16-2026/?c=cca43ed6-2708-427c-a1c4-e3a97b01c28a",
   "interstate": false,
   "away": {
@@ -18254,19 +18272,19 @@
  {
   "id": "e1e7cfde-570f-40ff-9d69-bbbdb7d8dcf9",
   "date": "2026-12-16",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/jefferson-edgewater-vs-sheridan-denver/12-16-2026/?c=e1e7cfde-570f-40ff-9d69-bbbdb7d8dcf9",
   "interstate": false,
   "away": {
    "sid": "9b9cb33a-422b-4ad5-ab60-c66466884453",
    "name": "Jefferson",
-   "score": null
+   "score": 24
   },
   "home": {
    "sid": "dc4ca9fb-cc15-46a5-bb87-66f6fae6755e",
    "name": "Sheridan",
-   "score": null
+   "score": 77
   }
  },
  {
@@ -25628,6 +25646,24 @@
   "home": {
    "sid": "101b361e-3ca6-4c72-85d4-2315c58e9271",
    "name": "Hi-Plains",
+   "score": null
+  }
+ },
+ {
+  "id": "5306c5c9-0a61-4cc1-a328-9a502ba75c4d",
+  "date": "2027-01-08",
+  "state": "pregame",
+  "details": "7:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/centennial-san-luis-vs-pueblo-south/1-8-2027/?c=5306c5c9-0a61-4cc1-a328-9a502ba75c4d",
+  "interstate": false,
+  "away": {
+   "sid": "da3a3935-f5c8-4a21-b746-52705707a946",
+   "name": "Centennial",
+   "score": null
+  },
+  "home": {
+   "sid": "2db357ed-5384-4f2c-8cdc-0c45323859a7",
+   "name": "Pueblo South",
    "score": null
   }
  },
@@ -33919,13 +33955,13 @@
   "url": "https://www.maxpreps.com/co/basketball/game/evergreen-vs-falcon/1-16-2027/?c=1537e23a-74e5-4d36-8514-8e9b706b406c",
   "interstate": false,
   "away": {
-   "sid": "fe7111c3-ab5c-4268-bfc1-954645f6979a",
-   "name": "Evergreen",
+   "sid": "c74faed9-428d-42ef-ba10-5b1586e37620",
+   "name": "Falcon",
    "score": null
   },
   "home": {
-   "sid": "c74faed9-428d-42ef-ba10-5b1586e37620",
-   "name": "Falcon",
+   "sid": "fe7111c3-ab5c-4268-bfc1-954645f6979a",
+   "name": "Evergreen",
    "score": null
   }
  },
@@ -48614,6 +48650,24 @@
   "home": {
    "sid": "df36804f-8506-4b62-92cc-9a758f3359f6",
    "name": "Salida",
+   "score": null
+  }
+ },
+ {
+  "id": "1882d282-344f-452e-9adf-df368efee339",
+  "date": "2027-02-02",
+  "state": "pregame",
+  "details": "11a",
+  "url": "https://www.maxpreps.com/co/basketball/game/denver-academy-vs-monument-academy/2-2-2027/?c=1882d282-344f-452e-9adf-df368efee339",
+  "interstate": false,
+  "away": {
+   "sid": "f9e97af5-5eca-409a-95e4-078dcf85f684",
+   "name": "Denver Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "7c213ff7-121f-40e1-a676-5699162520de",
+   "name": "Monument Academy",
    "score": null
   }
  },
@@ -67766,6 +67820,24 @@
   "home": {
    "sid": "dad61692-28b6-4d09-b34b-47b658d7befb",
    "name": "North Fork",
+   "score": null
+  }
+ },
+ {
+  "id": "0daea83c-f037-4514-94d8-8c667390f451",
+  "date": "2027-02-27",
+  "state": "pregame",
+  "details": "3:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/battle-mountain-edwards-vs-rifle/2-27-2027/?c=0daea83c-f037-4514-94d8-8c667390f451",
+  "interstate": false,
+  "away": {
+   "sid": "f0056773-b1d6-4745-b718-d95bf93e79c0",
+   "name": "Battle Mountain",
+   "score": null
+  },
+  "home": {
+   "sid": "3c9f3dc3-cfb1-45b3-8b58-62d710a8e52b",
+   "name": "Rifle",
    "score": null
   }
  },

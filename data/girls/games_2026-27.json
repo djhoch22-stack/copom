@@ -6566,7 +6566,7 @@
   "home": {
    "sid": "7ba35fec-9e5b-4e8e-839f-015b1028322b",
    "name": "Custer County",
-   "score": 27
+   "score": 29
   }
  },
  {
@@ -6741,12 +6741,12 @@
   "away": {
    "sid": "aff0ae97-7ab5-4326-8018-dc21cfcc7d38",
    "name": "Monte Vista",
-   "score": 57
+   "score": 59
   },
   "home": {
    "sid": "e4554552-3a57-43cd-ba07-809c58d05e3f",
    "name": "Crowley County",
-   "score": 21
+   "score": 22
   }
  },
  {
@@ -11984,7 +11984,7 @@
   "home": {
    "sid": "df7b70c1-0f2f-4bdd-9408-dfe5d2cc7168",
    "name": "Denver North",
-   "score": 23
+   "score": 22
   }
  },
  {
@@ -15152,7 +15152,7 @@
   "home": {
    "sid": "2be929ef-7e3a-4018-9795-1b44c00b272c",
    "name": "Rangely",
-   "score": 55
+   "score": 54
   }
  },
  {
@@ -16778,8 +16778,8 @@
  {
   "id": "19ac9422-4812-48c3-b4c1-6af02e995f9a",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "7p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/dsst-montview-denver-vs-legacy-broomfield/12-16-2026/?c=19ac9422-4812-48c3-b4c1-6af02e995f9a",
   "interstate": false,
   "away": {
@@ -16814,19 +16814,19 @@
  {
   "id": "3d630ca5-7a5f-4ceb-be42-35920e7f60ae",
   "date": "2026-12-16",
-  "state": "contest-in-progress",
-  "details": "Live",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/banning-lewis-academy-colorado-springs-vs-sand-creek-colorado-springs/12-16-2026/?c=3d630ca5-7a5f-4ceb-be42-35920e7f60ae",
   "interstate": false,
   "away": {
    "sid": "a112e9ad-f5f5-4d59-8dbb-5faaa3831208",
    "name": "Banning Lewis Academy",
-   "score": 50
+   "score": 62
   },
   "home": {
    "sid": "849cef7b-1f6b-4b69-8bed-8c9a07bcbdb1",
    "name": "Sand Creek",
-   "score": 34
+   "score": 40
   }
  },
  {
@@ -16904,8 +16904,8 @@
  {
   "id": "7383442c-cce8-4afe-ad01-ddc2641369d7",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "7p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/denver-south-vs-smoky-hill-aurora/12-16-2026/?c=7383442c-cce8-4afe-ad01-ddc2641369d7",
   "interstate": false,
   "away": {
@@ -16958,8 +16958,8 @@
  {
   "id": "a4914e75-277d-47e0-b7de-b159e3953275",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "7p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/arrupe-jesuit-denver-vs-dsst-cedar-denver/12-16-2026/?c=a4914e75-277d-47e0-b7de-b159e3953275",
   "interstate": false,
   "away": {
@@ -16976,8 +16976,8 @@
  {
   "id": "aeb266c1-9c64-40df-b826-db7ea44a42b8",
   "date": "2026-12-16",
-  "state": "pregame",
-  "details": "7p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/englewood-vs-rocky-mountain-prep-smart-denver/12-16-2026/?c=aeb266c1-9c64-40df-b826-db7ea44a42b8",
   "interstate": false,
   "away": {
@@ -17030,8 +17030,8 @@
  {
   "id": "c45b0424-13d2-401b-bc0c-cc82d2f8431a",
   "date": "2026-12-16",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/denver-academy-of-torah-vs-two-roads-charter-school-arvada/12-16-2026/?c=c45b0424-13d2-401b-bc0c-cc82d2f8431a",
   "interstate": false,
   "away": {
@@ -20847,7 +20847,7 @@
   "id": "2ea771ce-1a68-4155-9815-66fb40d76a96",
   "date": "2027-01-05",
   "state": "pregame",
-  "details": "7p",
+  "details": "5:30p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/battle-mountain-edwards-vs-central-warriors-grand-junction/1-5-2027/?c=2ea771ce-1a68-4155-9815-66fb40d76a96",
   "interstate": false,
   "away": {
@@ -23238,6 +23238,24 @@
   }
  },
  {
+  "id": "c8f3b69d-88ca-4f84-9b73-6837a5f4d1f4",
+  "date": "2027-01-07",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/frontier-academy-greeley-vs-roosevelt-johnstown/1-7-2027/?c=c8f3b69d-88ca-4f84-9b73-6837a5f4d1f4",
+  "interstate": false,
+  "away": {
+   "sid": "71023e82-34bd-4184-b587-fbebfe64ed2f",
+   "name": "Roosevelt",
+   "score": null
+  },
+  "home": {
+   "sid": "b8047003-bcb9-4966-b8f0-b3ce4e57e0cb",
+   "name": "Frontier Academy",
+   "score": null
+  }
+ },
+ {
   "id": "d3e01f15-3b96-41b5-94c4-e9d8c364ca36",
   "date": "2027-01-07",
   "state": "pregame",
@@ -24512,6 +24530,24 @@
   "home": {
    "sid": "c7254ab3-51ba-4caf-aeab-ae703b8e0da0",
    "name": "Swink",
+   "score": null
+  }
+ },
+ {
+  "id": "af3e216a-34cb-420c-bdf6-b7e12baf69c6",
+  "date": "2027-01-08",
+  "state": "pregame",
+  "details": "7:30p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/roosevelt-johnstown-vs-skyview-academy-highlands-ranch/1-8-2027/?c=af3e216a-34cb-420c-bdf6-b7e12baf69c6",
+  "interstate": false,
+  "away": {
+   "sid": "71023e82-34bd-4184-b587-fbebfe64ed2f",
+   "name": "Roosevelt",
+   "score": null
+  },
+  "home": {
+   "sid": "6959ae45-8c1b-4019-bf62-27e827ee2223",
+   "name": "SkyView Academy",
    "score": null
   }
  },
@@ -32241,7 +32277,7 @@
   "id": "e3c9e057-9d97-4ec7-b2b9-17eb5e89ba9a",
   "date": "2027-01-16",
   "state": "pregame",
-  "details": "3p",
+  "details": "4p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/briggsdale-vs-weldon-valley-weldona/1-16-2027/?c=e3c9e057-9d97-4ec7-b2b9-17eb5e89ba9a",
   "interstate": false,
   "away": {
@@ -32828,6 +32864,24 @@
   "home": {
    "sid": "de0c0cd6-d503-4120-8840-a79993c4ac89",
    "name": "Thornton",
+   "score": null
+  }
+ },
+ {
+  "id": "2830ce61-6344-4293-8007-15c2ef02a67d",
+  "date": "2027-01-19",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/non-varsity-opponent-intl-vs-pueblo-south-co/1-19-2027/?c=2830ce61-6344-4293-8007-15c2ef02a67d",
+  "interstate": false,
+  "away": {
+   "sid": "4fc9dcd1-3d2c-4d0a-998e-4340bac0ac02",
+   "name": "Non Varsity Opponent",
+   "score": null
+  },
+  "home": {
+   "sid": "2db357ed-5384-4f2c-8cdc-0c45323859a7",
+   "name": "Pueblo South",
    "score": null
   }
  },
@@ -33915,7 +33969,7 @@
   "id": "cf498eed-5379-45d8-a32b-1b1f54376c29",
   "date": "2027-01-19",
   "state": "pregame",
-  "details": "7:30p",
+  "details": "6p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/pueblo-county-vs-pueblo-south/1-19-2027/?c=cf498eed-5379-45d8-a32b-1b1f54376c29",
   "interstate": false,
   "away": {
@@ -44258,24 +44312,6 @@
   "home": {
    "sid": "6d10ed9a-1460-4bba-9114-812cc61709d2",
    "name": "Greeley Central",
-   "score": null
-  }
- },
- {
-  "id": "5b5b9224-6ef4-47ae-86c7-44c228f7c02c",
-  "date": "2027-01-30",
-  "state": "pregame",
-  "details": "11:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/dmlk-denver-vs-gateway-aurora/1-30-2027/?c=5b5b9224-6ef4-47ae-86c7-44c228f7c02c",
-  "interstate": false,
-  "away": {
-   "sid": "a3b2f8b9-72f5-4ec1-a036-ca1d00f4f71f",
-   "name": "Gateway",
-   "score": null
-  },
-  "home": {
-   "sid": "0520b647-41a1-40f7-bae1-d294906715ea",
-   "name": "DMLK",
    "score": null
   }
  },
