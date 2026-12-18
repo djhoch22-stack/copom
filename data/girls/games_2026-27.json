@@ -18380,19 +18380,19 @@
  {
   "id": "be09724b-3689-4660-8462-6586ef7853b4",
   "date": "2026-12-17",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/gilpin-county-black-hawk-vs-platte-canyon-bailey/12-17-2026/?c=be09724b-3689-4660-8462-6586ef7853b4",
   "interstate": false,
   "away": {
    "sid": "646a705f-574d-4ba7-b033-366309da8364",
    "name": "Gilpin County",
-   "score": null
+   "score": 38
   },
   "home": {
    "sid": "2b6eca49-8ad2-4455-b995-cd1e6e3a3626",
    "name": "Platte Canyon",
-   "score": null
+   "score": 56
   }
  },
  {
@@ -20318,6 +20318,24 @@
   "home": {
    "sid": "e2419c43-4738-442a-8ce7-faaa242be730",
    "name": "Fossil Ridge",
+   "score": null
+  }
+ },
+ {
+  "id": "64d63de1-cfa6-4b36-9053-9474d330cb44",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "10a",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/arvada-vs-denver-west/12-19-2026/?c=64d63de1-cfa6-4b36-9053-9474d330cb44",
+  "interstate": false,
+  "away": {
+   "sid": "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed",
+   "name": "Denver West",
+   "score": null
+  },
+  "home": {
+   "sid": "9226a496-2bd0-40ec-bf36-ce78a7d8401d",
+   "name": "Arvada",
    "score": null
   }
  },

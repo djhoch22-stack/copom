@@ -18927,12 +18927,12 @@
   "away": {
    "sid": "75c8ee44-b8f5-41ff-beee-6ec93aec2e93",
    "name": "James Irwin",
-   "score": 69
+   "score": 63
   },
   "home": {
    "sid": "661376da-185b-4f38-91c0-e159277b146d",
    "name": "Peyton",
-   "score": 43
+   "score": 49
   }
  },
  {
@@ -22676,24 +22676,6 @@
   "home": {
    "sid": "d3069892-9507-48f1-b052-c16d16e254d0",
    "name": "Victory Prep",
-   "score": null
-  }
- },
- {
-  "id": "ce415d45-0c18-4404-a99e-f3997862609f",
-  "date": "2026-12-29",
-  "state": "pregame",
-  "details": "4p",
-  "url": "https://www.maxpreps.com/inter-state/basketball/game/gunnison-co-vs-page-az/12-29-2026/?c=ce415d45-0c18-4404-a99e-f3997862609f",
-  "interstate": true,
-  "away": {
-   "sid": "9ceed5a4-e8f9-4229-b89c-0217ec827c27",
-   "name": "Page",
-   "score": null
-  },
-  "home": {
-   "sid": "1f20d8b0-d95d-4849-a162-486747a00231",
-   "name": "Gunnison",
    "score": null
   }
  },

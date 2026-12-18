@@ -271,14 +271,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/b/0/4/b0467b55-20fc-4853-bfaf-b16fdf08da3c.gif",
   "link": "https://www.maxpreps.com/co/denver/rocky-mountain-lutheran-eagles/basketball/girls/"
  },
- "646a705f-574d-4ba7-b033-366309da8364": {
-  "id": "646a705f-574d-4ba7-b033-366309da8364",
-  "name": "Gilpin County",
-  "cls": "1A",
-  "league": "3A/2A/1A Mile High",
-  "mascot": "https://image.maxpreps.io/school-mascot/6/4/6/646a705f-574d-4ba7-b033-366309da8364.gif",
-  "link": "https://www.maxpreps.com/co/black-hawk/gilpin-county/basketball/girls/"
- },
  "afb45009-4018-45bd-80de-944f4df92977": {
   "id": "afb45009-4018-45bd-80de-944f4df92977",
   "name": "Manzanola",
@@ -302,6 +294,14 @@
   "league": null,
   "mascot": "https://image.maxpreps.io/school-mascot/f/5/8/f58b6a34-9b40-4cb3-bcee-9bf5ddfc96ad.gif",
   "link": "https://www.maxpreps.com/co/denver/denver-academy-of-torah-wolves/basketball/girls/"
+ },
+ "646a705f-574d-4ba7-b033-366309da8364": {
+  "id": "646a705f-574d-4ba7-b033-366309da8364",
+  "name": "Gilpin County",
+  "cls": "1A",
+  "league": "3A/2A/1A Mile High",
+  "mascot": "https://image.maxpreps.io/school-mascot/6/4/6/646a705f-574d-4ba7-b033-366309da8364.gif",
+  "link": "https://www.maxpreps.com/co/black-hawk/gilpin-county/basketball/girls/"
  },
  "1ab0b232-338a-47e1-88bd-165af036c94b": {
   "id": "1ab0b232-338a-47e1-88bd-165af036c94b",
@@ -695,6 +695,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/0/c/d/0cd0a830-fa27-4319-a234-f044e298526e.gif",
   "link": "https://www.maxpreps.com/co/akron/akron-rams/basketball/girls/"
  },
+ "2b6eca49-8ad2-4455-b995-cd1e6e3a3626": {
+  "id": "2b6eca49-8ad2-4455-b995-cd1e6e3a3626",
+  "name": "Platte Canyon",
+  "cls": "2A",
+  "league": "3A/2A/1A West Central",
+  "mascot": "https://image.maxpreps.io/school-mascot/2/b/6/2b6eca49-8ad2-4455-b995-cd1e6e3a3626.gif",
+  "link": "https://www.maxpreps.com/co/bailey/platte-canyon-huskies/basketball/girls/"
+ },
  "15008d05-c55e-4b9a-837d-93733ee4036a": {
   "id": "15008d05-c55e-4b9a-837d-93733ee4036a",
   "name": "Sedgwick County",
@@ -742,14 +750,6 @@
   "league": "3A/2A/1A Mile High",
   "mascot": "https://image.maxpreps.io/school-mascot/d/5/b/d5bba468-dea6-425e-accf-0419e634d356.gif",
   "link": "https://www.maxpreps.com/co/littleton/front-range-christian-falcons/basketball/girls/"
- },
- "2b6eca49-8ad2-4455-b995-cd1e6e3a3626": {
-  "id": "2b6eca49-8ad2-4455-b995-cd1e6e3a3626",
-  "name": "Platte Canyon",
-  "cls": "2A",
-  "league": "3A/2A/1A West Central",
-  "mascot": "https://image.maxpreps.io/school-mascot/2/b/6/2b6eca49-8ad2-4455-b995-cd1e6e3a3626.gif",
-  "link": "https://www.maxpreps.com/co/bailey/platte-canyon-huskies/basketball/girls/"
  },
  "d9e79a8a-dd81-4702-9546-9fa11f9122ce": {
   "id": "d9e79a8a-dd81-4702-9546-9fa11f9122ce",

@@ -951,14 +951,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/9/0/7/907cccd0-3503-449c-bce3-a0600c24a14f.gif",
   "link": "https://www.maxpreps.com/co/colorado-springs/fountain-valley-danes/basketball/"
  },
- "50f01791-7b80-4e83-8cd9-203c8f046ac4": {
-  "id": "50f01791-7b80-4e83-8cd9-203c8f046ac4",
-  "name": "Soroco",
-  "cls": "2A",
-  "league": "2A/1A Western Slope",
-  "mascot": "https://image.maxpreps.io/school-mascot/5/0/f/50f01791-7b80-4e83-8cd9-203c8f046ac4.gif",
-  "link": "https://www.maxpreps.com/co/oak-creek/soroco-rams/basketball/"
- },
  "44e8069c-0172-443c-ad3c-5fd94371116f": {
   "id": "44e8069c-0172-443c-ad3c-5fd94371116f",
   "name": "Ignacio",
@@ -1022,6 +1014,14 @@
   "league": "2A Black Forest",
   "mascot": "https://image.maxpreps.io/school-mascot/6/6/1/661376da-185b-4f38-91c0-e159277b146d.gif",
   "link": "https://www.maxpreps.com/co/peyton/peyton-panthers/basketball/"
+ },
+ "50f01791-7b80-4e83-8cd9-203c8f046ac4": {
+  "id": "50f01791-7b80-4e83-8cd9-203c8f046ac4",
+  "name": "Soroco",
+  "cls": "2A",
+  "league": "2A/1A Western Slope",
+  "mascot": "https://image.maxpreps.io/school-mascot/5/0/f/50f01791-7b80-4e83-8cd9-203c8f046ac4.gif",
+  "link": "https://www.maxpreps.com/co/oak-creek/soroco-rams/basketball/"
  },
  "29a6c238-5d46-43fa-9041-4077aa73af4a": {
   "id": "29a6c238-5d46-43fa-9041-4077aa73af4a",

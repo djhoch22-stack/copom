@@ -2,15 +2,15 @@
 "since": "2026-12-15",
 "asof": "2026-12-18",
 "copom": {
-"games": 131,
-"correct": 111,
-"mae": 10.82,
-"brier": 0.0998
+"games": 132,
+"correct": 112,
+"mae": 10.85,
+"brier": 0.1002
 },
 "packard": {
-"games": 131,
-"correct": 111,
-"mae": 10.92,
+"games": 132,
+"correct": 112,
+"mae": 10.93,
 "brier": 0.1065
 },
 "unmatched": [
