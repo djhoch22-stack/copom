@@ -17138,19 +17138,19 @@
  {
   "id": "01a0931c-6a29-41d2-8115-a6cbc14ed9ef",
   "date": "2026-12-17",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/florence-vs-gunnison/12-17-2026/?c=01a0931c-6a29-41d2-8115-a6cbc14ed9ef",
   "interstate": false,
   "away": {
    "sid": "1f20d8b0-d95d-4849-a162-486747a00231",
    "name": "Gunnison",
-   "score": null
+   "score": 52
   },
   "home": {
    "sid": "9ef4b280-6838-43fa-81ce-ba7a716ed44c",
    "name": "Florence",
-   "score": null
+   "score": 14
   }
  },
  {
@@ -17444,19 +17444,19 @@
  {
   "id": "2c282e4b-c5b5-4270-8023-b979187b37f2",
   "date": "2026-12-17",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/de-beque-vs-deer-trail/12-17-2026/?c=2c282e4b-c5b5-4270-8023-b979187b37f2",
   "interstate": false,
   "away": {
    "sid": "02dd99eb-67ab-49f7-b15c-24bbfe4905af",
    "name": "Deer Trail",
-   "score": null
+   "score": 33
   },
   "home": {
    "sid": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
    "name": "De Beque",
-   "score": null
+   "score": 39
   }
  },
  {
@@ -17775,7 +17775,7 @@
   "away": {
    "sid": "29a6c238-5d46-43fa-9041-4077aa73af4a",
    "name": "Ellicott",
-   "score": 34
+   "score": 39
   },
   "home": {
    "sid": "f2561371-e9d6-4ec1-b427-cf94926d7e9c",
@@ -17876,19 +17876,19 @@
  {
   "id": "6c0fead7-00a8-4ba7-8741-be09ce46ce17",
   "date": "2026-12-17",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/nederland-vs-union-colony-prep-greeley/12-17-2026/?c=6c0fead7-00a8-4ba7-8741-be09ce46ce17",
   "interstate": false,
   "away": {
    "sid": "7532b740-f194-4bb7-85c3-3ba2f3f54428",
    "name": "Nederland",
-   "score": null
+   "score": 63
   },
   "home": {
    "sid": "b962b27d-da29-410b-9456-aba59fed2a7a",
    "name": "Union Colony Prep",
-   "score": null
+   "score": 62
   }
  },
  {
@@ -18063,12 +18063,12 @@
   "away": {
    "sid": "f64ca37d-6116-427d-b10f-9932fe8e07fc",
    "name": "Mancos",
-   "score": 57
+   "score": 65
   },
   "home": {
    "sid": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
    "name": "De Beque",
-   "score": 16
+   "score": 35
   }
  },
  {
@@ -18405,30 +18405,30 @@
   "away": {
    "sid": "d2d05fda-8739-4ef7-a735-797b91450c95",
    "name": "Swallows Charter Academy",
-   "score": 17
+   "score": 59
   },
   "home": {
    "sid": "7ba35fec-9e5b-4e8e-839f-015b1028322b",
    "name": "Custer County",
-   "score": 34
+   "score": 39
   }
  },
  {
   "id": "ce117abf-5aae-4586-9aa2-46ad20f36e4d",
   "date": "2026-12-17",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/grand-junction-vs-montezuma-cortez/12-17-2026/?c=ce117abf-5aae-4586-9aa2-46ad20f36e4d",
   "interstate": false,
   "away": {
    "sid": "8a4fe083-6c84-4f51-b382-1162867f2ce8",
    "name": "Montezuma-Cortez",
-   "score": null
+   "score": 15
   },
   "home": {
    "sid": "336a6bcb-8a66-4538-8198-339dfe999261",
    "name": "Grand Junction",
-   "score": null
+   "score": 60
   }
  },
  {
@@ -18585,12 +18585,12 @@
   "away": {
    "sid": "5e89b8d7-695a-48de-9914-1f5de4af3f2f",
    "name": "Chaparral",
-   "score": 36
+   "score": 50
   },
   "home": {
    "sid": "db002565-071a-4747-a995-648fb965b837",
    "name": "Palisade",
-   "score": 73
+   "score": 67
   }
  },
  {

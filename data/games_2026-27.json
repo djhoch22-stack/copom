@@ -18675,12 +18675,12 @@
   "away": {
    "sid": "d2d05fda-8739-4ef7-a735-797b91450c95",
    "name": "Swallows Charter Academy",
-   "score": 57
+   "score": 59
   },
   "home": {
    "sid": "7ba35fec-9e5b-4e8e-839f-015b1028322b",
    "name": "Custer County",
-   "score": 34
+   "score": 39
   }
  },
  {
@@ -18693,7 +18693,7 @@
   "away": {
    "sid": "495b3419-9841-4502-ba6b-1aaa35b0030b",
    "name": "Steamboat Springs",
-   "score": 39
+   "score": 0
   },
   "home": {
    "sid": "a004a0e7-e21c-427d-af42-9d396202839f",
@@ -18878,7 +18878,7 @@
   "home": {
    "sid": "e9a1a770-a960-4dc8-a602-30a6844b9e19",
    "name": "Arvada West",
-   "score": 76
+   "score": 74
   }
  },
  {
@@ -19269,12 +19269,12 @@
   "away": {
    "sid": "0efc3aac-4b5a-49c4-a219-c7aa78250d14",
    "name": "D'Evelyn",
-   "score": 75
+   "score": 73
   },
   "home": {
    "sid": "39d045c4-e9d3-4481-9dcb-de5bf3e30eb1",
    "name": "Colorado Academy",
-   "score": 48
+   "score": 7
   }
  },
  {
@@ -19827,12 +19827,12 @@
   "away": {
    "sid": "02dd99eb-67ab-49f7-b15c-24bbfe4905af",
    "name": "Deer Trail",
-   "score": 65
+   "score": 33
   },
   "home": {
    "sid": "50f01791-7b80-4e83-8cd9-203c8f046ac4",
    "name": "Soroco",
-   "score": 35
+   "score": 39
   }
  },
  {
@@ -20054,19 +20054,19 @@
  {
   "id": "ff79206e-a57b-4048-bc3c-531a1d58f582",
   "date": "2026-12-17",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/de-beque-vs-mancos/12-17-2026/?c=ff79206e-a57b-4048-bc3c-531a1d58f582",
   "interstate": false,
   "away": {
    "sid": "f64ca37d-6116-427d-b10f-9932fe8e07fc",
    "name": "Mancos",
-   "score": null
+   "score": 57
   },
   "home": {
    "sid": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
    "name": "De Beque",
-   "score": null
+   "score": 51
   }
  },
  {

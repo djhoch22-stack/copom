@@ -295,14 +295,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/3/0/1/301d0984-c8bd-4040-834a-970a8978651f.gif",
   "link": "https://www.maxpreps.com/co/monte-vista/sargent-farmers/basketball/"
  },
- "02dd99eb-67ab-49f7-b15c-24bbfe4905af": {
-  "id": "02dd99eb-67ab-49f7-b15c-24bbfe4905af",
-  "name": "Deer Trail",
-  "cls": "1A",
-  "league": "2A/1A Union Pacific",
-  "mascot": "https://image.maxpreps.io/school-mascot/0/2/d/02dd99eb-67ab-49f7-b15c-24bbfe4905af.gif",
-  "link": "https://www.maxpreps.com/co/deer-trail/deer-trail-eagles/basketball/"
- },
  "101b361e-3ca6-4c72-85d4-2315c58e9271": {
   "id": "101b361e-3ca6-4c72-85d4-2315c58e9271",
   "name": "Hi-Plains",
@@ -374,6 +366,14 @@
   "league": "3A/2A/1A Mile High",
   "mascot": "https://image.maxpreps.io/school-mascot/6/4/6/646a705f-574d-4ba7-b033-366309da8364.gif",
   "link": "https://www.maxpreps.com/co/black-hawk/gilpin-county/basketball/"
+ },
+ "02dd99eb-67ab-49f7-b15c-24bbfe4905af": {
+  "id": "02dd99eb-67ab-49f7-b15c-24bbfe4905af",
+  "name": "Deer Trail",
+  "cls": "1A",
+  "league": "2A/1A Union Pacific",
+  "mascot": "https://image.maxpreps.io/school-mascot/0/2/d/02dd99eb-67ab-49f7-b15c-24bbfe4905af.gif",
+  "link": "https://www.maxpreps.com/co/deer-trail/deer-trail-eagles/basketball/"
  },
  "082a8433-9bb4-44f0-aebc-2405d777946b": {
   "id": "082a8433-9bb4-44f0-aebc-2405d777946b",
@@ -791,6 +791,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/2/2/b/22b20741-743a-4d97-8171-747f162ef9da.gif",
   "link": "https://www.maxpreps.com/co/dolores/dolores-bears/basketball/"
  },
+ "f64ca37d-6116-427d-b10f-9932fe8e07fc": {
+  "id": "f64ca37d-6116-427d-b10f-9932fe8e07fc",
+  "name": "Mancos",
+  "cls": "2A",
+  "league": "2A/1A San Juan Basin",
+  "mascot": "https://image.maxpreps.io/school-mascot/f/6/4/f64ca37d-6116-427d-b10f-9932fe8e07fc.gif",
+  "link": "https://www.maxpreps.com/co/mancos/mancos-bluejays/basketball/"
+ },
  "e698c6fa-4ba4-4dba-840d-fb424be64465": {
   "id": "e698c6fa-4ba4-4dba-840d-fb424be64465",
   "name": "Trinidad",
@@ -847,14 +855,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/3/e/8/3e8a7e44-0351-4fc0-b491-49565ac1fdf8.gif",
   "link": "https://www.maxpreps.com/co/golden/golden-view-classical-academy-sentinels/basketball/"
  },
- "f64ca37d-6116-427d-b10f-9932fe8e07fc": {
-  "id": "f64ca37d-6116-427d-b10f-9932fe8e07fc",
-  "name": "Mancos",
-  "cls": "2A",
-  "league": "2A/1A San Juan Basin",
-  "mascot": "https://image.maxpreps.io/school-mascot/f/6/4/f64ca37d-6116-427d-b10f-9932fe8e07fc.gif",
-  "link": "https://www.maxpreps.com/co/mancos/mancos-bluejays/basketball/"
- },
  "6ea529bd-efc2-4bf1-bc84-6a18d165cb78": {
   "id": "6ea529bd-efc2-4bf1-bc84-6a18d165cb78",
   "name": "Burlington",
@@ -862,6 +862,14 @@
   "league": "2A/1A Union Pacific",
   "mascot": "https://image.maxpreps.io/school-mascot/6/e/a/6ea529bd-efc2-4bf1-bc84-6a18d165cb78.gif",
   "link": "https://www.maxpreps.com/co/burlington/burlington-cougars/basketball/"
+ },
+ "50f01791-7b80-4e83-8cd9-203c8f046ac4": {
+  "id": "50f01791-7b80-4e83-8cd9-203c8f046ac4",
+  "name": "Soroco",
+  "cls": "2A",
+  "league": "2A/1A Western Slope",
+  "mascot": "https://image.maxpreps.io/school-mascot/5/0/f/50f01791-7b80-4e83-8cd9-203c8f046ac4.gif",
+  "link": "https://www.maxpreps.com/co/oak-creek/soroco-rams/basketball/"
  },
  "15008d05-c55e-4b9a-837d-93733ee4036a": {
   "id": "15008d05-c55e-4b9a-837d-93733ee4036a",
@@ -1014,14 +1022,6 @@
   "league": "2A Black Forest",
   "mascot": "https://image.maxpreps.io/school-mascot/6/6/1/661376da-185b-4f38-91c0-e159277b146d.gif",
   "link": "https://www.maxpreps.com/co/peyton/peyton-panthers/basketball/"
- },
- "50f01791-7b80-4e83-8cd9-203c8f046ac4": {
-  "id": "50f01791-7b80-4e83-8cd9-203c8f046ac4",
-  "name": "Soroco",
-  "cls": "2A",
-  "league": "2A/1A Western Slope",
-  "mascot": "https://image.maxpreps.io/school-mascot/5/0/f/50f01791-7b80-4e83-8cd9-203c8f046ac4.gif",
-  "link": "https://www.maxpreps.com/co/oak-creek/soroco-rams/basketball/"
  },
  "29a6c238-5d46-43fa-9041-4077aa73af4a": {
   "id": "29a6c238-5d46-43fa-9041-4077aa73af4a",
