@@ -17235,12 +17235,12 @@
   "away": {
    "sid": "b303b39e-a21a-4d1b-966b-06ff7ea48318",
    "name": "DSST: Green Valley Ranch",
-   "score": 127
+   "score": 42
   },
   "home": {
    "sid": "ff460529-7a6f-407c-a50c-f113563a2420",
    "name": "Adams City",
-   "score": 130
+   "score": 41
   }
  },
  {
@@ -17498,19 +17498,19 @@
  {
   "id": "36a8820d-aad8-4d72-8ab5-a287f689e40e",
   "date": "2026-12-17",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/kim-branson-vs-swink/12-17-2026/?c=36a8820d-aad8-4d72-8ab5-a287f689e40e",
   "interstate": false,
   "away": {
    "sid": "664dc4ac-b9e6-4afc-931e-5b2b0022938f",
    "name": "Kim/Branson",
-   "score": null
+   "score": 49
   },
   "home": {
    "sid": "c7254ab3-51ba-4caf-aeab-ae703b8e0da0",
    "name": "Swink",
-   "score": null
+   "score": 49
   }
  },
  {
@@ -18056,19 +18056,19 @@
  {
   "id": "810ec3f5-94ee-4e5b-a09b-9e3dd4ec7a73",
   "date": "2026-12-17",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/de-beque-vs-mancos/12-17-2026/?c=810ec3f5-94ee-4e5b-a09b-9e3dd4ec7a73",
   "interstate": false,
   "away": {
    "sid": "f64ca37d-6116-427d-b10f-9932fe8e07fc",
    "name": "Mancos",
-   "score": null
+   "score": 57
   },
   "home": {
    "sid": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
    "name": "De Beque",
-   "score": null
+   "score": 16
   }
  },
  {
@@ -19807,13 +19807,13 @@
   "url": "https://www.maxpreps.com/co/basketball/girls/game/granada-vs-mcclave/12-18-2026/?c=ce989712-25c5-4ec6-ae99-9494f4834b61",
   "interstate": false,
   "away": {
-   "sid": "81f93bab-1d9f-47d9-b02c-d93529c2be16",
-   "name": "Granada",
+   "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
+   "name": "McClave",
    "score": null
   },
   "home": {
-   "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
-   "name": "McClave",
+   "sid": "81f93bab-1d9f-47d9-b02c-d93529c2be16",
+   "name": "Granada",
    "score": null
   }
  },
