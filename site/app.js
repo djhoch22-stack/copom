@@ -263,11 +263,14 @@
       '<p class="meta" style="margin-top:10px">“n” marks a neutral site (no home-court edge); a tournament host keeps home court. Finals show the last projection made before game day. Games against out-of-state or unclassified opponents are unrated.</p>';
   }
 
-  function gameCard(g) {
+  // rkCls: when set (e.g. "4A"), show each team's class rank instead of its state rank; teams from
+  // another class get a small class tag so their number reads as that class's rank
+  function gameCard(g, rkCls) {
     var a = T[g.a], h = T[g.h], fin = g.st === "F", pj = g.pj;
     var aw = fin && g.as > g.hs, hw = fin && g.hs > g.as;
     function row(t, id, nm, sc, win, p) {
-      return '<div class="row ' + (fin ? (win ? "win" : "lose") : "") + '"><span class="rk">' + (t ? t.rank : "") + "</span>" + logo(t) + '<span class="nm">' + teamLink(id, nm) + "</span>" +
+      var rk = t ? (rkCls ? t.crank : t.rank) : "", tag = t && rkCls && t.cls !== rkCls ? '<span class="cls" title="' + t.cls + ' rank">' + t.cls + "</span>" : "";
+      return '<div class="row ' + (fin ? (win ? "win" : "lose") : "") + '"><span class="rk"' + (t ? ' title="' + (rkCls ? t.cls + " rank" : "State rank") + '"' : "") + ">" + rk + "</span>" + logo(t) + '<span class="nm">' + teamLink(id, nm) + "</span>" + tag +
         (pj ? '<span class="wp">' + pct(p) + "</span>" : "") + '<span class="sc">' + (fin ? sc : pj ? (id === g.h ? pj.hs : pj.as) : "") + "</span></div>";
     }
     var foot = fin ? "Final" : g.st === "S" ? esc(g.t || "Scheduled") : "No score reported";
@@ -289,8 +292,10 @@
     var today = D.meta.asof, date = p.get("date");
     if (!date) { date = dates.filter(function (d) { return d >= today; })[0] || dates[dates.length - 1]; }
     var cls = CLASSES.indexOf(p.get("class")) >= 0 ? p.get("class") : "";
+    var byClass = !!cls && p.get("rank") !== "state";      // a class filter shows class ranks unless State rank is picked
     function inCls(id) { return !cls || (T[id] && T[id].cls === cls); }
-    function url(d, c) { return P + "/?view=scoreboard&date=" + d + (c ? "&class=" + c : ""); }
+    function url(d, c, st) { return P + "/?view=scoreboard&date=" + d + (c ? "&class=" + c + (st ? "&rank=state" : "") : ""); }
+    var keepSt = !byClass;
     var dayAll = D.games.filter(function (g) { return g.date === date && g.a && g.h; });
     var gs = dayAll.filter(function (g) { return inCls(g.a) || inCls(g.h); });
     // order: best-ranked team in the game (state rank; within the selected class when filtering)
@@ -306,14 +311,20 @@
     main.innerHTML = '<p class="kicker">Scoreboard</p><h1>' + fmtDate(date, true) + "</h1>" +
       '<div class="date-nav"><button id="pv"' + (prev ? "" : " disabled") + '>‹ Prev</button><input type="date" id="dp" value="' + date + '"><button id="nx"' + (next ? "" : " disabled") + '>Next ›</button>' +
       '<div class="seg" id="sbCls"><button data-c=""' + (cls ? "" : ' class="on"') + '>All</button>' + CLASSES.map(function (c) { return '<button data-c="' + c + '"' + (c === cls ? ' class="on"' : "") + ">" + c + "</button>"; }).join("") + "</div>" +
+      (cls ? '<div class="seg" id="sbRk" title="Which ranking to show"><button data-m="state"' + (byClass ? "" : ' class="on"') + '>State rank</button><button data-m="class"' + (byClass ? ' class="on"' : "") + ">" + cls + " rank</button></div>" : "") +
       '<span class="meta">' + gs.length + (cls ? " game" + (gs.length === 1 ? "" : "s") + " involving " + cls + " teams" : " Colorado matchup" + (gs.length === 1 ? "" : "s")) + (other ? " · " + other + " vs out-of-state/unclassified" : "") + (fins.length ? " · favorites " + right + "–" + (fins.length - right) : "") + "</span></div>" +
-      (gs.length ? '<div class="games">' + gs.map(gameCard).join("") + "</div>" : '<p class="empty">' + (cls && dayAll.length ? "No " + cls + " games on this date." : "No games between Colorado teams on this date.") + "</p>");
-    document.getElementById("pv").onclick = function () { if (prev) go(url(prev, cls)); };
-    document.getElementById("nx").onclick = function () { if (next) go(url(next, cls)); };
-    document.getElementById("dp").onchange = function (e) { if (e.target.value) go(url(e.target.value, cls)); };
+      (gs.length ? '<div class="games">' + gs.map(function (g) { return gameCard(g, byClass ? cls : ""); }).join("") + "</div>" : '<p class="empty">' + (cls && dayAll.length ? "No " + cls + " games on this date." : "No games between Colorado teams on this date.") + "</p>");
+    document.getElementById("pv").onclick = function () { if (prev) go(url(prev, cls, keepSt)); };
+    document.getElementById("nx").onclick = function () { if (next) go(url(next, cls, keepSt)); };
+    document.getElementById("dp").onchange = function (e) { if (e.target.value) go(url(e.target.value, cls, keepSt)); };
     document.getElementById("sbCls").onclick = function (e) {
       var b = e.target.closest("button"); if (!b) return;
-      history.replaceState(null, "", url(date, b.dataset.c)); viewScoreboard();
+      history.replaceState(null, "", url(date, b.dataset.c, keepSt)); viewScoreboard();
+    };
+    var sbRk = document.getElementById("sbRk");
+    if (sbRk) sbRk.onclick = function (e) {
+      var b = e.target.closest("button"); if (!b) return;
+      history.replaceState(null, "", url(date, cls, b.dataset.m === "state")); viewScoreboard();
     };
   }
 
