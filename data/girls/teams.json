@@ -95,14 +95,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/3/0/7/307652eb-ea8d-4342-bf71-e921f0ddbbbb.gif",
   "link": "https://www.maxpreps.com/co/littleton/chesterton-academy-of-our-lady-of-victory-knights/basketball/girls/"
  },
- "0880525a-5931-4425-a1d8-4351b2f38f57": {
-  "id": "0880525a-5931-4425-a1d8-4351b2f38f57",
-  "name": "Genoa-Hugo/Karval",
-  "cls": "1A",
-  "league": "2A/1A Union Pacific",
-  "mascot": "https://image.maxpreps.io/school-mascot/0/8/8/0880525a-5931-4425-a1d8-4351b2f38f57.gif",
-  "link": "https://www.maxpreps.com/co/hugo/genoa-hugo-karval-pirates/basketball/girls/"
- },
  "c31fd22c-3b94-466b-8fbf-b30b6c3bfb14": {
   "id": "c31fd22c-3b94-466b-8fbf-b30b6c3bfb14",
   "name": "Weldon Valley",
@@ -127,6 +119,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/a/a/b/aab08346-2648-403c-8a98-4e43fece39a5.gif",
   "link": "https://www.maxpreps.com/co/eads/eads-eagles/basketball/girls/"
  },
+ "f1576c33-7ec2-472c-9f3f-350e260f9a29": {
+  "id": "f1576c33-7ec2-472c-9f3f-350e260f9a29",
+  "name": "Flagler",
+  "cls": "1A",
+  "league": "2A/1A Union Pacific",
+  "mascot": "https://image.maxpreps.io/school-mascot/f/1/5/f1576c33-7ec2-472c-9f3f-350e260f9a29.gif",
+  "link": "https://www.maxpreps.com/co/flagler/flagler-panthers/basketball/girls/"
+ },
  "c7254ab3-51ba-4caf-aeab-ae703b8e0da0": {
   "id": "c7254ab3-51ba-4caf-aeab-ae703b8e0da0",
   "name": "Swink",
@@ -134,6 +134,14 @@
   "league": "1A High Plains",
   "mascot": "https://image.maxpreps.io/school-mascot/c/7/2/c7254ab3-51ba-4caf-aeab-ae703b8e0da0.gif",
   "link": "https://www.maxpreps.com/co/swink/swink-lions/basketball/girls/"
+ },
+ "0880525a-5931-4425-a1d8-4351b2f38f57": {
+  "id": "0880525a-5931-4425-a1d8-4351b2f38f57",
+  "name": "Genoa-Hugo/Karval",
+  "cls": "1A",
+  "league": "2A/1A Union Pacific",
+  "mascot": "https://image.maxpreps.io/school-mascot/0/8/8/0880525a-5931-4425-a1d8-4351b2f38f57.gif",
+  "link": "https://www.maxpreps.com/co/hugo/genoa-hugo-karval-pirates/basketball/girls/"
  },
  "664dc4ac-b9e6-4afc-931e-5b2b0022938f": {
   "id": "664dc4ac-b9e6-4afc-931e-5b2b0022938f",
@@ -150,14 +158,6 @@
   "league": "1A North Central",
   "mascot": "https://image.maxpreps.io/school-mascot/e/6/0/e60114a8-dadb-4ba9-b3ee-c2bf4c8b6e30.gif",
   "link": "https://www.maxpreps.com/co/briggsdale/briggsdale-falcons/basketball/girls/"
- },
- "f1576c33-7ec2-472c-9f3f-350e260f9a29": {
-  "id": "f1576c33-7ec2-472c-9f3f-350e260f9a29",
-  "name": "Flagler",
-  "cls": "1A",
-  "league": "2A/1A Union Pacific",
-  "mascot": "https://image.maxpreps.io/school-mascot/f/1/5/f1576c33-7ec2-472c-9f3f-350e260f9a29.gif",
-  "link": "https://www.maxpreps.com/co/flagler/flagler-panthers/basketball/girls/"
  },
  "8366109f-c3a4-48fc-95f6-b7ac13682546": {
   "id": "8366109f-c3a4-48fc-95f6-b7ac13682546",
@@ -255,14 +255,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/5/a/c/5acbfcf9-3e61-4d32-a75d-41bc48731b52.gif",
   "link": "https://www.maxpreps.com/co/dove-creek/dove-creek-bulldogs/basketball/girls/"
  },
- "02dd99eb-67ab-49f7-b15c-24bbfe4905af": {
-  "id": "02dd99eb-67ab-49f7-b15c-24bbfe4905af",
-  "name": "Deer Trail",
-  "cls": "1A",
-  "league": "2A/1A Union Pacific",
-  "mascot": "https://image.maxpreps.io/school-mascot/0/2/d/02dd99eb-67ab-49f7-b15c-24bbfe4905af.gif",
-  "link": "https://www.maxpreps.com/co/deer-trail/deer-trail-eagles/basketball/girls/"
- },
  "63cba988-8f8e-429e-9cb0-7fb99be9e1d3": {
   "id": "63cba988-8f8e-429e-9cb0-7fb99be9e1d3",
   "name": "North Park",
@@ -319,6 +311,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/f/2/5/f2561371-e9d6-4ec1-b427-cf94926d7e9c.gif",
   "link": "https://www.maxpreps.com/co/colorado-springs/hanover-hornets/basketball/girls/"
  },
+ "f3b1ae9e-b185-4b4e-8dc0-02143acaab61": {
+  "id": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
+  "name": "De Beque",
+  "cls": "1A",
+  "league": "2A/1A Western Slope",
+  "mascot": "https://image.maxpreps.io/school-mascot/f/3/b/f3b1ae9e-b185-4b4e-8dc0-02143acaab61.gif",
+  "link": "https://www.maxpreps.com/co/de-beque/de-beque-dragons/basketball/girls/"
+ },
  "f58b6a34-9b40-4cb3-bcee-9bf5ddfc96ad": {
   "id": "f58b6a34-9b40-4cb3-bcee-9bf5ddfc96ad",
   "name": "Denver Academy of Torah",
@@ -326,6 +326,14 @@
   "league": null,
   "mascot": "https://image.maxpreps.io/school-mascot/f/5/8/f58b6a34-9b40-4cb3-bcee-9bf5ddfc96ad.gif",
   "link": "https://www.maxpreps.com/co/denver/denver-academy-of-torah-wolves/basketball/girls/"
+ },
+ "02dd99eb-67ab-49f7-b15c-24bbfe4905af": {
+  "id": "02dd99eb-67ab-49f7-b15c-24bbfe4905af",
+  "name": "Deer Trail",
+  "cls": "1A",
+  "league": "2A/1A Union Pacific",
+  "mascot": "https://image.maxpreps.io/school-mascot/0/2/d/02dd99eb-67ab-49f7-b15c-24bbfe4905af.gif",
+  "link": "https://www.maxpreps.com/co/deer-trail/deer-trail-eagles/basketball/girls/"
  },
  "646a705f-574d-4ba7-b033-366309da8364": {
   "id": "646a705f-574d-4ba7-b033-366309da8364",
@@ -342,14 +350,6 @@
   "league": "2A/1A San Juan Basin",
   "mascot": "https://image.maxpreps.io/school-mascot/0/d/b/0db63b31-efd9-42ec-8690-6d41cfd6c57b.gif",
   "link": "https://www.maxpreps.com/co/ouray/ouray-trojans/basketball/girls/"
- },
- "f3b1ae9e-b185-4b4e-8dc0-02143acaab61": {
-  "id": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
-  "name": "De Beque",
-  "cls": "1A",
-  "league": "2A/1A Western Slope",
-  "mascot": "https://image.maxpreps.io/school-mascot/f/3/b/f3b1ae9e-b185-4b4e-8dc0-02143acaab61.gif",
-  "link": "https://www.maxpreps.com/co/de-beque/de-beque-dragons/basketball/girls/"
  },
  "185a9fef-024c-49ca-8a50-aecf832c4bd4": {
   "id": "185a9fef-024c-49ca-8a50-aecf832c4bd4",

@@ -19586,19 +19586,19 @@
  {
   "id": "a51a0103-5808-47ce-b3d1-3aae3576b13e",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/de-beque-vs-deer-trail/12-18-2026/?c=a51a0103-5808-47ce-b3d1-3aae3576b13e",
   "interstate": false,
   "away": {
    "sid": "02dd99eb-67ab-49f7-b15c-24bbfe4905af",
    "name": "Deer Trail",
-   "score": null
+   "score": 24
   },
   "home": {
    "sid": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
    "name": "De Beque",
-   "score": null
+   "score": 44
   }
  },
  {
@@ -19784,19 +19784,19 @@
  {
   "id": "bd48cd81-c433-4c01-bc10-05c6ef8af690",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/flagler-vs-genoa-hugo-karval/12-18-2026/?c=bd48cd81-c433-4c01-bc10-05c6ef8af690",
   "interstate": false,
   "away": {
    "sid": "0880525a-5931-4425-a1d8-4351b2f38f57",
    "name": "Genoa-Hugo/Karval",
-   "score": null
+   "score": 32
   },
   "home": {
    "sid": "f1576c33-7ec2-472c-9f3f-350e260f9a29",
    "name": "Flagler",
-   "score": null
+   "score": 42
   }
  },
  {

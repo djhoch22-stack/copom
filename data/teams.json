@@ -287,14 +287,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/3/a/1/3a1fea54-4bca-4e89-adae-4193b6958941.gif",
   "link": "https://www.maxpreps.com/co/cheraw/cheraw-wolverines/basketball/"
  },
- "301d0984-c8bd-4040-834a-970a8978651f": {
-  "id": "301d0984-c8bd-4040-834a-970a8978651f",
-  "name": "Sargent",
-  "cls": "1A",
-  "league": "1A Southern Peaks",
-  "mascot": "https://image.maxpreps.io/school-mascot/3/0/1/301d0984-c8bd-4040-834a-970a8978651f.gif",
-  "link": "https://www.maxpreps.com/co/monte-vista/sargent-farmers/basketball/"
- },
  "02dd99eb-67ab-49f7-b15c-24bbfe4905af": {
   "id": "02dd99eb-67ab-49f7-b15c-24bbfe4905af",
   "name": "Deer Trail",
@@ -302,6 +294,14 @@
   "league": "2A/1A Union Pacific",
   "mascot": "https://image.maxpreps.io/school-mascot/0/2/d/02dd99eb-67ab-49f7-b15c-24bbfe4905af.gif",
   "link": "https://www.maxpreps.com/co/deer-trail/deer-trail-eagles/basketball/"
+ },
+ "301d0984-c8bd-4040-834a-970a8978651f": {
+  "id": "301d0984-c8bd-4040-834a-970a8978651f",
+  "name": "Sargent",
+  "cls": "1A",
+  "league": "1A Southern Peaks",
+  "mascot": "https://image.maxpreps.io/school-mascot/3/0/1/301d0984-c8bd-4040-834a-970a8978651f.gif",
+  "link": "https://www.maxpreps.com/co/monte-vista/sargent-farmers/basketball/"
  },
  "53bc8be1-e5f1-4012-a932-2b94094b0403": {
   "id": "53bc8be1-e5f1-4012-a932-2b94094b0403",
@@ -967,6 +967,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/0/c/d/0cd0a830-fa27-4319-a234-f044e298526e.gif",
   "link": "https://www.maxpreps.com/co/akron/akron-rams/basketball/"
  },
+ "385c621e-cdd8-4a34-99fa-c6554b376899": {
+  "id": "385c621e-cdd8-4a34-99fa-c6554b376899",
+  "name": "Del Norte",
+  "cls": "2A",
+  "league": "2A Southern Peaks",
+  "mascot": "https://image.maxpreps.io/school-mascot/3/8/5/385c621e-cdd8-4a34-99fa-c6554b376899.gif",
+  "link": "https://www.maxpreps.com/co/del-norte/del-norte-tigers/basketball/"
+ },
  "f9e97af5-5eca-409a-95e4-078dcf85f684": {
   "id": "f9e97af5-5eca-409a-95e4-078dcf85f684",
   "name": "Denver Academy",
@@ -1046,14 +1054,6 @@
   "league": "3A/2A/1A Mile High",
   "mascot": "https://image.maxpreps.io/school-mascot/d/b/4/db4e8a5e-955a-460e-b27f-dbdc2ec70716.gif",
   "link": "https://www.maxpreps.com/co/westminster/belleview-christian-bruins/basketball/"
- },
- "385c621e-cdd8-4a34-99fa-c6554b376899": {
-  "id": "385c621e-cdd8-4a34-99fa-c6554b376899",
-  "name": "Del Norte",
-  "cls": "2A",
-  "league": "2A Southern Peaks",
-  "mascot": "https://image.maxpreps.io/school-mascot/3/8/5/385c621e-cdd8-4a34-99fa-c6554b376899.gif",
-  "link": "https://www.maxpreps.com/co/del-norte/del-norte-tigers/basketball/"
  },
  "d9e79a8a-dd81-4702-9546-9fa11f9122ce": {
   "id": "d9e79a8a-dd81-4702-9546-9fa11f9122ce",
