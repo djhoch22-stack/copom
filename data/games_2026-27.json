@@ -19244,19 +19244,19 @@
  {
   "id": "8258160a-a846-4ad3-96ae-f6d89541c506",
   "date": "2026-12-17",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/aspen-vs-valor-christian-highlands-ranch/12-17-2026/?c=8258160a-a846-4ad3-96ae-f6d89541c506",
   "interstate": false,
   "away": {
    "sid": "50ae4f98-6f32-4a0c-984c-9048782fd06a",
    "name": "Aspen",
-   "score": null
+   "score": 23
   },
   "home": {
    "sid": "84cca0c4-525c-4db8-bf1f-e1647ab540c2",
    "name": "Valor Christian",
-   "score": null
+   "score": 56
   }
  },
  {
@@ -20061,7 +20061,7 @@
   "away": {
    "sid": "f64ca37d-6116-427d-b10f-9932fe8e07fc",
    "name": "Mancos",
-   "score": 57
+   "score": 53
   },
   "home": {
    "sid": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
@@ -20072,8 +20072,8 @@
  {
   "id": "03b89c67-e971-4c29-8bb4-e74f9dcaa178",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/ambleside-centennial-vs-stead-commerce-city/12-18-2026/?c=03b89c67-e971-4c29-8bb4-e74f9dcaa178",
   "interstate": false,
   "away": {
@@ -20090,62 +20090,62 @@
  {
   "id": "03be8319-d071-4baa-81a1-85dfb9da1525",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "5:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/castle-view-castle-rock-vs-pueblo-county/12-18-2026/?c=03be8319-d071-4baa-81a1-85dfb9da1525",
   "interstate": false,
   "away": {
    "sid": "a930e9ea-e68b-4bc7-9349-355dd84fbc2a",
    "name": "Castle View",
-   "score": null
+   "score": 2
   },
   "home": {
    "sid": "4a52a63c-4370-4a3f-9d6b-d366133e1856",
    "name": "Pueblo County",
-   "score": null
+   "score": 14
   }
  },
  {
   "id": "056ed08c-94ef-4a83-85eb-1297c79b1100",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "5:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/colorado-springs-christian-vs-forge-christian-eagles-arvada/12-18-2026/?c=056ed08c-94ef-4a83-85eb-1297c79b1100",
   "interstate": false,
   "away": {
    "sid": "d2f9099d-71dc-4d11-a6f9-51ae89924180",
    "name": "Forge Christian",
-   "score": null
+   "score": 64
   },
   "home": {
    "sid": "129ee3dd-eb92-4ccc-9090-935f79349349",
    "name": "Colorado Springs Christian",
-   "score": null
+   "score": 49
   }
  },
  {
   "id": "06f7b2ec-124e-4ffd-9ce9-11b3fc77936d",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/highland-ault-vs-limon/12-18-2026/?c=06f7b2ec-124e-4ffd-9ce9-11b3fc77936d",
   "interstate": false,
   "away": {
    "sid": "f65a891f-44c2-4e99-9cbe-38ba58674134",
    "name": "Limon",
-   "score": null
+   "score": 74
   },
   "home": {
    "sid": "fff45abb-61d8-4dcf-a567-4ad9c49176f0",
    "name": "Highland",
-   "score": null
+   "score": 64
   }
  },
  {
   "id": "08c90a97-6baf-460f-8089-cffbd6b8d9e1",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/flagler-vs-genoa-hugo-karval/12-18-2026/?c=08c90a97-6baf-460f-8089-cffbd6b8d9e1",
   "interstate": false,
   "away": {
@@ -20162,8 +20162,8 @@
  {
   "id": "135b80c3-b1d4-4bbc-8cf7-f564c0cafdfb",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "9:30p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/denver-east-co-vs-santa-barbara-ca/12-18-2026/?c=135b80c3-b1d4-4bbc-8cf7-f564c0cafdfb",
   "interstate": true,
   "away": {
@@ -20180,62 +20180,62 @@
  {
   "id": "1538bd0e-7ea7-4999-ab07-888e6088d875",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/pomona-arvada-vs-thomas-maclaren-school-colorado-springs/12-18-2026/?c=1538bd0e-7ea7-4999-ab07-888e6088d875",
   "interstate": false,
   "away": {
    "sid": "b5735eab-c12c-4f90-a34f-48a3692e1b12",
    "name": "Thomas MacLaren School",
-   "score": null
+   "score": 34
   },
   "home": {
    "sid": "4005c12f-c995-4b7d-b0e4-8176c750e898",
    "name": "Pomona",
-   "score": null
+   "score": 38
   }
  },
  {
   "id": "1547e751-d6a3-488e-ac75-3ccc35e963af",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/belleview-christian-westminster-vs-st-john-paul-the-great-denver/12-18-2026/?c=1547e751-d6a3-488e-ac75-3ccc35e963af",
   "interstate": false,
   "away": {
    "sid": "348e72c4-07e4-4fa2-98e3-5534077b1538",
    "name": "St. John Paul the Great",
-   "score": null
+   "score": 60
   },
   "home": {
    "sid": "db4e8a5e-955a-460e-b27f-dbdc2ec70716",
    "name": "Belleview Christian",
-   "score": null
+   "score": 49
   }
  },
  {
   "id": "154a8f1f-8082-4248-8c72-07e70916ad50",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/pagosa-springs-vs-steamboat-springs/12-18-2026/?c=154a8f1f-8082-4248-8c72-07e70916ad50",
   "interstate": false,
   "away": {
    "sid": "1b21f2d3-5afb-48c7-9ee1-ce6ab02b3d6e",
    "name": "Pagosa Springs",
-   "score": null
+   "score": 40
   },
   "home": {
    "sid": "495b3419-9841-4502-ba6b-1aaa35b0030b",
    "name": "Steamboat Springs",
-   "score": null
+   "score": 48
   }
  },
  {
   "id": "178a196b-572e-44c2-9169-f19a197ef078",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "6:30p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/caprock-academy-grand-junction-vs-ridgway/12-18-2026/?c=178a196b-572e-44c2-9169-f19a197ef078",
   "interstate": false,
   "away": {
@@ -20270,36 +20270,54 @@
  {
   "id": "1bff5efc-e265-41c0-adef-1e49d4799faa",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/dsst-cedar-denver-vs-vanguard-classical-east-aurora/12-18-2026/?c=1bff5efc-e265-41c0-adef-1e49d4799faa",
   "interstate": false,
   "away": {
    "sid": "09e0002c-a37b-44a2-ad59-de82d9c707fe",
    "name": "DSST: Cedar",
-   "score": null
+   "score": 49
   },
   "home": {
    "sid": "7daaf163-a196-4d0a-8b4f-070942619832",
    "name": "Vanguard Classical East",
-   "score": null
+   "score": 79
   }
  },
  {
   "id": "1ce537a2-349c-44db-9fbd-2571f222d514",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/denver-south-co-vs-murrieta-mesa-ca/12-18-2026/?c=1ce537a2-349c-44db-9fbd-2571f222d514",
   "interstate": true,
   "away": {
    "sid": "b2bf3d36-75c3-454e-8032-ae64e2650135",
    "name": "Murrieta Mesa",
-   "score": null
+   "score": 76
   },
   "home": {
    "sid": "8652eb31-dee7-499a-b972-bc26602ee015",
    "name": "Denver South",
+   "score": 51
+  }
+ },
+ {
+  "id": "20e384c7-95ea-43f1-b330-92b12d19c354",
+  "date": "2026-12-18",
+  "state": "score-not-reported",
+  "details": "Missing score",
+  "url": "https://www.maxpreps.com/co/basketball/game/haxtun-vs-prairie-new-raymer/12-18-2026/?c=20e384c7-95ea-43f1-b330-92b12d19c354",
+  "interstate": false,
+  "away": {
+   "sid": "cf3b27bb-2400-4496-a9e0-019be9b93ca1",
+   "name": "Prairie",
+   "score": null
+  },
+  "home": {
+   "sid": "140b4d76-5705-4404-874b-285e01cda680",
+   "name": "Haxtun",
    "score": null
   }
  },
@@ -20324,127 +20342,127 @@
  {
   "id": "2891783c-6dfd-4c11-bc32-5fe6478b9584",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/bear-creek-lakewood-vs-george-washington-denver/12-18-2026/?c=2891783c-6dfd-4c11-bc32-5fe6478b9584",
   "interstate": false,
   "away": {
    "sid": "e9f52206-8619-4d0d-b3a0-fae002eb05a6",
    "name": "George Washington",
-   "score": null
+   "score": 82
   },
   "home": {
    "sid": "b1243bb8-19b0-44dd-b02b-13dd58eee073",
    "name": "Bear Creek",
-   "score": null
+   "score": 49
   }
  },
  {
   "id": "2bd263eb-2299-4599-8b8c-3caa11529ef7",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "6:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/broomfield-bald-eagle-co-vs-canutillo-tx/12-18-2026/?c=2bd263eb-2299-4599-8b8c-3caa11529ef7",
   "interstate": true,
   "away": {
    "sid": "b4713352-a2cb-4bfe-949a-edbe500f9b29",
    "name": "Canutillo",
-   "score": null
+   "score": 34
   },
   "home": {
    "sid": "e7b8ecd0-c030-4884-a63a-4fe4ff55b783",
    "name": "Broomfield",
-   "score": null
+   "score": 62
   }
  },
  {
   "id": "2c73fc40-775d-4aa2-911e-d331de305bfd",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "8:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/holyoke-vs-merino/12-18-2026/?c=2c73fc40-775d-4aa2-911e-d331de305bfd",
   "interstate": false,
   "away": {
    "sid": "f3e3af9b-7d82-4bb1-95a6-05118a0d2442",
    "name": "Merino",
-   "score": null
+   "score": 67
   },
   "home": {
    "sid": "8ed24c52-d56c-4f00-bb15-de52fe3ac72f",
    "name": "Holyoke",
-   "score": null
+   "score": 23
   }
  },
  {
   "id": "2f1802a6-aa88-4f07-8556-e7e82406c85b",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/central-warriors-grand-junction-vs-ponderosa-jaguars-parker/12-18-2026/?c=2f1802a6-aa88-4f07-8556-e7e82406c85b",
   "interstate": false,
   "away": {
    "sid": "43f3ab55-3671-4600-a263-d4a7a399837e",
    "name": "Grand Junction Central",
-   "score": null
+   "score": 46
   },
   "home": {
    "sid": "b546dc91-9e87-490c-888f-53ffb790475e",
    "name": "Ponderosa",
-   "score": null
+   "score": 51
   }
  },
  {
   "id": "359e9e86-8106-4cd3-95cd-09046c3dd37c",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "6:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/ouray-vs-plateau-valley-collbran/12-18-2026/?c=359e9e86-8106-4cd3-95cd-09046c3dd37c",
   "interstate": false,
   "away": {
    "sid": "9f15b66c-6dc0-41a0-80e0-be8d346e5e6d",
    "name": "Plateau Valley",
-   "score": null
+   "score": 66
   },
   "home": {
    "sid": "0db63b31-efd9-42ec-8690-6d41cfd6c57b",
    "name": "Ouray",
-   "score": null
+   "score": 37
   }
  },
  {
   "id": "37eaf3c9-fd68-4a2b-a622-db1ee3e97cb1",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/elbert-vs-evangel-christian-academy-colorado-springs/12-18-2026/?c=37eaf3c9-fd68-4a2b-a622-db1ee3e97cb1",
   "interstate": false,
   "away": {
    "sid": "3747e998-d7dc-41ce-bca3-a15fa7f239c6",
    "name": "Evangel Christian Academy",
-   "score": null
+   "score": 70
   },
   "home": {
    "sid": "7071fa44-7ae6-48cd-a82c-fd17d8ffc042",
    "name": "Elbert",
-   "score": null
+   "score": 35
   }
  },
  {
   "id": "39004ac3-e9af-4e0d-af2f-2f608d795ea2",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/liberty-common-fort-collins-vs-timnath/12-18-2026/?c=39004ac3-e9af-4e0d-af2f-2f608d795ea2",
   "interstate": false,
   "away": {
    "sid": "07cf77d1-0a30-44f3-b2f2-d6b5f13c5055",
    "name": "Timnath",
-   "score": null
+   "score": 51
   },
   "home": {
    "sid": "88bd94be-9944-4d01-b5d5-494208d85d7d",
    "name": "Liberty Common",
-   "score": null
+   "score": 63
   }
  },
  {
@@ -20468,80 +20486,80 @@
  {
   "id": "3b022eed-b75c-42bd-b78b-527f556b36e5",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "6p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/cherokee-trail-cougar-aurora-co-vs-st-marys-phoenix-az/12-18-2026/?c=3b022eed-b75c-42bd-b78b-527f556b36e5",
   "interstate": true,
   "away": {
    "sid": "9f3f1334-5695-4e1c-af1e-03126b42803f",
    "name": "Cherokee Trail",
-   "score": null
+   "score": 63
   },
   "home": {
    "sid": "d086430c-8a22-4b69-9b18-8cd07efe6250",
    "name": "St. Mary's",
-   "score": null
+   "score": 61
   }
  },
  {
   "id": "3bf4da7c-2e62-47bc-a7fe-3f7d7dc9079d",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/glenwood-springs-vs-montrose/12-18-2026/?c=3bf4da7c-2e62-47bc-a7fe-3f7d7dc9079d",
   "interstate": false,
   "away": {
    "sid": "13aa0c40-fd3a-45fa-a360-151ed862a848",
    "name": "Glenwood Springs",
-   "score": null
+   "score": 37
   },
   "home": {
    "sid": "a004a0e7-e21c-427d-af42-9d396202839f",
    "name": "Montrose",
-   "score": null
+   "score": 34
   }
  },
  {
   "id": "3efbc979-63cc-485c-9e96-36c3e81bc29d",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "Live",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/aurora-central-vs-highlands-ranch/12-18-2026/?c=3efbc979-63cc-485c-9e96-36c3e81bc29d",
   "interstate": false,
   "away": {
-   "sid": "a7da089f-993f-4fe0-876a-1d2e4d4d139b",
-   "name": "Highlands Ranch",
-   "score": 38
-  },
-  "home": {
    "sid": "7a22b55e-b14c-4cbc-b6df-d8b71ca4f984",
    "name": "Aurora Central",
-   "score": 24
+   "score": 39
+  },
+  "home": {
+   "sid": "a7da089f-993f-4fe0-876a-1d2e4d4d139b",
+   "name": "Highlands Ranch",
+   "score": 63
   }
  },
  {
   "id": "40e8041c-7ca1-44e6-8ca6-32f0163396d4",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/liberty-peoria-az-vs-rock-canyon-highlands-ranch-co/12-18-2026/?c=40e8041c-7ca1-44e6-8ca6-32f0163396d4",
   "interstate": true,
   "away": {
    "sid": "a7746bd4-9a72-47f0-bd1c-8eaecd0ede9e",
    "name": "Rock Canyon",
-   "score": null
+   "score": 56
   },
   "home": {
    "sid": "66bf0a37-d675-40af-9e43-7d07ec01fca9",
    "name": "Liberty",
-   "score": null
+   "score": 51
   }
  },
  {
   "id": "4458b833-f5ba-4177-a3bf-6574fb528546",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "9:30p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/centaurus-lafayette-co-vs-hamilton-chandler-az/12-18-2026/?c=4458b833-f5ba-4177-a3bf-6574fb528546",
   "interstate": true,
   "away": {
@@ -20576,8 +20594,8 @@
  {
   "id": "496c9344-49c3-4617-8c3f-49d31da9934a",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/denver-eagles-christian-homeschool-vs-parkhill-christian-academy-pueblo/12-18-2026/?c=496c9344-49c3-4617-8c3f-49d31da9934a",
   "interstate": false,
   "away": {
@@ -20594,8 +20612,8 @@
  {
   "id": "4eb49bb1-4f9c-4dba-b5f3-78b04e8b5f06",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/stratton-vs-yuma/12-18-2026/?c=4eb49bb1-4f9c-4dba-b5f3-78b04e8b5f06",
   "interstate": false,
   "away": {
@@ -20612,98 +20630,98 @@
  {
   "id": "560f4522-6344-4187-b007-ba47568ccfa1",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/berthoud-vs-skyline-longmont/12-18-2026/?c=560f4522-6344-4187-b007-ba47568ccfa1",
   "interstate": false,
   "away": {
    "sid": "120cb071-7331-47df-bd7f-5b01705dff32",
    "name": "Berthoud",
-   "score": null
+   "score": 51
   },
   "home": {
    "sid": "37703556-8ce1-4ad9-838c-30227d9bb15c",
    "name": "Skyline",
-   "score": null
+   "score": 47
   }
  },
  {
   "id": "5707b4e3-091a-42b3-b72b-d41bf8cc6ed2",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/englewood-vs-stargate-school-thornton/12-18-2026/?c=5707b4e3-091a-42b3-b72b-d41bf8cc6ed2",
   "interstate": false,
   "away": {
    "sid": "0516fbd0-7738-4c13-8b0c-9a879d14d648",
    "name": "Englewood",
-   "score": null
+   "score": 57
   },
   "home": {
    "sid": "8acfc8ae-f44a-4243-ba84-af76bd9ce97d",
    "name": "Stargate School",
-   "score": null
+   "score": 66
   }
  },
  {
   "id": "5d5c172a-3880-4b38-8616-be0bb31ca5b1",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/conifer-vs-greeley-west/12-18-2026/?c=5d5c172a-3880-4b38-8616-be0bb31ca5b1",
   "interstate": false,
   "away": {
    "sid": "7f68b41e-9a7f-41a7-bacf-3986f84af52d",
    "name": "Greeley West",
-   "score": null
+   "score": 45
   },
   "home": {
    "sid": "96068b35-992b-45d1-920e-7d8ae6136466",
    "name": "Conifer",
-   "score": null
+   "score": 48
   }
  },
  {
   "id": "5fe9f131-5520-4c40-a990-da719fe736cb",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "8:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/holly-vs-mcclave/12-18-2026/?c=5fe9f131-5520-4c40-a990-da719fe736cb",
   "interstate": false,
   "away": {
    "sid": "402e30c8-eb1c-483f-a852-e87a55d4175f",
    "name": "Holly",
-   "score": null
+   "score": 26
   },
   "home": {
    "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
    "name": "McClave",
-   "score": null
+   "score": 71
   }
  },
  {
   "id": "605bb703-ee6b-4f81-85f7-76ee66d8e41c",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/douglas-county-castle-rock-vs-pine-creek-colorado-springs/12-18-2026/?c=605bb703-ee6b-4f81-85f7-76ee66d8e41c",
   "interstate": false,
   "away": {
    "sid": "b6de05c7-7213-4ae0-85c8-a021192bd3c0",
    "name": "Douglas County",
-   "score": null
+   "score": 46
   },
   "home": {
    "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
    "name": "Pine Creek",
-   "score": null
+   "score": 54
   }
  },
  {
   "id": "6196389c-9506-420c-adbb-7dd5adf7cfd1",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "6:30p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/arickaree-anton-vs-manzanola/12-18-2026/?c=6196389c-9506-420c-adbb-7dd5adf7cfd1",
   "interstate": false,
   "away": {
@@ -20720,26 +20738,26 @@
  {
   "id": "624cb49d-e2ef-4c67-bceb-1c6b07182dcf",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/grand-junction-vs-green-mountain-lakewood/12-18-2026/?c=624cb49d-e2ef-4c67-bceb-1c6b07182dcf",
   "interstate": false,
   "away": {
    "sid": "45abcf6b-c2a7-4506-807c-bf4c91571571",
    "name": "Green Mountain",
-   "score": null
+   "score": 49
   },
   "home": {
    "sid": "336a6bcb-8a66-4538-8198-339dfe999261",
    "name": "Grand Junction",
-   "score": null
+   "score": 61
   }
  },
  {
   "id": "67ed1021-69f9-49ed-a53a-1cb8b84024eb",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/cedaredge-vs-creede/12-18-2026/?c=67ed1021-69f9-49ed-a53a-1cb8b84024eb",
   "interstate": false,
   "away": {
@@ -20756,19 +20774,19 @@
  {
   "id": "6b40cc3e-58a0-47c6-a3c2-dc07cc71a75c",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/jefferson-academy-broomfield-vs-wellington/12-18-2026/?c=6b40cc3e-58a0-47c6-a3c2-dc07cc71a75c",
   "interstate": false,
   "away": {
    "sid": "b5ad38cf-8474-4595-b301-2e0121ca8cdf",
    "name": "Wellington",
-   "score": null
+   "score": 43
   },
   "home": {
    "sid": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",
    "name": "Jefferson Academy",
-   "score": null
+   "score": 69
   }
  },
  {
@@ -20792,19 +20810,19 @@
  {
   "id": "6dc005b2-e6f0-4ea7-9c58-6e7a0f993943",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/regis-jesuit-aurora-vs-valor-christian-highlands-ranch/12-18-2026/?c=6dc005b2-e6f0-4ea7-9c58-6e7a0f993943",
   "interstate": false,
   "away": {
    "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
    "name": "Regis Jesuit",
-   "score": null
+   "score": 58
   },
   "home": {
    "sid": "84cca0c4-525c-4db8-bf1f-e1647ab540c2",
    "name": "Valor Christian",
-   "score": null
+   "score": 68
   }
  },
  {
@@ -20846,8 +20864,8 @@
  {
   "id": "71ba79c6-671b-4015-9552-4e1b7bc6a19d",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/custer-county-westcliffe-vs-fowler/12-18-2026/?c=71ba79c6-671b-4015-9552-4e1b7bc6a19d",
   "interstate": false,
   "away": {
@@ -20864,19 +20882,19 @@
  {
   "id": "7698a9cd-9bf8-4dc3-925c-3333e329b83b",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "8p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/denver-north-vs-windsor-charter-academy/12-18-2026/?c=7698a9cd-9bf8-4dc3-925c-3333e329b83b",
   "interstate": false,
   "away": {
    "sid": "df7b70c1-0f2f-4bdd-9408-dfe5d2cc7168",
    "name": "Denver North",
-   "score": null
+   "score": 56
   },
   "home": {
    "sid": "0c3c3132-1df8-47e8-bcc4-809bdbe9e216",
    "name": "Windsor Charter Academy",
-   "score": null
+   "score": 82
   }
  },
  {
@@ -20900,26 +20918,26 @@
  {
   "id": "79970412-4ce7-4710-bb28-b819625c4202",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/arvada-vs-lincoln-denver/12-18-2026/?c=79970412-4ce7-4710-bb28-b819625c4202",
   "interstate": false,
   "away": {
    "sid": "b5745ee8-624e-4b58-b3b2-364457663e1e",
    "name": "Lincoln",
-   "score": null
+   "score": 82
   },
   "home": {
    "sid": "9226a496-2bd0-40ec-bf36-ce78a7d8401d",
    "name": "Arvada",
-   "score": null
+   "score": 41
   }
  },
  {
   "id": "7a1de9c5-77bc-49df-88ce-eab912130da8",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/del-norte-vs-sargent-monte-vista/12-18-2026/?c=7a1de9c5-77bc-49df-88ce-eab912130da8",
   "interstate": false,
   "away": {
@@ -20936,55 +20954,55 @@
  {
   "id": "7c68ab20-0891-4b46-8c13-09f2d23ce424",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/lamar-vs-salida/12-18-2026/?c=7c68ab20-0891-4b46-8c13-09f2d23ce424",
   "interstate": false,
   "away": {
-   "sid": "df36804f-8506-4b62-92cc-9a758f3359f6",
-   "name": "Salida",
-   "score": null
-  },
-  "home": {
    "sid": "b7eca574-0466-4db9-9ecd-424a2ce9fa6a",
    "name": "Lamar",
-   "score": null
+   "score": 64
+  },
+  "home": {
+   "sid": "df36804f-8506-4b62-92cc-9a758f3359f6",
+   "name": "Salida",
+   "score": 36
   }
  },
  {
   "id": "7d68b4dc-e01f-4a90-beac-60075b86983c",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/pueblo-east-vs-pueblo-west/12-18-2026/?c=7d68b4dc-e01f-4a90-beac-60075b86983c",
   "interstate": false,
   "away": {
    "sid": "4123e113-ddda-4002-ac1f-9d57222ea09e",
    "name": "Pueblo West",
-   "score": null
+   "score": 73
   },
   "home": {
    "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
    "name": "Pueblo East",
-   "score": null
+   "score": 39
   }
  },
  {
   "id": "8008a646-73f1-445c-ac9d-a6e597e0233f",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "8:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/banning-lewis-academy-colorado-springs-vs-denver-christian/12-18-2026/?c=8008a646-73f1-445c-ac9d-a6e597e0233f",
   "interstate": false,
   "away": {
    "sid": "a112e9ad-f5f5-4d59-8dbb-5faaa3831208",
    "name": "Banning Lewis Academy",
-   "score": null
+   "score": 58
   },
   "home": {
    "sid": "e3e39402-889b-48ae-8d52-8dfe48d07e7c",
    "name": "Denver Christian",
-   "score": null
+   "score": 49
   }
  },
  {
@@ -21006,10 +21024,28 @@
   }
  },
  {
+  "id": "83c16ce4-72fb-4b91-93f0-609c1dfe80d1",
+  "date": "2026-12-18",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/dove-creek-co-vs-monticello-ut/12-18-2026/?c=83c16ce4-72fb-4b91-93f0-609c1dfe80d1",
+  "interstate": true,
+  "away": {
+   "sid": "62b7e759-fb43-46a7-bcdc-a21294964452",
+   "name": "Monticello",
+   "score": 68
+  },
+  "home": {
+   "sid": "5acbfcf9-3e61-4d32-a75d-41bc48731b52",
+   "name": "Dove Creek",
+   "score": 13
+  }
+ },
+ {
   "id": "84ae760b-6b13-45de-9cf6-12cfcda8019f",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "5:30p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/alameda-lakewood-vs-the-academy-westminster/12-18-2026/?c=84ae760b-6b13-45de-9cf6-12cfcda8019f",
   "interstate": false,
   "away": {
@@ -21026,62 +21062,62 @@
  {
   "id": "8607e324-b583-4064-b4c2-9bd9e19531b0",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/coronado-colorado-springs-vs-palisade/12-18-2026/?c=8607e324-b583-4064-b4c2-9bd9e19531b0",
   "interstate": false,
   "away": {
    "sid": "d7836466-a642-4937-9037-fd29d524b2c0",
    "name": "Coronado",
-   "score": null
+   "score": 52
   },
   "home": {
    "sid": "db002565-071a-4747-a995-648fb965b837",
    "name": "Palisade",
-   "score": null
+   "score": 72
   }
  },
  {
   "id": "869dc533-3dfd-4f4b-8027-5284eeead562",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/brush-vs-fort-morgan/12-18-2026/?c=869dc533-3dfd-4f4b-8027-5284eeead562",
   "interstate": false,
   "away": {
    "sid": "ff305552-aa76-46d0-b745-77bd214d5326",
    "name": "Brush",
-   "score": null
+   "score": 71
   },
   "home": {
    "sid": "9edce627-8361-4768-9a95-62a04a6aa819",
    "name": "Fort Morgan",
-   "score": null
+   "score": 59
   }
  },
  {
   "id": "87bfee8d-247e-4ecd-b81c-5383a3de78b3",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "9:30p",
+  "state": "contest-in-progress",
+  "details": "Live",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/clark-las-vegas-nv-vs-overland-aurora-co/12-18-2026/?c=87bfee8d-247e-4ecd-b81c-5383a3de78b3",
   "interstate": true,
   "away": {
    "sid": "eaaa5e10-049b-498f-bcbf-4d69d988928d",
    "name": "Overland",
-   "score": null
+   "score": 22
   },
   "home": {
    "sid": "9e523605-3402-4043-98a4-ec5de753d686",
    "name": "Clark",
-   "score": null
+   "score": 19
   }
  },
  {
   "id": "8c6b236a-1319-41f6-b474-ccea93d12cbd",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/legacy-broomfield-vs-mountain-range-westminster/12-18-2026/?c=8c6b236a-1319-41f6-b474-ccea93d12cbd",
   "interstate": false,
   "away": {
@@ -21098,37 +21134,37 @@
  {
   "id": "8d5ea3cf-4977-41ab-995e-c98c7ddd5914",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/crested-butte-vs-vail-mountain/12-18-2026/?c=8d5ea3cf-4977-41ab-995e-c98c7ddd5914",
   "interstate": false,
   "away": {
    "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
    "name": "Vail Mountain",
-   "score": null
+   "score": 44
   },
   "home": {
    "sid": "d26d79bd-6c4d-4711-99f3-459a45518e7f",
    "name": "Crested Butte",
-   "score": null
+   "score": 54
   }
  },
  {
   "id": "90a3db07-40bc-451e-8664-eca806babacf",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "5:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/hi-plains-seibert-vs-las-animas/12-18-2026/?c=90a3db07-40bc-451e-8664-eca806babacf",
   "interstate": false,
   "away": {
    "sid": "9de9e915-42f9-47f7-a4a9-4a0cab5adafe",
    "name": "Las Animas",
-   "score": null
+   "score": 58
   },
   "home": {
    "sid": "101b361e-3ca6-4c72-85d4-2315c58e9271",
    "name": "Hi-Plains",
-   "score": null
+   "score": 24
   }
  },
  {
@@ -21152,8 +21188,8 @@
  {
   "id": "96c36ff1-28a8-44a2-aacc-7c26e84385b8",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/centennial-san-luis-vs-moffat/12-18-2026/?c=96c36ff1-28a8-44a2-aacc-7c26e84385b8",
   "interstate": false,
   "away": {
@@ -21186,64 +21222,82 @@
   }
  },
  {
+  "id": "9e395dff-b1bd-421b-a279-2c8dbef037c0",
+  "date": "2026-12-18",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/co/basketball/game/rangely-vs-sierra-grande-blanca/12-18-2026/?c=9e395dff-b1bd-421b-a279-2c8dbef037c0",
+  "interstate": false,
+  "away": {
+   "sid": "2be929ef-7e3a-4018-9795-1b44c00b272c",
+   "name": "Rangely",
+   "score": 59
+  },
+  "home": {
+   "sid": "185a9fef-024c-49ca-8a50-aecf832c4bd4",
+   "name": "Sierra Grande",
+   "score": 67
+  }
+ },
+ {
   "id": "a01c3c5d-aeb3-4745-8bba-4cea67c3231f",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "6p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/erie-vs-monarch-louisville/12-18-2026/?c=a01c3c5d-aeb3-4745-8bba-4cea67c3231f",
   "interstate": false,
   "away": {
-   "sid": "5d00dc90-6f67-49ba-8387-18796f500fa8",
-   "name": "Erie",
-   "score": null
-  },
-  "home": {
    "sid": "26836240-7aaa-4b29-9547-7aa9f546e388",
    "name": "Monarch",
-   "score": null
+   "score": 66
+  },
+  "home": {
+   "sid": "5d00dc90-6f67-49ba-8387-18796f500fa8",
+   "name": "Erie",
+   "score": 56
   }
  },
  {
   "id": "a3ff987b-71a8-43d8-96a0-91673f1bda51",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "5:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/cheyenne-wells-vs-otis/12-18-2026/?c=a3ff987b-71a8-43d8-96a0-91673f1bda51",
   "interstate": false,
   "away": {
    "sid": "f357c5a0-ff74-4e44-b3ab-2beb9df9e2da",
    "name": "Otis",
-   "score": null
+   "score": 53
   },
   "home": {
    "sid": "8366109f-c3a4-48fc-95f6-b7ac13682546",
    "name": "Cheyenne Wells",
-   "score": null
+   "score": 33
   }
  },
  {
   "id": "a40fa403-68ae-452c-8e2d-06d4592d100c",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/miami-yoder-rush-vs-sangre-de-cristo-mosca/12-18-2026/?c=a40fa403-68ae-452c-8e2d-06d4592d100c",
   "interstate": false,
   "away": {
    "sid": "3e90f7f4-1c88-433c-b728-7ac73a6370bd",
    "name": "Miami-Yoder",
-   "score": null
+   "score": 10
   },
   "home": {
    "sid": "43296db3-4ae8-4d2d-aed9-1ac694eb61e0",
    "name": "Sangre de Cristo",
-   "score": null
+   "score": 53
   }
  },
  {
   "id": "a413e8dc-0f26-48de-9232-12fc5001d32a",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/briggsdale-vs-idalia/12-18-2026/?c=a413e8dc-0f26-48de-9232-12fc5001d32a",
   "interstate": false,
   "away": {
@@ -21260,116 +21314,116 @@
  {
   "id": "a7afa6a3-f2e4-4cbf-a8b3-f2b01fb3e44c",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/air-academy-us-air-force-academy-vs-falcon/12-18-2026/?c=a7afa6a3-f2e4-4cbf-a8b3-f2b01fb3e44c",
   "interstate": false,
   "away": {
    "sid": "c74faed9-428d-42ef-ba10-5b1586e37620",
    "name": "Falcon",
-   "score": null
+   "score": 63
   },
   "home": {
    "sid": "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d",
    "name": "Air Academy",
-   "score": null
+   "score": 69
   }
  },
  {
   "id": "aeea9fc9-711c-4f85-b525-dd4542897c37",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/crowley-county-ordway-vs-sanford/12-18-2026/?c=aeea9fc9-711c-4f85-b525-dd4542897c37",
   "interstate": false,
   "away": {
    "sid": "e4554552-3a57-43cd-ba07-809c58d05e3f",
    "name": "Crowley County",
-   "score": null
+   "score": 35
   },
   "home": {
    "sid": "3bfdca67-f23c-44c3-96f6-5726e6aef8bd",
    "name": "Sanford",
-   "score": null
+   "score": 41
   }
  },
  {
   "id": "b3e72754-756c-434f-b1d7-a586a73bf7b3",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/mancos-vs-soroco-oak-creek/12-18-2026/?c=b3e72754-756c-434f-b1d7-a586a73bf7b3",
   "interstate": false,
   "away": {
    "sid": "50f01791-7b80-4e83-8cd9-203c8f046ac4",
    "name": "Soroco",
-   "score": null
+   "score": 44
   },
   "home": {
    "sid": "f64ca37d-6116-427d-b10f-9932fe8e07fc",
    "name": "Mancos",
-   "score": null
+   "score": 37
   }
  },
  {
   "id": "b9df9f42-c60e-41a2-9267-5043a1c0d7c3",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/center-vs-north-fork-hotchkiss/12-18-2026/?c=b9df9f42-c60e-41a2-9267-5043a1c0d7c3",
   "interstate": false,
   "away": {
    "sid": "dad61692-28b6-4d09-b34b-47b658d7befb",
    "name": "North Fork",
-   "score": null
+   "score": 56
   },
   "home": {
    "sid": "f4169033-cb3b-4de3-89d6-ccb65f28cbcc",
    "name": "Center",
-   "score": null
+   "score": 44
   }
  },
  {
   "id": "ba1d813c-d938-4897-ac76-75a0950acb50",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/buena-vista-vs-la-junta/12-18-2026/?c=ba1d813c-d938-4897-ac76-75a0950acb50",
   "interstate": false,
   "away": {
    "sid": "ab4be2fa-87a9-40bd-9da4-f0b6e9d121d9",
    "name": "Buena Vista",
-   "score": null
+   "score": 48
   },
   "home": {
    "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
    "name": "La Junta",
-   "score": null
+   "score": 52
   }
  },
  {
   "id": "bae55b89-7a19-40d8-9b1f-979ed9d0d5a8",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/mead-longmont-vs-severance/12-18-2026/?c=bae55b89-7a19-40d8-9b1f-979ed9d0d5a8",
   "interstate": false,
   "away": {
    "sid": "0b513515-8577-4c6d-bb8f-1c270417f4bf",
    "name": "Mead",
-   "score": null
+   "score": 41
   },
   "home": {
    "sid": "7c49b7e0-0e59-47db-ba29-127d1676aa25",
    "name": "Severance",
-   "score": null
+   "score": 59
   }
  },
  {
   "id": "bfc4fa7a-d35c-4c8a-8a98-6d46638ac072",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "6p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/durango-vs-ignacio/12-18-2026/?c=bfc4fa7a-d35c-4c8a-8a98-6d46638ac072",
   "interstate": false,
   "away": {
@@ -21386,8 +21440,8 @@
  {
   "id": "c067d4af-9a82-4665-96cd-471c8e70689d",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/delta-vs-fruita-monument/12-18-2026/?c=c067d4af-9a82-4665-96cd-471c8e70689d",
   "interstate": false,
   "away": {
@@ -21404,8 +21458,8 @@
  {
   "id": "c59b8a63-59fb-46cb-b6d5-6994c6776253",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "5:30p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/granada-vs-wiley/12-18-2026/?c=c59b8a63-59fb-46cb-b6d5-6994c6776253",
   "interstate": false,
   "away": {
@@ -21458,98 +21512,98 @@
  {
   "id": "cdbab5e2-d316-412d-a5cc-d956556f2547",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/golden-co-vs-the-meadows-school-las-vegas-nv/12-18-2026/?c=cdbab5e2-d316-412d-a5cc-d956556f2547",
   "interstate": true,
   "away": {
    "sid": "7bf66da8-5a6f-4838-8685-bf68f5b07a88",
    "name": "The Meadows School",
-   "score": null
+   "score": 48
   },
   "home": {
    "sid": "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b",
    "name": "Golden",
-   "score": null
+   "score": 58
   }
  },
  {
   "id": "d01bbba6-ac4c-49ea-a9de-539d154149b5",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/lutheran-parker-vs-standley-lake-westminster/12-18-2026/?c=d01bbba6-ac4c-49ea-a9de-539d154149b5",
   "interstate": false,
   "away": {
    "sid": "240db584-e76c-4398-85bd-6b3301ce194e",
    "name": "Lutheran",
-   "score": null
+   "score": 63
   },
   "home": {
    "sid": "d5c99992-c3b6-4e47-bf39-5d671f822a8f",
    "name": "Standley Lake",
-   "score": null
+   "score": 54
   }
  },
  {
   "id": "d08b8fde-fcb2-4591-af46-136db943c0d4",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "8:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/burlington-vs-calhan/12-18-2026/?c=d08b8fde-fcb2-4591-af46-136db943c0d4",
   "interstate": false,
   "away": {
    "sid": "6ea529bd-efc2-4bf1-bc84-6a18d165cb78",
    "name": "Burlington",
-   "score": null
+   "score": 72
   },
   "home": {
    "sid": "a9fc7c55-1200-4b8d-a37f-d3f79533e7b6",
    "name": "Calhan",
-   "score": null
+   "score": 54
   }
  },
  {
   "id": "d13db678-50b8-448d-bcb2-389a1ef5cdef",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/hinkley-aurora-vs-lakewood/12-18-2026/?c=d13db678-50b8-448d-bcb2-389a1ef5cdef",
   "interstate": false,
   "away": {
    "sid": "2a6a942e-1eb4-438a-89f7-959f555cca5c",
    "name": "Lakewood",
-   "score": null
+   "score": 53
   },
   "home": {
    "sid": "9f24de51-b44b-4c94-a932-a672f9cc03a8",
    "name": "Hinkley",
-   "score": null
+   "score": 45
   }
  },
  {
   "id": "d27f2468-2c94-4130-b4b2-017171eddd37",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "6p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/arvada-west-vs-cherry-creek-greenwood-village/12-18-2026/?c=d27f2468-2c94-4130-b4b2-017171eddd37",
   "interstate": false,
   "away": {
    "sid": "e9a1a770-a960-4dc8-a602-30a6844b9e19",
    "name": "Arvada West",
-   "score": null
+   "score": 60
   },
   "home": {
    "sid": "c5b0553b-97b2-480b-9e86-6c8f591a04f6",
    "name": "Cherry Creek",
-   "score": null
+   "score": 54
   }
  },
  {
   "id": "d56b63cb-ca9d-435e-8fc8-bc797bfc19e9",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "6p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/de-beque-vs-deer-trail/12-18-2026/?c=d56b63cb-ca9d-435e-8fc8-bc797bfc19e9",
   "interstate": false,
   "away": {
@@ -21566,8 +21620,8 @@
  {
   "id": "e0e212db-2c86-4682-885f-0e3ccf7749af",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "8p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/longmont-vs-mountain-view-loveland/12-18-2026/?c=e0e212db-2c86-4682-885f-0e3ccf7749af",
   "interstate": false,
   "away": {
@@ -21584,8 +21638,8 @@
  {
   "id": "e29c72d3-f5df-408b-b8f6-852aac13d1c2",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/game/lake-county-leadville-vs-west-grand-kremmling/12-18-2026/?c=e29c72d3-f5df-408b-b8f6-852aac13d1c2",
   "interstate": false,
   "away": {
@@ -21602,37 +21656,37 @@
  {
   "id": "e4c6a67e-1876-4d64-9f1d-0af8d292aca8",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/lotus-school-for-excellence-aurora-vs-meeker/12-18-2026/?c=e4c6a67e-1876-4d64-9f1d-0af8d292aca8",
   "interstate": false,
   "away": {
    "sid": "0b84427a-f5a6-4f16-a2b9-6b25336becd5",
    "name": "Lotus School For Excellence",
-   "score": null
+   "score": 31
   },
   "home": {
    "sid": "83767669-6918-4f7a-ab97-5b33f8fa30bd",
    "name": "Meeker",
-   "score": null
+   "score": 49
   }
  },
  {
   "id": "e86e16cc-e9ca-425d-8e4a-9967cd90c4f0",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "Live",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/ralston-valley-arvada-co-vs-shawnee-mission-south-ks/12-18-2026/?c=e86e16cc-e9ca-425d-8e4a-9967cd90c4f0",
   "interstate": true,
   "away": {
    "sid": "1fca0621-5b3c-4833-9dc2-ad975daf075b",
    "name": "Shawnee Mission South",
-   "score": 6
+   "score": 64
   },
   "home": {
    "sid": "9c2ddb14-73fb-4d93-a72a-edafd7305932",
    "name": "Ralston Valley",
-   "score": 5
+   "score": 50
   }
  },
  {
@@ -21656,55 +21710,55 @@
  {
   "id": "ec260265-ee68-4557-896f-1ee585d9c142",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/hoehne-vs-monte-vista/12-18-2026/?c=ec260265-ee68-4557-896f-1ee585d9c142",
   "interstate": false,
   "away": {
    "sid": "aff0ae97-7ab5-4326-8018-dc21cfcc7d38",
    "name": "Monte Vista",
-   "score": null
+   "score": 60
   },
   "home": {
    "sid": "1cb1e706-200c-4948-a602-63167254ebe4",
    "name": "Hoehne",
-   "score": null
+   "score": 83
   }
  },
  {
   "id": "f0775838-8a50-4dde-b467-70b203fc954d",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/flatirons-academy-bulldogs-westminster-vs-peetz/12-18-2026/?c=f0775838-8a50-4dde-b467-70b203fc954d",
   "interstate": false,
   "away": {
    "sid": "85d9d35f-300e-40ff-846a-30959f695778",
    "name": "Peetz",
-   "score": null
+   "score": 40
   },
   "home": {
    "sid": "50bf4dd3-23fd-4224-a5d2-0f210e872884",
    "name": "Flatirons Academy",
-   "score": null
+   "score": 59
   }
  },
  {
   "id": "f12c83d0-7aa6-4dfc-b35a-081cacfc13c1",
   "date": "2026-12-18",
-  "state": "contest-in-progress",
-  "details": "Live",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/manzanola-vs-washington-county-anton/12-18-2026/?c=f12c83d0-7aa6-4dfc-b35a-081cacfc13c1",
   "interstate": false,
   "away": {
    "sid": "afb45009-4018-45bd-80de-944f4df92977",
    "name": "Manzanola",
-   "score": 8
+   "score": 35
   },
   "home": {
    "sid": "a6af53ca-fd57-4123-b2e2-528a2bc53b46",
    "name": "Washington County",
-   "score": 31
+   "score": 78
   }
  },
  {
@@ -21728,19 +21782,19 @@
  {
   "id": "f618ef23-c653-4991-bb4a-8f7ac9948fd4",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "6p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/brophy-college-prep-phoenix-az-vs-doherty-colorado-springs-co/12-18-2026/?c=f618ef23-c653-4991-bb4a-8f7ac9948fd4",
   "interstate": true,
   "away": {
    "sid": "467c56fe-e9ac-4214-90c1-ac4d55460cd0",
    "name": "Doherty",
-   "score": null
+   "score": 57
   },
   "home": {
    "sid": "ce6cea24-de60-4183-bd22-b189ca0652a7",
    "name": "Brophy College Prep",
-   "score": null
+   "score": 84
   }
  },
  {
@@ -21764,36 +21818,54 @@
  {
   "id": "faec35fd-a850-4d24-8f1f-7c8e50f71ff9",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "5:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/cheraw-vs-kim-branson/12-18-2026/?c=faec35fd-a850-4d24-8f1f-7c8e50f71ff9",
   "interstate": false,
   "away": {
    "sid": "3a1fea54-4bca-4e89-adae-4193b6958941",
    "name": "Cheraw",
-   "score": null
+   "score": 31
   },
   "home": {
    "sid": "664dc4ac-b9e6-4afc-931e-5b2b0022938f",
    "name": "Kim/Branson",
-   "score": null
+   "score": 39
   }
  },
  {
   "id": "fcce796b-5a69-48e5-ad41-e88285c47f14",
   "date": "2026-12-18",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/lewis-palmer-monument-vs-pueblo-south/12-18-2026/?c=fcce796b-5a69-48e5-ad41-e88285c47f14",
   "interstate": false,
   "away": {
    "sid": "da845d5b-320e-4978-8b3c-328564747420",
    "name": "Lewis-Palmer",
-   "score": null
+   "score": 61
   },
   "home": {
    "sid": "2db357ed-5384-4f2c-8cdc-0c45323859a7",
    "name": "Pueblo South",
+   "score": 69
+  }
+ },
+ {
+  "id": "0800dd18-00b8-41b9-bd08-e25431d944f9",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "5:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/haxtun-vs-holyoke/12-19-2026/?c=0800dd18-00b8-41b9-bd08-e25431d944f9",
+  "interstate": false,
+  "away": {
+   "sid": "8ed24c52-d56c-4f00-bb15-de52fe3ac72f",
+   "name": "Holyoke",
+   "score": null
+  },
+  "home": {
+   "sid": "140b4d76-5705-4404-874b-285e01cda680",
+   "name": "Haxtun",
    "score": null
   }
  },
@@ -21830,6 +21902,24 @@
   "home": {
    "sid": "3747e998-d7dc-41ce-bca3-a15fa7f239c6",
    "name": "Evangel Christian Academy",
+   "score": null
+  }
+ },
+ {
+  "id": "1323d3f2-2a89-4963-837b-df52e0c1a947",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "10a",
+  "url": "https://www.maxpreps.com/co/basketball/game/dsst-montview-denver-vs-thomas-jefferson-denver/12-19-2026/?c=1323d3f2-2a89-4963-837b-df52e0c1a947",
+  "interstate": false,
+  "away": {
+   "sid": "a90d79b3-1aa1-4e61-8602-15f16d3dd2ca",
+   "name": "DSST: Montview",
+   "score": null
+  },
+  "home": {
+   "sid": "c5e7c30d-ed08-4786-91b7-86fbf05ff98c",
+   "name": "Thomas Jefferson",
    "score": null
   }
  },
@@ -21960,6 +22050,24 @@
   }
  },
  {
+  "id": "2f07b7d1-cca6-4432-b222-b6c66f1dae15",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "3p",
+  "url": "https://www.maxpreps.com/co/basketball/game/limon-vs-stratton/12-19-2026/?c=2f07b7d1-cca6-4432-b222-b6c66f1dae15",
+  "interstate": false,
+  "away": {
+   "sid": "8c11b87c-d7e2-41da-9d18-dda7d955874b",
+   "name": "Stratton",
+   "score": null
+  },
+  "home": {
+   "sid": "f65a891f-44c2-4e99-9cbe-38ba58674134",
+   "name": "Limon",
+   "score": null
+  }
+ },
+ {
   "id": "3234e074-8e43-459f-aba7-3f0e78fa3638",
   "date": "2026-12-19",
   "state": "pregame",
@@ -21992,6 +22100,24 @@
   "home": {
    "sid": "d9d833d0-85bb-45fe-a958-18d2050b86ee",
    "name": "KIPP Denver Collegiate",
+   "score": null
+  }
+ },
+ {
+  "id": "347646e9-07c9-4bed-af9e-b7bf06051d74",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "3p",
+  "url": "https://www.maxpreps.com/co/basketball/game/colorado-springs-christian-vs-denver-christian/12-19-2026/?c=347646e9-07c9-4bed-af9e-b7bf06051d74",
+  "interstate": false,
+  "away": {
+   "sid": "129ee3dd-eb92-4ccc-9090-935f79349349",
+   "name": "Colorado Springs Christian",
+   "score": null
+  },
+  "home": {
+   "sid": "e3e39402-889b-48ae-8d52-8dfe48d07e7c",
+   "name": "Denver Christian",
    "score": null
   }
  },
@@ -22086,6 +22212,24 @@
   }
  },
  {
+  "id": "49255678-db8f-431b-9814-0849e59b0b59",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "10a",
+  "url": "https://www.maxpreps.com/co/basketball/game/aurora-central-vs-mullen-denver/12-19-2026/?c=49255678-db8f-431b-9814-0849e59b0b59",
+  "interstate": false,
+  "away": {
+   "sid": "7a22b55e-b14c-4cbc-b6df-d8b71ca4f984",
+   "name": "Aurora Central",
+   "score": null
+  },
+  "home": {
+   "sid": "25bae5ad-9d5c-4263-b771-3159c5eb79c3",
+   "name": "Mullen",
+   "score": null
+  }
+ },
+ {
   "id": "4b0e695a-f873-4d83-bf27-096195212ab8",
   "date": "2026-12-19",
   "state": "pregame",
@@ -22176,6 +22320,60 @@
   }
  },
  {
+  "id": "5bde5be9-8a39-4a57-8ec6-4b38734425d2",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "1p",
+  "url": "https://www.maxpreps.com/co/basketball/game/highlands-ranch-vs-kent-denver-englewood/12-19-2026/?c=5bde5be9-8a39-4a57-8ec6-4b38734425d2",
+  "interstate": false,
+  "away": {
+   "sid": "aaa035d1-2aca-477c-8b67-2bf63aa1307c",
+   "name": "Kent Denver",
+   "score": null
+  },
+  "home": {
+   "sid": "a7da089f-993f-4fe0-876a-1d2e4d4d139b",
+   "name": "Highlands Ranch",
+   "score": null
+  }
+ },
+ {
+  "id": "5cb292aa-cd48-411c-b73a-d3001d501ef9",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "11p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/buckeye-az-vs-golden-co/12-19-2026/?c=5cb292aa-cd48-411c-b73a-d3001d501ef9",
+  "interstate": true,
+  "away": {
+   "sid": "dba07059-1a73-44b8-8e21-1f2c1350ef54",
+   "name": "Buckeye",
+   "score": null
+  },
+  "home": {
+   "sid": "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b",
+   "name": "Golden",
+   "score": null
+  }
+ },
+ {
+  "id": "5d49f6b3-e4eb-40da-a83b-68dcd899d0b0",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "11:30a",
+  "url": "https://www.maxpreps.com/co/basketball/game/creede-vs-rangely/12-19-2026/?c=5d49f6b3-e4eb-40da-a83b-68dcd899d0b0",
+  "interstate": false,
+  "away": {
+   "sid": "2be929ef-7e3a-4018-9795-1b44c00b272c",
+   "name": "Rangely",
+   "score": null
+  },
+  "home": {
+   "sid": "53bc8be1-e5f1-4012-a932-2b94094b0403",
+   "name": "Creede",
+   "score": null
+  }
+ },
+ {
   "id": "5f0c81bd-e0ff-43ad-b870-eafa2146f8c4",
   "date": "2026-12-19",
   "state": "pregame",
@@ -22208,6 +22406,24 @@
   "home": {
    "sid": "0880525a-5931-4425-a1d8-4351b2f38f57",
    "name": "Genoa-Hugo/Karval",
+   "score": null
+  }
+ },
+ {
+  "id": "66194bc8-bef5-4f81-97c7-5e36192bab35",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "11:30a",
+  "url": "https://www.maxpreps.com/co/basketball/game/erie-vs-standley-lake-westminster/12-19-2026/?c=66194bc8-bef5-4f81-97c7-5e36192bab35",
+  "interstate": false,
+  "away": {
+   "sid": "d5c99992-c3b6-4e47-bf39-5d671f822a8f",
+   "name": "Standley Lake",
+   "score": null
+  },
+  "home": {
+   "sid": "5d00dc90-6f67-49ba-8387-18796f500fa8",
+   "name": "Erie",
    "score": null
   }
  },
@@ -22262,6 +22478,24 @@
   "home": {
    "sid": "b5ad38cf-8474-4595-b301-2e0121ca8cdf",
    "name": "Wellington",
+   "score": null
+  }
+ },
+ {
+  "id": "6f3302cb-b4f6-4c13-8959-9c27df7f4650",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "3:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/la-veta-vs-sangre-de-cristo-mosca/12-19-2026/?c=6f3302cb-b4f6-4c13-8959-9c27df7f4650",
+  "interstate": false,
+  "away": {
+   "sid": "70639266-8986-4730-9981-f4d9fcf54fa0",
+   "name": "La Veta",
+   "score": null
+  },
+  "home": {
+   "sid": "43296db3-4ae8-4d2d-aed9-1ac694eb61e0",
+   "name": "Sangre de Cristo",
    "score": null
   }
  },
@@ -22410,6 +22644,24 @@
   }
  },
  {
+  "id": "934ece8a-da3e-49bc-b733-229dd69b2d5e",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "7p",
+  "url": "https://www.maxpreps.com/co/basketball/game/banning-lewis-academy-colorado-springs-vs-forge-christian-eagles-arvada/12-19-2026/?c=934ece8a-da3e-49bc-b733-229dd69b2d5e",
+  "interstate": false,
+  "away": {
+   "sid": "d2f9099d-71dc-4d11-a6f9-51ae89924180",
+   "name": "Forge Christian",
+   "score": null
+  },
+  "home": {
+   "sid": "a112e9ad-f5f5-4d59-8dbb-5faaa3831208",
+   "name": "Banning Lewis Academy",
+   "score": null
+  }
+ },
+ {
   "id": "9625c1d1-874e-417a-bd7a-4094c2465abd",
   "date": "2026-12-19",
   "state": "pregame",
@@ -22536,6 +22788,24 @@
   }
  },
  {
+  "id": "b969cd6b-6130-4e47-a7bc-1256f13cd6a8",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "5:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/burlington-vs-las-animas/12-19-2026/?c=b969cd6b-6130-4e47-a7bc-1256f13cd6a8",
+  "interstate": false,
+  "away": {
+   "sid": "6ea529bd-efc2-4bf1-bc84-6a18d165cb78",
+   "name": "Burlington",
+   "score": null
+  },
+  "home": {
+   "sid": "9de9e915-42f9-47f7-a4a9-4a0cab5adafe",
+   "name": "Las Animas",
+   "score": null
+  }
+ },
+ {
   "id": "bad93c74-94da-4af0-b704-ae5badf0af85",
   "date": "2026-12-19",
   "state": "pregame",
@@ -22572,6 +22842,42 @@
   }
  },
  {
+  "id": "c30b127a-c3bf-459a-98ee-da709c9f5bc6",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "2:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/north-fork-hotchkiss-vs-sanford/12-19-2026/?c=c30b127a-c3bf-459a-98ee-da709c9f5bc6",
+  "interstate": false,
+  "away": {
+   "sid": "dad61692-28b6-4d09-b34b-47b658d7befb",
+   "name": "North Fork",
+   "score": null
+  },
+  "home": {
+   "sid": "3bfdca67-f23c-44c3-96f6-5726e6aef8bd",
+   "name": "Sanford",
+   "score": null
+  }
+ },
+ {
+  "id": "c41307b6-0141-45a3-9702-f77c5ede6843",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "2:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/arvada-west-vs-valor-christian-highlands-ranch/12-19-2026/?c=c41307b6-0141-45a3-9702-f77c5ede6843",
+  "interstate": false,
+  "away": {
+   "sid": "e9a1a770-a960-4dc8-a602-30a6844b9e19",
+   "name": "Arvada West",
+   "score": null
+  },
+  "home": {
+   "sid": "84cca0c4-525c-4db8-bf1f-e1647ab540c2",
+   "name": "Valor Christian",
+   "score": null
+  }
+ },
+ {
   "id": "ccf83304-d4f2-4a92-806f-98b9cb243327",
   "date": "2026-12-19",
   "state": "pregame",
@@ -22586,6 +22892,24 @@
   "home": {
    "sid": "bf13b20b-c4ce-44e0-b0e9-3167c62fe62f",
    "name": "Sierra",
+   "score": null
+  }
+ },
+ {
+  "id": "d0be2480-fa95-4504-a1eb-115717880fc3",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "7:30p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/bloomfield-nm-vs-durango-co/12-19-2026/?c=d0be2480-fa95-4504-a1eb-115717880fc3",
+  "interstate": true,
+  "away": {
+   "sid": "231f38a5-899d-4ec8-9b56-0c3f138e3f19",
+   "name": "Durango",
+   "score": null
+  },
+  "home": {
+   "sid": "7ba1a0c7-54b9-4217-bc9d-f6cef21035cd",
+   "name": "Bloomfield",
    "score": null
   }
  },
@@ -27565,13 +27889,13 @@
   "url": "https://www.maxpreps.com/co/basketball/game/basalt-vs-grand-valley-parachute/1-8-2027/?c=ffe9511b-34a0-4868-bfbc-0ecb6c28aed1",
   "interstate": false,
   "away": {
-   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
-   "name": "Grand Valley",
+   "sid": "bd40fe15-6aea-4079-b9bd-5407d1f746b2",
+   "name": "Basalt",
    "score": null
   },
   "home": {
-   "sid": "bd40fe15-6aea-4079-b9bd-5407d1f746b2",
-   "name": "Basalt",
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
    "score": null
   }
  },
@@ -31982,24 +32306,6 @@
   "home": {
    "sid": "661376da-185b-4f38-91c0-e159277b146d",
    "name": "Peyton",
-   "score": null
-  }
- },
- {
-  "id": "48811738-9d01-448f-8ace-c3b10cd22658",
-  "date": "2027-01-14",
-  "state": "pregame",
-  "details": "6:30p",
-  "url": "https://www.maxpreps.com/co/basketball/game/merit-academy-woodland-park-vs-platte-canyon-bailey/1-14-2027/?c=48811738-9d01-448f-8ace-c3b10cd22658",
-  "interstate": false,
-  "away": {
-   "sid": "3fccc155-868f-4c96-8337-68f5dee1021a",
-   "name": "Merit Academy",
-   "score": null
-  },
-  "home": {
-   "sid": "2b6eca49-8ad2-4455-b995-cd1e6e3a3626",
-   "name": "Platte Canyon",
    "score": null
   }
  },
