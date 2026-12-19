@@ -20144,19 +20144,19 @@
  {
   "id": "08c90a97-6baf-460f-8089-cffbd6b8d9e1",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/flagler-vs-genoa-hugo-karval/12-18-2026/?c=08c90a97-6baf-460f-8089-cffbd6b8d9e1",
   "interstate": false,
   "away": {
    "sid": "0880525a-5931-4425-a1d8-4351b2f38f57",
    "name": "Genoa-Hugo/Karval",
-   "score": null
+   "score": 25
   },
   "home": {
    "sid": "f1576c33-7ec2-472c-9f3f-350e260f9a29",
    "name": "Flagler",
-   "score": null
+   "score": 64
   }
  },
  {
@@ -20306,19 +20306,19 @@
  {
   "id": "20e384c7-95ea-43f1-b330-92b12d19c354",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/haxtun-vs-prairie-new-raymer/12-18-2026/?c=20e384c7-95ea-43f1-b330-92b12d19c354",
   "interstate": false,
   "away": {
    "sid": "cf3b27bb-2400-4496-a9e0-019be9b93ca1",
    "name": "Prairie",
-   "score": null
+   "score": 64
   },
   "home": {
    "sid": "140b4d76-5705-4404-874b-285e01cda680",
    "name": "Haxtun",
-   "score": null
+   "score": 32
   }
  },
  {
@@ -20900,19 +20900,19 @@
  {
   "id": "71ba79c6-671b-4015-9552-4e1b7bc6a19d",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/custer-county-westcliffe-vs-fowler/12-18-2026/?c=71ba79c6-671b-4015-9552-4e1b7bc6a19d",
   "interstate": false,
   "away": {
    "sid": "cb82cd23-cad0-4354-889a-300a7f07d0ec",
    "name": "Fowler",
-   "score": null
+   "score": 38
   },
   "home": {
    "sid": "7ba35fec-9e5b-4e8e-839f-015b1028322b",
    "name": "Custer County",
-   "score": null
+   "score": 54
   }
  },
  {
@@ -21476,19 +21476,19 @@
  {
   "id": "c067d4af-9a82-4665-96cd-471c8e70689d",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/delta-vs-fruita-monument/12-18-2026/?c=c067d4af-9a82-4665-96cd-471c8e70689d",
   "interstate": false,
   "away": {
    "sid": "81c99f04-fdb3-4cba-b311-de9a0a30c1a7",
    "name": "Fruita Monument",
-   "score": null
+   "score": 53
   },
   "home": {
    "sid": "821b5e42-b848-4d97-a193-ca8eea4873c0",
    "name": "Delta",
-   "score": null
+   "score": 43
   }
  },
  {
@@ -22064,6 +22064,24 @@
   "home": {
    "sid": "0490a0f1-bdf3-4fc5-b76d-c3efe98096e1",
    "name": "Fountain-Fort Carson",
+   "score": null
+  }
+ },
+ {
+  "id": "27cc1c75-8a41-4e8e-a6f1-6489fe92174e",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "12:30p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/centaurus-lafayette-co-vs-tustin-ca/12-19-2026/?c=27cc1c75-8a41-4e8e-a6f1-6489fe92174e",
+  "interstate": true,
+  "away": {
+   "sid": "68c1b979-4b85-4953-80e8-6fdfa82d7908",
+   "name": "Centaurus",
+   "score": null
+  },
+  "home": {
+   "sid": "fd9c9833-a579-4899-a166-76aa4f56d6b3",
+   "name": "Tustin",
    "score": null
   }
  },

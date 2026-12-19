@@ -103,6 +103,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/8/5/d/85d9d35f-300e-40ff-846a-30959f695778.gif",
   "link": "https://www.maxpreps.com/co/peetz/peetz-bulldogs/basketball/"
  },
+ "f1576c33-7ec2-472c-9f3f-350e260f9a29": {
+  "id": "f1576c33-7ec2-472c-9f3f-350e260f9a29",
+  "name": "Flagler",
+  "cls": "1A",
+  "league": "2A/1A Union Pacific",
+  "mascot": "https://image.maxpreps.io/school-mascot/f/1/5/f1576c33-7ec2-472c-9f3f-350e260f9a29.gif",
+  "link": "https://www.maxpreps.com/co/flagler/flagler-panthers/basketball/"
+ },
  "81f93bab-1d9f-47d9-b02c-d93529c2be16": {
   "id": "81f93bab-1d9f-47d9-b02c-d93529c2be16",
   "name": "Granada",
@@ -126,14 +134,6 @@
   "league": "1A Fishers Peak",
   "mascot": "https://image.maxpreps.io/school-mascot/f/2/8/f28d1355-ffc2-4574-ad71-0592ea580298.gif",
   "link": "https://www.maxpreps.com/co/weston/primero-bulldogs/basketball/"
- },
- "f1576c33-7ec2-472c-9f3f-350e260f9a29": {
-  "id": "f1576c33-7ec2-472c-9f3f-350e260f9a29",
-  "name": "Flagler",
-  "cls": "1A",
-  "league": "2A/1A Union Pacific",
-  "mascot": "https://image.maxpreps.io/school-mascot/f/1/5/f1576c33-7ec2-472c-9f3f-350e260f9a29.gif",
-  "link": "https://www.maxpreps.com/co/flagler/flagler-panthers/basketball/"
  },
  "99cae712-d711-49a3-985b-4d887a497df9": {
   "id": "99cae712-d711-49a3-985b-4d887a497df9",
@@ -223,14 +223,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/c/3/1/c31fd22c-3b94-466b-8fbf-b30b6c3bfb14.gif",
   "link": "https://www.maxpreps.com/co/weldona/weldon-valley-warriors/basketball/"
  },
- "0880525a-5931-4425-a1d8-4351b2f38f57": {
-  "id": "0880525a-5931-4425-a1d8-4351b2f38f57",
-  "name": "Genoa-Hugo/Karval",
-  "cls": "1A",
-  "league": "2A/1A Union Pacific",
-  "mascot": "https://image.maxpreps.io/school-mascot/0/8/8/0880525a-5931-4425-a1d8-4351b2f38f57.gif",
-  "link": "https://www.maxpreps.com/co/hugo/genoa-hugo-karval-pirates/basketball/"
- },
  "664dc4ac-b9e6-4afc-931e-5b2b0022938f": {
   "id": "664dc4ac-b9e6-4afc-931e-5b2b0022938f",
   "name": "Kim/Branson",
@@ -270,6 +262,14 @@
   "league": "2A/1A Union Pacific",
   "mascot": "https://image.maxpreps.io/school-mascot/8/c/1/8c11b87c-d7e2-41da-9d18-dda7d955874b.gif",
   "link": "https://www.maxpreps.com/co/stratton/stratton-eagles/basketball/"
+ },
+ "0880525a-5931-4425-a1d8-4351b2f38f57": {
+  "id": "0880525a-5931-4425-a1d8-4351b2f38f57",
+  "name": "Genoa-Hugo/Karval",
+  "cls": "1A",
+  "league": "2A/1A Union Pacific",
+  "mascot": "https://image.maxpreps.io/school-mascot/0/8/8/0880525a-5931-4425-a1d8-4351b2f38f57.gif",
+  "link": "https://www.maxpreps.com/co/hugo/genoa-hugo-karval-pirates/basketball/"
  },
  "e60114a8-dadb-4ba9-b3ee-c2bf4c8b6e30": {
   "id": "e60114a8-dadb-4ba9-b3ee-c2bf4c8b6e30",
@@ -759,14 +759,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/f/4/1/f4169033-cb3b-4de3-89d6-ccb65f28cbcc.gif",
   "link": "https://www.maxpreps.com/co/center/center-vikings/basketball/"
  },
- "cb82cd23-cad0-4354-889a-300a7f07d0ec": {
-  "id": "cb82cd23-cad0-4354-889a-300a7f07d0ec",
-  "name": "Fowler",
-  "cls": "2A",
-  "league": "2A Santa Fe",
-  "mascot": "https://image.maxpreps.io/school-mascot/c/b/8/cb82cd23-cad0-4354-889a-300a7f07d0ec.gif",
-  "link": "https://www.maxpreps.com/co/fowler/fowler-grizzlies/basketball/"
- },
  "dd8c6af2-9d94-4216-8858-7dbc1469959f": {
   "id": "dd8c6af2-9d94-4216-8858-7dbc1469959f",
   "name": "West Grand",
@@ -831,6 +823,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/2/b/e/2be929ef-7e3a-4018-9795-1b44c00b272c.gif",
   "link": "https://www.maxpreps.com/co/rangely/rangely-panthers/basketball/"
  },
+ "7ba35fec-9e5b-4e8e-839f-015b1028322b": {
+  "id": "7ba35fec-9e5b-4e8e-839f-015b1028322b",
+  "name": "Custer County",
+  "cls": "2A",
+  "league": "3A/2A/1A West Central",
+  "mascot": "https://image.maxpreps.io/school-mascot/7/b/a/7ba35fec-9e5b-4e8e-839f-015b1028322b.gif",
+  "link": "https://www.maxpreps.com/co/westcliffe/custer-county-bobcats/basketball/"
+ },
  "28326ec5-1ee1-4e11-b7af-5f8aa0669ff9": {
   "id": "28326ec5-1ee1-4e11-b7af-5f8aa0669ff9",
   "name": "Cripple Creek-Victor",
@@ -863,6 +863,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/7/2/1/721624e9-8fac-401e-88db-eaad309b6de1.gif",
   "link": "https://www.maxpreps.com/co/peyton/liberty-tree-academy-war-eagles/basketball/"
  },
+ "cb82cd23-cad0-4354-889a-300a7f07d0ec": {
+  "id": "cb82cd23-cad0-4354-889a-300a7f07d0ec",
+  "name": "Fowler",
+  "cls": "2A",
+  "league": "2A Santa Fe",
+  "mascot": "https://image.maxpreps.io/school-mascot/c/b/8/cb82cd23-cad0-4354-889a-300a7f07d0ec.gif",
+  "link": "https://www.maxpreps.com/co/fowler/fowler-grizzlies/basketball/"
+ },
  "f64ca37d-6116-427d-b10f-9932fe8e07fc": {
   "id": "f64ca37d-6116-427d-b10f-9932fe8e07fc",
   "name": "Mancos",
@@ -878,14 +886,6 @@
   "league": "2A/1A Western Slope",
   "mascot": "https://image.maxpreps.io/school-mascot/5/0/f/50f01791-7b80-4e83-8cd9-203c8f046ac4.gif",
   "link": "https://www.maxpreps.com/co/oak-creek/soroco-rams/basketball/"
- },
- "7ba35fec-9e5b-4e8e-839f-015b1028322b": {
-  "id": "7ba35fec-9e5b-4e8e-839f-015b1028322b",
-  "name": "Custer County",
-  "cls": "2A",
-  "league": "3A/2A/1A West Central",
-  "mascot": "https://image.maxpreps.io/school-mascot/7/b/a/7ba35fec-9e5b-4e8e-839f-015b1028322b.gif",
-  "link": "https://www.maxpreps.com/co/westcliffe/custer-county-bobcats/basketball/"
  },
  "1cb1e706-200c-4948-a602-63167254ebe4": {
   "id": "1cb1e706-200c-4948-a602-63167254ebe4",
@@ -1775,14 +1775,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/a/a/a/aaa035d1-2aca-477c-8b67-2bf63aa1307c.gif",
   "link": "https://www.maxpreps.com/co/englewood/kent-denver-sun-devils/basketball/"
  },
- "821b5e42-b848-4d97-a193-ca8eea4873c0": {
-  "id": "821b5e42-b848-4d97-a193-ca8eea4873c0",
-  "name": "Delta",
-  "cls": "4A",
-  "league": "5A/4A Western Slope",
-  "mascot": "https://image.maxpreps.io/school-mascot/8/2/1/821b5e42-b848-4d97-a193-ca8eea4873c0.gif",
-  "link": "https://www.maxpreps.com/co/delta/delta-panthers/basketball/"
- },
  "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5": {
   "id": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
   "name": "Fort Lupton",
@@ -1846,6 +1838,14 @@
   "league": "5A/4A Western Slope",
   "mascot": "https://image.maxpreps.io/school-mascot/4/9/5/495b3419-9841-4502-ba6b-1aaa35b0030b.gif",
   "link": "https://www.maxpreps.com/co/steamboat-springs/steamboat-springs-sailors/basketball/"
+ },
+ "821b5e42-b848-4d97-a193-ca8eea4873c0": {
+  "id": "821b5e42-b848-4d97-a193-ca8eea4873c0",
+  "name": "Delta",
+  "cls": "4A",
+  "league": "5A/4A Western Slope",
+  "mascot": "https://image.maxpreps.io/school-mascot/8/2/1/821b5e42-b848-4d97-a193-ca8eea4873c0.gif",
+  "link": "https://www.maxpreps.com/co/delta/delta-panthers/basketball/"
  },
  "3c9f3dc3-cfb1-45b3-8b58-62d710a8e52b": {
   "id": "3c9f3dc3-cfb1-45b3-8b58-62d710a8e52b",
@@ -2031,6 +2031,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/8/4/e/84e6412a-5363-4072-9c07-cfee59a3c3b9.gif",
   "link": "https://www.maxpreps.com/co/colorado-springs/palmer-terrors/basketball/"
  },
+ "81c99f04-fdb3-4cba-b311-de9a0a30c1a7": {
+  "id": "81c99f04-fdb3-4cba-b311-de9a0a30c1a7",
+  "name": "Fruita Monument",
+  "cls": "5A",
+  "league": "6A/5A Southwestern",
+  "mascot": "https://image.maxpreps.io/school-mascot/8/1/c/81c99f04-fdb3-4cba-b311-de9a0a30c1a7.gif",
+  "link": "https://www.maxpreps.com/co/fruita/fruita-monument-wildcats/basketball/"
+ },
  "8f8afde7-94d8-44ce-a881-323561a5fd32": {
   "id": "8f8afde7-94d8-44ce-a881-323561a5fd32",
   "name": "Palmer Ridge",
@@ -2046,14 +2054,6 @@
   "league": "6A/5A Southwestern",
   "mascot": "https://image.maxpreps.io/school-mascot/2/3/1/231f38a5-899d-4ec8-9b56-0c3f138e3f19.gif",
   "link": "https://www.maxpreps.com/co/durango/durango-demons/basketball/"
- },
- "81c99f04-fdb3-4cba-b311-de9a0a30c1a7": {
-  "id": "81c99f04-fdb3-4cba-b311-de9a0a30c1a7",
-  "name": "Fruita Monument",
-  "cls": "5A",
-  "league": "6A/5A Southwestern",
-  "mascot": "https://image.maxpreps.io/school-mascot/8/1/c/81c99f04-fdb3-4cba-b311-de9a0a30c1a7.gif",
-  "link": "https://www.maxpreps.com/co/fruita/fruita-monument-wildcats/basketball/"
  },
  "26836240-7aaa-4b29-9547-7aa9f546e388": {
   "id": "26836240-7aaa-4b29-9547-7aa9f546e388",
