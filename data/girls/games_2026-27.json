@@ -18648,6 +18648,24 @@
   }
  },
  {
+  "id": "03964b37-3612-4d2d-8aca-96af87c67b2c",
+  "date": "2026-12-18",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/haxtun-vs-holyoke/12-18-2026/?c=03964b37-3612-4d2d-8aca-96af87c67b2c",
+  "interstate": false,
+  "away": {
+   "sid": "8ed24c52-d56c-4f00-bb15-de52fe3ac72f",
+   "name": "Holyoke",
+   "score": 45
+  },
+  "home": {
+   "sid": "140b4d76-5705-4404-874b-285e01cda680",
+   "name": "Haxtun",
+   "score": 43
+  }
+ },
+ {
   "id": "043cb4e3-bda0-413c-acb8-7dd099d7be81",
   "date": "2026-12-18",
   "state": "boxscore",
@@ -18758,19 +18776,19 @@
  {
   "id": "0b084e46-01ed-4277-a2d3-161c93c64bf4",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/kit-carson-vs-walsh/12-18-2026/?c=0b084e46-01ed-4277-a2d3-161c93c64bf4",
   "interstate": false,
   "away": {
    "sid": "b7f5ed8b-6694-4da9-a67c-e284792d865b",
    "name": "Kit Carson",
-   "score": null
+   "score": 59
   },
   "home": {
    "sid": "9af00783-fde1-433e-9262-edc853c820f5",
    "name": "Walsh",
-   "score": null
+   "score": 25
   }
  },
  {
@@ -19179,7 +19197,7 @@
   "away": {
    "sid": "b5ad38cf-8474-4595-b301-2e0121ca8cdf",
    "name": "Wellington",
-   "score": 43
+   "score": 42
   },
   "home": {
    "sid": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",
@@ -19244,19 +19262,19 @@
  {
   "id": "74a8c4e1-134d-4ed6-9082-fe08fa8fbb3e",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/longmont-vs-mountain-view-loveland/12-18-2026/?c=74a8c4e1-134d-4ed6-9082-fe08fa8fbb3e",
   "interstate": false,
   "away": {
    "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
    "name": "Mountain View",
-   "score": null
+   "score": 25
   },
   "home": {
    "sid": "64cfb957-0139-45b5-a4ad-ef6c601e7482",
    "name": "Longmont",
-   "score": null
+   "score": 60
   }
  },
  {
@@ -20018,19 +20036,19 @@
  {
   "id": "e2e5108a-b06a-4eae-9041-c42ca03f9f0f",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/centaurus-lafayette-vs-skyline-longmont/12-18-2026/?c=e2e5108a-b06a-4eae-9041-c42ca03f9f0f",
   "interstate": false,
   "away": {
    "sid": "68c1b979-4b85-4953-80e8-6fdfa82d7908",
    "name": "Centaurus",
-   "score": null
+   "score": 56
   },
   "home": {
    "sid": "37703556-8ce1-4ad9-838c-30227d9bb15c",
    "name": "Skyline",
-   "score": null
+   "score": 34
   }
  },
  {
@@ -20192,6 +20210,24 @@
   "home": {
    "sid": "e3e39402-889b-48ae-8d52-8dfe48d07e7c",
    "name": "Denver Christian",
+   "score": null
+  }
+ },
+ {
+  "id": "16ca1bc1-fd9f-4600-8ffd-5d815381a0e3",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "12:40p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/denver-south-co-vs-westchester-los-angeles-ca/12-19-2026/?c=16ca1bc1-fd9f-4600-8ffd-5d815381a0e3",
+  "interstate": true,
+  "away": {
+   "sid": "8652eb31-dee7-499a-b972-bc26602ee015",
+   "name": "Denver South",
+   "score": null
+  },
+  "home": {
+   "sid": "d2a5f9df-97c7-4dab-9c7d-9992951a133b",
+   "name": "Westchester",
    "score": null
   }
  },
@@ -20448,6 +20484,24 @@
   }
  },
  {
+  "id": "4dc72b87-917a-4c95-8479-53f62a44d01c",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "11:20a",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/golden-co-vs-liberty-henderson-nv/12-19-2026/?c=4dc72b87-917a-4c95-8479-53f62a44d01c",
+  "interstate": true,
+  "away": {
+   "sid": "604992cb-bed4-477c-8692-a341a3f8aa1d",
+   "name": "Liberty",
+   "score": null
+  },
+  "home": {
+   "sid": "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b",
+   "name": "Golden",
+   "score": null
+  }
+ },
+ {
   "id": "551223d4-9106-4603-96cb-dbaf205bd8bb",
   "date": "2026-12-19",
   "state": "pregame",
@@ -20646,6 +20700,24 @@
   }
  },
  {
+  "id": "7f9a9c8b-82ef-4586-911a-8d2a517c59ce",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "4:40p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/overland-aurora-co-vs-vanden-fairfield-ca/12-19-2026/?c=7f9a9c8b-82ef-4586-911a-8d2a517c59ce",
+  "interstate": true,
+  "away": {
+   "sid": "bd39ead1-b693-4eec-947f-dfbd4dbd1e7e",
+   "name": "Vanden",
+   "score": null
+  },
+  "home": {
+   "sid": "eaaa5e10-049b-498f-bcbf-4d69d988928d",
+   "name": "Overland",
+   "score": null
+  }
+ },
+ {
   "id": "86e8b359-d09e-453f-81f5-7c3b39f4ad0c",
   "date": "2026-12-19",
   "state": "pregame",
@@ -20696,6 +20768,42 @@
   "home": {
    "sid": "a004a0e7-e21c-427d-af42-9d396202839f",
    "name": "Montrose",
+   "score": null
+  }
+ },
+ {
+  "id": "9ecd07d5-9444-4874-b29c-9e7afbdebeac",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/lutheran-parker-co-vs-reno-nv/12-19-2026/?c=9ecd07d5-9444-4874-b29c-9e7afbdebeac",
+  "interstate": true,
+  "away": {
+   "sid": "c9285d1f-3440-41fe-9a4f-fa772d55b852",
+   "name": "Reno",
+   "score": null
+  },
+  "home": {
+   "sid": "240db584-e76c-4398-85bd-6b3301ce194e",
+   "name": "Lutheran",
+   "score": null
+  }
+ },
+ {
+  "id": "a2629c0d-47b4-4b2d-8d94-3b4b28e0ab57",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/burlington-vs-hi-plains-seibert/12-19-2026/?c=a2629c0d-47b4-4b2d-8d94-3b4b28e0ab57",
+  "interstate": false,
+  "away": {
+   "sid": "101b361e-3ca6-4c72-85d4-2315c58e9271",
+   "name": "Hi-Plains",
+   "score": null
+  },
+  "home": {
+   "sid": "6ea529bd-efc2-4bf1-bc84-6a18d165cb78",
+   "name": "Burlington",
    "score": null
   }
  },
@@ -21056,6 +21164,24 @@
   "home": {
    "sid": "64cfb957-0139-45b5-a4ad-ef6c601e7482",
    "name": "Longmont",
+   "score": null
+  }
+ },
+ {
+  "id": "def133fa-0dad-41c9-a1db-dc956d8e91a7",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "9a",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/walsh-vs-wiley/12-19-2026/?c=def133fa-0dad-41c9-a1db-dc956d8e91a7",
+  "interstate": false,
+  "away": {
+   "sid": "687c9cec-c338-448c-8f07-96901152d592",
+   "name": "Wiley",
+   "score": null
+  },
+  "home": {
+   "sid": "9af00783-fde1-433e-9262-edc853c820f5",
+   "name": "Walsh",
    "score": null
   }
  },
