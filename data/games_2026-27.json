@@ -12445,14 +12445,14 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/game/glenrock-wy-vs-olathe-co/12-11-2026/?c=436d306c-4ffc-4ebc-9e13-6b8d09058213",
   "interstate": true,
   "away": {
-   "sid": "86cbf8ea-37e1-4174-ac8f-2b51b2e2396c",
-   "name": "Glenrock",
-   "score": 71
-  },
-  "home": {
    "sid": "3344a816-da96-4b3e-bbe4-19eb4f0a0477",
    "name": "Olathe",
    "score": 48
+  },
+  "home": {
+   "sid": "86cbf8ea-37e1-4174-ac8f-2b51b2e2396c",
+   "name": "Glenrock",
+   "score": 71
   }
  },
  {
@@ -18470,19 +18470,19 @@
  {
   "id": "1e6687be-c541-4fb4-97d1-5d51fdfcdeae",
   "date": "2026-12-17",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/eads-vs-wiley/12-17-2026/?c=1e6687be-c541-4fb4-97d1-5d51fdfcdeae",
   "interstate": false,
   "away": {
    "sid": "aab08346-2648-403c-8a98-4e43fece39a5",
    "name": "Eads",
-   "score": null
+   "score": 37
   },
   "home": {
    "sid": "687c9cec-c338-448c-8f07-96901152d592",
    "name": "Wiley",
-   "score": null
+   "score": 68
   }
  },
  {
@@ -20234,19 +20234,19 @@
  {
   "id": "178a196b-572e-44c2-9169-f19a197ef078",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/caprock-academy-grand-junction-vs-ridgway/12-18-2026/?c=178a196b-572e-44c2-9169-f19a197ef078",
   "interstate": false,
   "away": {
    "sid": "4a71c94e-a863-4b9e-bfbb-d066d5831e9c",
    "name": "Caprock Academy",
-   "score": null
+   "score": 47
   },
   "home": {
    "sid": "3e88d705-5634-4681-b0fc-c10eebba7eb9",
    "name": "Ridgway",
-   "score": null
+   "score": 26
   }
  },
  {
@@ -20576,19 +20576,19 @@
  {
   "id": "4458b833-f5ba-4177-a3bf-6574fb528546",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/centaurus-lafayette-co-vs-hamilton-chandler-az/12-18-2026/?c=4458b833-f5ba-4177-a3bf-6574fb528546",
   "interstate": true,
   "away": {
    "sid": "96ef6983-d533-4398-807f-f0fe51088378",
    "name": "Hamilton",
-   "score": null
+   "score": 58
   },
   "home": {
    "sid": "68c1b979-4b85-4953-80e8-6fdfa82d7908",
    "name": "Centaurus",
-   "score": null
+   "score": 44
   }
  },
  {
@@ -21152,19 +21152,19 @@
  {
   "id": "8c6b236a-1319-41f6-b474-ccea93d12cbd",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/legacy-broomfield-vs-mountain-range-westminster/12-18-2026/?c=8c6b236a-1319-41f6-b474-ccea93d12cbd",
   "interstate": false,
   "away": {
    "sid": "6a940f6e-3870-4e39-b541-19d3c8021e98",
    "name": "Mountain Range",
-   "score": null
+   "score": 44
   },
   "home": {
    "sid": "49540692-4da9-4a2e-8d54-d80628ac50c5",
    "name": "Legacy",
-   "score": null
+   "score": 77
   }
  },
  {
@@ -21242,19 +21242,19 @@
  {
   "id": "9c150dc3-08fa-4658-923e-72a4e8fb4531",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/aspen-vs-thomas-jefferson-denver/12-18-2026/?c=9c150dc3-08fa-4658-923e-72a4e8fb4531",
   "interstate": false,
   "away": {
    "sid": "c5e7c30d-ed08-4786-91b7-86fbf05ff98c",
    "name": "Thomas Jefferson",
-   "score": null
+   "score": 33
   },
   "home": {
    "sid": "50ae4f98-6f32-4a0c-984c-9048782fd06a",
    "name": "Aspen",
-   "score": null
+   "score": 65
   }
  },
  {
@@ -21332,19 +21332,19 @@
  {
   "id": "a413e8dc-0f26-48de-9232-12fc5001d32a",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/briggsdale-vs-idalia/12-18-2026/?c=a413e8dc-0f26-48de-9232-12fc5001d32a",
   "interstate": false,
   "away": {
    "sid": "e60114a8-dadb-4ba9-b3ee-c2bf4c8b6e30",
    "name": "Briggsdale",
-   "score": null
+   "score": 38
   },
   "home": {
    "sid": "3f9ae016-01e0-46ad-9cbc-9fa56908f3b9",
    "name": "Idalia",
-   "score": null
+   "score": 79
   }
  },
  {
@@ -21429,12 +21429,12 @@
   "away": {
    "sid": "ab4be2fa-87a9-40bd-9da4-f0b6e9d121d9",
    "name": "Buena Vista",
-   "score": 48
+   "score": 51
   },
   "home": {
    "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
    "name": "La Junta",
-   "score": 52
+   "score": 53
   }
  },
  {
@@ -21638,19 +21638,19 @@
  {
   "id": "d56b63cb-ca9d-435e-8fc8-bc797bfc19e9",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/de-beque-vs-deer-trail/12-18-2026/?c=d56b63cb-ca9d-435e-8fc8-bc797bfc19e9",
   "interstate": false,
   "away": {
    "sid": "02dd99eb-67ab-49f7-b15c-24bbfe4905af",
    "name": "Deer Trail",
-   "score": null
+   "score": 69
   },
   "home": {
    "sid": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
    "name": "De Beque",
-   "score": null
+   "score": 62
   }
  },
  {
@@ -21674,19 +21674,19 @@
  {
   "id": "e29c72d3-f5df-408b-b8f6-852aac13d1c2",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/lake-county-leadville-vs-west-grand-kremmling/12-18-2026/?c=e29c72d3-f5df-408b-b8f6-852aac13d1c2",
   "interstate": false,
   "away": {
    "sid": "dd8c6af2-9d94-4216-8858-7dbc1469959f",
    "name": "West Grand",
-   "score": null
+   "score": 72
   },
   "home": {
    "sid": "bdba454a-b153-4374-91d5-34301739927c",
    "name": "Lake County",
-   "score": null
+   "score": 49
   }
  },
  {
@@ -21888,6 +21888,24 @@
   }
  },
  {
+  "id": "0111853c-28eb-4e06-a1f0-05c4d757daee",
+  "date": "2026-12-19",
+  "state": "contest-in-progress",
+  "details": "In progress",
+  "url": "https://www.maxpreps.com/co/basketball/game/kit-carson-vs-springfield/12-19-2026/?c=0111853c-28eb-4e06-a1f0-05c4d757daee",
+  "interstate": false,
+  "away": {
+   "sid": "b7f5ed8b-6694-4da9-a67c-e284792d865b",
+   "name": "Kit Carson",
+   "score": null
+  },
+  "home": {
+   "sid": "03e5d00e-f2e7-4da3-b32f-1e3dfeb41414",
+   "name": "Springfield",
+   "score": null
+  }
+ },
+ {
   "id": "02eee0d4-c5ba-487d-a04e-782529e947f1",
   "date": "2026-12-19",
   "state": "pregame",
@@ -21920,6 +21938,24 @@
   "home": {
    "sid": "140b4d76-5705-4404-874b-285e01cda680",
    "name": "Haxtun",
+   "score": null
+  }
+ },
+ {
+  "id": "081b7a26-fe66-48a2-8ae9-f41ec3abff34",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "3:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/belleview-christian-westminster-vs-dsst-cedar-denver/12-19-2026/?c=081b7a26-fe66-48a2-8ae9-f41ec3abff34",
+  "interstate": false,
+  "away": {
+   "sid": "09e0002c-a37b-44a2-ad59-de82d9c707fe",
+   "name": "DSST: Cedar",
+   "score": null
+  },
+  "home": {
+   "sid": "db4e8a5e-955a-460e-b27f-dbdc2ec70716",
+   "name": "Belleview Christian",
    "score": null
   }
  },
@@ -21962,8 +21998,8 @@
  {
   "id": "1323d3f2-2a89-4963-837b-df52e0c1a947",
   "date": "2026-12-19",
-  "state": "pregame",
-  "details": "10a",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/dsst-montview-denver-vs-thomas-jefferson-denver/12-19-2026/?c=1323d3f2-2a89-4963-837b-df52e0c1a947",
   "interstate": false,
   "away": {
@@ -22028,6 +22064,24 @@
   "home": {
    "sid": "336a6bcb-8a66-4538-8198-339dfe999261",
    "name": "Grand Junction",
+   "score": null
+  }
+ },
+ {
+  "id": "221c6d83-2199-4c32-9076-c71d56dea592",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "8:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/merino-vs-prairie-new-raymer/12-19-2026/?c=221c6d83-2199-4c32-9076-c71d56dea592",
+  "interstate": false,
+  "away": {
+   "sid": "f3e3af9b-7d82-4bb1-95a6-05118a0d2442",
+   "name": "Merino",
+   "score": null
+  },
+  "home": {
+   "sid": "cf3b27bb-2400-4496-a9e0-019be9b93ca1",
+   "name": "Prairie",
    "score": null
   }
  },
@@ -22106,8 +22160,8 @@
  {
   "id": "2a648a1e-4b40-421e-a074-85beceb4501b",
   "date": "2026-12-19",
-  "state": "pregame",
-  "details": "9a",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/central-warriors-grand-junction-vs-coronado-colorado-springs/12-19-2026/?c=2a648a1e-4b40-421e-a074-85beceb4501b",
   "interstate": false,
   "away": {
@@ -22322,8 +22376,8 @@
  {
   "id": "49255678-db8f-431b-9814-0849e59b0b59",
   "date": "2026-12-19",
-  "state": "pregame",
-  "details": "10a",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/aurora-central-vs-mullen-denver/12-19-2026/?c=49255678-db8f-431b-9814-0849e59b0b59",
   "interstate": false,
   "away": {
@@ -22334,6 +22388,24 @@
   "home": {
    "sid": "25bae5ad-9d5c-4263-b771-3159c5eb79c3",
    "name": "Mullen",
+   "score": null
+  }
+ },
+ {
+  "id": "4aa41817-5827-4cf3-ba30-0daf6d305d78",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "1p",
+  "url": "https://www.maxpreps.com/co/basketball/game/cherry-creek-greenwood-village-vs-regis-jesuit-aurora/12-19-2026/?c=4aa41817-5827-4cf3-ba30-0daf6d305d78",
+  "interstate": false,
+  "away": {
+   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
+   "name": "Regis Jesuit",
+   "score": null
+  },
+  "home": {
+   "sid": "c5b0553b-97b2-480b-9e86-6c8f591a04f6",
+   "name": "Cherry Creek",
    "score": null
   }
  },
@@ -22358,8 +22430,8 @@
  {
   "id": "4f750903-2573-40f5-8904-8deb15516efb",
   "date": "2026-12-19",
-  "state": "pregame",
-  "details": "9a",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/manual-denver-vs-platte-valley-kersey/12-19-2026/?c=4f750903-2573-40f5-8904-8deb15516efb",
   "interstate": false,
   "away": {
@@ -22518,6 +22590,24 @@
   }
  },
  {
+  "id": "612bf7f9-1202-4a8f-8a04-2846fa000259",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "12p",
+  "url": "https://www.maxpreps.com/co/basketball/game/arvada-vs-dmlk-denver/12-19-2026/?c=612bf7f9-1202-4a8f-8a04-2846fa000259",
+  "interstate": false,
+  "away": {
+   "sid": "0520b647-41a1-40f7-bae1-d294906715ea",
+   "name": "DMLK",
+   "score": null
+  },
+  "home": {
+   "sid": "9226a496-2bd0-40ec-bf36-ce78a7d8401d",
+   "name": "Arvada",
+   "score": null
+  }
+ },
+ {
   "id": "636c60a6-e96e-4159-b158-585bb59eac12",
   "date": "2026-12-19",
   "state": "pregame",
@@ -22532,6 +22622,24 @@
   "home": {
    "sid": "02a93e15-75ea-44a1-b17c-c8108d19497a",
    "name": "Centauri",
+   "score": null
+  }
+ },
+ {
+  "id": "655aaab0-3bac-4496-a277-75a669f40d2f",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "5:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/holly-vs-wiley/12-19-2026/?c=655aaab0-3bac-4496-a277-75a669f40d2f",
+  "interstate": false,
+  "away": {
+   "sid": "402e30c8-eb1c-483f-a852-e87a55d4175f",
+   "name": "Holly",
+   "score": null
+  },
+  "home": {
+   "sid": "687c9cec-c338-448c-8f07-96901152d592",
+   "name": "Wiley",
    "score": null
   }
  },
@@ -22646,8 +22754,8 @@
  {
   "id": "7567d713-0717-4544-86ac-0ed4416bcd29",
   "date": "2026-12-19",
-  "state": "pregame",
-  "details": "10a",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/pine-creek-colorado-springs-vs-widefield-colorado-springs/12-19-2026/?c=7567d713-0717-4544-86ac-0ed4416bcd29",
   "interstate": false,
   "away": {
@@ -22752,6 +22860,24 @@
   }
  },
  {
+  "id": "8c2dbcc8-323a-4a09-ad85-9f453df0cde2",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "2:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/calhan-vs-hi-plains-seibert/12-19-2026/?c=8c2dbcc8-323a-4a09-ad85-9f453df0cde2",
+  "interstate": false,
+  "away": {
+   "sid": "101b361e-3ca6-4c72-85d4-2315c58e9271",
+   "name": "Hi-Plains",
+   "score": null
+  },
+  "home": {
+   "sid": "a9fc7c55-1200-4b8d-a37f-d3f79533e7b6",
+   "name": "Calhan",
+   "score": null
+  }
+ },
+ {
   "id": "8e1d886c-593e-429d-8f3b-89bde403a936",
   "date": "2026-12-19",
   "state": "pregame",
@@ -22772,8 +22898,8 @@
  {
   "id": "902a22fc-9349-4148-82c9-ec136688624d",
   "date": "2026-12-19",
-  "state": "pregame",
-  "details": "10:30a",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/fort-lupton-vs-pomona-arvada/12-19-2026/?c=902a22fc-9349-4148-82c9-ec136688624d",
   "interstate": false,
   "away": {
@@ -22878,6 +23004,24 @@
   }
  },
  {
+  "id": "a6b85a87-4ad7-4069-9b44-a133397e4627",
+  "date": "2026-12-19",
+  "state": "pregame",
+  "details": "8p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/denver-south-co-vs-prestonwood-christian-plano-tx/12-19-2026/?c=a6b85a87-4ad7-4069-9b44-a133397e4627",
+  "interstate": true,
+  "away": {
+   "sid": "8652eb31-dee7-499a-b972-bc26602ee015",
+   "name": "Denver South",
+   "score": null
+  },
+  "home": {
+   "sid": "d978f4b8-b8f1-4a7f-87f6-6962ba606344",
+   "name": "Prestonwood Christian",
+   "score": null
+  }
+ },
+ {
   "id": "a9558e8a-30b9-4657-a574-5413e5c4fd12",
   "date": "2026-12-19",
   "state": "pregame",
@@ -22916,8 +23060,8 @@
  {
   "id": "b3333353-480d-4508-81e7-738e3f12d703",
   "date": "2026-12-19",
-  "state": "pregame",
-  "details": "10:30a",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/fruita-monument-vs-green-mountain-lakewood/12-19-2026/?c=b3333353-480d-4508-81e7-738e3f12d703",
   "interstate": false,
   "away": {

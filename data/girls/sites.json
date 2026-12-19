@@ -171,6 +171,10 @@
 "n": 1,
 "t": "Skyline Tournament"
 },
+"02ed3cb9-b9cf-4cbb-9c42-0982e28f8f93": {
+"n": 1,
+"t": ""
+},
 "02eeb922-6e08-4488-b163-2fd3fb73beb4": {
 "n": 0,
 "t": "@ Manual HS (Angel Winter Classic)"
@@ -855,6 +859,10 @@
 "n": 0,
 "t": ""
 },
+"0e1b5f29-26a5-4750-9e1c-fa29a6acd017": {
+"n": 1,
+"t": ""
+},
 "0e2e906d-8265-4c98-91d9-04184a48c882": {
 "n": 0,
 "t": ""
@@ -1219,6 +1227,10 @@
 "n": 0,
 "t": ""
 },
+"14437dc5-7200-4baf-8c70-c7054106be32": {
+"n": 0,
+"t": "Nike Tournament of Champions Arizona"
+},
 "145494d5-0152-46ce-b5ab-2f4c7eb01687": {
 "n": 0,
 "t": ""
@@ -1302,6 +1314,10 @@
 "1569625b-040e-4226-942f-2fdebb201cdb": {
 "n": 1,
 "t": ""
+},
+"1571f303-6442-465e-82dc-93bc61cd0134": {
+"n": 0,
+"t": "2026 Katte Classic Basketball Invitational"
 },
 "15765759-30eb-4922-8d5e-65937c992f16": {
 "n": 0,
@@ -1390,6 +1406,10 @@
 "16c688a8-abeb-479c-b30b-2bf38c37b4fc": {
 "n": 0,
 "t": ""
+},
+"16ca1bc1-fd9f-4600-8ffd-5d815381a0e3": {
+"n": 0,
+"t": "Tarkanian Classic Tournament"
 },
 "16cba6e8-2593-40e3-9cbd-114bf12c4807": {
 "n": 0,
@@ -1529,6 +1549,10 @@
 },
 "18d0c402-4afa-4350-a014-c7c8705caa7a": {
 "n": 0,
+"t": ""
+},
+"18d74ddd-503f-4fac-bbf2-0db02f7cecb1": {
+"n": 1,
 "t": ""
 },
 "18f4e7d8-198b-4e38-ab16-354f5d1f99c1": {
@@ -1849,6 +1873,10 @@
 },
 "1f5b86ba-3e4c-4dc1-9c04-4d117111b1a0": {
 "n": 0,
+"t": ""
+},
+"1f6c5a03-0e8e-4f74-b778-44475eb2107b": {
+"n": 1,
 "t": ""
 },
 "1f843239-c246-455d-b012-96a6c4715faa": {
@@ -2687,6 +2715,10 @@
 "n": 0,
 "t": "Maui Invitational (Hawaii)"
 },
+"2ebf0c34-b138-4c45-aab4-55c387cff1d9": {
+"n": 1,
+"t": ""
+},
 "2ec2c402-6da9-4414-bb02-d1c0dbbd6dda": {
 "n": 0,
 "t": ""
@@ -2793,6 +2825,10 @@
 },
 "30c1879e-cfc1-45b7-b3ae-11b33172c6be": {
 "n": 0,
+"t": ""
+},
+"30c63d58-441d-417f-b685-635c1561a40c": {
+"n": 1,
 "t": ""
 },
 "30f05bf0-d14c-4c0f-a596-8c67f99b5017": {
@@ -2967,6 +3003,10 @@
 "n": 0,
 "t": ""
 },
+"34122ec5-027e-4046-a285-5bfb3e4f7a6b": {
+"n": 0,
+"t": "BCS Christmas Classic"
+},
 "3415b386-4909-4814-acec-4f32fbdbe1de": {
 "n": 0,
 "t": "D' Evelyn Jr/Sr High School"
@@ -3111,6 +3151,10 @@
 "n": 0,
 "t": ""
 },
+"369f2569-9bff-491a-a6b8-71717640ec05": {
+"n": 0,
+"t": "Lake County Tournament"
+},
 "36a8820d-aad8-4d72-8ab5-a287f689e40e": {
 "n": 0,
 "t": ""
@@ -3183,6 +3227,10 @@
 "n": 0,
 "t": ""
 },
+"379620fb-72e5-42d5-bce0-4f0774e92068": {
+"n": 0,
+"t": "Tarkanian Classic"
+},
 "379d6327-e87f-4539-b203-8525daa618c8": {
 "n": 0,
 "t": ""
@@ -3230,6 +3278,10 @@
 "38ce432d-aa41-411b-b982-4b8ff34a04c6": {
 "n": 0,
 "t": ""
+},
+"38edd3ae-ed50-4af2-badd-d044dcbedd11": {
+"n": 0,
+"t": "Nike Tournament of Champions"
 },
 "38fc2046-acd6-4961-8a30-eaf158cdd12b": {
 "n": 0,
@@ -3554,6 +3606,10 @@
 "3ee27292-48d8-4e18-a9dc-94dc808d4417": {
 "n": 0,
 "t": ""
+},
+"3ee63c0d-7366-4e1c-bf2d-c0cc5f38677a": {
+"n": 0,
+"t": "Holiday Tournament"
 },
 "3f04acdb-a52c-4fe0-8f60-489f9ca3ac85": {
 "n": 0,
@@ -4371,9 +4427,17 @@
 "n": 0,
 "t": ""
 },
+"4dc72b87-917a-4c95-8479-53f62a44d01c": {
+"n": 0,
+"t": ""
+},
 "4dd10d8f-1be7-437c-aed7-e2d9d67d2aec": {
 "n": 0,
 "t": ""
+},
+"4dd8a87c-41e5-4009-85cb-a621684b78e6": {
+"n": 1,
+"t": "Holiday Basketball Tournament"
 },
 "4e03f426-af23-428a-90ea-f68eef2a5130": {
 "n": 0,
@@ -4875,6 +4939,10 @@
 "n": 0,
 "t": ""
 },
+"56fe37fa-6276-450b-a926-5d933328c1c0": {
+"n": 1,
+"t": "Lamar Holiday Basketball Tournament"
+},
 "570a4218-dfeb-4a3b-8b0c-3a9d4f16a91d": {
 "n": 0,
 "t": ""
@@ -4995,6 +5063,10 @@
 "n": 0,
 "t": ""
 },
+"58ea77c5-386e-44ea-ac66-f72d4f30d9a1": {
+"n": 1,
+"t": ""
+},
 "58ff207e-4978-4a7c-b947-99ec2ebc0bf2": {
 "n": 0,
 "t": ""
@@ -5042,6 +5114,10 @@
 "59c126c4-baac-413e-aa5d-0a74073c88a1": {
 "n": 0,
 "t": ""
+},
+"59cc26c2-16a6-4cdf-9577-c38258df4be4": {
+"n": 0,
+"t": "Rumble in the Jungle"
 },
 "59d7b9cf-cf69-48bb-96de-9e16a2473ab9": {
 "n": 0,
@@ -5781,7 +5857,7 @@
 },
 "64d63de1-cfa6-4b36-9053-9474d330cb44": {
 "n": 0,
-"t": ""
+"t": "Arvada High School"
 },
 "64e5c579-4ed3-448a-ab75-f69b0e837540": {
 "n": 0,
@@ -6065,7 +6141,7 @@
 },
 "693581d5-d2fc-4c35-afe8-f119861ee8ae": {
 "n": 0,
-"t": ""
+"t": "Montrose High School"
 },
 "6938de73-bf8b-4de0-a758-e1b8089e2f4e": {
 "n": 0,
@@ -6735,6 +6811,10 @@
 "n": 0,
 "t": ""
 },
+"75862115-fabf-44be-9467-efe5c69e939f": {
+"n": 0,
+"t": ""
+},
 "7586f671-c5ce-4abe-939c-6fffe3564837": {
 "n": 0,
 "t": ""
@@ -6829,7 +6909,7 @@
 },
 "76cd81a3-549c-4556-9c53-70bdc008bec5": {
 "n": 0,
-"t": ""
+"t": "Roaring Fork"
 },
 "76f1d2e7-0305-4537-be8c-6e903c102f69": {
 "n": 0,
@@ -6980,6 +7060,10 @@
 "t": ""
 },
 "7983d61c-9249-4f35-b6d7-b4971c7903cf": {
+"n": 0,
+"t": ""
+},
+"798b8226-29ea-4058-9fa3-ce52a43d512a": {
 "n": 0,
 "t": ""
 },
@@ -7263,6 +7347,10 @@
 "n": 0,
 "t": ""
 },
+"7f9a9c8b-82ef-4586-911a-8d2a517c59ce": {
+"n": 0,
+"t": "Tarkanian Classic Las Vegas"
+},
 "7fa0d263-e85e-48a3-8ea7-d58df69867f2": {
 "n": 0,
 "t": ""
@@ -7353,7 +7441,7 @@
 },
 "8164c5ec-103f-4882-baaa-fccb8e92ee0c": {
 "n": 0,
-"t": ""
+"t": "Roaring Fork"
 },
 "816754ed-2ed3-4032-b2e8-32e114432f6c": {
 "n": 0,
@@ -7656,6 +7744,10 @@
 "t": ""
 },
 "86c82210-0123-4e8b-b44b-10aab48015e1": {
+"n": 0,
+"t": ""
+},
+"86e8b359-d09e-453f-81f5-7c3b39f4ad0c": {
 "n": 0,
 "t": ""
 },
@@ -9035,6 +9127,10 @@
 "n": 0,
 "t": ""
 },
+"9ecd07d5-9444-4874-b29c-9e7afbdebeac": {
+"n": 0,
+"t": ""
+},
 "9ecf84d5-b48f-460b-acd0-e40335a678b4": {
 "n": 0,
 "t": ""
@@ -9255,6 +9351,10 @@
 "n": 0,
 "t": ""
 },
+"a2629c0d-47b4-4b2d-8d94-3b4b28e0ab57": {
+"n": 1,
+"t": "Calhan Tournament Championship"
+},
 "a27c185f-5c70-483c-9319-7d4911d8ee5d": {
 "n": 0,
 "t": "Ralston Valley High School"
@@ -9392,7 +9492,7 @@
 "t": ""
 },
 "a4a9e80f-44f2-4cc8-8fd1-9f74d37d5bff": {
-"n": 0,
+"n": 1,
 "t": "D' Evelyn Jr/Sr High School"
 },
 "a4c8dcf6-1a4b-45b4-8ced-2e88e0c82214": {
@@ -9843,6 +9943,10 @@
 "n": 0,
 "t": ""
 },
+"ad97d4ce-ba70-4bb3-adcb-0dbdab3c13e0": {
+"n": 0,
+"t": "Nike Tournament of Champions"
+},
 "ad9d7e7a-84a4-45c6-b9a5-04137f91bef8": {
 "n": 0,
 "t": ""
@@ -10027,6 +10131,10 @@
 "n": 0,
 "t": ""
 },
+"b090fe5f-7e74-4636-aa9c-892ed4ee52fe": {
+"n": 0,
+"t": "Nike TOC Game 3"
+},
 "b0922bd6-7319-4065-bab6-b893cd2558f4": {
 "n": 0,
 "t": ""
@@ -10195,6 +10303,10 @@
 "n": 1,
 "t": "Castle View/ThunderRidge Tip-off Tournament at TR"
 },
+"b3330afc-de9d-430c-bfca-d4a622fe079e": {
+"n": 0,
+"t": "Mustang Stampede Tournament"
+},
 "b33f2d99-f7e0-4ffc-9590-cc2c27d6a5f3": {
 "n": 0,
 "t": ""
@@ -10274,6 +10386,10 @@
 "b4520571-2011-43e0-9aa9-100f1df7bea0": {
 "n": 0,
 "t": ""
+},
+"b453c822-a161-4d7d-863c-dce5f007f512": {
+"n": 1,
+"t": "Holiday Basketball Tournament"
 },
 "b45b074d-8082-4343-b70e-2926a21129ec": {
 "n": 0,
@@ -10854,6 +10970,10 @@
 "beffe207-9e75-445b-853c-20c9875e1923": {
 "n": 0,
 "t": ""
+},
+"bf38715d-a6bf-4c27-8b6f-abac6677ed35": {
+"n": 0,
+"t": "Nike Tournament of Champions Game #2"
 },
 "bf3bd429-1abf-4d43-a9c7-96f5d8fc650a": {
 "n": 0,
@@ -11439,6 +11559,10 @@
 "n": 0,
 "t": ""
 },
+"c82d50b0-b66c-4e94-80dd-4a0a13d1b778": {
+"n": 0,
+"t": ""
+},
 "c85de818-dc70-40c1-949b-4e759a588b58": {
 "n": 1,
 "t": ""
@@ -11951,6 +12075,10 @@
 "n": 0,
 "t": ""
 },
+"d13dd842-0740-426f-ae97-d1d9276a8cc3": {
+"n": 0,
+"t": ""
+},
 "d1502f54-0d4e-431d-8128-e36fa1b475c0": {
 "n": 0,
 "t": ""
@@ -12267,6 +12395,10 @@
 "n": 0,
 "t": ""
 },
+"d63e91b1-2f1b-42ad-bb82-1356e1823fc4": {
+"n": 1,
+"t": "La Veta Tournament"
+},
 "d65fabe1-93df-4e6c-bbc0-053385a1b8b4": {
 "n": 0,
 "t": ""
@@ -12550,6 +12682,10 @@
 "dc54d626-f6bf-40f4-9aa1-1dff1add7053": {
 "n": 0,
 "t": ""
+},
+"dc859db3-beb1-4cba-ba78-5e635063b9a0": {
+"n": 0,
+"t": "Nike TOC, Phoenix"
 },
 "dcbf57ff-85dd-4414-b7cd-e4211abcbd9b": {
 "n": 0,
@@ -13935,6 +14071,10 @@
 "n": 0,
 "t": ""
 },
+"f4b71d88-baea-467d-876f-b6c75150b546": {
+"n": 0,
+"t": "Farmington Tournament"
+},
 "f4cabe0b-d932-4bce-bf65-7b71fa10deef": {
 "n": 0,
 "t": ""
@@ -14065,6 +14205,10 @@
 },
 "f6c59458-bce5-4043-a494-35f8504cda0f": {
 "n": 0,
+"t": ""
+},
+"f6c83e7c-c183-4330-a3d5-75a39d08e653": {
+"n": 1,
 "t": ""
 },
 "f6e42e26-a6cd-442c-90a5-49cb76ebbea6": {
@@ -14207,6 +14351,10 @@
 "n": 0,
 "t": ""
 },
+"f8e1dcac-5677-41e8-885a-c57b737d080d": {
+"n": 1,
+"t": "Denver Christian - Katte Classic"
+},
 "f8e2dd5c-a263-4f64-8771-33bca14468de": {
 "n": 0,
 "t": "Skyline High School"
@@ -14295,6 +14443,10 @@
 "n": 0,
 "t": ""
 },
+"fa803a1b-db38-49de-b1cd-5c4389a15bbb": {
+"n": 1,
+"t": ""
+},
 "fa9a3012-58cb-428d-9a94-bbc9bcfec666": {
 "n": 0,
 "t": ""
@@ -14309,6 +14461,10 @@
 },
 "fac549c2-47f5-49c3-bcb5-571be43856f1": {
 "n": 0,
+"t": ""
+},
+"fad49c30-32b5-4b5e-8fef-e47fd462d60e": {
+"n": 1,
 "t": ""
 },
 "faff91d8-5f3f-4cf9-8616-64bc5564415a": {
