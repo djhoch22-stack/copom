@@ -20192,7 +20192,7 @@
   "home": {
    "sid": "4005c12f-c995-4b7d-b0e4-8176c750e898",
    "name": "Pomona",
-   "score": 38
+   "score": 40
   }
  },
  {
@@ -20805,6 +20805,24 @@
    "sid": "1c92b4b4-e4f6-4eb4-94f6-f81008af4f9e",
    "name": "Cedaredge",
    "score": 75
+  }
+ },
+ {
+  "id": "67f89b61-918c-4306-b5ad-19419122e01b",
+  "date": "2026-12-18",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/grandview-aurora-co-vs-las-vegas-nv/12-18-2026/?c=67f89b61-918c-4306-b5ad-19419122e01b",
+  "interstate": true,
+  "away": {
+   "sid": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
+   "name": "Grandview",
+   "score": 71
+  },
+  "home": {
+   "sid": "838fc5b7-ca43-48da-be2a-62665abeafb7",
+   "name": "Las Vegas",
+   "score": 61
   }
  },
  {
@@ -21890,19 +21908,19 @@
  {
   "id": "0111853c-28eb-4e06-a1f0-05c4d757daee",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/kit-carson-vs-springfield/12-19-2026/?c=0111853c-28eb-4e06-a1f0-05c4d757daee",
   "interstate": false,
   "away": {
    "sid": "b7f5ed8b-6694-4da9-a67c-e284792d865b",
    "name": "Kit Carson",
-   "score": null
+   "score": 38
   },
   "home": {
    "sid": "03e5d00e-f2e7-4da3-b32f-1e3dfeb41414",
    "name": "Springfield",
-   "score": null
+   "score": 34
   }
  },
  {
@@ -21962,19 +21980,37 @@
  {
   "id": "097daff9-e6c2-453a-b025-829ef76590f1",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/dsst-elevate-northeast-denver-vs-jefferson-academy-broomfield/12-19-2026/?c=097daff9-e6c2-453a-b025-829ef76590f1",
   "interstate": false,
   "away": {
    "sid": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",
    "name": "Jefferson Academy",
-   "score": null
+   "score": 68
   },
   "home": {
    "sid": "043936f9-8b35-4585-92a0-9096ab595a1a",
    "name": "DSST: Elevate Northeast",
-   "score": null
+   "score": 35
+  }
+ },
+ {
+  "id": "0bef889b-cb9e-4ebb-92f0-698ceccee9e2",
+  "date": "2026-12-19",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/dixie-st-george-ut-vs-grandview-aurora-co/12-19-2026/?c=0bef889b-cb9e-4ebb-92f0-698ceccee9e2",
+  "interstate": true,
+  "away": {
+   "sid": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
+   "name": "Grandview",
+   "score": 54
+  },
+  "home": {
+   "sid": "45821c48-15b3-4de6-84bb-6b16c0528adc",
+   "name": "Dixie",
+   "score": 50
   }
  },
  {
@@ -22106,19 +22142,19 @@
  {
   "id": "2262cf58-eb0f-46ae-afba-96396752f901",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/fort-collins-vs-fossil-ridge-fort-collins/12-19-2026/?c=2262cf58-eb0f-46ae-afba-96396752f901",
   "interstate": false,
   "away": {
    "sid": "84ef9770-57d5-4019-97b9-093e645511e0",
    "name": "Fort Collins",
-   "score": null
+   "score": 40
   },
   "home": {
    "sid": "e2419c43-4738-442a-8ce7-faaa242be730",
    "name": "Fossil Ridge",
-   "score": null
+   "score": 52
   }
  },
  {
@@ -22209,6 +22245,24 @@
    "sid": "92607ec2-8e59-42ad-90c5-52111c7bb005",
    "name": "Thunderbird",
    "score": 58
+  }
+ },
+ {
+  "id": "2e4ac78a-05f0-4aab-8739-41592e43eebb",
+  "date": "2026-12-19",
+  "state": "score-not-reported",
+  "details": "Missing score",
+  "url": "https://www.maxpreps.com/co/basketball/game/denver-south-co-vs-varsity-opponent-intl/12-19-2026/?c=2e4ac78a-05f0-4aab-8739-41592e43eebb",
+  "interstate": false,
+  "away": {
+   "sid": "23bae8a4-95f3-4f43-99bb-9c0a28566b66",
+   "name": "Varsity Opponent",
+   "score": null
+  },
+  "home": {
+   "sid": "8652eb31-dee7-499a-b972-bc26602ee015",
+   "name": "Denver South",
+   "score": null
   }
  },
  {
@@ -22610,19 +22664,19 @@
  {
   "id": "607d62e8-97f5-422d-939e-401daad96f3e",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/briggsdale-vs-genoa-hugo-karval/12-19-2026/?c=607d62e8-97f5-422d-939e-401daad96f3e",
   "interstate": false,
   "away": {
    "sid": "e60114a8-dadb-4ba9-b3ee-c2bf4c8b6e30",
    "name": "Briggsdale",
-   "score": null
+   "score": 49
   },
   "home": {
    "sid": "0880525a-5931-4425-a1d8-4351b2f38f57",
    "name": "Genoa-Hugo/Karval",
-   "score": null
+   "score": 41
   }
  },
  {
@@ -22772,19 +22826,19 @@
  {
   "id": "72d53ec2-1744-4a2b-a96c-233d07734d56",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/st-john-paul-the-great-denver-vs-vanguard-classical-east-aurora/12-19-2026/?c=72d53ec2-1744-4a2b-a96c-233d07734d56",
   "interstate": false,
   "away": {
    "sid": "348e72c4-07e4-4fa2-98e3-5534077b1538",
    "name": "St. John Paul the Great",
-   "score": null
+   "score": 50
   },
   "home": {
    "sid": "7daaf163-a196-4d0a-8b4f-070942619832",
    "name": "Vanguard Classical East",
-   "score": null
+   "score": 61
   }
  },
  {
@@ -22988,19 +23042,19 @@
  {
   "id": "9625c1d1-874e-417a-bd7a-4094c2465abd",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/caliche-iliff-vs-flagler/12-19-2026/?c=9625c1d1-874e-417a-bd7a-4094c2465abd",
   "interstate": false,
   "away": {
    "sid": "ce472070-ab61-4539-b53b-a9f3877d3e0a",
    "name": "Caliche",
-   "score": null
+   "score": 62
   },
   "home": {
    "sid": "f1576c33-7ec2-472c-9f3f-350e260f9a29",
    "name": "Flagler",
-   "score": null
+   "score": 50
   }
  },
  {
@@ -23042,19 +23096,19 @@
  {
   "id": "9b8f0b77-61a9-4f5d-b8ad-fe78ba43b2ec",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/eads-vs-walsh/12-19-2026/?c=9b8f0b77-61a9-4f5d-b8ad-fe78ba43b2ec",
   "interstate": false,
   "away": {
    "sid": "aab08346-2648-403c-8a98-4e43fece39a5",
    "name": "Eads",
-   "score": null
+   "score": 37
   },
   "home": {
    "sid": "9af00783-fde1-433e-9262-edc853c820f5",
    "name": "Walsh",
-   "score": null
+   "score": 47
   }
  },
  {
@@ -23384,19 +23438,19 @@
  {
   "id": "da55d469-1e3d-410c-a90d-c23a688dbe60",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/poudre-fort-collins-vs-rocky-mountain-fort-collins/12-19-2026/?c=da55d469-1e3d-410c-a90d-c23a688dbe60",
   "interstate": false,
   "away": {
    "sid": "2d4e9019-1354-41c6-a2d9-8d7915d296fd",
    "name": "Poudre",
-   "score": null
+   "score": 72
   },
   "home": {
    "sid": "1f979532-8a7a-4067-ad3b-1470f47eb80f",
    "name": "Rocky Mountain",
-   "score": null
+   "score": 71
   }
  },
  {

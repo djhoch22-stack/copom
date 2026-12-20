@@ -18974,19 +18974,19 @@
  {
   "id": "4dd8a87c-41e5-4009-85cb-a621684b78e6",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/holly-vs-wiley/12-18-2026/?c=4dd8a87c-41e5-4009-85cb-a621684b78e6",
   "interstate": false,
   "away": {
    "sid": "402e30c8-eb1c-483f-a852-e87a55d4175f",
    "name": "Holly",
-   "score": null
+   "score": 44
   },
   "home": {
    "sid": "687c9cec-c338-448c-8f07-96901152d592",
    "name": "Wiley",
-   "score": null
+   "score": 32
   }
  },
  {
@@ -19550,19 +19550,19 @@
  {
   "id": "9fbe5671-4aed-4a48-a795-eb13c7bcdf09",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/newcastle-ok-vs-overland-aurora-co/12-18-2026/?c=9fbe5671-4aed-4a48-a795-eb13c7bcdf09",
   "interstate": true,
   "away": {
    "sid": "741d42a9-05c6-4f22-baa2-ad22c65b7927",
    "name": "Newcastle",
-   "score": null
+   "score": 71
   },
   "home": {
    "sid": "eaaa5e10-049b-498f-bcbf-4d69d988928d",
    "name": "Overland",
-   "score": null
+   "score": 60
   }
  },
  {
@@ -20340,6 +20340,24 @@
   }
  },
  {
+  "id": "1aa14994-5f9d-437c-96b0-fbb80e43c95c",
+  "date": "2026-12-19",
+  "state": "score-not-reported",
+  "details": "Missing score",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/hi-plains-seibert-co-vs-varsity-opponent-intl/12-19-2026/?c=1aa14994-5f9d-437c-96b0-fbb80e43c95c",
+  "interstate": false,
+  "away": {
+   "sid": "23bae8a4-95f3-4f43-99bb-9c0a28566b66",
+   "name": "Varsity Opponent",
+   "score": null
+  },
+  "home": {
+   "sid": "101b361e-3ca6-4c72-85d4-2315c58e9271",
+   "name": "Hi-Plains",
+   "score": null
+  }
+ },
+ {
   "id": "1be1c2b4-7019-4759-9c16-98758183b58f",
   "date": "2026-12-19",
   "state": "score-not-reported",
@@ -20612,19 +20630,19 @@
  {
   "id": "3ee63c0d-7366-4e1c-bf2d-c0cc5f38677a",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/haxtun-vs-prairie-new-raymer/12-19-2026/?c=3ee63c0d-7366-4e1c-bf2d-c0cc5f38677a",
   "interstate": false,
   "away": {
    "sid": "140b4d76-5705-4404-874b-285e01cda680",
    "name": "Haxtun",
-   "score": null
+   "score": 34
   },
   "home": {
    "sid": "cf3b27bb-2400-4496-a9e0-019be9b93ca1",
    "name": "Prairie",
-   "score": null
+   "score": 53
   }
  },
  {
@@ -20738,19 +20756,19 @@
  {
   "id": "59cc26c2-16a6-4cdf-9577-c38258df4be4",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/aztec-nm-vs-durango-co/12-19-2026/?c=59cc26c2-16a6-4cdf-9577-c38258df4be4",
   "interstate": true,
   "away": {
    "sid": "231f38a5-899d-4ec8-9b56-0c3f138e3f19",
    "name": "Durango",
-   "score": null
+   "score": 24
   },
   "home": {
    "sid": "f480e4b9-2895-4df8-b501-685f169ee4f9",
    "name": "Aztec",
-   "score": null
+   "score": 22
   }
  },
  {
@@ -20972,19 +20990,19 @@
  {
   "id": "9278e605-5e17-440c-896b-dc074de6def3",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/de-beque-vs-mancos/12-19-2026/?c=9278e605-5e17-440c-896b-dc074de6def3",
   "interstate": false,
   "away": {
    "sid": "f64ca37d-6116-427d-b10f-9932fe8e07fc",
    "name": "Mancos",
-   "score": null
+   "score": 48
   },
   "home": {
    "sid": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
    "name": "De Beque",
-   "score": null
+   "score": 18
   }
  },
  {
@@ -21026,19 +21044,19 @@
  {
   "id": "9ecd07d5-9444-4874-b29c-9e7afbdebeac",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/lutheran-parker-co-vs-reno-nv/12-19-2026/?c=9ecd07d5-9444-4874-b29c-9e7afbdebeac",
   "interstate": true,
   "away": {
    "sid": "c9285d1f-3440-41fe-9a4f-fa772d55b852",
    "name": "Reno",
-   "score": null
+   "score": 26
   },
   "home": {
    "sid": "240db584-e76c-4398-85bd-6b3301ce194e",
    "name": "Lutheran",
-   "score": null
+   "score": 48
   }
  },
  {
@@ -21296,19 +21314,19 @@
  {
   "id": "bd695106-9232-4278-ad0f-3308b973a93e",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/dsst-elevate-northeast-denver-vs-jefferson-academy-broomfield/12-19-2026/?c=bd695106-9232-4278-ad0f-3308b973a93e",
   "interstate": false,
   "away": {
    "sid": "043936f9-8b35-4585-92a0-9096ab595a1a",
    "name": "DSST: Elevate Northeast",
-   "score": null
+   "score": 0
   },
   "home": {
    "sid": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",
    "name": "Jefferson Academy",
-   "score": null
+   "score": 51
   }
  },
  {
@@ -21332,19 +21350,19 @@
  {
   "id": "bf38715d-a6bf-4c27-8b6f-abac6677ed35",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/basha-chandler-az-vs-standley-lake-westminster-co/12-19-2026/?c=bf38715d-a6bf-4c27-8b6f-abac6677ed35",
   "interstate": true,
   "away": {
    "sid": "a9439e73-249d-4e8c-872b-f8f4ffe9252a",
    "name": "Basha",
-   "score": null
+   "score": 61
   },
   "home": {
    "sid": "d5c99992-c3b6-4e47-bf39-5d671f822a8f",
    "name": "Standley Lake",
-   "score": null
+   "score": 30
   }
  },
  {
@@ -21434,6 +21452,24 @@
   "home": {
    "sid": "2db357ed-5384-4f2c-8cdc-0c45323859a7",
    "name": "Pueblo South",
+   "score": null
+  }
+ },
+ {
+  "id": "c82d50b0-b66c-4e94-80dd-4a0a13d1b778",
+  "date": "2026-12-19",
+  "state": "score-not-reported",
+  "details": "Missing score",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/merino-vs-wiggins/12-19-2026/?c=c82d50b0-b66c-4e94-80dd-4a0a13d1b778",
+  "interstate": false,
+  "away": {
+   "sid": "f3e3af9b-7d82-4bb1-95a6-05118a0d2442",
+   "name": "Merino",
+   "score": null
+  },
+  "home": {
+   "sid": "875b3bd1-ecec-43fe-b129-c5f3ab6715d4",
+   "name": "Wiggins",
    "score": null
   }
  },
@@ -21578,6 +21614,42 @@
   "home": {
    "sid": "19352a72-40e8-4e3a-af09-28808cee6f3f",
    "name": "ThunderRidge",
+   "score": null
+  }
+ },
+ {
+  "id": "56e48d34-f985-4f18-83c0-a0fa6d56134a",
+  "date": "2026-12-21",
+  "state": "pregame",
+  "details": "10a",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/golden-co-vs-la-salle-milwaukie-or/12-21-2026/?c=56e48d34-f985-4f18-83c0-a0fa6d56134a",
+  "interstate": true,
+  "away": {
+   "sid": "31819689-3596-420e-9737-a28df539f514",
+   "name": "La Salle",
+   "score": null
+  },
+  "home": {
+   "sid": "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b",
+   "name": "Golden",
+   "score": null
+  }
+ },
+ {
+  "id": "6c270639-87d2-41b0-a981-65305216b488",
+  "date": "2026-12-21",
+  "state": "pregame",
+  "details": "4:30p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/lutheran-parker-co-vs-marist-chicago-il/12-21-2026/?c=6c270639-87d2-41b0-a981-65305216b488",
+  "interstate": true,
+  "away": {
+   "sid": "240db584-e76c-4398-85bd-6b3301ce194e",
+   "name": "Lutheran",
+   "score": null
+  },
+  "home": {
+   "sid": "c1c0d9df-39db-4937-98ca-ae4b3080f22d",
+   "name": "Marist",
    "score": null
   }
  },
