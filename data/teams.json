@@ -407,6 +407,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/0/d/b/0db63b31-efd9-42ec-8690-6d41cfd6c57b.gif",
   "link": "https://www.maxpreps.com/co/ouray/ouray-trojans/basketball/"
  },
+ "f3b1ae9e-b185-4b4e-8dc0-02143acaab61": {
+  "id": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
+  "name": "De Beque",
+  "cls": "1A",
+  "league": "2A/1A Western Slope",
+  "mascot": "https://image.maxpreps.io/school-mascot/f/3/b/f3b1ae9e-b185-4b4e-8dc0-02143acaab61.gif",
+  "link": "https://www.maxpreps.com/co/de-beque/de-beque-dragons/basketball/"
+ },
  "9d389359-f5d7-4c45-a2e5-e95174779ecf": {
   "id": "9d389359-f5d7-4c45-a2e5-e95174779ecf",
   "name": "Lake City Community",
@@ -470,14 +478,6 @@
   "league": "2A/1A San Juan Basin",
   "mascot": "https://image.maxpreps.io/school-mascot/c/7/5/c75aa9ae-1ea2-4d9c-9830-d99fda104e45.gif",
   "link": "https://www.maxpreps.com/co/nucla/nucla-mustangs/basketball/"
- },
- "f3b1ae9e-b185-4b4e-8dc0-02143acaab61": {
-  "id": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
-  "name": "De Beque",
-  "cls": "1A",
-  "league": "2A/1A Western Slope",
-  "mascot": "https://image.maxpreps.io/school-mascot/f/3/b/f3b1ae9e-b185-4b4e-8dc0-02143acaab61.gif",
-  "link": "https://www.maxpreps.com/co/de-beque/de-beque-dragons/basketball/"
  },
  "5acbfcf9-3e61-4d32-a75d-41bc48731b52": {
   "id": "5acbfcf9-3e61-4d32-a75d-41bc48731b52",
@@ -879,14 +879,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/1/4/0/140b4d76-5705-4404-874b-285e01cda680.gif",
   "link": "https://www.maxpreps.com/co/haxtun/haxtun-ftng-bulldogs/basketball/"
  },
- "50f01791-7b80-4e83-8cd9-203c8f046ac4": {
-  "id": "50f01791-7b80-4e83-8cd9-203c8f046ac4",
-  "name": "Soroco",
-  "cls": "2A",
-  "league": "2A/1A Western Slope",
-  "mascot": "https://image.maxpreps.io/school-mascot/5/0/f/50f01791-7b80-4e83-8cd9-203c8f046ac4.gif",
-  "link": "https://www.maxpreps.com/co/oak-creek/soroco-rams/basketball/"
- },
  "1cb1e706-200c-4948-a602-63167254ebe4": {
   "id": "1cb1e706-200c-4948-a602-63167254ebe4",
   "name": "Hoehne",
@@ -894,6 +886,14 @@
   "league": "2A Santa Fe",
   "mascot": "https://image.maxpreps.io/school-mascot/1/c/b/1cb1e706-200c-4948-a602-63167254ebe4.gif",
   "link": "https://www.maxpreps.com/co/hoehne/hoehne-farmers/basketball/"
+ },
+ "50f01791-7b80-4e83-8cd9-203c8f046ac4": {
+  "id": "50f01791-7b80-4e83-8cd9-203c8f046ac4",
+  "name": "Soroco",
+  "cls": "2A",
+  "league": "2A/1A Western Slope",
+  "mascot": "https://image.maxpreps.io/school-mascot/5/0/f/50f01791-7b80-4e83-8cd9-203c8f046ac4.gif",
+  "link": "https://www.maxpreps.com/co/oak-creek/soroco-rams/basketball/"
  },
  "5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d": {
   "id": "5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d",

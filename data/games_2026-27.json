@@ -22646,19 +22646,19 @@
  {
   "id": "5f0c81bd-e0ff-43ad-b870-eafa2146f8c4",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/de-beque-vs-soroco-oak-creek/12-19-2026/?c=5f0c81bd-e0ff-43ad-b870-eafa2146f8c4",
   "interstate": false,
   "away": {
    "sid": "50f01791-7b80-4e83-8cd9-203c8f046ac4",
    "name": "Soroco",
-   "score": null
+   "score": 56
   },
   "home": {
    "sid": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
    "name": "De Beque",
-   "score": null
+   "score": 60
   }
  },
  {
