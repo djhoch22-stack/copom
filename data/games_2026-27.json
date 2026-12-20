@@ -23634,6 +23634,24 @@
   }
  },
  {
+  "id": "8b14dd9b-e7b7-40b5-b0d1-48e2beacc18e",
+  "date": "2026-12-21",
+  "state": "pregame",
+  "details": "4:30p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/grandview-aurora-co-vs-milken-los-angeles-ca/12-21-2026/?c=8b14dd9b-e7b7-40b5-b0d1-48e2beacc18e",
+  "interstate": true,
+  "away": {
+   "sid": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
+   "name": "Grandview",
+   "score": null
+  },
+  "home": {
+   "sid": "eec89945-146a-46b9-ab48-29f7550875f2",
+   "name": "Milken",
+   "score": null
+  }
+ },
+ {
   "id": "ecc6a7f4-7ef7-45a3-af52-2beff2223e75",
   "date": "2026-12-21",
   "state": "pregame",
@@ -26402,24 +26420,6 @@
   "home": {
    "sid": "9226a496-2bd0-40ec-bf36-ce78a7d8401d",
    "name": "Arvada",
-   "score": null
-  }
- },
- {
-  "id": "ce71a3d4-a843-4408-8399-cf5ddd9b27f6",
-  "date": "2027-01-07",
-  "state": "pregame",
-  "details": "7:30p",
-  "url": "https://www.maxpreps.com/co/basketball/game/brush-vs-lyons/1-7-2027/?c=ce71a3d4-a843-4408-8399-cf5ddd9b27f6",
-  "interstate": false,
-  "away": {
-   "sid": "fe288624-de4e-4378-96d2-7dec49472efa",
-   "name": "Lyons",
-   "score": null
-  },
-  "home": {
-   "sid": "ff305552-aa76-46d0-b745-77bd214d5326",
-   "name": "Brush",
    "score": null
   }
  },

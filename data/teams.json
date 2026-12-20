@@ -2535,6 +2535,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/6/5/6/6566b8e2-b6b3-40fe-a846-dfc683df16c5.gif",
   "link": "https://www.maxpreps.com/co/colorado-springs/liberty-lancers/basketball/"
  },
+ "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d": {
+  "id": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
+  "name": "Grandview",
+  "cls": "6A",
+  "league": "6A/5A Centennial",
+  "mascot": "https://image.maxpreps.io/school-mascot/a/3/e/a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d.gif",
+  "link": "https://www.maxpreps.com/co/aurora/grandview-wolves/basketball/"
+ },
  "8652eb31-dee7-499a-b972-bc26602ee015": {
   "id": "8652eb31-dee7-499a-b972-bc26602ee015",
   "name": "Denver South",
@@ -2598,14 +2606,6 @@
   "league": "6A/5A/4A Continental",
   "mascot": "https://image.maxpreps.io/school-mascot/a/7/7/a7746bd4-9a72-47f0-bd1c-8eaecd0ede9e.gif",
   "link": "https://www.maxpreps.com/co/highlands-ranch/rock-canyon-jaguars/basketball/"
- },
- "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d": {
-  "id": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
-  "name": "Grandview",
-  "cls": "6A",
-  "league": "6A/5A Centennial",
-  "mascot": "https://image.maxpreps.io/school-mascot/a/3/e/a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d.gif",
-  "link": "https://www.maxpreps.com/co/aurora/grandview-wolves/basketball/"
  },
  "240db584-e76c-4398-85bd-6b3301ce194e": {
   "id": "240db584-e76c-4398-85bd-6b3301ce194e",
