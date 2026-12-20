@@ -18936,6 +18936,24 @@
   }
  },
  {
+  "id": "34d0c2c6-32a4-46d6-8c8e-2bde885d597e",
+  "date": "2026-12-18",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/cedaredge-vs-creede/12-18-2026/?c=34d0c2c6-32a4-46d6-8c8e-2bde885d597e",
+  "interstate": false,
+  "away": {
+   "sid": "53bc8be1-e5f1-4012-a932-2b94094b0403",
+   "name": "Creede",
+   "score": 34
+  },
+  "home": {
+   "sid": "1c92b4b4-e4f6-4eb4-94f6-f81008af4f9e",
+   "name": "Cedaredge",
+   "score": 37
+  }
+ },
+ {
   "id": "367cbf75-783d-4e28-a4ed-d99766d85d86",
   "date": "2026-12-18",
   "state": "boxscore",
@@ -20360,19 +20378,19 @@
  {
   "id": "1be1c2b4-7019-4759-9c16-98758183b58f",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/evergreen-co-vs-st-thomas-more-rapid-city-sd/12-19-2026/?c=1be1c2b4-7019-4759-9c16-98758183b58f",
   "interstate": true,
   "away": {
    "sid": "fe7111c3-ab5c-4268-bfc1-954645f6979a",
    "name": "Evergreen",
-   "score": null
+   "score": 19
   },
   "home": {
    "sid": "8fc3b434-fdc1-40fd-89df-3730778abf5e",
    "name": "St. Thomas More",
-   "score": null
+   "score": 55
   }
  },
  {
@@ -20833,14 +20851,14 @@
   "url": "https://www.maxpreps.com/co/basketball/girls/game/calhan-vs-las-animas/12-19-2026/?c=64afbbf8-d969-4b18-ba55-6b3223273ee8",
   "interstate": false,
   "away": {
-   "sid": "a9fc7c55-1200-4b8d-a37f-d3f79533e7b6",
-   "name": "Calhan",
-   "score": 44
-  },
-  "home": {
    "sid": "9de9e915-42f9-47f7-a4a9-4a0cab5adafe",
    "name": "Las Animas",
    "score": 46
+  },
+  "home": {
+   "sid": "a9fc7c55-1200-4b8d-a37f-d3f79533e7b6",
+   "name": "Calhan",
+   "score": 44
   }
  },
  {
@@ -20905,14 +20923,14 @@
   "url": "https://www.maxpreps.com/co/basketball/girls/game/la-junta-vs-salida/12-19-2026/?c=779a6511-9c3b-4375-b9b8-44dbc956a5e9",
   "interstate": false,
   "away": {
-   "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
-   "name": "La Junta",
-   "score": 43
-  },
-  "home": {
    "sid": "df36804f-8506-4b62-92cc-9a758f3359f6",
    "name": "Salida",
    "score": 35
+  },
+  "home": {
+   "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
+   "name": "La Junta",
+   "score": 43
   }
  },
  {
@@ -21530,19 +21548,19 @@
  {
   "id": "f6c83e7c-c183-4330-a3d5-75a39d08e653",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/cedaredge-vs-rangely/12-19-2026/?c=f6c83e7c-c183-4330-a3d5-75a39d08e653",
   "interstate": false,
   "away": {
    "sid": "1c92b4b4-e4f6-4eb4-94f6-f81008af4f9e",
    "name": "Cedaredge",
-   "score": null
+   "score": 30
   },
   "home": {
    "sid": "2be929ef-7e3a-4018-9795-1b44c00b272c",
    "name": "Rangely",
-   "score": null
+   "score": 32
   }
  },
  {

@@ -13257,7 +13257,7 @@
   "away": {
    "sid": "2e3a4d5d-71ef-4bca-b01f-98619c692a3a",
    "name": "Aguilar",
-   "score": 39
+   "score": 42
   },
   "home": {
    "sid": "fc87fc0c-d32a-4747-9e81-6f3a2cda10ab",
@@ -19046,19 +19046,19 @@
  {
   "id": "7126157f-f564-456d-a687-c62a8817da7b",
   "date": "2026-12-17",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/aguilar-vs-walsenburg/12-17-2026/?c=7126157f-f564-456d-a687-c62a8817da7b",
   "interstate": false,
   "away": {
    "sid": "54b95dd8-c2a0-4f0c-92c6-1defa9958b3a",
    "name": "Walsenburg",
-   "score": null
+   "score": 67
   },
   "home": {
    "sid": "2e3a4d5d-71ef-4bca-b01f-98619c692a3a",
    "name": "Aguilar",
-   "score": null
+   "score": 39
   }
  },
  {
@@ -22052,19 +22052,19 @@
  {
   "id": "1323d3f2-2a89-4963-837b-df52e0c1a947",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/dsst-montview-denver-vs-thomas-jefferson-denver/12-19-2026/?c=1323d3f2-2a89-4963-837b-df52e0c1a947",
   "interstate": false,
   "away": {
    "sid": "a90d79b3-1aa1-4e61-8602-15f16d3dd2ca",
    "name": "DSST: Montview",
-   "score": null
+   "score": 86
   },
   "home": {
    "sid": "c5e7c30d-ed08-4786-91b7-86fbf05ff98c",
    "name": "Thomas Jefferson",
-   "score": null
+   "score": 83
   }
  },
  {
@@ -22790,37 +22790,37 @@
  {
   "id": "6a309d60-3cc9-4ad0-8b08-827b828720d9",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/aurora-science-and-tech-vs-wellington/12-19-2026/?c=6a309d60-3cc9-4ad0-8b08-827b828720d9",
   "interstate": false,
   "away": {
    "sid": "0d597fcb-3cac-4bd0-b23f-6b3c208b41de",
    "name": "Aurora Science & Tech",
-   "score": null
+   "score": 42
   },
   "home": {
    "sid": "b5ad38cf-8474-4595-b301-2e0121ca8cdf",
    "name": "Wellington",
-   "score": null
+   "score": 40
   }
  },
  {
   "id": "6f3302cb-b4f6-4c13-8959-9c27df7f4650",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/la-veta-vs-sangre-de-cristo-mosca/12-19-2026/?c=6f3302cb-b4f6-4c13-8959-9c27df7f4650",
   "interstate": false,
   "away": {
    "sid": "70639266-8986-4730-9981-f4d9fcf54fa0",
    "name": "La Veta",
-   "score": null
+   "score": 25
   },
   "home": {
    "sid": "43296db3-4ae8-4d2d-aed9-1ac694eb61e0",
    "name": "Sangre de Cristo",
-   "score": null
+   "score": 64
   }
  },
  {
@@ -23114,19 +23114,19 @@
  {
   "id": "a6b85a87-4ad7-4069-9b44-a133397e4627",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/denver-south-co-vs-prestonwood-christian-plano-tx/12-19-2026/?c=a6b85a87-4ad7-4069-9b44-a133397e4627",
   "interstate": true,
   "away": {
    "sid": "8652eb31-dee7-499a-b972-bc26602ee015",
    "name": "Denver South",
-   "score": null
+   "score": 60
   },
   "home": {
    "sid": "d978f4b8-b8f1-4a7f-87f6-6962ba606344",
    "name": "Prestonwood Christian",
-   "score": null
+   "score": 55
   }
  },
  {
@@ -23204,19 +23204,19 @@
  {
   "id": "b5a83b5f-b703-48e9-8cdb-5cb95b51f4a1",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/cheyenne-wells-co-vs-oakley-ks/12-19-2026/?c=b5a83b5f-b703-48e9-8cdb-5cb95b51f4a1",
   "interstate": true,
   "away": {
    "sid": "7a7c9d76-c438-4ac8-93d3-4162887d2b4f",
    "name": "Oakley",
-   "score": null
+   "score": 44
   },
   "home": {
    "sid": "8366109f-c3a4-48fc-95f6-b7ac13682546",
    "name": "Cheyenne Wells",
-   "score": null
+   "score": 23
   }
  },
  {
@@ -23271,6 +23271,24 @@
    "sid": "01caee00-bc2d-49b4-9dba-0d0346049493",
    "name": "South Park",
    "score": null
+  }
+ },
+ {
+  "id": "bff642a2-a84a-4b21-90e8-f954b2c427fe",
+  "date": "2026-12-19",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/co/basketball/game/crested-butte-vs-west-grand-kremmling/12-19-2026/?c=bff642a2-a84a-4b21-90e8-f954b2c427fe",
+  "interstate": false,
+  "away": {
+   "sid": "dd8c6af2-9d94-4216-8858-7dbc1469959f",
+   "name": "West Grand",
+   "score": 46
+  },
+  "home": {
+   "sid": "d26d79bd-6c4d-4711-99f3-459a45518e7f",
+   "name": "Crested Butte",
+   "score": 50
   }
  },
  {

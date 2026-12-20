@@ -223,14 +223,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/a/f/b/afb45009-4018-45bd-80de-944f4df92977.gif",
   "link": "https://www.maxpreps.com/co/manzanola/manzanola-bobcats/basketball/girls/"
  },
- "53bc8be1-e5f1-4012-a932-2b94094b0403": {
-  "id": "53bc8be1-e5f1-4012-a932-2b94094b0403",
-  "name": "Creede",
-  "cls": "1A",
-  "league": "1A Southern Peaks",
-  "mascot": "https://image.maxpreps.io/school-mascot/5/3/b/53bc8be1-e5f1-4012-a932-2b94094b0403.gif",
-  "link": "https://www.maxpreps.com/co/creede/creede-miners/basketball/girls/"
- },
  "1ab0b232-338a-47e1-88bd-165af036c94b": {
   "id": "1ab0b232-338a-47e1-88bd-165af036c94b",
   "name": "Lone Star",
@@ -302,6 +294,14 @@
   "league": "1A Black Forest",
   "mascot": "https://image.maxpreps.io/school-mascot/f/2/5/f2561371-e9d6-4ec1-b427-cf94926d7e9c.gif",
   "link": "https://www.maxpreps.com/co/colorado-springs/hanover-hornets/basketball/girls/"
+ },
+ "53bc8be1-e5f1-4012-a932-2b94094b0403": {
+  "id": "53bc8be1-e5f1-4012-a932-2b94094b0403",
+  "name": "Creede",
+  "cls": "1A",
+  "league": "1A Southern Peaks",
+  "mascot": "https://image.maxpreps.io/school-mascot/5/3/b/53bc8be1-e5f1-4012-a932-2b94094b0403.gif",
+  "link": "https://www.maxpreps.com/co/creede/creede-miners/basketball/girls/"
  },
  "185a9fef-024c-49ca-8a50-aecf832c4bd4": {
   "id": "185a9fef-024c-49ca-8a50-aecf832c4bd4",
@@ -623,6 +623,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/f/6/4/f64ca37d-6116-427d-b10f-9932fe8e07fc.gif",
   "link": "https://www.maxpreps.com/co/mancos/mancos-bluejays/basketball/girls/"
  },
+ "2be929ef-7e3a-4018-9795-1b44c00b272c": {
+  "id": "2be929ef-7e3a-4018-9795-1b44c00b272c",
+  "name": "Rangely",
+  "cls": "2A",
+  "league": "2A/1A Western Slope",
+  "mascot": "https://image.maxpreps.io/school-mascot/2/b/e/2be929ef-7e3a-4018-9795-1b44c00b272c.gif",
+  "link": "https://www.maxpreps.com/co/rangely/rangely-panthers/basketball/girls/"
+ },
  "01caee00-bc2d-49b4-9dba-0d0346049493": {
   "id": "01caee00-bc2d-49b4-9dba-0d0346049493",
   "name": "South Park",
@@ -646,14 +654,6 @@
   "league": "2A Santa Fe",
   "mascot": "https://image.maxpreps.io/school-mascot/e/4/5/e4554552-3a57-43cd-ba07-809c58d05e3f.gif",
   "link": "https://www.maxpreps.com/co/ordway/crowley-county-chargers/basketball/girls/"
- },
- "2be929ef-7e3a-4018-9795-1b44c00b272c": {
-  "id": "2be929ef-7e3a-4018-9795-1b44c00b272c",
-  "name": "Rangely",
-  "cls": "2A",
-  "league": "2A/1A Western Slope",
-  "mascot": "https://image.maxpreps.io/school-mascot/2/b/e/2be929ef-7e3a-4018-9795-1b44c00b272c.gif",
-  "link": "https://www.maxpreps.com/co/rangely/rangely-panthers/basketball/girls/"
  },
  "8ed24c52-d56c-4f00-bb15-de52fe3ac72f": {
   "id": "8ed24c52-d56c-4f00-bb15-de52fe3ac72f",
