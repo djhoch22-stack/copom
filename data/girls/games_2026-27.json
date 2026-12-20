@@ -18830,19 +18830,19 @@
  {
   "id": "12b1215c-2fc1-4685-91af-76e732076446",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/lewis-palmer-monument-vs-littleton/12-18-2026/?c=12b1215c-2fc1-4685-91af-76e732076446",
   "interstate": false,
   "away": {
    "sid": "da845d5b-320e-4978-8b3c-328564747420",
    "name": "Lewis-Palmer",
-   "score": null
+   "score": 43
   },
   "home": {
    "sid": "48e2db0c-2e71-478e-b86b-e2afd71d6f7f",
    "name": "Littleton",
-   "score": null
+   "score": 33
   }
  },
  {
@@ -19478,19 +19478,19 @@
  {
   "id": "9e8afffe-214b-4e02-b294-df06a7d84fc6",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/conifer-vs-greeley-west/12-18-2026/?c=9e8afffe-214b-4e02-b294-df06a7d84fc6",
   "interstate": false,
   "away": {
    "sid": "7f68b41e-9a7f-41a7-bacf-3986f84af52d",
    "name": "Greeley West",
-   "score": null
+   "score": 40
   },
   "home": {
    "sid": "96068b35-992b-45d1-920e-7d8ae6136466",
    "name": "Conifer",
-   "score": null
+   "score": 55
   }
  },
  {
@@ -19647,7 +19647,7 @@
   "away": {
    "sid": "aff0ae97-7ab5-4326-8018-dc21cfcc7d38",
    "name": "Monte Vista",
-   "score": 57
+   "score": 58
   },
   "home": {
    "sid": "1cb1e706-200c-4948-a602-63167254ebe4",
@@ -20252,37 +20252,37 @@
  {
   "id": "14437dc5-7200-4baf-8c70-c7054106be32",
   "date": "2026-12-19",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/buchanan-clovis-ca-vs-highlands-ranch-co/12-19-2026/?c=14437dc5-7200-4baf-8c70-c7054106be32",
   "interstate": true,
   "away": {
    "sid": "54ef2b21-237c-4544-804f-af1d8e056c2b",
    "name": "Buchanan",
-   "score": null
+   "score": 72
   },
   "home": {
    "sid": "a7da089f-993f-4fe0-876a-1d2e4d4d139b",
    "name": "Highlands Ranch",
-   "score": null
+   "score": 69
   }
  },
  {
   "id": "1571f303-6442-465e-82dc-93bc61cd0134",
   "date": "2026-12-19",
-  "state": "pregame",
-  "details": "5:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/centauri-la-jara-vs-denver-christian/12-19-2026/?c=1571f303-6442-465e-82dc-93bc61cd0134",
   "interstate": false,
   "away": {
    "sid": "02a93e15-75ea-44a1-b17c-c8108d19497a",
    "name": "Centauri",
-   "score": null
+   "score": 49
   },
   "home": {
    "sid": "e3e39402-889b-48ae-8d52-8dfe48d07e7c",
    "name": "Denver Christian",
-   "score": null
+   "score": 44
   }
  },
  {
@@ -20360,8 +20360,8 @@
  {
   "id": "1c667517-304c-4262-a216-08e725be668b",
   "date": "2026-12-19",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/ellicott-calhan-vs-south-park-fairplay/12-19-2026/?c=1c667517-304c-4262-a216-08e725be668b",
   "interstate": false,
   "away": {
@@ -20432,19 +20432,19 @@
  {
   "id": "30c1879e-cfc1-45b7-b3ae-11b33172c6be",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/nucla-vs-plateau-valley-collbran/12-19-2026/?c=30c1879e-cfc1-45b7-b3ae-11b33172c6be",
   "interstate": false,
   "away": {
    "sid": "c75aa9ae-1ea2-4d9c-9830-d99fda104e45",
    "name": "Nucla",
-   "score": null
+   "score": 46
   },
   "home": {
    "sid": "9f15b66c-6dc0-41a0-80e0-be8d346e5e6d",
    "name": "Plateau Valley",
-   "score": null
+   "score": 48
   }
  },
  {
@@ -20468,19 +20468,19 @@
  {
   "id": "32dd9fc7-eee7-4e46-968b-14f618f3c5a3",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/briggsdale-vs-genoa-hugo-karval/12-19-2026/?c=32dd9fc7-eee7-4e46-968b-14f618f3c5a3",
   "interstate": false,
   "away": {
    "sid": "e60114a8-dadb-4ba9-b3ee-c2bf4c8b6e30",
    "name": "Briggsdale",
-   "score": null
+   "score": 43
   },
   "home": {
    "sid": "0880525a-5931-4425-a1d8-4351b2f38f57",
    "name": "Genoa-Hugo/Karval",
-   "score": null
+   "score": 48
   }
  },
  {
@@ -20576,19 +20576,37 @@
  {
   "id": "3dcac1da-375f-4f23-b0a7-b04ef0e96858",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/cotopaxi-vs-evangel-christian-academy-colorado-springs/12-19-2026/?c=3dcac1da-375f-4f23-b0a7-b04ef0e96858",
   "interstate": false,
   "away": {
    "sid": "7e17e24d-d3c9-428f-9132-edb90b033c9f",
    "name": "Cotopaxi",
-   "score": null
+   "score": 22
   },
   "home": {
    "sid": "3747e998-d7dc-41ce-bca3-a15fa7f239c6",
    "name": "Evangel Christian Academy",
-   "score": null
+   "score": 46
+  }
+ },
+ {
+  "id": "3ed1e76a-1910-4d05-ac63-37637ab06040",
+  "date": "2026-12-19",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/limon-vs-stratton/12-19-2026/?c=3ed1e76a-1910-4d05-ac63-37637ab06040",
+  "interstate": false,
+  "away": {
+   "sid": "8c11b87c-d7e2-41da-9d18-dda7d955874b",
+   "name": "Stratton",
+   "score": 58
+  },
+  "home": {
+   "sid": "f65a891f-44c2-4e99-9cbe-38ba58674134",
+   "name": "Limon",
+   "score": 28
   }
  },
  {
@@ -20612,18 +20630,18 @@
  {
   "id": "422ac479-21df-4910-8eb1-e3f173cf70f4",
   "date": "2026-12-19",
-  "state": "pregame",
-  "details": "6p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/alameda-lakewood-vs-st-john-paul-the-great-denver/12-19-2026/?c=422ac479-21df-4910-8eb1-e3f173cf70f4",
+  "state": "score-not-reported",
+  "details": "Missing score",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/dsst-cedar-denver-vs-st-john-paul-the-great-denver/12-19-2026/?c=422ac479-21df-4910-8eb1-e3f173cf70f4",
   "interstate": false,
   "away": {
-   "sid": "348e72c4-07e4-4fa2-98e3-5534077b1538",
-   "name": "St. John Paul the Great",
+   "sid": "09e0002c-a37b-44a2-ad59-de82d9c707fe",
+   "name": "DSST: Cedar",
    "score": null
   },
   "home": {
-   "sid": "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d",
-   "name": "Alameda",
+   "sid": "348e72c4-07e4-4fa2-98e3-5534077b1538",
+   "name": "St. John Paul the Great",
    "score": null
   }
  },
@@ -20684,19 +20702,19 @@
  {
   "id": "56fe37fa-6276-450b-a926-5d933328c1c0",
   "date": "2026-12-19",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/eads-vs-granada/12-19-2026/?c=56fe37fa-6276-450b-a926-5d933328c1c0",
   "interstate": false,
   "away": {
    "sid": "aab08346-2648-403c-8a98-4e43fece39a5",
    "name": "Eads",
-   "score": null
+   "score": 47
   },
   "home": {
    "sid": "81f93bab-1d9f-47d9-b02c-d93529c2be16",
    "name": "Granada",
-   "score": null
+   "score": 30
   }
  },
  {
@@ -20720,8 +20738,8 @@
  {
   "id": "59cc26c2-16a6-4cdf-9577-c38258df4be4",
   "date": "2026-12-19",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/aztec-nm-vs-durango-co/12-19-2026/?c=59cc26c2-16a6-4cdf-9577-c38258df4be4",
   "interstate": true,
   "away": {
@@ -20756,8 +20774,8 @@
  {
   "id": "5a17b9b0-8500-453d-a429-6b28144e81c0",
   "date": "2026-12-19",
-  "state": "pregame",
-  "details": "6:30p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/fort-collins-vs-fossil-ridge-fort-collins/12-19-2026/?c=5a17b9b0-8500-453d-a429-6b28144e81c0",
   "interstate": false,
   "away": {
@@ -20828,19 +20846,19 @@
  {
   "id": "69537880-8617-4045-84f0-525b961f6138",
   "date": "2026-12-19",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/poudre-fort-collins-vs-rocky-mountain-fort-collins/12-19-2026/?c=69537880-8617-4045-84f0-525b961f6138",
   "interstate": false,
   "away": {
    "sid": "2d4e9019-1354-41c6-a2d9-8d7915d296fd",
    "name": "Poudre",
-   "score": null
+   "score": 40
   },
   "home": {
    "sid": "1f979532-8a7a-4067-ad3b-1470f47eb80f",
    "name": "Rocky Mountain",
-   "score": null
+   "score": 45
   }
  },
  {
@@ -20918,8 +20936,8 @@
  {
   "id": "7f9a9c8b-82ef-4586-911a-8d2a517c59ce",
   "date": "2026-12-19",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/overland-aurora-co-vs-vanden-fairfield-ca/12-19-2026/?c=7f9a9c8b-82ef-4586-911a-8d2a517c59ce",
   "interstate": true,
   "away": {
@@ -21008,8 +21026,8 @@
  {
   "id": "9ecd07d5-9444-4874-b29c-9e7afbdebeac",
   "date": "2026-12-19",
-  "state": "pregame",
-  "details": "6p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/lutheran-parker-co-vs-reno-nv/12-19-2026/?c=9ecd07d5-9444-4874-b29c-9e7afbdebeac",
   "interstate": true,
   "away": {
@@ -21024,21 +21042,39 @@
   }
  },
  {
+  "id": "a219b560-fbe4-4833-b4ce-d4f07ca05686",
+  "date": "2026-12-19",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/akron-vs-sedgwick-county-lions-julesburg/12-19-2026/?c=a219b560-fbe4-4833-b4ce-d4f07ca05686",
+  "interstate": false,
+  "away": {
+   "sid": "15008d05-c55e-4b9a-837d-93733ee4036a",
+   "name": "Sedgwick County",
+   "score": 38
+  },
+  "home": {
+   "sid": "0cd0a830-fa27-4319-a234-f044e298526e",
+   "name": "Akron",
+   "score": 50
+  }
+ },
+ {
   "id": "a2629c0d-47b4-4b2d-8d94-3b4b28e0ab57",
   "date": "2026-12-19",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/burlington-vs-hi-plains-seibert/12-19-2026/?c=a2629c0d-47b4-4b2d-8d94-3b4b28e0ab57",
   "interstate": false,
   "away": {
    "sid": "101b361e-3ca6-4c72-85d4-2315c58e9271",
    "name": "Hi-Plains",
-   "score": null
+   "score": 30
   },
   "home": {
    "sid": "6ea529bd-efc2-4bf1-bc84-6a18d165cb78",
    "name": "Burlington",
-   "score": null
+   "score": 44
   }
  },
  {
@@ -21080,19 +21116,19 @@
  {
   "id": "ad97d4ce-ba70-4bb3-adcb-0dbdab3c13e0",
   "date": "2026-12-19",
-  "state": "pregame",
-  "details": "6p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/desert-vista-phoenix-az-vs-valor-christian-highlands-ranch-co/12-19-2026/?c=ad97d4ce-ba70-4bb3-adcb-0dbdab3c13e0",
   "interstate": true,
   "away": {
    "sid": "19a47fff-304e-438b-ad34-fc3d34c52a99",
    "name": "Desert Vista",
-   "score": null
+   "score": 25
   },
   "home": {
    "sid": "84cca0c4-525c-4db8-bf1f-e1647ab540c2",
    "name": "Valor Christian",
-   "score": null
+   "score": 51
   }
  },
  {
@@ -21157,14 +21193,14 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/brentwood-school-los-angeles-ca-vs-legend-parker-co/12-19-2026/?c=b090fe5f-7e74-4636-aa9c-892ed4ee52fe",
   "interstate": true,
   "away": {
-   "sid": "2c26ccdf-2d85-4f23-bab9-990a68677be8",
-   "name": "Legend",
-   "score": 37
-  },
-  "home": {
    "sid": "4383b4e7-f68d-46af-b4b9-c92dea6daffc",
    "name": "Brentwood School",
    "score": 61
+  },
+  "home": {
+   "sid": "2c26ccdf-2d85-4f23-bab9-990a68677be8",
+   "name": "Legend",
+   "score": 37
   }
  },
  {
@@ -21242,26 +21278,26 @@
  {
   "id": "bd65790a-0ac0-41b8-a5f8-9af19cccd9b2",
   "date": "2026-12-19",
-  "state": "pregame",
-  "details": "7p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/mcclave-vs-springfield/12-19-2026/?c=bd65790a-0ac0-41b8-a5f8-9af19cccd9b2",
   "interstate": false,
   "away": {
    "sid": "03e5d00e-f2e7-4da3-b32f-1e3dfeb41414",
    "name": "Springfield",
-   "score": null
+   "score": 41
   },
   "home": {
    "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
    "name": "McClave",
-   "score": null
+   "score": 63
   }
  },
  {
   "id": "bd695106-9232-4278-ad0f-3308b973a93e",
   "date": "2026-12-19",
-  "state": "pregame",
-  "details": "6p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/dsst-elevate-northeast-denver-vs-jefferson-academy-broomfield/12-19-2026/?c=bd695106-9232-4278-ad0f-3308b973a93e",
   "interstate": false,
   "away": {
@@ -21278,26 +21314,26 @@
  {
   "id": "be7c872f-da89-43d6-b6f6-1fa348a146c0",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/lotus-school-for-excellence-aurora-vs-meeker/12-19-2026/?c=be7c872f-da89-43d6-b6f6-1fa348a146c0",
   "interstate": false,
   "away": {
    "sid": "0b84427a-f5a6-4f16-a2b9-6b25336becd5",
    "name": "Lotus School For Excellence",
-   "score": null
+   "score": 25
   },
   "home": {
    "sid": "83767669-6918-4f7a-ab97-5b33f8fa30bd",
    "name": "Meeker",
-   "score": null
+   "score": 68
   }
  },
  {
   "id": "bf38715d-a6bf-4c27-8b6f-abac6677ed35",
   "date": "2026-12-19",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/basha-chandler-az-vs-standley-lake-westminster-co/12-19-2026/?c=bf38715d-a6bf-4c27-8b6f-abac6677ed35",
   "interstate": true,
   "away": {
@@ -21350,37 +21386,37 @@
  {
   "id": "c30a8d4b-7b60-4e3f-9d9f-3f19e48e25ce",
   "date": "2026-12-19",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/aurora-science-and-tech-vs-wellington/12-19-2026/?c=c30a8d4b-7b60-4e3f-9d9f-3f19e48e25ce",
   "interstate": false,
   "away": {
    "sid": "b5ad38cf-8474-4595-b301-2e0121ca8cdf",
    "name": "Wellington",
-   "score": null
+   "score": 53
   },
   "home": {
    "sid": "0d597fcb-3cac-4bd0-b23f-6b3c208b41de",
    "name": "Aurora Science & Tech",
-   "score": null
+   "score": 5
   }
  },
  {
   "id": "c50d046b-fa8d-4324-97e4-0402ea435f79",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/holy-family-broomfield-vs-resurrection-christian-loveland/12-19-2026/?c=c50d046b-fa8d-4324-97e4-0402ea435f79",
   "interstate": false,
   "away": {
    "sid": "b3232d85-f465-460f-b28e-ebfd555a013b",
    "name": "Resurrection Christian",
-   "score": null
+   "score": 31
   },
   "home": {
    "sid": "fbf54026-b6cc-41c1-ab0d-fb58d237846a",
    "name": "Holy Family",
-   "score": null
+   "score": 47
   }
  },
  {
@@ -21422,19 +21458,19 @@
  {
   "id": "de47e1b0-da8e-4334-a7e1-6502169cdbd9",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/longmont-vs-montbello-denver/12-19-2026/?c=de47e1b0-da8e-4334-a7e1-6502169cdbd9",
   "interstate": false,
   "away": {
    "sid": "a46b22b3-ce71-4c45-96cd-be965ac402ab",
    "name": "Montbello",
-   "score": null
+   "score": 9
   },
   "home": {
    "sid": "64cfb957-0139-45b5-a4ad-ef6c601e7482",
    "name": "Longmont",
-   "score": null
+   "score": 50
   }
  },
  {
@@ -21476,19 +21512,19 @@
  {
   "id": "f928bfce-68cb-471e-94f8-8c0f33a21c0c",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/dsst-elevate-northeast-denver-vs-thomas-maclaren-school-colorado-springs/12-19-2026/?c=f928bfce-68cb-471e-94f8-8c0f33a21c0c",
   "interstate": false,
   "away": {
    "sid": "043936f9-8b35-4585-92a0-9096ab595a1a",
    "name": "DSST: Elevate Northeast",
-   "score": null
+   "score": 11
   },
   "home": {
    "sid": "b5735eab-c12c-4f90-a34f-48a3692e1b12",
    "name": "Thomas MacLaren School",
-   "score": null
+   "score": 54
   }
  },
  {
@@ -21507,6 +21543,24 @@
    "sid": "d2f9099d-71dc-4d11-a6f9-51ae89924180",
    "name": "Forge Christian",
    "score": 55
+  }
+ },
+ {
+  "id": "053df8ff-2e12-4ef3-9b26-dfbd272ce383",
+  "date": "2026-12-21",
+  "state": "pregame",
+  "details": "9a",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/highlands-ranch-co-vs-mater-academy-east-las-vegas-nv/12-21-2026/?c=053df8ff-2e12-4ef3-9b26-dfbd272ce383",
+  "interstate": true,
+  "away": {
+   "sid": "a7da089f-993f-4fe0-876a-1d2e4d4d139b",
+   "name": "Highlands Ranch",
+   "score": null
+  },
+  "home": {
+   "sid": "5d883354-6219-450a-a017-2a9e0cec14ae",
+   "name": "Mater Academy East Las Vegas",
+   "score": null
   }
  },
  {
@@ -21614,6 +21668,24 @@
   "home": {
    "sid": "de6d3780-e8f6-4a2a-93f2-b5d89499f9b0",
    "name": "Saint Francis",
+   "score": null
+  }
+ },
+ {
+  "id": "8e750fad-4f99-4f74-8900-4c812a775086",
+  "date": "2026-12-21",
+  "state": "pregame",
+  "details": "12p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/archbishop-carroll-washington-dc-vs-northfield-denver-co/12-21-2026/?c=8e750fad-4f99-4f74-8900-4c812a775086",
+  "interstate": true,
+  "away": {
+   "sid": "38dcb8ed-66d5-41ba-b062-ff5f77eba32e",
+   "name": "Archbishop Carroll",
+   "score": null
+  },
+  "home": {
+   "sid": "5692308f-6390-46e8-aea4-7ed60acd84b1",
+   "name": "Northfield",
    "score": null
   }
  },
@@ -44298,6 +44370,24 @@
   }
  },
  {
+  "id": "8f0d930f-c822-49ad-9e0d-e8a78da743a9",
+  "date": "2027-01-29",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/akron-vs-sedgwick-county-lions-julesburg/1-29-2027/?c=8f0d930f-c822-49ad-9e0d-e8a78da743a9",
+  "interstate": false,
+  "away": {
+   "sid": "15008d05-c55e-4b9a-837d-93733ee4036a",
+   "name": "Sedgwick County",
+   "score": null
+  },
+  "home": {
+   "sid": "0cd0a830-fa27-4319-a234-f044e298526e",
+   "name": "Akron",
+   "score": null
+  }
+ },
+ {
   "id": "90422594-40d2-4244-9312-8135f75b52e2",
   "date": "2027-01-29",
   "state": "pregame",
@@ -44456,24 +44546,6 @@
   "home": {
    "sid": "c011b60f-c696-4c79-ab40-0398291d8e7b",
    "name": "DSST: College View",
-   "score": null
-  }
- },
- {
-  "id": "a219b560-fbe4-4833-b4ce-d4f07ca05686",
-  "date": "2027-01-29",
-  "state": "pregame",
-  "details": "4p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/akron-vs-sedgwick-county-lions-julesburg/1-29-2027/?c=a219b560-fbe4-4833-b4ce-d4f07ca05686",
-  "interstate": false,
-  "away": {
-   "sid": "15008d05-c55e-4b9a-837d-93733ee4036a",
-   "name": "Sedgwick County",
-   "score": null
-  },
-  "home": {
-   "sid": "0cd0a830-fa27-4319-a234-f044e298526e",
-   "name": "Akron",
    "score": null
   }
  },
