@@ -2063,14 +2063,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/2/6/8/26836240-7aaa-4b29-9547-7aa9f546e388.gif",
   "link": "https://www.maxpreps.com/co/louisville/monarch-coyotes/basketball/"
  },
- "8e944855-07c8-41bf-96b0-e836232e3f21": {
-  "id": "8e944855-07c8-41bf-96b0-e836232e3f21",
-  "name": "Regis Groff",
-  "cls": "5A",
-  "league": "6A/5A City",
-  "mascot": "https://image.maxpreps.io/school-mascot/8/e/9/8e944855-07c8-41bf-96b0-e836232e3f21.gif",
-  "link": "https://www.maxpreps.com/co/denver/regis-groff-fusion/basketball/"
- },
  "58d3f76e-6759-44d4-81b6-618acf95086c": {
   "id": "58d3f76e-6759-44d4-81b6-618acf95086c",
   "name": "Silver Creek",
@@ -2094,6 +2086,14 @@
   "league": "5A/4A Western Slope",
   "mascot": "https://image.maxpreps.io/school-mascot/1/3/a/13aa0c40-fd3a-45fa-a360-151ed862a848.gif",
   "link": "https://www.maxpreps.com/co/glenwood-springs/glenwood-springs-demons/basketball/"
+ },
+ "8e944855-07c8-41bf-96b0-e836232e3f21": {
+  "id": "8e944855-07c8-41bf-96b0-e836232e3f21",
+  "name": "Regis Groff",
+  "cls": "5A",
+  "league": "6A/5A City",
+  "mascot": "https://image.maxpreps.io/school-mascot/8/e/9/8e944855-07c8-41bf-96b0-e836232e3f21.gif",
+  "link": "https://www.maxpreps.com/co/denver/regis-groff-fusion/basketball/"
  },
  "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d": {
   "id": "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d",
@@ -2223,6 +2223,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/7/1/0/71023e82-34bd-4184-b587-fbebfe64ed2f.gif",
   "link": "https://www.maxpreps.com/co/johnstown/roosevelt-roughriders/basketball/"
  },
+ "abc06c1a-757c-4e63-8271-7f6698536ebd": {
+  "id": "abc06c1a-757c-4e63-8271-7f6698536ebd",
+  "name": "Windsor",
+  "cls": "5A",
+  "league": "6A/5A/4A Northern",
+  "mascot": "https://image.maxpreps.io/school-mascot/a/b/c/abc06c1a-757c-4e63-8271-7f6698536ebd.gif",
+  "link": "https://www.maxpreps.com/co/windsor/windsor-wizards/basketball/"
+ },
  "849cef7b-1f6b-4b69-8bed-8c9a07bcbdb1": {
   "id": "849cef7b-1f6b-4b69-8bed-8c9a07bcbdb1",
   "name": "Sand Creek",
@@ -2254,14 +2262,6 @@
   "league": "6A/5A Pikes Peak",
   "mascot": "https://image.maxpreps.io/school-mascot/4/a/9/4a9d2b92-2083-424b-8d70-5cc61809f4a6.gif",
   "link": "https://www.maxpreps.com/co/colorado-springs/discovery-canyon-thunder/basketball/"
- },
- "abc06c1a-757c-4e63-8271-7f6698536ebd": {
-  "id": "abc06c1a-757c-4e63-8271-7f6698536ebd",
-  "name": "Windsor",
-  "cls": "5A",
-  "league": "6A/5A/4A Northern",
-  "mascot": "https://image.maxpreps.io/school-mascot/a/b/c/abc06c1a-757c-4e63-8271-7f6698536ebd.gif",
-  "link": "https://www.maxpreps.com/co/windsor/windsor-wizards/basketball/"
  },
  "d5c99992-c3b6-4e47-bf39-5d671f822a8f": {
   "id": "d5c99992-c3b6-4e47-bf39-5d671f822a8f",

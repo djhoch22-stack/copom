@@ -19537,14 +19537,14 @@
   "url": "https://www.maxpreps.com/co/basketball/game/pine-creek-colorado-springs-vs-pueblo-county/12-17-2026/?c=b9f8b25b-bdfd-44a0-a556-e8078798de0e",
   "interstate": false,
   "away": {
-   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
-   "name": "Pine Creek",
-   "score": 74
-  },
-  "home": {
    "sid": "4a52a63c-4370-4a3f-9d6b-d366133e1856",
    "name": "Pueblo County",
    "score": 50
+  },
+  "home": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
+   "score": 74
   }
  },
  {
@@ -22266,24 +22266,6 @@
   }
  },
  {
-  "id": "2e4ac78a-05f0-4aab-8739-41592e43eebb",
-  "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
-  "url": "https://www.maxpreps.com/co/basketball/game/denver-south-co-vs-varsity-opponent-intl/12-19-2026/?c=2e4ac78a-05f0-4aab-8739-41592e43eebb",
-  "interstate": false,
-  "away": {
-   "sid": "23bae8a4-95f3-4f43-99bb-9c0a28566b66",
-   "name": "Varsity Opponent",
-   "score": null
-  },
-  "home": {
-   "sid": "8652eb31-dee7-499a-b972-bc26602ee015",
-   "name": "Denver South",
-   "score": null
-  }
- },
- {
   "id": "2ea30103-5ff5-41a9-a4cb-c878b939232e",
   "date": "2026-12-19",
   "state": "boxscore",
@@ -22885,14 +22867,14 @@
   "url": "https://www.maxpreps.com/co/basketball/game/pine-creek-colorado-springs-vs-widefield-colorado-springs/12-19-2026/?c=7567d713-0717-4544-86ac-0ed4416bcd29",
   "interstate": false,
   "away": {
-   "sid": "3f60fea5-5fc2-4de7-bd2f-6c1132e1518d",
-   "name": "Widefield",
-   "score": 31
-  },
-  "home": {
    "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
    "name": "Pine Creek",
    "score": 77
+  },
+  "home": {
+   "sid": "3f60fea5-5fc2-4de7-bd2f-6c1132e1518d",
+   "name": "Widefield",
+   "score": 31
   }
  },
  {
@@ -23672,26 +23654,26 @@
  {
   "id": "5d6d8171-255f-4545-acc7-c663bb6a3aa8",
   "date": "2026-12-21",
-  "state": "pregame",
-  "details": "1p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/horizon-thornton-vs-regis-groff-denver/12-21-2026/?c=5d6d8171-255f-4545-acc7-c663bb6a3aa8",
   "interstate": false,
   "away": {
    "sid": "8e944855-07c8-41bf-96b0-e836232e3f21",
    "name": "Regis Groff",
-   "score": null
+   "score": 72
   },
   "home": {
    "sid": "64e2299c-9afb-442d-a9b6-89c968861d16",
    "name": "Horizon",
-   "score": null
+   "score": 75
   }
  },
  {
   "id": "8aad081d-9e18-48da-9ffc-79361834c330",
   "date": "2026-12-21",
-  "state": "pregame",
-  "details": "2:30p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/game/legend-parker-vs-rangeview-aurora/12-21-2026/?c=8aad081d-9e18-48da-9ffc-79361834c330",
   "interstate": false,
   "away": {
@@ -23720,6 +23702,24 @@
   "home": {
    "sid": "eec89945-146a-46b9-ab48-29f7550875f2",
    "name": "Milken",
+   "score": null
+  }
+ },
+ {
+  "id": "e63bb481-eeea-452a-a9f7-d1cba023171d",
+  "date": "2026-12-21",
+  "state": "score-not-reported",
+  "details": "Missing score",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/denver-south-co-vs-pacifica-christian-santa-monica-ca/12-21-2026/?c=e63bb481-eeea-452a-a9f7-d1cba023171d",
+  "interstate": true,
+  "away": {
+   "sid": "7a833d0d-d42e-4842-afd7-507da3d1eaa8",
+   "name": "PCSM (CO-OP)",
+   "score": null
+  },
+  "home": {
+   "sid": "8652eb31-dee7-499a-b972-bc26602ee015",
+   "name": "Denver South",
    "score": null
   }
  },
@@ -23781,7 +23781,7 @@
   "id": "3be7768e-a87b-46f3-beb7-5748c7ca27ed",
   "date": "2026-12-22",
   "state": "pregame",
-  "details": "7p",
+  "details": "7:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/douglas-county-castle-rock-vs-vista-peak-prep-aurora/12-22-2026/?c=3be7768e-a87b-46f3-beb7-5748c7ca27ed",
   "interstate": false,
   "away": {
@@ -26445,7 +26445,7 @@
   "id": "addd508c-8609-4a0c-865a-f91ca4468cc1",
   "date": "2027-01-07",
   "state": "pregame",
-  "details": "7p",
+  "details": "7:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/vista-peak-prep-aurora-vs-vista-ridge-colorado-springs/1-7-2027/?c=addd508c-8609-4a0c-865a-f91ca4468cc1",
   "interstate": false,
   "away": {
@@ -28501,13 +28501,13 @@
   "url": "https://www.maxpreps.com/co/basketball/game/basalt-vs-grand-valley-parachute/1-8-2027/?c=ffe9511b-34a0-4868-bfbc-0ecb6c28aed1",
   "interstate": false,
   "away": {
-   "sid": "bd40fe15-6aea-4079-b9bd-5407d1f746b2",
-   "name": "Basalt",
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
    "score": null
   },
   "home": {
-   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
-   "name": "Grand Valley",
+   "sid": "bd40fe15-6aea-4079-b9bd-5407d1f746b2",
+   "name": "Basalt",
    "score": null
   }
  },
@@ -32306,6 +32306,24 @@
   "home": {
    "sid": "9c2ddb14-73fb-4d93-a72a-edafd7305932",
    "name": "Ralston Valley",
+   "score": null
+  }
+ },
+ {
+  "id": "7735156a-70c8-4d32-ae03-79fee10ebe0c",
+  "date": "2027-01-13",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/basketball/game/kent-denver-englewood-vs-roosevelt-johnstown/1-13-2027/?c=7735156a-70c8-4d32-ae03-79fee10ebe0c",
+  "interstate": false,
+  "away": {
+   "sid": "71023e82-34bd-4184-b587-fbebfe64ed2f",
+   "name": "Roosevelt",
+   "score": null
+  },
+  "home": {
+   "sid": "aaa035d1-2aca-477c-8b67-2bf63aa1307c",
+   "name": "Kent Denver",
    "score": null
   }
  },
@@ -54259,13 +54277,13 @@
   "url": "https://www.maxpreps.com/co/basketball/game/basalt-vs-grand-valley-parachute/2-5-2027/?c=6d8eca62-259c-47cb-8c9c-23a35b4e09c8",
   "interstate": false,
   "away": {
-   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
-   "name": "Grand Valley",
+   "sid": "bd40fe15-6aea-4079-b9bd-5407d1f746b2",
+   "name": "Basalt",
    "score": null
   },
   "home": {
-   "sid": "bd40fe15-6aea-4079-b9bd-5407d1f746b2",
-   "name": "Basalt",
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
    "score": null
   }
  },
