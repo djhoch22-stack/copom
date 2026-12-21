@@ -503,14 +503,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/f/c/6/fc61d1ec-fc03-4746-bf15-5ee97266f252.gif",
   "link": "https://www.maxpreps.com/co/simla/simla-cubs/basketball/girls/"
  },
- "f3e3af9b-7d82-4bb1-95a6-05118a0d2442": {
-  "id": "f3e3af9b-7d82-4bb1-95a6-05118a0d2442",
-  "name": "Merino",
-  "cls": "2A",
-  "league": "2A/1A Lower Platte",
-  "mascot": "https://image.maxpreps.io/school-mascot/f/3/e/f3e3af9b-7d82-4bb1-95a6-05118a0d2442.gif",
-  "link": "https://www.maxpreps.com/co/merino/merino-rams/basketball/girls/"
- },
  "83767669-6918-4f7a-ab97-5b33f8fa30bd": {
   "id": "83767669-6918-4f7a-ab97-5b33f8fa30bd",
   "name": "Meeker",
@@ -526,6 +518,14 @@
   "league": "4A/3A/2A Foothills",
   "mascot": "https://image.maxpreps.io/school-mascot/3/e/8/3e8a7e44-0351-4fc0-b491-49565ac1fdf8.gif",
   "link": "https://www.maxpreps.com/co/golden/golden-view-classical-academy-sentinels/basketball/girls/"
+ },
+ "f3e3af9b-7d82-4bb1-95a6-05118a0d2442": {
+  "id": "f3e3af9b-7d82-4bb1-95a6-05118a0d2442",
+  "name": "Merino",
+  "cls": "2A",
+  "league": "2A/1A Lower Platte",
+  "mascot": "https://image.maxpreps.io/school-mascot/f/3/e/f3e3af9b-7d82-4bb1-95a6-05118a0d2442.gif",
+  "link": "https://www.maxpreps.com/co/merino/merino-rams/basketball/girls/"
  },
  "3bfdca67-f23c-44c3-96f6-5726e6aef8bd": {
   "id": "3bfdca67-f23c-44c3-96f6-5726e6aef8bd",
@@ -1511,14 +1511,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/7/e/a/7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed.gif",
   "link": "https://www.maxpreps.com/co/denver/denver-west-cowboys/basketball/girls/"
  },
- "fe7111c3-ab5c-4268-bfc1-954645f6979a": {
-  "id": "fe7111c3-ab5c-4268-bfc1-954645f6979a",
-  "name": "Evergreen",
-  "cls": "4A",
-  "league": "Jeffco Gold",
-  "mascot": "https://image.maxpreps.io/school-mascot/f/e/7/fe7111c3-ab5c-4268-bfc1-954645f6979a.gif",
-  "link": "https://www.maxpreps.com/co/evergreen/evergreen-cougars/basketball/girls/"
- },
  "39d045c4-e9d3-4481-9dcb-de5bf3e30eb1": {
   "id": "39d045c4-e9d3-4481-9dcb-de5bf3e30eb1",
   "name": "Colorado Academy",
@@ -1567,6 +1559,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/9/f/2/9f24de51-b44b-4c94-a932-a672f9cc03a8.gif",
   "link": "https://www.maxpreps.com/co/aurora/hinkley-thunder/basketball/girls/"
  },
+ "fe7111c3-ab5c-4268-bfc1-954645f6979a": {
+  "id": "fe7111c3-ab5c-4268-bfc1-954645f6979a",
+  "name": "Evergreen",
+  "cls": "4A",
+  "league": "Jeffco Gold",
+  "mascot": "https://image.maxpreps.io/school-mascot/f/e/7/fe7111c3-ab5c-4268-bfc1-954645f6979a.gif",
+  "link": "https://www.maxpreps.com/co/evergreen/evergreen-cougars/basketball/girls/"
+ },
  "7c49b7e0-0e59-47db-ba29-127d1676aa25": {
   "id": "7c49b7e0-0e59-47db-ba29-127d1676aa25",
   "name": "Severance",
@@ -1599,14 +1599,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/b/5/7/b5745ee8-624e-4b58-b3b2-364457663e1e.gif",
   "link": "https://www.maxpreps.com/co/denver/lincoln-lancers/basketball/girls/"
  },
- "09e0002c-a37b-44a2-ad59-de82d9c707fe": {
-  "id": "09e0002c-a37b-44a2-ad59-de82d9c707fe",
-  "name": "DSST: Cedar",
-  "cls": "4A",
-  "league": "4A/3A/1A City",
-  "mascot": "",
-  "link": "https://www.maxpreps.com/co/denver/dsst-cedar-falcons/basketball/girls/"
- },
  "8acfc8ae-f44a-4243-ba84-af76bd9ce97d": {
   "id": "8acfc8ae-f44a-4243-ba84-af76bd9ce97d",
   "name": "Stargate School",
@@ -1638,6 +1630,14 @@
   "league": "5A/4A/3A CSML - South",
   "mascot": "https://image.maxpreps.io/school-mascot/0/4/2/0426e15b-6cbb-4fdd-a847-2ce6d75e232a.gif",
   "link": "https://www.maxpreps.com/co/canon-city/canon-city-tigers/basketball/girls/"
+ },
+ "09e0002c-a37b-44a2-ad59-de82d9c707fe": {
+  "id": "09e0002c-a37b-44a2-ad59-de82d9c707fe",
+  "name": "DSST: Cedar",
+  "cls": "4A",
+  "league": "4A/3A/1A City",
+  "mascot": "",
+  "link": "https://www.maxpreps.com/co/denver/dsst-cedar-falcons/basketball/girls/"
  },
  "7dc3bb19-ddc9-427d-ace5-252b59985941": {
   "id": "7dc3bb19-ddc9-427d-ace5-252b59985941",
@@ -2383,14 +2383,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/8/7/8/878bc1cc-004f-4ed9-9567-5bb085757c5a.gif",
   "link": "https://www.maxpreps.com/co/denver/denver-east-angels/basketball/girls/"
  },
- "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d": {
-  "id": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
-  "name": "Grandview",
-  "cls": "6A",
-  "league": "6A/5A Centennial",
-  "mascot": "https://image.maxpreps.io/school-mascot/a/3/e/a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d.gif",
-  "link": "https://www.maxpreps.com/co/aurora/grandview-wolves/basketball/girls/"
- },
  "6566b8e2-b6b3-40fe-a846-dfc683df16c5": {
   "id": "6566b8e2-b6b3-40fe-a846-dfc683df16c5",
   "name": "Liberty",
@@ -2462,6 +2454,14 @@
   "league": "6A Front Range",
   "mascot": "https://image.maxpreps.io/school-mascot/5/d/0/5d00dc90-6f67-49ba-8387-18796f500fa8.gif",
   "link": "https://www.maxpreps.com/co/erie/erie-tigers/basketball/girls/"
+ },
+ "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d": {
+  "id": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
+  "name": "Grandview",
+  "cls": "6A",
+  "league": "6A/5A Centennial",
+  "mascot": "https://image.maxpreps.io/school-mascot/a/3/e/a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d.gif",
+  "link": "https://www.maxpreps.com/co/aurora/grandview-wolves/basketball/girls/"
  },
  "336a6bcb-8a66-4538-8198-339dfe999261": {
   "id": "336a6bcb-8a66-4538-8198-339dfe999261",

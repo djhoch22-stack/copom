@@ -18828,6 +18828,24 @@
   }
  },
  {
+  "id": "12587d8b-f88b-415a-b13f-a5c9f21e6fae",
+  "date": "2026-12-18",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/grandview-aurora-co-vs-priory-portola-valley-ca/12-18-2026/?c=12587d8b-f88b-415a-b13f-a5c9f21e6fae",
+  "interstate": true,
+  "away": {
+   "sid": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
+   "name": "Grandview",
+   "score": 51
+  },
+  "home": {
+   "sid": "b22f99e1-f106-4b39-8d64-35983d4da891",
+   "name": "Priory",
+   "score": 32
+  }
+ },
+ {
   "id": "12b1215c-2fc1-4685-91af-76e732076446",
   "date": "2026-12-18",
   "state": "boxscore",
@@ -20666,18 +20684,36 @@
  {
   "id": "422ac479-21df-4910-8eb1-e3f173cf70f4",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/dsst-cedar-denver-vs-st-john-paul-the-great-denver/12-19-2026/?c=422ac479-21df-4910-8eb1-e3f173cf70f4",
   "interstate": false,
   "away": {
    "sid": "09e0002c-a37b-44a2-ad59-de82d9c707fe",
    "name": "DSST: Cedar",
-   "score": null
+   "score": 24
   },
   "home": {
    "sid": "348e72c4-07e4-4fa2-98e3-5534077b1538",
    "name": "St. John Paul the Great",
+   "score": 38
+  }
+ },
+ {
+  "id": "4431eb4b-2075-4741-8283-ce193b42d708",
+  "date": "2026-12-19",
+  "state": "score-not-reported",
+  "details": "Missing score",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/la-veta-vs-miami-yoder-rush/12-19-2026/?c=4431eb4b-2075-4741-8283-ce193b42d708",
+  "interstate": false,
+  "away": {
+   "sid": "3e90f7f4-1c88-433c-b728-7ac73a6370bd",
+   "name": "Miami-Yoder",
+   "score": null
+  },
+  "home": {
+   "sid": "70639266-8986-4730-9981-f4d9fcf54fa0",
+   "name": "La Veta",
    "score": null
   }
  },
@@ -21002,7 +21038,7 @@
   "home": {
    "sid": "64e2299c-9afb-442d-a9b6-89c968861d16",
    "name": "Horizon",
-   "score": 73
+   "score": 74
   }
  },
  {
@@ -21330,6 +21366,24 @@
   }
  },
  {
+  "id": "bd66c997-407a-45d9-8568-84822a770174",
+  "date": "2026-12-19",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/bayfield-co-vs-escalante-tierra-amarilla-nm/12-19-2026/?c=bd66c997-407a-45d9-8568-84822a770174",
+  "interstate": true,
+  "away": {
+   "sid": "966cdae7-d43d-433f-be58-a97c512296be",
+   "name": "Escalante",
+   "score": 25
+  },
+  "home": {
+   "sid": "8aaed8e0-22d8-40b4-8982-93c7ca91f5b0",
+   "name": "Bayfield",
+   "score": 39
+  }
+ },
+ {
   "id": "bd695106-9232-4278-ad0f-3308b973a93e",
   "date": "2026-12-19",
   "state": "boxscore",
@@ -21476,19 +21530,19 @@
  {
   "id": "c82d50b0-b66c-4e94-80dd-4a0a13d1b778",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/merino-vs-wiggins/12-19-2026/?c=c82d50b0-b66c-4e94-80dd-4a0a13d1b778",
   "interstate": false,
   "away": {
    "sid": "f3e3af9b-7d82-4bb1-95a6-05118a0d2442",
    "name": "Merino",
-   "score": null
+   "score": 45
   },
   "home": {
    "sid": "875b3bd1-ecec-43fe-b129-c5f3ab6715d4",
    "name": "Wiggins",
-   "score": null
+   "score": 32
   }
  },
  {
@@ -21597,6 +21651,24 @@
    "sid": "d2f9099d-71dc-4d11-a6f9-51ae89924180",
    "name": "Forge Christian",
    "score": 55
+  }
+ },
+ {
+  "id": "2675edea-1015-4cd5-8076-9c40af4b01bc",
+  "date": "2026-12-20",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/grandview-aurora-co-vs-perry-gilbert-az/12-20-2026/?c=2675edea-1015-4cd5-8076-9c40af4b01bc",
+  "interstate": true,
+  "away": {
+   "sid": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
+   "name": "Grandview",
+   "score": 37
+  },
+  "home": {
+   "sid": "208140cf-0b67-48cc-bb97-dc458142205e",
+   "name": "Perry",
+   "score": 49
   }
  },
  {
@@ -21762,6 +21834,24 @@
   }
  },
  {
+  "id": "836f4429-81bf-4569-8adf-4aecbe45d571",
+  "date": "2026-12-21",
+  "state": "pregame",
+  "details": "4:30p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/immanuel-reedley-ca-vs-standley-lake-westminster-co/12-21-2026/?c=836f4429-81bf-4569-8adf-4aecbe45d571",
+  "interstate": true,
+  "away": {
+   "sid": "b3a4baa7-3218-40ab-9346-3e2294342581",
+   "name": "Immanuel",
+   "score": null
+  },
+  "home": {
+   "sid": "d5c99992-c3b6-4e47-bf39-5d671f822a8f",
+   "name": "Standley Lake",
+   "score": null
+  }
+ },
+ {
   "id": "8e750fad-4f99-4f74-8900-4c812a775086",
   "date": "2026-12-21",
   "state": "pregame",
@@ -21776,6 +21866,24 @@
   "home": {
    "sid": "5692308f-6390-46e8-aea4-7ed60acd84b1",
    "name": "Northfield",
+   "score": null
+  }
+ },
+ {
+  "id": "e8842f81-ef3d-4b48-9778-f2235766fc2e",
+  "date": "2026-12-21",
+  "state": "pregame",
+  "details": "3p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/arapahoe-centennial-co-vs-omaha-north-ne/12-21-2026/?c=e8842f81-ef3d-4b48-9778-f2235766fc2e",
+  "interstate": true,
+  "away": {
+   "sid": "c3d0b30b-6473-4b23-a241-055ab523ede8",
+   "name": "Arapahoe",
+   "score": null
+  },
+  "home": {
+   "sid": "fff1caaa-c7d5-4494-91e9-dafee111ad9c",
+   "name": "Omaha North",
    "score": null
   }
  },

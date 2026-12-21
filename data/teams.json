@@ -903,6 +903,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/5/0/f/50f01791-7b80-4e83-8cd9-203c8f046ac4.gif",
   "link": "https://www.maxpreps.com/co/oak-creek/soroco-rams/basketball/"
  },
+ "15008d05-c55e-4b9a-837d-93733ee4036a": {
+  "id": "15008d05-c55e-4b9a-837d-93733ee4036a",
+  "name": "Sedgwick County",
+  "cls": "2A",
+  "league": "2A/1A Lower Platte",
+  "mascot": "https://image.maxpreps.io/school-mascot/1/5/0/15008d05-c55e-4b9a-837d-93733ee4036a.gif",
+  "link": "https://www.maxpreps.com/co/julesburg/sedgwick-county-lions/basketball/"
+ },
  "5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d": {
   "id": "5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d",
   "name": "Telluride",
@@ -943,14 +951,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/9/0/7/907cccd0-3503-449c-bce3-a0600c24a14f.gif",
   "link": "https://www.maxpreps.com/co/colorado-springs/fountain-valley-danes/basketball/"
  },
- "0cd0a830-fa27-4319-a234-f044e298526e": {
-  "id": "0cd0a830-fa27-4319-a234-f044e298526e",
-  "name": "Akron",
-  "cls": "2A",
-  "league": "2A/1A Lower Platte",
-  "mascot": "https://image.maxpreps.io/school-mascot/0/c/d/0cd0a830-fa27-4319-a234-f044e298526e.gif",
-  "link": "https://www.maxpreps.com/co/akron/akron-rams/basketball/"
- },
  "385c621e-cdd8-4a34-99fa-c6554b376899": {
   "id": "385c621e-cdd8-4a34-99fa-c6554b376899",
   "name": "Del Norte",
@@ -958,14 +958,6 @@
   "league": "2A Southern Peaks",
   "mascot": "https://image.maxpreps.io/school-mascot/3/8/5/385c621e-cdd8-4a34-99fa-c6554b376899.gif",
   "link": "https://www.maxpreps.com/co/del-norte/del-norte-tigers/basketball/"
- },
- "15008d05-c55e-4b9a-837d-93733ee4036a": {
-  "id": "15008d05-c55e-4b9a-837d-93733ee4036a",
-  "name": "Sedgwick County",
-  "cls": "2A",
-  "league": "2A/1A Lower Platte",
-  "mascot": "https://image.maxpreps.io/school-mascot/1/5/0/15008d05-c55e-4b9a-837d-93733ee4036a.gif",
-  "link": "https://www.maxpreps.com/co/julesburg/sedgwick-county-lions/basketball/"
  },
  "f9e97af5-5eca-409a-95e4-078dcf85f684": {
   "id": "f9e97af5-5eca-409a-95e4-078dcf85f684",
@@ -982,6 +974,14 @@
   "league": "2A Santa Fe",
   "mascot": "https://image.maxpreps.io/school-mascot/9/d/e/9de9e915-42f9-47f7-a4a9-4a0cab5adafe.gif",
   "link": "https://www.maxpreps.com/co/las-animas/las-animas-trojans/basketball/"
+ },
+ "0cd0a830-fa27-4319-a234-f044e298526e": {
+  "id": "0cd0a830-fa27-4319-a234-f044e298526e",
+  "name": "Akron",
+  "cls": "2A",
+  "league": "2A/1A Lower Platte",
+  "mascot": "https://image.maxpreps.io/school-mascot/0/c/d/0cd0a830-fa27-4319-a234-f044e298526e.gif",
+  "link": "https://www.maxpreps.com/co/akron/akron-rams/basketball/"
  },
  "d2d05fda-8739-4ef7-a735-797b91450c95": {
   "id": "d2d05fda-8739-4ef7-a735-797b91450c95",
@@ -2319,14 +2319,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/f/b/f/fbf54026-b6cc-41c1-ab0d-fb58d237846a.gif",
   "link": "https://www.maxpreps.com/co/broomfield/holy-family-tigers/basketball/"
  },
- "02c69be8-79f3-4104-9e4a-cfb255ede34f": {
-  "id": "02c69be8-79f3-4104-9e4a-cfb255ede34f",
-  "name": "Niwot",
-  "cls": "5A",
-  "league": "6A/5A Granite Peaks",
-  "mascot": "https://image.maxpreps.io/school-mascot/0/2/c/02c69be8-79f3-4104-9e4a-cfb255ede34f.gif",
-  "link": "https://www.maxpreps.com/co/niwot/niwot-cougars/basketball/"
- },
  "b6de05c7-7213-4ae0-85c8-a021192bd3c0": {
   "id": "b6de05c7-7213-4ae0-85c8-a021192bd3c0",
   "name": "Douglas County",
@@ -2350,6 +2342,14 @@
   "league": "5A/4A/3A CSML - South",
   "mascot": "https://image.maxpreps.io/school-mascot/3/f/6/3f60fea5-5fc2-4de7-bd2f-6c1132e1518d.gif",
   "link": "https://www.maxpreps.com/co/colorado-springs/widefield-gladiators/basketball/"
+ },
+ "02c69be8-79f3-4104-9e4a-cfb255ede34f": {
+  "id": "02c69be8-79f3-4104-9e4a-cfb255ede34f",
+  "name": "Niwot",
+  "cls": "5A",
+  "league": "6A/5A Granite Peaks",
+  "mascot": "https://image.maxpreps.io/school-mascot/0/2/c/02c69be8-79f3-4104-9e4a-cfb255ede34f.gif",
+  "link": "https://www.maxpreps.com/co/niwot/niwot-cougars/basketball/"
  },
  "121b539c-2bfb-4f56-8037-a9676862edf6": {
   "id": "121b539c-2bfb-4f56-8037-a9676862edf6",
@@ -2631,6 +2631,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/a/9/3/a930e9ea-e68b-4bc7-9349-355dd84fbc2a.gif",
   "link": "https://www.maxpreps.com/co/castle-rock/castle-view-sabercats/basketball/"
  },
+ "b9758cb8-26af-464c-a57a-42b874a4ec4f": {
+  "id": "b9758cb8-26af-464c-a57a-42b874a4ec4f",
+  "name": "Northglenn",
+  "cls": "6A",
+  "league": "6A/5A Rocky Mountain",
+  "mascot": "https://image.maxpreps.io/school-mascot/b/9/7/b9758cb8-26af-464c-a57a-42b874a4ec4f.gif",
+  "link": "https://www.maxpreps.com/co/northglenn/northglenn-norse/basketball/"
+ },
  "b3fb649f-94af-446b-8c4b-07d010bce7f9": {
   "id": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
   "name": "Pine Creek",
@@ -2662,14 +2670,6 @@
   "league": "6A/5A Centennial",
   "mascot": "https://image.maxpreps.io/school-mascot/d/6/3/d63c2c97-a95a-43eb-9516-4eabaa7c67b0.gif",
   "link": "https://www.maxpreps.com/co/centennial/eaglecrest-raptors/basketball/"
- },
- "b9758cb8-26af-464c-a57a-42b874a4ec4f": {
-  "id": "b9758cb8-26af-464c-a57a-42b874a4ec4f",
-  "name": "Northglenn",
-  "cls": "6A",
-  "league": "6A/5A Rocky Mountain",
-  "mascot": "https://image.maxpreps.io/school-mascot/b/9/7/b9758cb8-26af-464c-a57a-42b874a4ec4f.gif",
-  "link": "https://www.maxpreps.com/co/northglenn/northglenn-norse/basketball/"
  },
  "2c26ccdf-2d85-4f23-bab9-990a68677be8": {
   "id": "2c26ccdf-2d85-4f23-bab9-990a68677be8",

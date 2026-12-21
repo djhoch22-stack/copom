@@ -2,16 +2,16 @@
 "since": "2026-12-15",
 "asof": "2026-12-20",
 "copom": {
-"games": 269,
+"games": 271,
 "correct": 210,
-"mae": 12.18,
-"brier": 0.1488
+"mae": 12.23,
+"brier": 0.1521
 },
 "packard": {
-"games": 269,
+"games": 271,
 "correct": 211,
-"mae": 12.44,
-"brier": 0.1596
+"mae": 12.51,
+"brier": 0.1637
 },
 "unmatched": [
 "Chesterton Academy of Our Lady of Victory",

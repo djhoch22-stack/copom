@@ -13257,7 +13257,7 @@
   "away": {
    "sid": "2e3a4d5d-71ef-4bca-b01f-98619c692a3a",
    "name": "Aguilar",
-   "score": 42
+   "score": 39
   },
   "home": {
    "sid": "fc87fc0c-d32a-4747-9e81-6f3a2cda10ab",
@@ -20815,14 +20815,14 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/game/grandview-aurora-co-vs-las-vegas-nv/12-18-2026/?c=67f89b61-918c-4306-b5ad-19419122e01b",
   "interstate": true,
   "away": {
-   "sid": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
-   "name": "Grandview",
-   "score": 71
-  },
-  "home": {
    "sid": "838fc5b7-ca43-48da-be2a-62665abeafb7",
    "name": "Las Vegas",
    "score": 61
+  },
+  "home": {
+   "sid": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
+   "name": "Grandview",
+   "score": 71
   }
  },
  {
@@ -21098,19 +21098,19 @@
  {
   "id": "84ae760b-6b13-45de-9cf6-12cfcda8019f",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/alameda-lakewood-vs-the-academy-westminster/12-18-2026/?c=84ae760b-6b13-45de-9cf6-12cfcda8019f",
   "interstate": false,
   "away": {
    "sid": "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d",
    "name": "Alameda",
-   "score": null
+   "score": 58
   },
   "home": {
    "sid": "ab7b3032-0711-446b-9e98-61879e397f86",
    "name": "The Academy",
-   "score": null
+   "score": 54
   }
  },
  {
@@ -22446,6 +22446,24 @@
   }
  },
  {
+  "id": "45a37185-58c4-48b6-a844-2a40609c3148",
+  "date": "2026-12-19",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/co/basketball/game/akron-vs-sedgwick-county-lions-julesburg/12-19-2026/?c=45a37185-58c4-48b6-a844-2a40609c3148",
+  "interstate": false,
+  "away": {
+   "sid": "15008d05-c55e-4b9a-837d-93733ee4036a",
+   "name": "Sedgwick County",
+   "score": 53
+  },
+  "home": {
+   "sid": "0cd0a830-fa27-4319-a234-f044e298526e",
+   "name": "Akron",
+   "score": 37
+  }
+ },
+ {
   "id": "49255678-db8f-431b-9814-0849e59b0b59",
   "date": "2026-12-19",
   "state": "boxscore",
@@ -23492,19 +23510,19 @@
  {
   "id": "e550acd1-1172-4abd-a93c-5ecace1c7ae1",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/niwot-vs-northglenn/12-19-2026/?c=e550acd1-1172-4abd-a93c-5ecace1c7ae1",
   "interstate": false,
   "away": {
    "sid": "b9758cb8-26af-464c-a57a-42b874a4ec4f",
    "name": "Northglenn",
-   "score": null
+   "score": 63
   },
   "home": {
    "sid": "02c69be8-79f3-4104-9e4a-cfb255ede34f",
    "name": "Niwot",
-   "score": null
+   "score": 55
   }
  },
  {
@@ -23576,6 +23594,24 @@
   "home": {
    "sid": "878bc1cc-004f-4ed9-9567-5bb085757c5a",
    "name": "Denver East",
+   "score": null
+  }
+ },
+ {
+  "id": "317a9149-43f8-4ac3-a9ab-8ab9a0389ec4",
+  "date": "2026-12-21",
+  "state": "pregame",
+  "details": "5p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/golden-co-vs-willamette-eugene-or/12-21-2026/?c=317a9149-43f8-4ac3-a9ab-8ab9a0389ec4",
+  "interstate": true,
+  "away": {
+   "sid": "22b60f74-5346-4814-9f84-2622220b3840",
+   "name": "Willamette",
+   "score": null
+  },
+  "home": {
+   "sid": "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b",
+   "name": "Golden",
    "score": null
   }
  },
@@ -24368,6 +24404,24 @@
   "home": {
    "sid": "a90d79b3-1aa1-4e61-8602-15f16d3dd2ca",
    "name": "DSST: Montview",
+   "score": null
+  }
+ },
+ {
+  "id": "50c747b1-6c2d-4528-8409-c5b6f6855ac6",
+  "date": "2027-01-05",
+  "state": "pregame",
+  "details": "7p",
+  "url": "https://www.maxpreps.com/co/basketball/game/fort-lupton-vs-university-greeley/1-5-2027/?c=50c747b1-6c2d-4528-8409-c5b6f6855ac6",
+  "interstate": false,
+  "away": {
+   "sid": "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",
+   "name": "University",
+   "score": null
+  },
+  "home": {
+   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
+   "name": "Fort Lupton",
    "score": null
   }
  },
@@ -25862,24 +25916,6 @@
   "home": {
    "sid": "a930e9ea-e68b-4bc7-9349-355dd84fbc2a",
    "name": "Castle View",
-   "score": null
-  }
- },
- {
-  "id": "50c747b1-6c2d-4528-8409-c5b6f6855ac6",
-  "date": "2027-01-07",
-  "state": "pregame",
-  "details": "7p",
-  "url": "https://www.maxpreps.com/co/basketball/game/fort-lupton-vs-university-greeley/1-7-2027/?c=50c747b1-6c2d-4528-8409-c5b6f6855ac6",
-  "interstate": false,
-  "away": {
-   "sid": "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",
-   "name": "University",
-   "score": null
-  },
-  "home": {
-   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
-   "name": "Fort Lupton",
    "score": null
   }
  },
