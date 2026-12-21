@@ -20259,12 +20259,12 @@
   "away": {
    "sid": "a90d79b3-1aa1-4e61-8602-15f16d3dd2ca",
    "name": "DSST: Montview",
-   "score": 40
+   "score": 46
   },
   "home": {
    "sid": "abc06c1a-757c-4e63-8271-7f6698536ebd",
    "name": "Windsor",
-   "score": 48
+   "score": 55
   }
  },
  {
@@ -21255,6 +21255,24 @@
    "sid": "14c158ec-abfe-4bf5-bf47-f0a575f562bb",
    "name": "Moffat",
    "score": null
+  }
+ },
+ {
+  "id": "99385ad6-4550-4338-aff3-5c701e59ecfc",
+  "date": "2026-12-18",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/saguaro-scottsdale-az-vs-thunderridge-highlands-ranch-co/12-18-2026/?c=99385ad6-4550-4338-aff3-5c701e59ecfc",
+  "interstate": true,
+  "away": {
+   "sid": "08641db6-a56e-49e9-992d-8b41fd17fc5a",
+   "name": "Saguaro",
+   "score": 40
+  },
+  "home": {
+   "sid": "19352a72-40e8-4e3a-af09-28808cee6f3f",
+   "name": "ThunderRidge",
+   "score": 57
   }
  },
  {
@@ -23006,19 +23024,19 @@
  {
   "id": "8e1d886c-593e-429d-8f3b-89bde403a936",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/aspen-vs-windsor/12-19-2026/?c=8e1d886c-593e-429d-8f3b-89bde403a936",
   "interstate": false,
   "away": {
    "sid": "50ae4f98-6f32-4a0c-984c-9048782fd06a",
    "name": "Aspen",
-   "score": null
+   "score": 42
   },
   "home": {
    "sid": "abc06c1a-757c-4e63-8271-7f6698536ebd",
    "name": "Windsor",
-   "score": null
+   "score": 72
   }
  },
  {
@@ -29822,6 +29840,24 @@
   "home": {
    "sid": "e9a1a770-a960-4dc8-a602-30a6844b9e19",
    "name": "Arvada West",
+   "score": null
+  }
+ },
+ {
+  "id": "4e34d28e-a2c6-461a-86f5-c695f3fa166a",
+  "date": "2027-01-11",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/basketball/game/bruce-randolph-denver-vs-pueblo-central/1-11-2027/?c=4e34d28e-a2c6-461a-86f5-c695f3fa166a",
+  "interstate": false,
+  "away": {
+   "sid": "e7f1f792-3649-489e-9f81-62000a6a4d64",
+   "name": "Bruce Randolph",
+   "score": null
+  },
+  "home": {
+   "sid": "245d027e-07fe-4178-833f-3ab565503d12",
+   "name": "Pueblo Central",
    "score": null
   }
  },

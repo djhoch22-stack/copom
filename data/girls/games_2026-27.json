@@ -21708,6 +21708,24 @@
   }
  },
  {
+  "id": "23291a30-994a-4aa8-a87f-be1be157f41b",
+  "date": "2026-12-21",
+  "state": "pregame",
+  "details": "3p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/arapahoe-centennial-co-vs-omaha-north-ne/12-21-2026/?c=23291a30-994a-4aa8-a87f-be1be157f41b",
+  "interstate": true,
+  "away": {
+   "sid": "fff1caaa-c7d5-4494-91e9-dafee111ad9c",
+   "name": "Omaha North",
+   "score": null
+  },
+  "home": {
+   "sid": "c3d0b30b-6473-4b23-a241-055ab523ede8",
+   "name": "Arapahoe",
+   "score": null
+  }
+ },
+ {
   "id": "45986050-0350-4a1a-8952-a9be7da13c85",
   "date": "2026-12-21",
   "state": "pregame",
@@ -21920,24 +21938,6 @@
   "home": {
    "sid": "5692308f-6390-46e8-aea4-7ed60acd84b1",
    "name": "Northfield",
-   "score": null
-  }
- },
- {
-  "id": "e8842f81-ef3d-4b48-9778-f2235766fc2e",
-  "date": "2026-12-21",
-  "state": "pregame",
-  "details": "3p",
-  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/arapahoe-centennial-co-vs-omaha-north-ne/12-21-2026/?c=e8842f81-ef3d-4b48-9778-f2235766fc2e",
-  "interstate": true,
-  "away": {
-   "sid": "c3d0b30b-6473-4b23-a241-055ab523ede8",
-   "name": "Arapahoe",
-   "score": null
-  },
-  "home": {
-   "sid": "fff1caaa-c7d5-4494-91e9-dafee111ad9c",
-   "name": "Omaha North",
    "score": null
   }
  },
@@ -58010,6 +58010,24 @@
   "home": {
    "sid": "8c11b87c-d7e2-41da-9d18-dda7d955874b",
    "name": "Stratton",
+   "score": null
+  }
+ },
+ {
+  "id": "362b17b4-9db1-465e-af11-97e93d68296e",
+  "date": "2027-02-13",
+  "state": "pregame",
+  "details": "1p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/flagler-vs-washington-county-anton/2-13-2027/?c=362b17b4-9db1-465e-af11-97e93d68296e",
+  "interstate": false,
+  "away": {
+   "sid": "f1576c33-7ec2-472c-9f3f-350e260f9a29",
+   "name": "Flagler",
+   "score": null
+  },
+  "home": {
+   "sid": "a6af53ca-fd57-4123-b2e2-528a2bc53b46",
+   "name": "Washington County",
    "score": null
   }
  },

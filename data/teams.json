@@ -1847,14 +1847,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/0/5/1/0516fbd0-7738-4c13-8b0c-9a879d14d648.gif",
   "link": "https://www.maxpreps.com/co/englewood/englewood-pirates/basketball/"
  },
- "50ae4f98-6f32-4a0c-984c-9048782fd06a": {
-  "id": "50ae4f98-6f32-4a0c-984c-9048782fd06a",
-  "name": "Aspen",
-  "cls": "4A",
-  "league": "5A/4A Western Slope",
-  "mascot": "https://image.maxpreps.io/school-mascot/5/0/a/50ae4f98-6f32-4a0c-984c-9048782fd06a.gif",
-  "link": "https://www.maxpreps.com/co/aspen/aspen-skiers/basketball/"
- },
  "bf13b20b-c4ce-44e0-b0e9-3167c62fe62f": {
   "id": "bf13b20b-c4ce-44e0-b0e9-3167c62fe62f",
   "name": "Sierra",
@@ -1878,6 +1870,14 @@
   "league": "4A/3A/1A City",
   "mascot": "https://image.maxpreps.io/school-mascot/b/8/6/b8645bc1-d4d9-46d3-bffc-83efa91ecbd4.gif",
   "link": "https://www.maxpreps.com/co/denver/kennedy-commanders/basketball/"
+ },
+ "50ae4f98-6f32-4a0c-984c-9048782fd06a": {
+  "id": "50ae4f98-6f32-4a0c-984c-9048782fd06a",
+  "name": "Aspen",
+  "cls": "4A",
+  "league": "5A/4A Western Slope",
+  "mascot": "https://image.maxpreps.io/school-mascot/5/0/a/50ae4f98-6f32-4a0c-984c-9048782fd06a.gif",
+  "link": "https://www.maxpreps.com/co/aspen/aspen-skiers/basketball/"
  },
  "495b3419-9841-4502-ba6b-1aaa35b0030b": {
   "id": "495b3419-9841-4502-ba6b-1aaa35b0030b",
@@ -2679,6 +2679,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/2/c/2/2c26ccdf-2d85-4f23-bab9-990a68677be8.gif",
   "link": "https://www.maxpreps.com/co/parker/legend-titans/basketball/"
  },
+ "19352a72-40e8-4e3a-af09-28808cee6f3f": {
+  "id": "19352a72-40e8-4e3a-af09-28808cee6f3f",
+  "name": "ThunderRidge",
+  "cls": "6A",
+  "league": "6A/5A/4A Continental",
+  "mascot": "https://image.maxpreps.io/school-mascot/1/9/3/19352a72-40e8-4e3a-af09-28808cee6f3f.gif",
+  "link": "https://www.maxpreps.com/co/highlands-ranch/thunderridge-grizzlies/basketball/"
+ },
  "e2419c43-4738-442a-8ce7-faaa242be730": {
   "id": "e2419c43-4738-442a-8ce7-faaa242be730",
   "name": "Fossil Ridge",
@@ -2710,14 +2718,6 @@
   "league": "6A/5A/4A Colorado",
   "mascot": "https://image.maxpreps.io/school-mascot/7/a/2/7a22b55e-b14c-4cbc-b6df-d8b71ca4f984.gif",
   "link": "https://www.maxpreps.com/co/aurora/aurora-central-trojans/basketball/"
- },
- "19352a72-40e8-4e3a-af09-28808cee6f3f": {
-  "id": "19352a72-40e8-4e3a-af09-28808cee6f3f",
-  "name": "ThunderRidge",
-  "cls": "6A",
-  "league": "6A/5A/4A Continental",
-  "mascot": "https://image.maxpreps.io/school-mascot/1/9/3/19352a72-40e8-4e3a-af09-28808cee6f3f.gif",
-  "link": "https://www.maxpreps.com/co/highlands-ranch/thunderridge-grizzlies/basketball/"
  },
  "84cca0c4-525c-4db8-bf1f-e1647ab540c2": {
   "id": "84cca0c4-525c-4db8-bf1f-e1647ab540c2",
