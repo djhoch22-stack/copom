@@ -143,14 +143,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/c/7/5/c75aa9ae-1ea2-4d9c-9830-d99fda104e45.gif",
   "link": "https://www.maxpreps.com/co/nucla/nucla-mustangs/basketball/girls/"
  },
- "8366109f-c3a4-48fc-95f6-b7ac13682546": {
-  "id": "8366109f-c3a4-48fc-95f6-b7ac13682546",
-  "name": "Cheyenne Wells",
-  "cls": "1A",
-  "league": "1A High Plains",
-  "mascot": "https://image.maxpreps.io/school-mascot/8/3/6/8366109f-c3a4-48fc-95f6-b7ac13682546.gif",
-  "link": "https://www.maxpreps.com/co/cheyenne-wells/cheyenne-wells-tigers/basketball/girls/"
- },
  "3f9ae016-01e0-46ad-9cbc-9fa56908f3b9": {
   "id": "3f9ae016-01e0-46ad-9cbc-9fa56908f3b9",
   "name": "Idalia",
@@ -223,6 +215,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/a/f/b/afb45009-4018-45bd-80de-944f4df92977.gif",
   "link": "https://www.maxpreps.com/co/manzanola/manzanola-bobcats/basketball/girls/"
  },
+ "8366109f-c3a4-48fc-95f6-b7ac13682546": {
+  "id": "8366109f-c3a4-48fc-95f6-b7ac13682546",
+  "name": "Cheyenne Wells",
+  "cls": "1A",
+  "league": "1A High Plains",
+  "mascot": "https://image.maxpreps.io/school-mascot/8/3/6/8366109f-c3a4-48fc-95f6-b7ac13682546.gif",
+  "link": "https://www.maxpreps.com/co/cheyenne-wells/cheyenne-wells-tigers/basketball/girls/"
+ },
  "1ab0b232-338a-47e1-88bd-165af036c94b": {
   "id": "1ab0b232-338a-47e1-88bd-165af036c94b",
   "name": "Lone Star",
@@ -230,14 +230,6 @@
   "league": "1A YWKC",
   "mascot": "https://image.maxpreps.io/school-mascot/1/a/b/1ab0b232-338a-47e1-88bd-165af036c94b.gif",
   "link": "https://www.maxpreps.com/co/otis/lone-star-longhorns/basketball/girls/"
- },
- "5acbfcf9-3e61-4d32-a75d-41bc48731b52": {
-  "id": "5acbfcf9-3e61-4d32-a75d-41bc48731b52",
-  "name": "Dove Creek",
-  "cls": "1A",
-  "league": "2A/1A San Juan Basin",
-  "mascot": "https://image.maxpreps.io/school-mascot/5/a/c/5acbfcf9-3e61-4d32-a75d-41bc48731b52.gif",
-  "link": "https://www.maxpreps.com/co/dove-creek/dove-creek-bulldogs/basketball/girls/"
  },
  "81f93bab-1d9f-47d9-b02c-d93529c2be16": {
   "id": "81f93bab-1d9f-47d9-b02c-d93529c2be16",
@@ -302,6 +294,14 @@
   "league": "1A Southern Peaks",
   "mascot": "https://image.maxpreps.io/school-mascot/5/3/b/53bc8be1-e5f1-4012-a932-2b94094b0403.gif",
   "link": "https://www.maxpreps.com/co/creede/creede-miners/basketball/girls/"
+ },
+ "5acbfcf9-3e61-4d32-a75d-41bc48731b52": {
+  "id": "5acbfcf9-3e61-4d32-a75d-41bc48731b52",
+  "name": "Dove Creek",
+  "cls": "1A",
+  "league": "2A/1A San Juan Basin",
+  "mascot": "https://image.maxpreps.io/school-mascot/5/a/c/5acbfcf9-3e61-4d32-a75d-41bc48731b52.gif",
+  "link": "https://www.maxpreps.com/co/dove-creek/dove-creek-bulldogs/basketball/girls/"
  },
  "185a9fef-024c-49ca-8a50-aecf832c4bd4": {
   "id": "185a9fef-024c-49ca-8a50-aecf832c4bd4",
@@ -599,6 +599,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/f/4/1/f4169033-cb3b-4de3-89d6-ccb65f28cbcc.gif",
   "link": "https://www.maxpreps.com/co/center/center-vikings/basketball/girls/"
  },
+ "01caee00-bc2d-49b4-9dba-0d0346049493": {
+  "id": "01caee00-bc2d-49b4-9dba-0d0346049493",
+  "name": "South Park",
+  "cls": "2A",
+  "league": "3A/2A/1A West Central",
+  "mascot": "https://image.maxpreps.io/school-mascot/0/1/c/01caee00-bc2d-49b4-9dba-0d0346049493.gif",
+  "link": "https://www.maxpreps.com/co/fairplay/south-park-burros/basketball/girls/"
+ },
  "c5bb987d-1071-4d10-9a67-e4d445c28724": {
   "id": "c5bb987d-1071-4d10-9a67-e4d445c28724",
   "name": "Heritage Christian",
@@ -630,14 +638,6 @@
   "league": "2A/1A Western Slope",
   "mascot": "https://image.maxpreps.io/school-mascot/2/b/e/2be929ef-7e3a-4018-9795-1b44c00b272c.gif",
   "link": "https://www.maxpreps.com/co/rangely/rangely-panthers/basketball/girls/"
- },
- "01caee00-bc2d-49b4-9dba-0d0346049493": {
-  "id": "01caee00-bc2d-49b4-9dba-0d0346049493",
-  "name": "South Park",
-  "cls": "2A",
-  "league": "3A/2A/1A West Central",
-  "mascot": "https://image.maxpreps.io/school-mascot/0/1/c/01caee00-bc2d-49b4-9dba-0d0346049493.gif",
-  "link": "https://www.maxpreps.com/co/fairplay/south-park-burros/basketball/girls/"
  },
  "385c621e-cdd8-4a34-99fa-c6554b376899": {
   "id": "385c621e-cdd8-4a34-99fa-c6554b376899",
@@ -767,14 +767,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/4/a/7/4a71c94e-a863-4b9e-bfbb-d066d5831e9c.gif",
   "link": "https://www.maxpreps.com/co/grand-junction/caprock-academy-eagles/basketball/girls/"
  },
- "29a6c238-5d46-43fa-9041-4077aa73af4a": {
-  "id": "29a6c238-5d46-43fa-9041-4077aa73af4a",
-  "name": "Ellicott",
-  "cls": "2A",
-  "league": null,
-  "mascot": "https://image.maxpreps.io/school-mascot/2/9/a/29a6c238-5d46-43fa-9041-4077aa73af4a.gif",
-  "link": "https://www.maxpreps.com/co/calhan/ellicott-thunderhawks/basketball/girls/"
- },
  "15008d05-c55e-4b9a-837d-93733ee4036a": {
   "id": "15008d05-c55e-4b9a-837d-93733ee4036a",
   "name": "Sedgwick County",
@@ -798,6 +790,14 @@
   "league": "3A/2A/1A Mile High",
   "mascot": "https://image.maxpreps.io/school-mascot/d/5/b/d5bba468-dea6-425e-accf-0419e634d356.gif",
   "link": "https://www.maxpreps.com/co/littleton/front-range-christian-falcons/basketball/girls/"
+ },
+ "29a6c238-5d46-43fa-9041-4077aa73af4a": {
+  "id": "29a6c238-5d46-43fa-9041-4077aa73af4a",
+  "name": "Ellicott",
+  "cls": "2A",
+  "league": null,
+  "mascot": "https://image.maxpreps.io/school-mascot/2/9/a/29a6c238-5d46-43fa-9041-4077aa73af4a.gif",
+  "link": "https://www.maxpreps.com/co/calhan/ellicott-thunderhawks/basketball/girls/"
  },
  "721624e9-8fac-401e-88db-eaad309b6de1": {
   "id": "721624e9-8fac-401e-88db-eaad309b6de1",
@@ -1343,6 +1343,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/2/6/3/263edc98-8d16-4552-b610-75c42db00285.gif",
   "link": "https://www.maxpreps.com/co/gilcrest/valley-vikings/basketball/girls/"
  },
+ "8aaed8e0-22d8-40b4-8982-93c7ca91f5b0": {
+  "id": "8aaed8e0-22d8-40b4-8982-93c7ca91f5b0",
+  "name": "Bayfield",
+  "cls": "3A",
+  "league": "4A/3A Intermountain",
+  "mascot": "https://image.maxpreps.io/school-mascot/8/a/a/8aaed8e0-22d8-40b4-8982-93c7ca91f5b0.gif",
+  "link": "https://www.maxpreps.com/co/bayfield/bayfield-wolverines/basketball/girls/"
+ },
  "e165a8d3-8dc1-458e-b048-ec31bc286813": {
   "id": "e165a8d3-8dc1-458e-b048-ec31bc286813",
   "name": "Aurora West College Prep Academy",
@@ -1374,14 +1382,6 @@
   "league": "3A Western Slope",
   "mascot": "https://image.maxpreps.io/school-mascot/6/a/b/6ab502cf-e820-4953-9570-d3ae10ed7930.gif",
   "link": "https://www.maxpreps.com/co/granby/middle-park-panthers/basketball/girls/"
- },
- "8aaed8e0-22d8-40b4-8982-93c7ca91f5b0": {
-  "id": "8aaed8e0-22d8-40b4-8982-93c7ca91f5b0",
-  "name": "Bayfield",
-  "cls": "3A",
-  "league": "4A/3A Intermountain",
-  "mascot": "https://image.maxpreps.io/school-mascot/8/a/a/8aaed8e0-22d8-40b4-8982-93c7ca91f5b0.gif",
-  "link": "https://www.maxpreps.com/co/bayfield/bayfield-wolverines/basketball/girls/"
  },
  "ab4be2fa-87a9-40bd-9da4-f0b6e9d121d9": {
   "id": "ab4be2fa-87a9-40bd-9da4-f0b6e9d121d9",
@@ -2439,6 +2439,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/b/3/f/b3fb649f-94af-446b-8c4b-07d010bce7f9.gif",
   "link": "https://www.maxpreps.com/co/colorado-springs/pine-creek-eagles/basketball/girls/"
  },
+ "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d": {
+  "id": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
+  "name": "Grandview",
+  "cls": "6A",
+  "league": "6A/5A Centennial",
+  "mascot": "https://image.maxpreps.io/school-mascot/a/3/e/a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d.gif",
+  "link": "https://www.maxpreps.com/co/aurora/grandview-wolves/basketball/girls/"
+ },
  "6a940f6e-3870-4e39-b541-19d3c8021e98": {
   "id": "6a940f6e-3870-4e39-b541-19d3c8021e98",
   "name": "Mountain Range",
@@ -2454,14 +2462,6 @@
   "league": "6A Front Range",
   "mascot": "https://image.maxpreps.io/school-mascot/5/d/0/5d00dc90-6f67-49ba-8387-18796f500fa8.gif",
   "link": "https://www.maxpreps.com/co/erie/erie-tigers/basketball/girls/"
- },
- "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d": {
-  "id": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
-  "name": "Grandview",
-  "cls": "6A",
-  "league": "6A/5A Centennial",
-  "mascot": "https://image.maxpreps.io/school-mascot/a/3/e/a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d.gif",
-  "link": "https://www.maxpreps.com/co/aurora/grandview-wolves/basketball/girls/"
  },
  "336a6bcb-8a66-4538-8198-339dfe999261": {
   "id": "336a6bcb-8a66-4538-8198-339dfe999261",
@@ -2607,6 +2607,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/e/7/b/e7b8ecd0-c030-4884-a63a-4fe4ff55b783.gif",
   "link": "https://www.maxpreps.com/co/broomfield/broomfield-bald-eagle/basketball/girls/"
  },
+ "8652eb31-dee7-499a-b972-bc26602ee015": {
+  "id": "8652eb31-dee7-499a-b972-bc26602ee015",
+  "name": "Denver South",
+  "cls": "6A",
+  "league": "6A/5A City",
+  "mascot": "https://image.maxpreps.io/school-mascot/8/6/5/8652eb31-dee7-499a-b972-bc26602ee015.gif",
+  "link": "https://www.maxpreps.com/co/denver/denver-south-ravens/basketball/girls/"
+ },
  "c5b0553b-97b2-480b-9e86-6c8f591a04f6": {
   "id": "c5b0553b-97b2-480b-9e86-6c8f591a04f6",
   "name": "Cherry Creek",
@@ -2638,14 +2646,6 @@
   "league": "6A/5A Centennial",
   "mascot": "https://image.maxpreps.io/school-mascot/e/a/a/eaaa5e10-049b-498f-bcbf-4d69d988928d.gif",
   "link": "https://www.maxpreps.com/co/aurora/overland-blazers/basketball/girls/"
- },
- "8652eb31-dee7-499a-b972-bc26602ee015": {
-  "id": "8652eb31-dee7-499a-b972-bc26602ee015",
-  "name": "Denver South",
-  "cls": "6A",
-  "league": "6A/5A City",
-  "mascot": "https://image.maxpreps.io/school-mascot/8/6/5/8652eb31-dee7-499a-b972-bc26602ee015.gif",
-  "link": "https://www.maxpreps.com/co/denver/denver-south-ravens/basketball/girls/"
  },
  "49540692-4da9-4a2e-8d54-d80628ac50c5": {
   "id": "49540692-4da9-4a2e-8d54-d80628ac50c5",

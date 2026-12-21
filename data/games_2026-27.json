@@ -21812,7 +21812,7 @@
   "home": {
    "sid": "a6af53ca-fd57-4123-b2e2-528a2bc53b46",
    "name": "Washington County",
-   "score": 78
+   "score": 80
   }
  },
  {
@@ -22988,19 +22988,19 @@
  {
   "id": "8c2dbcc8-323a-4a09-ad85-9f453df0cde2",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/calhan-vs-hi-plains-seibert/12-19-2026/?c=8c2dbcc8-323a-4a09-ad85-9f453df0cde2",
   "interstate": false,
   "away": {
    "sid": "101b361e-3ca6-4c72-85d4-2315c58e9271",
    "name": "Hi-Plains",
-   "score": null
+   "score": 17
   },
   "home": {
    "sid": "a9fc7c55-1200-4b8d-a37f-d3f79533e7b6",
    "name": "Calhan",
-   "score": null
+   "score": 61
   }
  },
  {
@@ -23049,7 +23049,7 @@
   "away": {
    "sid": "d2f9099d-71dc-4d11-a6f9-51ae89924180",
    "name": "Forge Christian",
-   "score": 48
+   "score": 47
   },
   "home": {
    "sid": "a112e9ad-f5f5-4d59-8dbb-5faaa3831208",
@@ -30668,24 +30668,6 @@
   "home": {
    "sid": "3e90f7f4-1c88-433c-b728-7ac73a6370bd",
    "name": "Miami-Yoder",
-   "score": null
-  }
- },
- {
-  "id": "46f65be2-8394-45f3-8589-3342a3a0d913",
-  "date": "2027-01-12",
-  "state": "pregame",
-  "details": "6p",
-  "url": "https://www.maxpreps.com/co/basketball/game/jefferson-academy-broomfield-vs-pomona-arvada/1-12-2027/?c=46f65be2-8394-45f3-8589-3342a3a0d913",
-  "interstate": false,
-  "away": {
-   "sid": "4005c12f-c995-4b7d-b0e4-8176c750e898",
-   "name": "Pomona",
-   "score": null
-  },
-  "home": {
-   "sid": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",
-   "name": "Jefferson Academy",
    "score": null
   }
  },

@@ -1,5 +1,23 @@
 [
  {
+  "id": "c01a381c-24d5-42b2-8860-a2f6a54839d5",
+  "date": "2026-11-21",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/ellicott-calhan-vs-south-park-fairplay/11-21-2026/?c=c01a381c-24d5-42b2-8860-a2f6a54839d5",
+  "interstate": false,
+  "away": {
+   "sid": "29a6c238-5d46-43fa-9041-4077aa73af4a",
+   "name": "Ellicott",
+   "score": 36
+  },
+  "home": {
+   "sid": "01caee00-bc2d-49b4-9dba-0d0346049493",
+   "name": "South Park",
+   "score": 35
+  }
+ },
+ {
   "id": "129bb236-775b-4c74-b1f8-3e125aeb0353",
   "date": "2026-11-30",
   "state": "boxscore",
@@ -2367,7 +2385,7 @@
   "away": {
    "sid": "336a6bcb-8a66-4538-8198-339dfe999261",
    "name": "Grand Junction",
-   "score": 57
+   "score": 59
   },
   "home": {
    "sid": "b60e7f5b-56fa-4df4-a2ee-90c019175398",
@@ -6440,7 +6458,7 @@
   "home": {
    "sid": "4436a68b-7524-469a-9bb4-701760991cca",
    "name": "Newcomb",
-   "score": 45
+   "score": 46
   }
  },
  {
@@ -7125,24 +7143,6 @@
    "sid": "fe7111c3-ab5c-4268-bfc1-954645f6979a",
    "name": "Evergreen",
    "score": 34
-  }
- },
- {
-  "id": "c01a381c-24d5-42b2-8860-a2f6a54839d5",
-  "date": "2026-12-05",
-  "state": "boxscore",
-  "details": "Final",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/ellicott-calhan-vs-south-park-fairplay/12-5-2026/?c=c01a381c-24d5-42b2-8860-a2f6a54839d5",
-  "interstate": false,
-  "away": {
-   "sid": "29a6c238-5d46-43fa-9041-4077aa73af4a",
-   "name": "Ellicott",
-   "score": 36
-  },
-  "home": {
-   "sid": "01caee00-bc2d-49b4-9dba-0d0346049493",
-   "name": "South Park",
-   "score": 35
   }
  },
  {
@@ -18992,19 +18992,19 @@
  {
   "id": "379620fb-72e5-42d5-bce0-4f0774e92068",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/denver-south-co-vs-layton-christian-academy-ut/12-18-2026/?c=379620fb-72e5-42d5-bce0-4f0774e92068",
   "interstate": true,
   "away": {
    "sid": "8652eb31-dee7-499a-b972-bc26602ee015",
    "name": "Denver South",
-   "score": null
+   "score": 59
   },
   "home": {
    "sid": "7bfd7955-5184-4b6c-9dfe-ef2d1c105ac6",
    "name": "Layton Christian Academy",
-   "score": null
+   "score": 24
   }
  },
  {
@@ -20414,19 +20414,19 @@
  {
   "id": "1c667517-304c-4262-a216-08e725be668b",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/ellicott-calhan-vs-south-park-fairplay/12-19-2026/?c=1c667517-304c-4262-a216-08e725be668b",
   "interstate": false,
   "away": {
    "sid": "29a6c238-5d46-43fa-9041-4077aa73af4a",
    "name": "Ellicott",
-   "score": null
+   "score": 15
   },
   "home": {
    "sid": "01caee00-bc2d-49b4-9dba-0d0346049493",
    "name": "South Park",
-   "score": null
+   "score": 19
   }
  },
  {
@@ -20450,19 +20450,19 @@
  {
   "id": "2324da5b-90e9-4d6b-8444-4db4ac52fcf5",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/cheyenne-wells-co-vs-oakley-ks/12-19-2026/?c=2324da5b-90e9-4d6b-8444-4db4ac52fcf5",
   "interstate": true,
   "away": {
    "sid": "7a7c9d76-c438-4ac8-93d3-4162887d2b4f",
    "name": "Oakley",
-   "score": null
+   "score": 56
   },
   "home": {
    "sid": "8366109f-c3a4-48fc-95f6-b7ac13682546",
    "name": "Cheyenne Wells",
-   "score": null
+   "score": 44
   }
  },
  {
@@ -21170,19 +21170,19 @@
  {
   "id": "ac6e1e95-7e8f-4dc1-a225-5a6870656462",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/dove-creek-co-vs-monticello-ut/12-19-2026/?c=ac6e1e95-7e8f-4dc1-a225-5a6870656462",
   "interstate": true,
   "away": {
    "sid": "62b7e759-fb43-46a7-bcdc-a21294964452",
    "name": "Monticello",
-   "score": null
+   "score": 53
   },
   "home": {
    "sid": "5acbfcf9-3e61-4d32-a75d-41bc48731b52",
    "name": "Dove Creek",
-   "score": null
+   "score": 37
   }
  },
  {
@@ -21429,12 +21429,12 @@
   "away": {
    "sid": "a9439e73-249d-4e8c-872b-f8f4ffe9252a",
    "name": "Basha",
-   "score": 61
+   "score": 60
   },
   "home": {
    "sid": "d5c99992-c3b6-4e47-bf39-5d671f822a8f",
    "name": "Standley Lake",
-   "score": 30
+   "score": 31
   }
  },
  {
@@ -21708,6 +21708,24 @@
   }
  },
  {
+  "id": "45986050-0350-4a1a-8952-a9be7da13c85",
+  "date": "2026-12-21",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/assumption-louisville-ky-vs-overland-aurora-co/12-21-2026/?c=45986050-0350-4a1a-8952-a9be7da13c85",
+  "interstate": true,
+  "away": {
+   "sid": "aae62c61-022f-4b0d-9697-b3d28d9be96b",
+   "name": "Assumption",
+   "score": null
+  },
+  "home": {
+   "sid": "eaaa5e10-049b-498f-bcbf-4d69d988928d",
+   "name": "Overland",
+   "score": null
+  }
+ },
+ {
   "id": "56e48d34-f985-4f18-83c0-a0fa6d56134a",
   "date": "2026-12-21",
   "state": "pregame",
@@ -21798,6 +21816,42 @@
   }
  },
  {
+  "id": "7c594dbf-cd1c-4ce0-b35a-3d18c0ad056f",
+  "date": "2026-12-21",
+  "state": "pregame",
+  "details": "6:30p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/mountain-vista-highlands-ranch-co-vs-north-miami-fl/12-21-2026/?c=7c594dbf-cd1c-4ce0-b35a-3d18c0ad056f",
+  "interstate": true,
+  "away": {
+   "sid": "f593737a-134a-4c94-8360-78b59e9915e4",
+   "name": "Mountain Vista",
+   "score": null
+  },
+  "home": {
+   "sid": "f46dc48c-feec-4d08-aa41-16cbe4f1794c",
+   "name": "North Miami",
+   "score": null
+  }
+ },
+ {
+  "id": "806f14fd-9d0a-4caa-8320-b349c67f9236",
+  "date": "2026-12-21",
+  "state": "pregame",
+  "details": "11:20a",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/campbell-hall-north-hollywood-ca-vs-denver-south-co/12-21-2026/?c=806f14fd-9d0a-4caa-8320-b349c67f9236",
+  "interstate": true,
+  "away": {
+   "sid": "8652eb31-dee7-499a-b972-bc26602ee015",
+   "name": "Denver South",
+   "score": null
+  },
+  "home": {
+   "sid": "8ef17125-fc50-4509-b551-0b2328150163",
+   "name": "Campbell Hall",
+   "score": null
+  }
+ },
+ {
   "id": "808c75ce-d507-4ca2-86b2-f8b8b48ea030",
   "date": "2026-12-21",
   "state": "pregame",
@@ -21884,6 +21938,24 @@
   "home": {
    "sid": "fff1caaa-c7d5-4494-91e9-dafee111ad9c",
    "name": "Omaha North",
+   "score": null
+  }
+ },
+ {
+  "id": "e9d933be-b960-4012-b012-0448be3a6c1f",
+  "date": "2026-12-21",
+  "state": "pregame",
+  "details": "1:30p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/cedar-valley-eagle-mountain-ut-vs-valor-christian-highlands-ranch-co/12-21-2026/?c=e9d933be-b960-4012-b012-0448be3a6c1f",
+  "interstate": true,
+  "away": {
+   "sid": "eb53555a-f7d5-456f-8f7b-b6b7eed38f90",
+   "name": "Cedar Valley",
+   "score": null
+  },
+  "home": {
+   "sid": "84cca0c4-525c-4db8-bf1f-e1647ab540c2",
+   "name": "Valor Christian",
    "score": null
   }
  },
@@ -23565,7 +23637,7 @@
   "id": "35326bc0-ec62-4ec5-a4f9-d8bcbe2651c2",
   "date": "2027-01-06",
   "state": "pregame",
-  "details": "7p",
+  "details": "6p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/palmer-colorado-springs-vs-rampart-colorado-springs/1-6-2027/?c=35326bc0-ec62-4ec5-a4f9-d8bcbe2651c2",
   "interstate": false,
   "away": {
