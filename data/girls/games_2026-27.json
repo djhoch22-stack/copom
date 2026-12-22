@@ -45,12 +45,12 @@
   "away": {
    "sid": "975d4a84-4b26-4138-a974-5a12f99b939a",
    "name": "Two Roads Charter School",
-   "score": 46
+   "score": 20
   },
   "home": {
    "sid": "e165a8d3-8dc1-458e-b048-ec31bc286813",
    "name": "AWCPA",
-   "score": 71
+   "score": 31
   }
  },
  {
@@ -5612,7 +5612,7 @@
   "home": {
    "sid": "4a71c94e-a863-4b9e-bfbb-d066d5831e9c",
    "name": "Caprock Academy",
-   "score": 24
+   "score": 26
   }
  },
  {
@@ -20300,7 +20300,7 @@
   "home": {
    "sid": "b1243bb8-19b0-44dd-b02b-13dd58eee073",
    "name": "Bear Creek",
-   "score": 57
+   "score": 56
   }
  },
  {
@@ -20864,19 +20864,19 @@
  {
   "id": "5a17b9b0-8500-453d-a429-6b28144e81c0",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/fort-collins-vs-fossil-ridge-fort-collins/12-19-2026/?c=5a17b9b0-8500-453d-a429-6b28144e81c0",
   "interstate": false,
   "away": {
    "sid": "84ef9770-57d5-4019-97b9-093e645511e0",
    "name": "Fort Collins",
-   "score": null
+   "score": 44
   },
   "home": {
    "sid": "e2419c43-4738-442a-8ce7-faaa242be730",
    "name": "Fossil Ridge",
-   "score": null
+   "score": 55
   }
  },
  {
@@ -21879,7 +21879,7 @@
   "away": {
    "sid": "2c26ccdf-2d85-4f23-bab9-990a68677be8",
    "name": "Legend",
-   "score": 37
+   "score": 40
   },
   "home": {
    "sid": "96ef6983-d533-4398-807f-f0fe51088378",
@@ -21931,14 +21931,14 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/campbell-hall-north-hollywood-ca-vs-denver-south-co/12-21-2026/?c=806f14fd-9d0a-4caa-8320-b349c67f9236",
   "interstate": true,
   "away": {
-   "sid": "8652eb31-dee7-499a-b972-bc26602ee015",
-   "name": "Denver South",
-   "score": 57
-  },
-  "home": {
    "sid": "8ef17125-fc50-4509-b551-0b2328150163",
    "name": "Campbell Hall",
    "score": 59
+  },
+  "home": {
+   "sid": "8652eb31-dee7-499a-b972-bc26602ee015",
+   "name": "Denver South",
+   "score": 57
   }
  },
  {
@@ -22034,8 +22034,8 @@
  {
   "id": "228d34dd-a8a0-44b0-9bfa-2307944a5f3b",
   "date": "2026-12-22",
-  "state": "pregame",
-  "details": "9:55a",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/first-baptist-academy-naples-fl-vs-mountain-vista-highlands-ranch-co/12-22-2026/?c=228d34dd-a8a0-44b0-9bfa-2307944a5f3b",
   "interstate": true,
   "away": {
@@ -22106,8 +22106,8 @@
  {
   "id": "7dd868a1-f1b1-4d35-9e10-3c98a083d15b",
   "date": "2026-12-22",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/cherokee-trail-cougar-aurora-co-vs-kenwood-chicago-il/12-22-2026/?c=7dd868a1-f1b1-4d35-9e10-3c98a083d15b",
   "interstate": true,
   "away": {
@@ -22124,18 +22124,36 @@
  {
   "id": "8eccf99a-76db-44b2-bd63-e9d64a86b269",
   "date": "2026-12-22",
-  "state": "pregame",
-  "details": "8:30a",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/lone-peak-highland-ut-vs-northfield-denver-co/12-22-2026/?c=8eccf99a-76db-44b2-bd63-e9d64a86b269",
   "interstate": true,
   "away": {
    "sid": "e7badf59-379d-43cc-a875-938bdc607f2d",
    "name": "Lone Peak",
-   "score": null
+   "score": 55
   },
   "home": {
    "sid": "5692308f-6390-46e8-aea4-7ed60acd84b1",
    "name": "Northfield",
+   "score": 42
+  }
+ },
+ {
+  "id": "d1ef956a-5288-4890-a441-95b16cfad617",
+  "date": "2026-12-22",
+  "state": "score-not-reported",
+  "details": "Missing score",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/denver-south-co-vs-tournament-opponent-intl/12-22-2026/?c=d1ef956a-5288-4890-a441-95b16cfad617",
+  "interstate": false,
+  "away": {
+   "sid": "b6e1f3f8-f345-4829-80a4-0653a9a36a1d",
+   "name": "Tournament Opponent",
+   "score": null
+  },
+  "home": {
+   "sid": "8652eb31-dee7-499a-b972-bc26602ee015",
+   "name": "Denver South",
    "score": null
   }
  },
@@ -25686,6 +25704,24 @@
   }
  },
  {
+  "id": "40808f14-15fb-4344-a328-413492683449",
+  "date": "2027-01-08",
+  "state": "pregame",
+  "details": "5p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/genoa-hugo-karval-vs-limon/1-8-2027/?c=40808f14-15fb-4344-a328-413492683449",
+  "interstate": false,
+  "away": {
+   "sid": "0880525a-5931-4425-a1d8-4351b2f38f57",
+   "name": "Genoa-Hugo/Karval",
+   "score": null
+  },
+  "home": {
+   "sid": "f65a891f-44c2-4e99-9cbe-38ba58674134",
+   "name": "Limon",
+   "score": null
+  }
+ },
+ {
   "id": "423e487a-b84b-4db7-94b3-9afe33324c2e",
   "date": "2027-01-08",
   "state": "pregame",
@@ -27666,24 +27702,6 @@
   }
  },
  {
-  "id": "aafbb0ea-2f5b-421d-845c-86f42052870a",
-  "date": "2027-01-09",
-  "state": "pregame",
-  "details": "4p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/lamar-vs-st-marys-colorado-springs/1-9-2027/?c=aafbb0ea-2f5b-421d-845c-86f42052870a",
-  "interstate": false,
-  "away": {
-   "sid": "b7eca574-0466-4db9-9ecd-424a2ce9fa6a",
-   "name": "Lamar",
-   "score": null
-  },
-  "home": {
-   "sid": "2032d409-e130-4e24-9c6a-0119c963273c",
-   "name": "St. Mary's",
-   "score": null
-  }
- },
- {
   "id": "ad9fbbeb-066e-422c-b0df-c0c02e152940",
   "date": "2027-01-09",
   "state": "pregame",
@@ -28328,6 +28346,24 @@
   "home": {
    "sid": "0490a0f1-bdf3-4fc5-b76d-c3efe98096e1",
    "name": "Fountain-Fort Carson",
+   "score": null
+  }
+ },
+ {
+  "id": "aafbb0ea-2f5b-421d-845c-86f42052870a",
+  "date": "2027-01-11",
+  "state": "pregame",
+  "details": "7p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/lamar-vs-st-marys-colorado-springs/1-11-2027/?c=aafbb0ea-2f5b-421d-845c-86f42052870a",
+  "interstate": false,
+  "away": {
+   "sid": "b7eca574-0466-4db9-9ecd-424a2ce9fa6a",
+   "name": "Lamar",
+   "score": null
+  },
+  "home": {
+   "sid": "2032d409-e130-4e24-9c6a-0119c963273c",
+   "name": "St. Mary's",
    "score": null
   }
  },
@@ -33080,24 +33116,6 @@
   "home": {
    "sid": "0880525a-5931-4425-a1d8-4351b2f38f57",
    "name": "Genoa-Hugo/Karval",
-   "score": null
-  }
- },
- {
-  "id": "f65f154e-cc51-46bb-a222-cfe28abc9ebf",
-  "date": "2027-01-15",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/hayden-vs-vail-mountain/1-15-2027/?c=f65f154e-cc51-46bb-a222-cfe28abc9ebf",
-  "interstate": false,
-  "away": {
-   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
-   "name": "Vail Mountain",
-   "score": null
-  },
-  "home": {
-   "sid": "b6d869c1-d16b-4054-aeab-cd7a30fc0a7d",
-   "name": "Hayden",
    "score": null
   }
  },

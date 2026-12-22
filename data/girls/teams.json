@@ -959,6 +959,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/f/6/5/f65a891f-44c2-4e99-9cbe-38ba58674134.gif",
   "link": "https://www.maxpreps.com/co/limon/limon-badgers/basketball/girls/"
  },
+ "975d4a84-4b26-4138-a974-5a12f99b939a": {
+  "id": "975d4a84-4b26-4138-a974-5a12f99b939a",
+  "name": "Two Roads Charter School",
+  "cls": "2A",
+  "league": "4A/3A/2A Foothills",
+  "mascot": "https://image.maxpreps.io/school-mascot/9/7/5/975d4a84-4b26-4138-a974-5a12f99b939a.gif",
+  "link": "https://www.maxpreps.com/co/arvada/two-roads-charter-school-falcons/basketball/girls/"
+ },
  "54b95dd8-c2a0-4f0c-92c6-1defa9958b3a": {
   "id": "54b95dd8-c2a0-4f0c-92c6-1defa9958b3a",
   "name": "Walsenburg",
@@ -982,14 +990,6 @@
   "league": "4A/3A/2A Pioneer",
   "mascot": "https://image.maxpreps.io/school-mascot/9/b/9/9b9cb33a-422b-4ad5-ab60-c66466884453.gif",
   "link": "https://www.maxpreps.com/co/edgewater/jefferson-jeff-the-saint/basketball/girls/"
- },
- "975d4a84-4b26-4138-a974-5a12f99b939a": {
-  "id": "975d4a84-4b26-4138-a974-5a12f99b939a",
-  "name": "Two Roads Charter School",
-  "cls": "2A",
-  "league": "4A/3A/2A Foothills",
-  "mascot": "https://image.maxpreps.io/school-mascot/9/7/5/975d4a84-4b26-4138-a974-5a12f99b939a.gif",
-  "link": "https://www.maxpreps.com/co/arvada/two-roads-charter-school-falcons/basketball/girls/"
  },
  "cb82cd23-cad0-4354-889a-300a7f07d0ec": {
   "id": "cb82cd23-cad0-4354-889a-300a7f07d0ec",
@@ -2447,14 +2447,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/b/3/f/b3fb649f-94af-446b-8c4b-07d010bce7f9.gif",
   "link": "https://www.maxpreps.com/co/colorado-springs/pine-creek-eagles/basketball/girls/"
  },
- "5692308f-6390-46e8-aea4-7ed60acd84b1": {
-  "id": "5692308f-6390-46e8-aea4-7ed60acd84b1",
-  "name": "Northfield",
-  "cls": "6A",
-  "league": "6A/5A City",
-  "mascot": "https://image.maxpreps.io/school-mascot/5/6/9/5692308f-6390-46e8-aea4-7ed60acd84b1.gif",
-  "link": "https://www.maxpreps.com/co/denver/northfield-nighthawks/basketball/girls/"
- },
  "6a940f6e-3870-4e39-b541-19d3c8021e98": {
   "id": "6a940f6e-3870-4e39-b541-19d3c8021e98",
   "name": "Mountain Range",
@@ -2486,6 +2478,14 @@
   "league": "Jeffco Platinum",
   "mascot": "https://image.maxpreps.io/school-mascot/8/4/c/84cca0c4-525c-4db8-bf1f-e1647ab540c2.gif",
   "link": "https://www.maxpreps.com/co/highlands-ranch/valor-christian-eagles/basketball/girls/"
+ },
+ "5692308f-6390-46e8-aea4-7ed60acd84b1": {
+  "id": "5692308f-6390-46e8-aea4-7ed60acd84b1",
+  "name": "Northfield",
+  "cls": "6A",
+  "league": "6A/5A City",
+  "mascot": "https://image.maxpreps.io/school-mascot/5/6/9/5692308f-6390-46e8-aea4-7ed60acd84b1.gif",
+  "link": "https://www.maxpreps.com/co/denver/northfield-nighthawks/basketball/girls/"
  },
  "f593737a-134a-4c94-8360-78b59e9915e4": {
   "id": "f593737a-134a-4c94-8360-78b59e9915e4",
@@ -2599,13 +2599,13 @@
   "mascot": "https://image.maxpreps.io/school-mascot/b/9/7/b9758cb8-26af-464c-a57a-42b874a4ec4f.gif",
   "link": "https://www.maxpreps.com/co/northglenn/northglenn-norse/basketball/girls/"
  },
- "84ef9770-57d5-4019-97b9-093e645511e0": {
-  "id": "84ef9770-57d5-4019-97b9-093e645511e0",
-  "name": "Fort Collins",
+ "e2419c43-4738-442a-8ce7-faaa242be730": {
+  "id": "e2419c43-4738-442a-8ce7-faaa242be730",
+  "name": "Fossil Ridge",
   "cls": "6A",
   "league": "6A Front Range",
-  "mascot": "https://image.maxpreps.io/school-mascot/8/4/e/84ef9770-57d5-4019-97b9-093e645511e0.gif",
-  "link": "https://www.maxpreps.com/co/fort-collins/fort-collins-lambkins/basketball/girls/"
+  "mascot": "https://image.maxpreps.io/school-mascot/e/2/4/e2419c43-4738-442a-8ce7-faaa242be730.gif",
+  "link": "https://www.maxpreps.com/co/fort-collins/fossil-ridge-sabercats/basketball/girls/"
  },
  "eaaa5e10-049b-498f-bcbf-4d69d988928d": {
   "id": "eaaa5e10-049b-498f-bcbf-4d69d988928d",
@@ -2622,6 +2622,14 @@
   "league": "6A Front Range",
   "mascot": "https://image.maxpreps.io/school-mascot/e/7/b/e7b8ecd0-c030-4884-a63a-4fe4ff55b783.gif",
   "link": "https://www.maxpreps.com/co/broomfield/broomfield-bald-eagle/basketball/girls/"
+ },
+ "84ef9770-57d5-4019-97b9-093e645511e0": {
+  "id": "84ef9770-57d5-4019-97b9-093e645511e0",
+  "name": "Fort Collins",
+  "cls": "6A",
+  "league": "6A Front Range",
+  "mascot": "https://image.maxpreps.io/school-mascot/8/4/e/84ef9770-57d5-4019-97b9-093e645511e0.gif",
+  "link": "https://www.maxpreps.com/co/fort-collins/fort-collins-lambkins/basketball/girls/"
  },
  "c5b0553b-97b2-480b-9e86-6c8f591a04f6": {
   "id": "c5b0553b-97b2-480b-9e86-6c8f591a04f6",
@@ -2646,14 +2654,6 @@
   "league": "6A/5A/4A Colorado",
   "mascot": "https://image.maxpreps.io/school-mascot/a/3/b/a3b2f8b9-72f5-4ec1-a036-ca1d00f4f71f.gif",
   "link": "https://www.maxpreps.com/co/aurora/gateway-olympians/basketball/girls/"
- },
- "e2419c43-4738-442a-8ce7-faaa242be730": {
-  "id": "e2419c43-4738-442a-8ce7-faaa242be730",
-  "name": "Fossil Ridge",
-  "cls": "6A",
-  "league": "6A Front Range",
-  "mascot": "https://image.maxpreps.io/school-mascot/e/2/4/e2419c43-4738-442a-8ce7-faaa242be730.gif",
-  "link": "https://www.maxpreps.com/co/fort-collins/fossil-ridge-sabercats/basketball/girls/"
  },
  "49540692-4da9-4a2e-8d54-d80628ac50c5": {
   "id": "49540692-4da9-4a2e-8d54-d80628ac50c5",

@@ -25,7 +25,7 @@
 "0d597fcb-3cac-4bd0-b23f-6b3c208b41de": "Aurora Science & Tech",
 "0db63b31-efd9-42ec-8690-6d41cfd6c57b": "Ouray",
 "0efc3aac-4b5a-49c4-a219-c7aa78250d14": "D'Evelyn",
-"0f61a56f-8252-471a-b04e-b8f139050ec0": null,
+"0f61a56f-8252-471a-b04e-b8f139050ec0": "DSST-Conservatory Green",
 "0fbcf7fe-0f63-4a16-adf4-7a31ca35d1da": "Bennett",
 "101b361e-3ca6-4c72-85d4-2315c58e9271": "Hi-Plains",
 "1181bc80-fd66-40e1-813e-5ee0ea8e9e07": "Estes Park",
@@ -250,7 +250,7 @@
 "aff0ae97-7ab5-4326-8018-dc21cfcc7d38": "Monte Vista",
 "b0467b55-20fc-4853-bfaf-b16fdf08da3c": "Rocky Mountain Lutheran",
 "b1243bb8-19b0-44dd-b02b-13dd58eee073": "Bear Creek",
-"b303b39e-a21a-4d1b-966b-06ff7ea48318": null,
+"b303b39e-a21a-4d1b-966b-06ff7ea48318": "DSST-Green Valley Ranch",
 "b319bf22-54d9-464c-b756-f622e68000e9": "Yuma",
 "b3232d85-f465-460f-b28e-ebfd555a013b": "Resurrection Christian",
 "b37259e1-6857-4566-a3d4-887bd2ef28b6": "Antonito",
@@ -2522,6 +2522,15 @@
 "m": 49.6,
 "neutral": false,
 "saved": "2026-12-18T02:56"
+},
+"c018b2b3-43ae-4751-ad07-500f503170a2": {
+"as": 64.0,
+"date": "2026-12-22",
+"hp": 0.7879,
+"hs": 74.1,
+"m": 10.1,
+"neutral": true,
+"saved": "2026-12-22T13:49"
 },
 "c067d4af-9a82-4665-96cd-471c8e70689d": {
 "as": 63.9,

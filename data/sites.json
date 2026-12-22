@@ -291,6 +291,10 @@
 "n": 0,
 "t": ""
 },
+"05162136-e217-4e3e-ba8e-fa24a6877cd6": {
+"n": 0,
+"t": "Tarkanian Classic"
+},
 "052d2bbb-0714-4262-b24b-f2624964edc7": {
 "n": 0,
 "t": ""
@@ -498,6 +502,10 @@
 "0864354c-9766-4382-b6e9-fe8a82155223": {
 "n": 0,
 "t": "Chaparral High School"
+},
+"08725a62-ff6a-4981-9ec6-f2977f359ae3": {
+"n": 0,
+"t": ""
 },
 "0872b7fa-7a15-46a4-bfaa-f12a9cbcb1d8": {
 "n": 0,
@@ -1123,6 +1131,10 @@
 "n": 0,
 "t": ""
 },
+"126228ea-e3e8-4840-aa53-3b60a391fe6b": {
+"n": 0,
+"t": "Tarkanian Classic"
+},
 "126b278b-4f89-4a9a-b0da-38c69651e904": {
 "n": 0,
 "t": ""
@@ -1181,7 +1193,7 @@
 },
 "135b80c3-b1d4-4bbc-8cf7-f564c0cafdfb": {
 "n": 0,
-"t": "@ Durango HS Ct2 (Las Vegas, NV) Tarkanian Classic"
+"t": "@ Durango HS (Las Vegas, NV) Tarkanian Classic"
 },
 "135e27c0-4011-4592-928d-6ac284586d92": {
 "n": 0,
@@ -1814,6 +1826,10 @@
 "1c8d9c73-b9b3-4854-ba2a-222aafbc5574": {
 "n": 0,
 "t": ""
+},
+"1c9bdae1-eefd-4263-b6b7-5274c9035b90": {
+"n": 0,
+"t": "Tarkanian Classic"
 },
 "1cad3f34-e029-4a8a-9a67-e9d0c9e5bda9": {
 "n": 0,
@@ -2987,6 +3003,10 @@
 "n": 0,
 "t": ""
 },
+"30524854-463d-4c57-bfa8-a15ba358a884": {
+"n": 1,
+"t": "@ Legend High School"
+},
 "305623c4-588a-4c5e-a6ef-e6c9cdd9bc89": {
 "n": 0,
 "t": ""
@@ -3628,6 +3648,10 @@
 "t": ""
 },
 "3ad0a537-88ab-4363-996d-3488a1d16e64": {
+"n": 0,
+"t": ""
+},
+"3ae21262-a4fb-4b28-8ece-745a3a7216da": {
 "n": 0,
 "t": ""
 },
@@ -5031,6 +5055,10 @@
 "n": 0,
 "t": ""
 },
+"519ae53f-8f86-4fc6-9196-0047f4a634c5": {
+"n": 1,
+"t": "Legend High School"
+},
 "519af114-9eb4-4d0d-861c-07667d85ca3c": {
 "n": 0,
 "t": ""
@@ -6075,6 +6103,10 @@
 "n": 0,
 "t": ""
 },
+"64152dae-461d-4b25-bd3d-52a3f9acc7ce": {
+"n": 0,
+"t": "@ Cimmaron HS (Las Vegas, NV) Tarkanian Classic"
+},
 "64192343-4d01-4d8d-92dd-2d864149b651": {
 "n": 1,
 "t": "Fort Lupton Tournament"
@@ -6381,7 +6413,7 @@
 },
 "68451e0b-e593-4688-9d4f-0650ed6030d9": {
 "n": 0,
-"t": "@ Durango HS Ct1 (Las Vegas, NV) Tarkanian Classic"
+"t": "@ Durango HS (Las Vegas, NV) Tarkanian Classic"
 },
 "684b2bc1-048a-4278-a618-a5eec32209e0": {
 "n": 0,
@@ -8613,7 +8645,7 @@
 },
 "8cbadc60-0968-438f-ba61-aef1835da76c": {
 "n": 1,
-"t": ""
+"t": "Izzy Leet Tornament @ Weld Central HS"
 },
 "8cbb1d30-5606-41f6-8a75-ba0523b9424d": {
 "n": 0,
@@ -8726,6 +8758,10 @@
 "8e1d886c-593e-429d-8f3b-89bde403a936": {
 "n": 1,
 "t": "Cherry Creek High School"
+},
+"8e1e1d93-8827-4e22-a8d8-46862b0fa7a5": {
+"n": 0,
+"t": "Tarkanian Classic (1:00 PST)"
 },
 "8e3eba35-6b10-4565-9da7-a113a77e95a1": {
 "n": 0,
@@ -11670,6 +11706,10 @@
 "c010dbd2-6e1a-48be-82ef-c29ba5d63237": {
 "n": 0,
 "t": ""
+},
+"c018b2b3-43ae-4751-ad07-500f503170a2": {
+"n": 1,
+"t": "Eaglecrest Tournament"
 },
 "c03abce6-bf23-4a6d-b20d-1aa75c48ed5d": {
 "n": 0,
@@ -15019,6 +15059,10 @@
 "n": 0,
 "t": ""
 },
+"f5b4d17c-fa82-4bf6-9749-10b814d860eb": {
+"n": 0,
+"t": "HBCU CLASSIC LAS VEGAS"
+},
 "f5d84f04-047a-4de0-a655-e2cb94396228": {
 "n": 0,
 "t": "Santa Shoots-Shoot Around"
@@ -15592,7 +15636,7 @@
 "t": ""
 },
 "ff1652ab-0c70-4d7f-b0b4-aec28d6e2394": {
-"n": 0,
+"n": 1,
 "t": "Lamar Community Building"
 },
 "ff16c856-dcda-4bad-9821-3b4169c12860": {

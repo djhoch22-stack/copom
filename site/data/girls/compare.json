@@ -2,22 +2,20 @@
 "since": "2026-12-15",
 "asof": "2026-12-22",
 "copom": {
-"games": 243,
-"correct": 200,
-"mae": 11.64,
-"brier": 0.1207
+"games": 244,
+"correct": 201,
+"mae": 11.63,
+"brier": 0.121
 },
 "packard": {
-"games": 243,
-"correct": 206,
-"mae": 11.29,
-"brier": 0.1141
+"games": 244,
+"correct": 207,
+"mae": 11.26,
+"brier": 0.1139
 },
 "unmatched": [
 "Chesterton Academy of Our Lady of Victory",
 "Colorado Springs Christian",
-"DSST: Conservatory Green",
-"DSST: Green Valley Ranch",
 "Evangel Christian Academy",
 "KIPP Denver Collegiate",
 "South Baca [Campo/Vilas/Pritchett]",

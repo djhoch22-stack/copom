@@ -22509,12 +22509,12 @@
   "away": {
    "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
    "name": "Regis Jesuit",
-   "score": 66
+   "score": 48
   },
   "home": {
    "sid": "c5b0553b-97b2-480b-9e86-6c8f591a04f6",
    "name": "Cherry Creek",
-   "score": 66
+   "score": 77
   }
  },
  {
@@ -23636,19 +23636,19 @@
  {
   "id": "5095e701-a87f-4764-bd43-85c9c3feddee",
   "date": "2026-12-21",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/poudre-community-academy-fort-collins-vs-twin-peaks-classical-academy-longmont/12-21-2026/?c=5095e701-a87f-4764-bd43-85c9c3feddee",
   "interstate": false,
   "away": {
    "sid": "2ab5a4da-ea95-4a3e-9050-3ba6e2e0bb42",
    "name": "Twin Peaks Classical Academy",
-   "score": null
+   "score": 68
   },
   "home": {
    "sid": "fea807bd-fdb5-483d-bb95-22cc4cd55d4e",
    "name": "Poudre Community Academy",
-   "score": null
+   "score": 33
   }
  },
  {
@@ -23726,19 +23726,19 @@
  {
   "id": "e63bb481-eeea-452a-a9f7-d1cba023171d",
   "date": "2026-12-21",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/denver-south-co-vs-pacifica-christian-santa-monica-ca/12-21-2026/?c=e63bb481-eeea-452a-a9f7-d1cba023171d",
   "interstate": true,
   "away": {
    "sid": "7a833d0d-d42e-4842-afd7-507da3d1eaa8",
    "name": "PCSM (CO-OP)",
-   "score": null
+   "score": 48
   },
   "home": {
    "sid": "8652eb31-dee7-499a-b972-bc26602ee015",
    "name": "Denver South",
-   "score": null
+   "score": 90
   }
  },
  {
@@ -23816,8 +23816,8 @@
  {
   "id": "1c9bdae1-eefd-4263-b6b7-5274c9035b90",
   "date": "2026-12-22",
-  "state": "pregame",
-  "details": "10a",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/centaurus-lafayette-co-vs-desert-oasis-las-vegas-nv/12-22-2026/?c=1c9bdae1-eefd-4263-b6b7-5274c9035b90",
   "interstate": true,
   "away": {
@@ -23868,6 +23868,24 @@
   }
  },
  {
+  "id": "3ae21262-a4fb-4b28-8ece-745a3a7216da",
+  "date": "2026-12-22",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/george-washington-prep-los-angeles-ca-vs-overland-aurora-co/12-22-2026/?c=3ae21262-a4fb-4b28-8ece-745a3a7216da",
+  "interstate": true,
+  "away": {
+   "sid": "86f527f5-37b5-4412-9d81-96169f3a6edf",
+   "name": "George Washington Prep",
+   "score": 81
+  },
+  "home": {
+   "sid": "eaaa5e10-049b-498f-bcbf-4d69d988928d",
+   "name": "Overland",
+   "score": 75
+  }
+ },
+ {
   "id": "3be7768e-a87b-46f3-beb7-5748c7ca27ed",
   "date": "2026-12-22",
   "state": "pregame",
@@ -23906,8 +23924,8 @@
  {
   "id": "64152dae-461d-4b25-bd3d-52a3f9acc7ce",
   "date": "2026-12-22",
-  "state": "pregame",
-  "details": "10a",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/denver-east-co-vs-lanier-sugar-hill-ga/12-22-2026/?c=64152dae-461d-4b25-bd3d-52a3f9acc7ce",
   "interstate": true,
   "away": {
@@ -23972,6 +23990,42 @@
   "home": {
    "sid": "ecc8f3e5-0ffa-4bbb-be06-b20da6c5fa45",
    "name": "Thompson Valley",
+   "score": null
+  }
+ },
+ {
+  "id": "c018b2b3-43ae-4751-ad07-500f503170a2",
+  "date": "2026-12-22",
+  "state": "pregame",
+  "details": "1p",
+  "url": "https://www.maxpreps.com/co/basketball/game/legend-parker-vs-regis-groff-denver/12-22-2026/?c=c018b2b3-43ae-4751-ad07-500f503170a2",
+  "interstate": false,
+  "away": {
+   "sid": "2c26ccdf-2d85-4f23-bab9-990a68677be8",
+   "name": "Legend",
+   "score": null
+  },
+  "home": {
+   "sid": "8e944855-07c8-41bf-96b0-e836232e3f21",
+   "name": "Regis Groff",
+   "score": null
+  }
+ },
+ {
+  "id": "f5b4d17c-fa82-4bf6-9749-10b814d860eb",
+  "date": "2026-12-23",
+  "state": "pregame",
+  "details": "1p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/denver-west-co-vs-valley-las-vegas-nv/12-23-2026/?c=f5b4d17c-fa82-4bf6-9749-10b814d860eb",
+  "interstate": true,
+  "away": {
+   "sid": "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed",
+   "name": "Denver West",
+   "score": null
+  },
+  "home": {
+   "sid": "73780a96-6525-4691-8e0b-8829b3c2265b",
+   "name": "Valley",
    "score": null
   }
  },
