@@ -23904,6 +23904,24 @@
   }
  },
  {
+  "id": "64152dae-461d-4b25-bd3d-52a3f9acc7ce",
+  "date": "2026-12-22",
+  "state": "pregame",
+  "details": "10a",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/denver-east-co-vs-lanier-sugar-hill-ga/12-22-2026/?c=64152dae-461d-4b25-bd3d-52a3f9acc7ce",
+  "interstate": true,
+  "away": {
+   "sid": "200feae2-00ab-4a39-92c6-defffde07b6d",
+   "name": "Lanier",
+   "score": null
+  },
+  "home": {
+   "sid": "878bc1cc-004f-4ed9-9567-5bb085757c5a",
+   "name": "Denver East",
+   "score": null
+  }
+ },
+ {
   "id": "672cf14a-1824-43ce-8721-5e451427b24c",
   "date": "2026-12-22",
   "state": "pregame",
@@ -32961,7 +32979,7 @@
   "id": "22bcb5a0-addc-4394-b7b5-f109ee919c29",
   "date": "2027-01-14",
   "state": "pregame",
-  "details": "5:30p",
+  "details": "7p",
   "url": "https://www.maxpreps.com/co/basketball/game/denver-academy-vs-front-range-christian-littleton/1-14-2027/?c=22bcb5a0-addc-4394-b7b5-f109ee919c29",
   "interstate": false,
   "away": {
