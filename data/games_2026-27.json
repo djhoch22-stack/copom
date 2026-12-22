@@ -15482,19 +15482,19 @@
  {
   "id": "953878c1-fc93-451e-874d-ac108b496988",
   "date": "2026-12-12",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/eads-co-vs-stanton-county-johnson-ks/12-12-2026/?c=953878c1-fc93-451e-874d-ac108b496988",
   "interstate": true,
   "away": {
    "sid": "f5fb2ece-d3c5-4c1e-973c-eedf38519cd7",
    "name": "Stanton County",
-   "score": null
+   "score": 72
   },
   "home": {
    "sid": "aab08346-2648-403c-8a98-4e43fece39a5",
    "name": "Eads",
-   "score": null
+   "score": 53
   }
  },
  {
@@ -22021,14 +22021,14 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/game/dixie-st-george-ut-vs-grandview-aurora-co/12-19-2026/?c=0bef889b-cb9e-4ebb-92f0-698ceccee9e2",
   "interstate": true,
   "away": {
-   "sid": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
-   "name": "Grandview",
-   "score": 54
-  },
-  "home": {
    "sid": "45821c48-15b3-4de6-84bb-6b16c0528adc",
    "name": "Dixie",
    "score": 50
+  },
+  "home": {
+   "sid": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
+   "name": "Grandview",
+   "score": 54
   }
  },
  {
@@ -22885,14 +22885,14 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/game/doherty-colorado-springs-co-vs-prescott-az/12-19-2026/?c=7c886952-cd9e-491b-9d1f-fa8e2f08f61b",
   "interstate": true,
   "away": {
-   "sid": "467c56fe-e9ac-4214-90c1-ac4d55460cd0",
-   "name": "Doherty",
-   "score": 61
-  },
-  "home": {
    "sid": "edc9e2db-f0c4-4ed7-9462-2321bf71b21e",
    "name": "Prescott",
    "score": 59
+  },
+  "home": {
+   "sid": "467c56fe-e9ac-4214-90c1-ac4d55460cd0",
+   "name": "Doherty",
+   "score": 61
   }
  },
  {
@@ -23013,12 +23013,12 @@
   "away": {
    "sid": "50ae4f98-6f32-4a0c-984c-9048782fd06a",
    "name": "Aspen",
-   "score": 34
+   "score": 42
   },
   "home": {
    "sid": "abc06c1a-757c-4e63-8271-7f6698536ebd",
    "name": "Windsor",
-   "score": 34
+   "score": 72
   }
  },
  {
@@ -23600,37 +23600,37 @@
  {
   "id": "08725a62-ff6a-4981-9ec6-f2977f359ae3",
   "date": "2026-12-21",
-  "state": "contest-in-progress",
-  "details": "Live",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/birmingham-lake-balboa-ca-vs-overland-aurora-co/12-21-2026/?c=08725a62-ff6a-4981-9ec6-f2977f359ae3",
   "interstate": true,
   "away": {
    "sid": "44c8b068-0418-47f8-a08c-c5139adf0cf9",
    "name": "Birmingham",
-   "score": 6
+   "score": 61
   },
   "home": {
    "sid": "eaaa5e10-049b-498f-bcbf-4d69d988928d",
    "name": "Overland",
-   "score": 4
+   "score": 53
   }
  },
  {
   "id": "317a9149-43f8-4ac3-a9ab-8ab9a0389ec4",
   "date": "2026-12-21",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/golden-co-vs-willamette-eugene-or/12-21-2026/?c=317a9149-43f8-4ac3-a9ab-8ab9a0389ec4",
   "interstate": true,
   "away": {
    "sid": "22b60f74-5346-4814-9f84-2622220b3840",
    "name": "Willamette",
-   "score": null
+   "score": 64
   },
   "home": {
    "sid": "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b",
    "name": "Golden",
-   "score": null
+   "score": 61
   }
  },
  {
@@ -23762,19 +23762,19 @@
  {
   "id": "f4fb87d2-f892-4dbd-975a-ac860177f939",
   "date": "2026-12-21",
-  "state": "contest-in-progress",
-  "details": "Live",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/timnath-vs-wellington/12-21-2026/?c=f4fb87d2-f892-4dbd-975a-ac860177f939",
   "interstate": false,
   "away": {
    "sid": "b5ad38cf-8474-4595-b301-2e0121ca8cdf",
    "name": "Wellington",
-   "score": 19
+   "score": 35
   },
   "home": {
    "sid": "07cf77d1-0a30-44f3-b2f2-d6b5f13c5055",
    "name": "Timnath",
-   "score": 36
+   "score": 73
   }
  },
  {
@@ -23792,6 +23792,42 @@
   "home": {
    "sid": "51a2940c-2544-44b4-9319-b593b1a16e92",
    "name": "Centennial",
+   "score": null
+  }
+ },
+ {
+  "id": "126228ea-e3e8-4840-aa53-3b60a391fe6b",
+  "date": "2026-12-22",
+  "state": "pregame",
+  "details": "2:30p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/golden-co-vs-wasatch-heber-city-ut/12-22-2026/?c=126228ea-e3e8-4840-aa53-3b60a391fe6b",
+  "interstate": true,
+  "away": {
+   "sid": "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b",
+   "name": "Golden",
+   "score": null
+  },
+  "home": {
+   "sid": "fecc94a7-6a4c-45f6-9f53-3444835903ce",
+   "name": "Wasatch",
+   "score": null
+  }
+ },
+ {
+  "id": "1c9bdae1-eefd-4263-b6b7-5274c9035b90",
+  "date": "2026-12-22",
+  "state": "pregame",
+  "details": "10a",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/centaurus-lafayette-co-vs-desert-oasis-las-vegas-nv/12-22-2026/?c=1c9bdae1-eefd-4263-b6b7-5274c9035b90",
+  "interstate": true,
+  "away": {
+   "sid": "9d8bf51e-8d91-4dac-b78c-776809b8be8a",
+   "name": "Desert Oasis",
+   "score": null
+  },
+  "home": {
+   "sid": "68c1b979-4b85-4953-80e8-6fdfa82d7908",
+   "name": "Centaurus",
    "score": null
   }
  },
@@ -35521,13 +35557,13 @@
   "url": "https://www.maxpreps.com/co/basketball/game/hayden-vs-vail-mountain/1-15-2027/?c=fee3dfe6-8cdc-48aa-b7e7-ddc9559edfff",
   "interstate": false,
   "away": {
-   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
-   "name": "Vail Mountain",
+   "sid": "b6d869c1-d16b-4054-aeab-cd7a30fc0a7d",
+   "name": "Hayden",
    "score": null
   },
   "home": {
-   "sid": "b6d869c1-d16b-4054-aeab-cd7a30fc0a7d",
-   "name": "Hayden",
+   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
+   "name": "Vail Mountain",
    "score": null
   }
  },
@@ -39333,7 +39369,7 @@
   "id": "228d6f55-428c-4589-aea6-0904f63b5110",
   "date": "2027-01-21",
   "state": "pregame",
-  "details": "6p",
+  "details": "7:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/la-junta-vs-st-marys-colorado-springs/1-21-2027/?c=228d6f55-428c-4589-aea6-0904f63b5110",
   "interstate": false,
   "away": {

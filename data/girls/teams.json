@@ -775,6 +775,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/1/5/0/15008d05-c55e-4b9a-837d-93733ee4036a.gif",
   "link": "https://www.maxpreps.com/co/julesburg/sedgwick-county-lions/basketball/girls/"
  },
+ "2ab5a4da-ea95-4a3e-9050-3ba6e2e0bb42": {
+  "id": "2ab5a4da-ea95-4a3e-9050-3ba6e2e0bb42",
+  "name": "Twin Peaks Classical Academy",
+  "cls": "2A",
+  "league": "4A/3A/2A Foothills",
+  "mascot": "https://image.maxpreps.io/school-mascot/2/a/b/2ab5a4da-ea95-4a3e-9050-3ba6e2e0bb42.gif",
+  "link": "https://www.maxpreps.com/co/longmont/twin-peaks-classical-academy-timberwolves/basketball/girls/"
+ },
  "7532b740-f194-4bb7-85c3-3ba2f3f54428": {
   "id": "7532b740-f194-4bb7-85c3-3ba2f3f54428",
   "name": "Nederland",
@@ -862,14 +870,6 @@
   "league": "3A/2A/1A West Central",
   "mascot": "https://image.maxpreps.io/school-mascot/2/8/3/28326ec5-1ee1-4e11-b7af-5f8aa0669ff9.gif",
   "link": "https://www.maxpreps.com/co/cripple-creek/cripple-creek-victor-pioneers/basketball/girls/"
- },
- "2ab5a4da-ea95-4a3e-9050-3ba6e2e0bb42": {
-  "id": "2ab5a4da-ea95-4a3e-9050-3ba6e2e0bb42",
-  "name": "Twin Peaks Classical Academy",
-  "cls": "2A",
-  "league": "4A/3A/2A Foothills",
-  "mascot": "https://image.maxpreps.io/school-mascot/2/a/b/2ab5a4da-ea95-4a3e-9050-3ba6e2e0bb42.gif",
-  "link": "https://www.maxpreps.com/co/longmont/twin-peaks-classical-academy-timberwolves/basketball/girls/"
  },
  "74ccf00b-8448-46a2-9f1d-a122af85e6ba": {
   "id": "74ccf00b-8448-46a2-9f1d-a122af85e6ba",
@@ -983,14 +983,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/9/b/9/9b9cb33a-422b-4ad5-ab60-c66466884453.gif",
   "link": "https://www.maxpreps.com/co/edgewater/jefferson-jeff-the-saint/basketball/girls/"
  },
- "fea807bd-fdb5-483d-bb95-22cc4cd55d4e": {
-  "id": "fea807bd-fdb5-483d-bb95-22cc4cd55d4e",
-  "name": "Poudre Community Academy",
-  "cls": "2A",
-  "league": "4A/3A/2A Foothills",
-  "mascot": "https://image.maxpreps.io/school-mascot/f/e/a/fea807bd-fdb5-483d-bb95-22cc4cd55d4e.gif",
-  "link": "https://www.maxpreps.com/co/fort-collins/poudre-community-academy-warriors/basketball/girls/"
- },
  "975d4a84-4b26-4138-a974-5a12f99b939a": {
   "id": "975d4a84-4b26-4138-a974-5a12f99b939a",
   "name": "Two Roads Charter School",
@@ -1006,6 +998,14 @@
   "league": "2A Santa Fe",
   "mascot": "https://image.maxpreps.io/school-mascot/c/b/8/cb82cd23-cad0-4354-889a-300a7f07d0ec.gif",
   "link": "https://www.maxpreps.com/co/fowler/fowler-grizzlies/basketball/girls/"
+ },
+ "fea807bd-fdb5-483d-bb95-22cc4cd55d4e": {
+  "id": "fea807bd-fdb5-483d-bb95-22cc4cd55d4e",
+  "name": "Poudre Community Academy",
+  "cls": "2A",
+  "league": "4A/3A/2A Foothills",
+  "mascot": "https://image.maxpreps.io/school-mascot/f/e/a/fea807bd-fdb5-483d-bb95-22cc4cd55d4e.gif",
+  "link": "https://www.maxpreps.com/co/fort-collins/poudre-community-academy-warriors/basketball/girls/"
  },
  "140b4d76-5705-4404-874b-285e01cda680": {
   "id": "140b4d76-5705-4404-874b-285e01cda680",
@@ -2487,6 +2487,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/8/4/c/84cca0c4-525c-4db8-bf1f-e1647ab540c2.gif",
   "link": "https://www.maxpreps.com/co/highlands-ranch/valor-christian-eagles/basketball/girls/"
  },
+ "f593737a-134a-4c94-8360-78b59e9915e4": {
+  "id": "f593737a-134a-4c94-8360-78b59e9915e4",
+  "name": "Mountain Vista",
+  "cls": "6A",
+  "league": "6A/5A/4A Continental",
+  "mascot": "https://image.maxpreps.io/school-mascot/f/5/9/f593737a-134a-4c94-8360-78b59e9915e4.gif",
+  "link": "https://www.maxpreps.com/co/highlands-ranch/mountain-vista-golden-eagles/basketball/girls/"
+ },
  "f0a7d8d9-ed57-4fb9-8225-d75a7c25768f": {
   "id": "f0a7d8d9-ed57-4fb9-8225-d75a7c25768f",
   "name": "Smoky Hill",
@@ -2494,6 +2502,14 @@
   "league": "6A/5A Centennial",
   "mascot": "https://image.maxpreps.io/school-mascot/f/0/a/f0a7d8d9-ed57-4fb9-8225-d75a7c25768f.gif",
   "link": "https://www.maxpreps.com/co/aurora/smoky-hill-buffalo/basketball/girls/"
+ },
+ "c3d0b30b-6473-4b23-a241-055ab523ede8": {
+  "id": "c3d0b30b-6473-4b23-a241-055ab523ede8",
+  "name": "Arapahoe",
+  "cls": "6A",
+  "league": "6A/5A Centennial",
+  "mascot": "https://image.maxpreps.io/school-mascot/c/3/d/c3d0b30b-6473-4b23-a241-055ab523ede8.gif",
+  "link": "https://www.maxpreps.com/co/centennial/arapahoe-warriors/basketball/girls/"
  },
  "16b78082-e049-4de1-a3dd-1c7ccf08f683": {
   "id": "16b78082-e049-4de1-a3dd-1c7ccf08f683",
@@ -2519,22 +2535,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/7/a/2/7a22b55e-b14c-4cbc-b6df-d8b71ca4f984.gif",
   "link": "https://www.maxpreps.com/co/aurora/aurora-central-trojans/basketball/girls/"
  },
- "f593737a-134a-4c94-8360-78b59e9915e4": {
-  "id": "f593737a-134a-4c94-8360-78b59e9915e4",
-  "name": "Mountain Vista",
-  "cls": "6A",
-  "league": "6A/5A/4A Continental",
-  "mascot": "https://image.maxpreps.io/school-mascot/f/5/9/f593737a-134a-4c94-8360-78b59e9915e4.gif",
-  "link": "https://www.maxpreps.com/co/highlands-ranch/mountain-vista-golden-eagles/basketball/girls/"
- },
- "2c26ccdf-2d85-4f23-bab9-990a68677be8": {
-  "id": "2c26ccdf-2d85-4f23-bab9-990a68677be8",
-  "name": "Legend",
-  "cls": "6A",
-  "league": "6A/5A/4A Continental",
-  "mascot": "https://image.maxpreps.io/school-mascot/2/c/2/2c26ccdf-2d85-4f23-bab9-990a68677be8.gif",
-  "link": "https://www.maxpreps.com/co/parker/legend-titans/basketball/girls/"
- },
  "19352a72-40e8-4e3a-af09-28808cee6f3f": {
   "id": "19352a72-40e8-4e3a-af09-28808cee6f3f",
   "name": "ThunderRidge",
@@ -2542,14 +2542,6 @@
   "league": "6A/5A/4A Continental",
   "mascot": "https://image.maxpreps.io/school-mascot/1/9/3/19352a72-40e8-4e3a-af09-28808cee6f3f.gif",
   "link": "https://www.maxpreps.com/co/highlands-ranch/thunderridge-grizzlies/basketball/girls/"
- },
- "c3d0b30b-6473-4b23-a241-055ab523ede8": {
-  "id": "c3d0b30b-6473-4b23-a241-055ab523ede8",
-  "name": "Arapahoe",
-  "cls": "6A",
-  "league": "6A/5A Centennial",
-  "mascot": "https://image.maxpreps.io/school-mascot/c/3/d/c3d0b30b-6473-4b23-a241-055ab523ede8.gif",
-  "link": "https://www.maxpreps.com/co/centennial/arapahoe-warriors/basketball/girls/"
  },
  "5e89b8d7-695a-48de-9914-1f5de4af3f2f": {
   "id": "5e89b8d7-695a-48de-9914-1f5de4af3f2f",
@@ -2574,6 +2566,14 @@
   "league": "6A/5A Rocky Mountain",
   "mascot": "https://image.maxpreps.io/school-mascot/b/e/d/beda9b76-2528-4fe5-9232-71f6fbc07cdb.gif",
   "link": "https://www.maxpreps.com/co/thornton/riverdale-ridge-ravens/basketball/girls/"
+ },
+ "2c26ccdf-2d85-4f23-bab9-990a68677be8": {
+  "id": "2c26ccdf-2d85-4f23-bab9-990a68677be8",
+  "name": "Legend",
+  "cls": "6A",
+  "league": "6A/5A/4A Continental",
+  "mascot": "https://image.maxpreps.io/school-mascot/2/c/2/2c26ccdf-2d85-4f23-bab9-990a68677be8.gif",
+  "link": "https://www.maxpreps.com/co/parker/legend-titans/basketball/girls/"
  },
  "1f979532-8a7a-4067-ad3b-1470f47eb80f": {
   "id": "1f979532-8a7a-4067-ad3b-1470f47eb80f",
@@ -2727,14 +2727,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/4/6/7/467c56fe-e9ac-4214-90c1-ac4d55460cd0.gif",
   "link": "https://www.maxpreps.com/co/colorado-springs/doherty-spartans/basketball/girls/"
  },
- "d63c2c97-a95a-43eb-9516-4eabaa7c67b0": {
-  "id": "d63c2c97-a95a-43eb-9516-4eabaa7c67b0",
-  "name": "Eaglecrest",
-  "cls": "6A",
-  "league": "6A/5A Centennial",
-  "mascot": "https://image.maxpreps.io/school-mascot/d/6/3/d63c2c97-a95a-43eb-9516-4eabaa7c67b0.gif",
-  "link": "https://www.maxpreps.com/co/centennial/eaglecrest-raptors/basketball/girls/"
- },
  "a930e9ea-e68b-4bc7-9349-355dd84fbc2a": {
   "id": "a930e9ea-e68b-4bc7-9349-355dd84fbc2a",
   "name": "Castle View",
@@ -2742,6 +2734,14 @@
   "league": "6A/5A/4A Continental",
   "mascot": "https://image.maxpreps.io/school-mascot/a/9/3/a930e9ea-e68b-4bc7-9349-355dd84fbc2a.gif",
   "link": "https://www.maxpreps.com/co/castle-rock/castle-view-sabercats/basketball/girls/"
+ },
+ "d63c2c97-a95a-43eb-9516-4eabaa7c67b0": {
+  "id": "d63c2c97-a95a-43eb-9516-4eabaa7c67b0",
+  "name": "Eaglecrest",
+  "cls": "6A",
+  "league": "6A/5A Centennial",
+  "mascot": "https://image.maxpreps.io/school-mascot/d/6/3/d63c2c97-a95a-43eb-9516-4eabaa7c67b0.gif",
+  "link": "https://www.maxpreps.com/co/centennial/eaglecrest-raptors/basketball/girls/"
  },
  "0490a0f1-bdf3-4fc5-b76d-c3efe98096e1": {
   "id": "0490a0f1-bdf3-4fc5-b76d-c3efe98096e1",
