@@ -631,14 +631,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/1/c/b/1cb1e706-200c-4948-a602-63167254ebe4.gif",
   "link": "https://www.maxpreps.com/co/hoehne/hoehne-farmers/basketball/girls/"
  },
- "385c621e-cdd8-4a34-99fa-c6554b376899": {
-  "id": "385c621e-cdd8-4a34-99fa-c6554b376899",
-  "name": "Del Norte",
-  "cls": "2A",
-  "league": "2A Southern Peaks",
-  "mascot": "https://image.maxpreps.io/school-mascot/3/8/5/385c621e-cdd8-4a34-99fa-c6554b376899.gif",
-  "link": "https://www.maxpreps.com/co/del-norte/del-norte-tigers/basketball/girls/"
- },
  "2be929ef-7e3a-4018-9795-1b44c00b272c": {
   "id": "2be929ef-7e3a-4018-9795-1b44c00b272c",
   "name": "Rangely",
@@ -646,6 +638,14 @@
   "league": "2A/1A Western Slope",
   "mascot": "https://image.maxpreps.io/school-mascot/2/b/e/2be929ef-7e3a-4018-9795-1b44c00b272c.gif",
   "link": "https://www.maxpreps.com/co/rangely/rangely-panthers/basketball/girls/"
+ },
+ "385c621e-cdd8-4a34-99fa-c6554b376899": {
+  "id": "385c621e-cdd8-4a34-99fa-c6554b376899",
+  "name": "Del Norte",
+  "cls": "2A",
+  "league": "2A Southern Peaks",
+  "mascot": "https://image.maxpreps.io/school-mascot/3/8/5/385c621e-cdd8-4a34-99fa-c6554b376899.gif",
+  "link": "https://www.maxpreps.com/co/del-norte/del-norte-tigers/basketball/girls/"
  },
  "e4554552-3a57-43cd-ba07-809c58d05e3f": {
   "id": "e4554552-3a57-43cd-ba07-809c58d05e3f",
