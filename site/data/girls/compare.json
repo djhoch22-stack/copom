@@ -4,13 +4,13 @@
 "copom": {
 "games": 244,
 "correct": 201,
-"mae": 11.63,
+"mae": 11.62,
 "brier": 0.121
 },
 "packard": {
 "games": 244,
 "correct": 207,
-"mae": 11.26,
+"mae": 11.25,
 "brier": 0.1139
 },
 "unmatched": [

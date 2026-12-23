@@ -12908,19 +12908,19 @@
  {
   "id": "d13dd842-0740-426f-ae97-d1d9276a8cc3",
   "date": "2026-12-11",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/glenrock-wy-vs-olathe-co/12-11-2026/?c=d13dd842-0740-426f-ae97-d1d9276a8cc3",
   "interstate": true,
   "away": {
    "sid": "3344a816-da96-4b3e-bbe4-19eb4f0a0477",
    "name": "Olathe",
-   "score": null
+   "score": 37
   },
   "home": {
    "sid": "86cbf8ea-37e1-4174-ac8f-2b51b2e2396c",
    "name": "Glenrock",
-   "score": null
+   "score": 64
   }
  },
  {
@@ -16646,7 +16646,7 @@
   "home": {
    "sid": "bdba454a-b153-4374-91d5-34301739927c",
    "name": "Lake County",
-   "score": 11
+   "score": 14
   }
  },
  {
@@ -18860,7 +18860,7 @@
   "home": {
    "sid": "48e2db0c-2e71-478e-b86b-e2afd71d6f7f",
    "name": "Littleton",
-   "score": 33
+   "score": 34
   }
  },
  {
@@ -20970,6 +20970,24 @@
   }
  },
  {
+  "id": "6fed7036-3ad1-4f50-9833-4582ccef7b85",
+  "date": "2026-12-19",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/lake-county-leadville-vs-vail-mountain/12-19-2026/?c=6fed7036-3ad1-4f50-9833-4582ccef7b85",
+  "interstate": false,
+  "away": {
+   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
+   "name": "Vail Mountain",
+   "score": 33
+  },
+  "home": {
+   "sid": "bdba454a-b153-4374-91d5-34301739927c",
+   "name": "Lake County",
+   "score": 35
+  }
+ },
+ {
   "id": "779a6511-9c3b-4375-b9b8-44dbc956a5e9",
   "date": "2026-12-19",
   "state": "boxscore",
@@ -22034,26 +22052,26 @@
  {
   "id": "228d34dd-a8a0-44b0-9bfa-2307944a5f3b",
   "date": "2026-12-22",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/first-baptist-academy-naples-fl-vs-mountain-vista-highlands-ranch-co/12-22-2026/?c=228d34dd-a8a0-44b0-9bfa-2307944a5f3b",
   "interstate": true,
   "away": {
    "sid": "0f60126b-4521-4092-8d98-6a8a247d41bf",
    "name": "First Baptist Academy",
-   "score": null
+   "score": 48
   },
   "home": {
    "sid": "f593737a-134a-4c94-8360-78b59e9915e4",
    "name": "Mountain Vista",
-   "score": null
+   "score": 47
   }
  },
  {
   "id": "236c7a38-c1e1-4f20-9b70-e3c2a2432a88",
   "date": "2026-12-22",
-  "state": "pregame",
-  "details": "2:30p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/arapahoe-centennial-co-vs-marist-chicago-il/12-22-2026/?c=236c7a38-c1e1-4f20-9b70-e3c2a2432a88",
   "interstate": true,
   "away": {
@@ -22070,26 +22088,26 @@
  {
   "id": "318f7e04-b5d3-48ea-9e49-068664899f45",
   "date": "2026-12-22",
-  "state": "pregame",
-  "details": "1p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/mesquite-gilbert-az-vs-valor-christian-highlands-ranch-co/12-22-2026/?c=318f7e04-b5d3-48ea-9e49-068664899f45",
   "interstate": true,
   "away": {
    "sid": "84cca0c4-525c-4db8-bf1f-e1647ab540c2",
    "name": "Valor Christian",
-   "score": null
+   "score": 55
   },
   "home": {
    "sid": "57afcd7e-bf31-4a63-a6f4-2c40824889a1",
    "name": "Mesquite",
-   "score": null
+   "score": 40
   }
  },
  {
   "id": "59db350c-a883-461b-b38d-4f8dfad9e0bc",
   "date": "2026-12-22",
-  "state": "pregame",
-  "details": "6p",
+  "state": "contest-in-progress",
+  "details": "In progress",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/mead-longmont-vs-thompson-valley-loveland/12-22-2026/?c=59db350c-a883-461b-b38d-4f8dfad9e0bc",
   "interstate": false,
   "away": {
@@ -22106,19 +22124,19 @@
  {
   "id": "7dd868a1-f1b1-4d35-9e10-3c98a083d15b",
   "date": "2026-12-22",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/cherokee-trail-cougar-aurora-co-vs-kenwood-chicago-il/12-22-2026/?c=7dd868a1-f1b1-4d35-9e10-3c98a083d15b",
   "interstate": true,
   "away": {
    "sid": "9f3f1334-5695-4e1c-af1e-03126b42803f",
    "name": "Cherokee Trail",
-   "score": null
+   "score": 34
   },
   "home": {
    "sid": "cd1220cf-675d-4f28-ae3d-48b1b7b46b52",
    "name": "Kenwood",
-   "score": null
+   "score": 58
   }
  },
  {
@@ -22137,6 +22155,24 @@
    "sid": "5692308f-6390-46e8-aea4-7ed60acd84b1",
    "name": "Northfield",
    "score": 42
+  }
+ },
+ {
+  "id": "c8e289b3-6c2f-4535-8f83-523a87571d9b",
+  "date": "2026-12-22",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/desert-oasis-las-vegas-nv-vs-golden-co/12-22-2026/?c=c8e289b3-6c2f-4535-8f83-523a87571d9b",
+  "interstate": true,
+  "away": {
+   "sid": "9d8bf51e-8d91-4dac-b78c-776809b8be8a",
+   "name": "Desert Oasis",
+   "score": 34
+  },
+  "home": {
+   "sid": "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b",
+   "name": "Golden",
+   "score": 41
   }
  },
  {
@@ -22160,8 +22196,8 @@
  {
   "id": "d58c32e6-cd06-4c13-97ff-9217cbb1f1f4",
   "date": "2026-12-22",
-  "state": "pregame",
-  "details": "4p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/standley-lake-westminster-co-vs-xavier-college-prep-phoenix-az/12-22-2026/?c=d58c32e6-cd06-4c13-97ff-9217cbb1f1f4",
   "interstate": true,
   "away": {
@@ -22173,6 +22209,24 @@
    "sid": "b7b42c63-fdf7-4b2f-a35d-58102374f555",
    "name": "Xavier College Prep",
    "score": null
+  }
+ },
+ {
+  "id": "f9265764-3e75-46da-a64e-9f7134e1a58c",
+  "date": "2026-12-22",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/lutheran-parker-co-vs-omaha-north-ne/12-22-2026/?c=f9265764-3e75-46da-a64e-9f7134e1a58c",
+  "interstate": true,
+  "away": {
+   "sid": "fff1caaa-c7d5-4494-91e9-dafee111ad9c",
+   "name": "Omaha North",
+   "score": 50
+  },
+  "home": {
+   "sid": "240db584-e76c-4398-85bd-6b3301ce194e",
+   "name": "Lutheran",
+   "score": 54
   }
  },
  {
