@@ -11563,14 +11563,14 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/game/broomfield-bald-eagle-co-vs-staley-kansas-city-mo/12-10-2026/?c=e6a619ec-821f-4508-aa40-54b0998ffdb3",
   "interstate": true,
   "away": {
-   "sid": "e7b8ecd0-c030-4884-a63a-4fe4ff55b783",
-   "name": "Broomfield",
-   "score": 40
-  },
-  "home": {
    "sid": "c18eec78-51cb-4dee-a5b1-957d2f0fea59",
    "name": "Staley",
    "score": 51
+  },
+  "home": {
+   "sid": "e7b8ecd0-c030-4884-a63a-4fe4ff55b783",
+   "name": "Broomfield",
+   "score": 40
   }
  },
  {
@@ -13183,14 +13183,14 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/game/broomfield-bald-eagle-co-vs-north-kansas-city-mo/12-11-2026/?c=944a2d0b-aae2-4af0-8613-60736c7ac867",
   "interstate": true,
   "away": {
-   "sid": "e7b8ecd0-c030-4884-a63a-4fe4ff55b783",
-   "name": "Broomfield",
-   "score": 42
-  },
-  "home": {
    "sid": "d219d5f4-5c2c-47cc-8126-a5d9096dc925",
    "name": "North Kansas City",
    "score": 70
+  },
+  "home": {
+   "sid": "e7b8ecd0-c030-4884-a63a-4fe4ff55b783",
+   "name": "Broomfield",
+   "score": 42
   }
  },
  {
@@ -16351,14 +16351,14 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/game/blue-valley-north-west-huskies-overland-park-ks-vs-broomfield-bald-eagle-co/12-12-2026/?c=efea12af-b985-42b2-9eb8-019013d4ccbe",
   "interstate": true,
   "away": {
-   "sid": "38621565-ca46-4ebe-8169-42c6277ee1d4",
-   "name": "Blue Valley Northwest",
-   "score": 68
-  },
-  "home": {
    "sid": "e7b8ecd0-c030-4884-a63a-4fe4ff55b783",
    "name": "Broomfield",
    "score": 44
+  },
+  "home": {
+   "sid": "38621565-ca46-4ebe-8169-42c6277ee1d4",
+   "name": "Blue Valley Northwest",
+   "score": 68
   }
  },
  {
@@ -23713,14 +23713,14 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/game/grandview-aurora-co-vs-milken-los-angeles-ca/12-21-2026/?c=8b14dd9b-e7b7-40b5-b0d1-48e2beacc18e",
   "interstate": true,
   "away": {
-   "sid": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
-   "name": "Grandview",
-   "score": 67
-  },
-  "home": {
    "sid": "eec89945-146a-46b9-ab48-29f7550875f2",
    "name": "Milken",
    "score": 57
+  },
+  "home": {
+   "sid": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
+   "name": "Grandview",
+   "score": 67
   }
  },
  {
@@ -23798,19 +23798,19 @@
  {
   "id": "126228ea-e3e8-4840-aa53-3b60a391fe6b",
   "date": "2026-12-22",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/golden-co-vs-wasatch-heber-city-ut/12-22-2026/?c=126228ea-e3e8-4840-aa53-3b60a391fe6b",
   "interstate": true,
   "away": {
    "sid": "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b",
    "name": "Golden",
-   "score": null
+   "score": 57
   },
   "home": {
    "sid": "fecc94a7-6a4c-45f6-9f53-3444835903ce",
    "name": "Wasatch",
-   "score": null
+   "score": 59
   }
  },
  {
@@ -23857,14 +23857,14 @@
   "url": "https://www.maxpreps.com/co/basketball/game/fountain-fort-carson-vs-mountain-vista-highlands-ranch/12-22-2026/?c=312c3c76-70c1-4891-803f-04f02a9744f9",
   "interstate": false,
   "away": {
-   "sid": "0490a0f1-bdf3-4fc5-b76d-c3efe98096e1",
-   "name": "Fountain-Fort Carson",
-   "score": 57
-  },
-  "home": {
    "sid": "f593737a-134a-4c94-8360-78b59e9915e4",
    "name": "Mountain Vista",
    "score": 68
+  },
+  "home": {
+   "sid": "0490a0f1-bdf3-4fc5-b76d-c3efe98096e1",
+   "name": "Fountain-Fort Carson",
+   "score": 57
   }
  },
  {
@@ -23888,37 +23888,37 @@
  {
   "id": "3be7768e-a87b-46f3-beb7-5748c7ca27ed",
   "date": "2026-12-22",
-  "state": "pregame",
-  "details": "7:30p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/douglas-county-castle-rock-vs-vista-peak-prep-aurora/12-22-2026/?c=3be7768e-a87b-46f3-beb7-5748c7ca27ed",
   "interstate": false,
   "away": {
    "sid": "b6de05c7-7213-4ae0-85c8-a021192bd3c0",
    "name": "Douglas County",
-   "score": null
+   "score": 54
   },
   "home": {
    "sid": "d140cb1e-e89a-4b60-a916-1b131fb5465c",
    "name": "Vista PEAK Prep",
-   "score": null
+   "score": 77
   }
  },
  {
   "id": "519ae53f-8f86-4fc6-9196-0047f4a634c5",
   "date": "2026-12-22",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/eaglecrest-centennial-vs-rangeview-aurora/12-22-2026/?c=519ae53f-8f86-4fc6-9196-0047f4a634c5",
   "interstate": false,
   "away": {
    "sid": "79d34174-313c-4a67-9f9a-0169e998c448",
    "name": "Rangeview",
-   "score": null
+   "score": 54
   },
   "home": {
    "sid": "d63c2c97-a95a-43eb-9516-4eabaa7c67b0",
    "name": "Eaglecrest",
-   "score": null
+   "score": 52
   }
  },
  {
@@ -23960,19 +23960,19 @@
  {
   "id": "bf602f79-baa4-4093-8a45-1c5da8a1a3e6",
   "date": "2026-12-22",
-  "state": "pregame",
-  "details": "7p",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/mead-longmont-vs-thompson-valley-loveland/12-22-2026/?c=bf602f79-baa4-4093-8a45-1c5da8a1a3e6",
   "interstate": false,
   "away": {
    "sid": "0b513515-8577-4c6d-bb8f-1c270417f4bf",
    "name": "Mead",
-   "score": null
+   "score": 66
   },
   "home": {
    "sid": "ecc8f3e5-0ffa-4bbb-be06-b20da6c5fa45",
    "name": "Thompson Valley",
-   "score": null
+   "score": 54
   }
  },
  {
@@ -30567,7 +30567,7 @@
   "id": "263d4b40-a7fd-451f-98ad-16dd79cc2939",
   "date": "2027-01-12",
   "state": "pregame",
-  "details": "4p",
+  "details": "7:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/akron-vs-wiggins/1-12-2027/?c=263d4b40-a7fd-451f-98ad-16dd79cc2939",
   "interstate": false,
   "away": {
@@ -44643,7 +44643,7 @@
   "id": "87c9ec38-ddb3-45d7-96a8-18f4bed682e2",
   "date": "2027-01-26",
   "state": "pregame",
-  "details": "7:30p",
+  "details": "6p",
   "url": "https://www.maxpreps.com/co/basketball/game/del-norte-vs-pagosa-springs/1-26-2027/?c=87c9ec38-ddb3-45d7-96a8-18f4bed682e2",
   "interstate": false,
   "away": {

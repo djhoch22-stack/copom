@@ -22014,6 +22014,24 @@
   }
  },
  {
+  "id": "91c634a1-9415-4922-853a-83d869585613",
+  "date": "2026-12-21",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/del-norte-co-vs-milken-los-angeles-ca/12-21-2026/?c=91c634a1-9415-4922-853a-83d869585613",
+  "interstate": true,
+  "away": {
+   "sid": "eec89945-146a-46b9-ab48-29f7550875f2",
+   "name": "Milken",
+   "score": 35
+  },
+  "home": {
+   "sid": "385c621e-cdd8-4a34-99fa-c6554b376899",
+   "name": "Del Norte",
+   "score": 58
+  }
+ },
+ {
   "id": "e9d933be-b960-4012-b012-0448be3a6c1f",
   "date": "2026-12-21",
   "state": "boxscore",
@@ -22070,19 +22088,19 @@
  {
   "id": "236c7a38-c1e1-4f20-9b70-e3c2a2432a88",
   "date": "2026-12-22",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/arapahoe-centennial-co-vs-marist-chicago-il/12-22-2026/?c=236c7a38-c1e1-4f20-9b70-e3c2a2432a88",
   "interstate": true,
   "away": {
    "sid": "c3d0b30b-6473-4b23-a241-055ab523ede8",
    "name": "Arapahoe",
-   "score": null
+   "score": 42
   },
   "home": {
    "sid": "c1c0d9df-39db-4937-98ca-ae4b3080f22d",
    "name": "Marist",
-   "score": null
+   "score": 64
   }
  },
  {
@@ -22106,19 +22124,19 @@
  {
   "id": "59db350c-a883-461b-b38d-4f8dfad9e0bc",
   "date": "2026-12-22",
-  "state": "contest-in-progress",
-  "details": "In progress",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/mead-longmont-vs-thompson-valley-loveland/12-22-2026/?c=59db350c-a883-461b-b38d-4f8dfad9e0bc",
   "interstate": false,
   "away": {
    "sid": "ecc8f3e5-0ffa-4bbb-be06-b20da6c5fa45",
    "name": "Thompson Valley",
-   "score": null
+   "score": 43
   },
   "home": {
    "sid": "0b513515-8577-4c6d-bb8f-1c270417f4bf",
    "name": "Mead",
-   "score": null
+   "score": 63
   }
  },
  {
@@ -22158,6 +22176,24 @@
   }
  },
  {
+  "id": "a3442d68-0904-44eb-8c47-da1881d2129f",
+  "date": "2026-12-22",
+  "state": "score-not-reported",
+  "details": "Missing score",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/grandview-aurora-vs-highlands-ranch/12-22-2026/?c=a3442d68-0904-44eb-8c47-da1881d2129f",
+  "interstate": false,
+  "away": {
+   "sid": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
+   "name": "Grandview",
+   "score": null
+  },
+  "home": {
+   "sid": "a7da089f-993f-4fe0-876a-1d2e4d4d139b",
+   "name": "Highlands Ranch",
+   "score": null
+  }
+ },
+ {
   "id": "c8e289b3-6c2f-4535-8f83-523a87571d9b",
   "date": "2026-12-22",
   "state": "boxscore",
@@ -22178,19 +22214,19 @@
  {
   "id": "d1ef956a-5288-4890-a441-95b16cfad617",
   "date": "2026-12-22",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/denver-south-co-vs-tournament-opponent-intl/12-22-2026/?c=d1ef956a-5288-4890-a441-95b16cfad617",
   "interstate": false,
   "away": {
    "sid": "b6e1f3f8-f345-4829-80a4-0653a9a36a1d",
    "name": "Tournament Opponent",
-   "score": null
+   "score": 48
   },
   "home": {
    "sid": "8652eb31-dee7-499a-b972-bc26602ee015",
    "name": "Denver South",
-   "score": null
+   "score": 41
   }
  },
  {
@@ -22212,6 +22248,24 @@
   }
  },
  {
+  "id": "e8192eda-16e7-42b4-85fe-4f9e974be502",
+  "date": "2026-12-22",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/coeur-dalene-id-vs-overland-aurora-co/12-22-2026/?c=e8192eda-16e7-42b4-85fe-4f9e974be502",
+  "interstate": true,
+  "away": {
+   "sid": "5fad9f22-6404-4373-9786-834eecfd1a16",
+   "name": "Coeur d'Alene",
+   "score": 62
+  },
+  "home": {
+   "sid": "eaaa5e10-049b-498f-bcbf-4d69d988928d",
+   "name": "Overland",
+   "score": 59
+  }
+ },
+ {
   "id": "f9265764-3e75-46da-a64e-9f7134e1a58c",
   "date": "2026-12-22",
   "state": "boxscore",
@@ -22227,96 +22281,6 @@
    "sid": "240db584-e76c-4398-85bd-6b3301ce194e",
    "name": "Lutheran",
    "score": 54
-  }
- },
- {
-  "id": "3a628512-0910-41b3-908f-c174474ce4da",
-  "date": "2027-01-02",
-  "state": "pregame",
-  "details": "2p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/legend-parker-vs-pine-creek-colorado-springs/1-2-2027/?c=3a628512-0910-41b3-908f-c174474ce4da",
-  "interstate": false,
-  "away": {
-   "sid": "2c26ccdf-2d85-4f23-bab9-990a68677be8",
-   "name": "Legend",
-   "score": null
-  },
-  "home": {
-   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
-   "name": "Pine Creek",
-   "score": null
-  }
- },
- {
-  "id": "541e8bc2-62c6-4bdd-a395-f5a79da8a7dc",
-  "date": "2027-01-02",
-  "state": "pregame",
-  "details": "11:30a",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/meeker-vs-roaring-fork-carbondale/1-2-2027/?c=541e8bc2-62c6-4bdd-a395-f5a79da8a7dc",
-  "interstate": false,
-  "away": {
-   "sid": "83767669-6918-4f7a-ab97-5b33f8fa30bd",
-   "name": "Meeker",
-   "score": null
-  },
-  "home": {
-   "sid": "b97e0246-ee3b-4ca1-9ed8-7a9c9f16627d",
-   "name": "Roaring Fork",
-   "score": null
-  }
- },
- {
-  "id": "62d6fb4a-56e2-42b9-9eff-cf857898360e",
-  "date": "2027-01-02",
-  "state": "pregame",
-  "details": "4:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/mullen-denver-vs-smoky-hill-aurora/1-2-2027/?c=62d6fb4a-56e2-42b9-9eff-cf857898360e",
-  "interstate": false,
-  "away": {
-   "sid": "f0a7d8d9-ed57-4fb9-8225-d75a7c25768f",
-   "name": "Smoky Hill",
-   "score": null
-  },
-  "home": {
-   "sid": "25bae5ad-9d5c-4263-b771-3159c5eb79c3",
-   "name": "Mullen",
-   "score": null
-  }
- },
- {
-  "id": "e53a0755-c5ff-41fb-b10e-1279d17db835",
-  "date": "2027-01-02",
-  "state": "pregame",
-  "details": "12:30p",
-  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/mater-academy-east-las-vegas-nv-vs-regis-jesuit-aurora-co/1-2-2027/?c=e53a0755-c5ff-41fb-b10e-1279d17db835",
-  "interstate": true,
-  "away": {
-   "sid": "5d883354-6219-450a-a017-2a9e0cec14ae",
-   "name": "Mater Academy East Las Vegas",
-   "score": null
-  },
-  "home": {
-   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
-   "name": "Regis Jesuit",
-   "score": null
-  }
- },
- {
-  "id": "fda3a173-1e9d-4ea5-93bc-4ecb3e9896ec",
-  "date": "2027-01-02",
-  "state": "pregame",
-  "details": "5p",
-  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/foothill-henderson-nv-vs-regis-jesuit-aurora-co/1-2-2027/?c=fda3a173-1e9d-4ea5-93bc-4ecb3e9896ec",
-  "interstate": true,
-  "away": {
-   "sid": "b65a7629-a801-4d0a-b5ae-0e55fe21327f",
-   "name": "Foothill",
-   "score": null
-  },
-  "home": {
-   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
-   "name": "Regis Jesuit",
-   "score": null
   }
  },
  {
@@ -29397,7 +29361,7 @@
   "id": "823b27dc-b3de-4e06-8f2e-780c610f87f3",
   "date": "2027-01-12",
   "state": "pregame",
-  "details": "5:30p",
+  "details": "6p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/akron-vs-wiggins/1-12-2027/?c=823b27dc-b3de-4e06-8f2e-780c610f87f3",
   "interstate": false,
   "away": {
@@ -41097,7 +41061,7 @@
   "id": "2ffde599-8092-40a5-9810-b04846c9c9a1",
   "date": "2027-01-26",
   "state": "pregame",
-  "details": "6p",
+  "details": "5p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/del-norte-vs-pagosa-springs/1-26-2027/?c=2ffde599-8092-40a5-9810-b04846c9c9a1",
   "interstate": false,
   "away": {
@@ -66020,6 +65984,96 @@
   "home": {
    "sid": "70639266-8986-4730-9981-f4d9fcf54fa0",
    "name": "La Veta",
+   "score": null
+  }
+ },
+ {
+  "id": "3a628512-0910-41b3-908f-c174474ce4da",
+  "date": "2027-03-15",
+  "state": "pregame",
+  "details": "2p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/legend-parker-vs-pine-creek-colorado-springs/1-2-2027/?c=3a628512-0910-41b3-908f-c174474ce4da",
+  "interstate": false,
+  "away": {
+   "sid": "2c26ccdf-2d85-4f23-bab9-990a68677be8",
+   "name": "Legend",
+   "score": null
+  },
+  "home": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
+   "score": null
+  }
+ },
+ {
+  "id": "541e8bc2-62c6-4bdd-a395-f5a79da8a7dc",
+  "date": "2027-03-15",
+  "state": "pregame",
+  "details": "11:30a",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/meeker-vs-roaring-fork-carbondale/1-2-2027/?c=541e8bc2-62c6-4bdd-a395-f5a79da8a7dc",
+  "interstate": false,
+  "away": {
+   "sid": "83767669-6918-4f7a-ab97-5b33f8fa30bd",
+   "name": "Meeker",
+   "score": null
+  },
+  "home": {
+   "sid": "b97e0246-ee3b-4ca1-9ed8-7a9c9f16627d",
+   "name": "Roaring Fork",
+   "score": null
+  }
+ },
+ {
+  "id": "62d6fb4a-56e2-42b9-9eff-cf857898360e",
+  "date": "2027-03-15",
+  "state": "pregame",
+  "details": "4:30p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/mullen-denver-vs-smoky-hill-aurora/1-2-2027/?c=62d6fb4a-56e2-42b9-9eff-cf857898360e",
+  "interstate": false,
+  "away": {
+   "sid": "f0a7d8d9-ed57-4fb9-8225-d75a7c25768f",
+   "name": "Smoky Hill",
+   "score": null
+  },
+  "home": {
+   "sid": "25bae5ad-9d5c-4263-b771-3159c5eb79c3",
+   "name": "Mullen",
+   "score": null
+  }
+ },
+ {
+  "id": "e53a0755-c5ff-41fb-b10e-1279d17db835",
+  "date": "2027-03-15",
+  "state": "pregame",
+  "details": "12:30p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/mater-academy-east-las-vegas-nv-vs-regis-jesuit-aurora-co/1-2-2027/?c=e53a0755-c5ff-41fb-b10e-1279d17db835",
+  "interstate": true,
+  "away": {
+   "sid": "5d883354-6219-450a-a017-2a9e0cec14ae",
+   "name": "Mater Academy East Las Vegas",
+   "score": null
+  },
+  "home": {
+   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
+   "name": "Regis Jesuit",
+   "score": null
+  }
+ },
+ {
+  "id": "fda3a173-1e9d-4ea5-93bc-4ecb3e9896ec",
+  "date": "2027-03-15",
+  "state": "pregame",
+  "details": "5p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/foothill-henderson-nv-vs-regis-jesuit-aurora-co/1-2-2027/?c=fda3a173-1e9d-4ea5-93bc-4ecb3e9896ec",
+  "interstate": true,
+  "away": {
+   "sid": "b65a7629-a801-4d0a-b5ae-0e55fe21327f",
+   "name": "Foothill",
+   "score": null
+  },
+  "home": {
+   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
+   "name": "Regis Jesuit",
    "score": null
   }
  }
