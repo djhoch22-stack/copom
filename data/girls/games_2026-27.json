@@ -19969,14 +19969,14 @@
   "url": "https://www.maxpreps.com/co/basketball/girls/game/granada-vs-mcclave/12-18-2026/?c=ce989712-25c5-4ec6-ae99-9494f4834b61",
   "interstate": false,
   "away": {
-   "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
-   "name": "McClave",
-   "score": 55
-  },
-  "home": {
    "sid": "81f93bab-1d9f-47d9-b02c-d93529c2be16",
    "name": "Granada",
    "score": 47
+  },
+  "home": {
+   "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
+   "name": "McClave",
+   "score": 55
   }
  },
  {
@@ -20394,24 +20394,6 @@
   }
  },
  {
-  "id": "1aa14994-5f9d-437c-96b0-fbb80e43c95c",
-  "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/hi-plains-seibert-co-vs-varsity-opponent-intl/12-19-2026/?c=1aa14994-5f9d-437c-96b0-fbb80e43c95c",
-  "interstate": false,
-  "away": {
-   "sid": "23bae8a4-95f3-4f43-99bb-9c0a28566b66",
-   "name": "Varsity Opponent",
-   "score": null
-  },
-  "home": {
-   "sid": "101b361e-3ca6-4c72-85d4-2315c58e9271",
-   "name": "Hi-Plains",
-   "score": null
-  }
- },
- {
   "id": "1be1c2b4-7019-4759-9c16-98758183b58f",
   "date": "2026-12-19",
   "state": "boxscore",
@@ -20797,14 +20779,14 @@
   "url": "https://www.maxpreps.com/co/basketball/girls/game/eads-vs-granada/12-19-2026/?c=56fe37fa-6276-450b-a926-5d933328c1c0",
   "interstate": false,
   "away": {
-   "sid": "aab08346-2648-403c-8a98-4e43fece39a5",
-   "name": "Eads",
-   "score": 47
-  },
-  "home": {
    "sid": "81f93bab-1d9f-47d9-b02c-d93529c2be16",
    "name": "Granada",
    "score": 30
+  },
+  "home": {
+   "sid": "aab08346-2648-403c-8a98-4e43fece39a5",
+   "name": "Eads",
+   "score": 47
   }
  },
  {
@@ -20995,14 +20977,14 @@
   "url": "https://www.maxpreps.com/co/basketball/girls/game/la-junta-vs-salida/12-19-2026/?c=779a6511-9c3b-4375-b9b8-44dbc956a5e9",
   "interstate": false,
   "away": {
-   "sid": "df36804f-8506-4b62-92cc-9a758f3359f6",
-   "name": "Salida",
-   "score": 35
-  },
-  "home": {
    "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
    "name": "La Junta",
    "score": 43
+  },
+  "home": {
+   "sid": "df36804f-8506-4b62-92cc-9a758f3359f6",
+   "name": "Salida",
+   "score": 35
   }
  },
  {
@@ -21800,19 +21782,19 @@
  {
   "id": "45986050-0350-4a1a-8952-a9be7da13c85",
   "date": "2026-12-21",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/assumption-louisville-ky-vs-overland-aurora-co/12-21-2026/?c=45986050-0350-4a1a-8952-a9be7da13c85",
   "interstate": true,
   "away": {
    "sid": "aae62c61-022f-4b0d-9697-b3d28d9be96b",
    "name": "Assumption",
-   "score": null
+   "score": 47
   },
   "home": {
    "sid": "eaaa5e10-049b-498f-bcbf-4d69d988928d",
    "name": "Overland",
-   "score": null
+   "score": 57
   }
  },
  {
@@ -22050,6 +22032,24 @@
   }
  },
  {
+  "id": "18b5124b-105d-4667-994b-89f9c8736fe8",
+  "date": "2026-12-22",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/evergreen-vancouver-wa-vs-legend-parker-co/12-22-2026/?c=18b5124b-105d-4667-994b-89f9c8736fe8",
+  "interstate": true,
+  "away": {
+   "sid": "ccc0944b-9216-4a01-b1a5-315f5b94b095",
+   "name": "Evergreen",
+   "score": 50
+  },
+  "home": {
+   "sid": "2c26ccdf-2d85-4f23-bab9-990a68677be8",
+   "name": "Legend",
+   "score": 38
+  }
+ },
+ {
   "id": "228d34dd-a8a0-44b0-9bfa-2307944a5f3b",
   "date": "2026-12-22",
   "state": "boxscore",
@@ -22160,19 +22160,19 @@
  {
   "id": "a3442d68-0904-44eb-8c47-da1881d2129f",
   "date": "2026-12-22",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/grandview-aurora-vs-highlands-ranch/12-22-2026/?c=a3442d68-0904-44eb-8c47-da1881d2129f",
   "interstate": false,
   "away": {
    "sid": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
    "name": "Grandview",
-   "score": null
+   "score": 47
   },
   "home": {
    "sid": "a7da089f-993f-4fe0-876a-1d2e4d4d139b",
    "name": "Highlands Ranch",
-   "score": null
+   "score": 52
   }
  },
  {
@@ -24134,24 +24134,6 @@
   "home": {
    "sid": "60072bf0-cdce-4dd5-a5b4-7f3be9b6cc74",
    "name": "The Vanguard School",
-   "score": null
-  }
- },
- {
-  "id": "eb041f10-0199-4dd7-8fe7-bdcfb37f1380",
-  "date": "2027-01-06",
-  "state": "pregame",
-  "details": "6p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/aurora-west-college-prep-academy-vs-union-colony-prep-greeley/1-6-2027/?c=eb041f10-0199-4dd7-8fe7-bdcfb37f1380",
-  "interstate": false,
-  "away": {
-   "sid": "e165a8d3-8dc1-458e-b048-ec31bc286813",
-   "name": "AWCPA",
-   "score": null
-  },
-  "home": {
-   "sid": "b962b27d-da29-410b-9456-aba59fed2a7a",
-   "name": "Union Colony Prep",
    "score": null
   }
  },

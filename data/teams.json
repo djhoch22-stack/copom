@@ -967,6 +967,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/f/9/e/f9e97af5-5eca-409a-95e4-078dcf85f684.gif",
   "link": "https://www.maxpreps.com/co/denver/denver-academy-mustangs/basketball/"
  },
+ "29a6c238-5d46-43fa-9041-4077aa73af4a": {
+  "id": "29a6c238-5d46-43fa-9041-4077aa73af4a",
+  "name": "Ellicott",
+  "cls": "2A",
+  "league": null,
+  "mascot": "https://image.maxpreps.io/school-mascot/2/9/a/29a6c238-5d46-43fa-9041-4077aa73af4a.gif",
+  "link": "https://www.maxpreps.com/co/calhan/ellicott-thunderhawks/basketball/"
+ },
  "9de9e915-42f9-47f7-a4a9-4a0cab5adafe": {
   "id": "9de9e915-42f9-47f7-a4a9-4a0cab5adafe",
   "name": "Las Animas",
@@ -1007,14 +1015,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/b/c/5/bc5c8332-38f2-4db3-b6cc-d49683710e2b.gif",
   "link": "https://www.maxpreps.com/co/loveland/loveland-classical-lions/basketball/"
  },
- "01caee00-bc2d-49b4-9dba-0d0346049493": {
-  "id": "01caee00-bc2d-49b4-9dba-0d0346049493",
-  "name": "South Park",
-  "cls": "2A",
-  "league": "3A/2A/1A West Central",
-  "mascot": "https://image.maxpreps.io/school-mascot/0/1/c/01caee00-bc2d-49b4-9dba-0d0346049493.gif",
-  "link": "https://www.maxpreps.com/co/fairplay/south-park-burros/basketball/"
- },
  "661376da-185b-4f38-91c0-e159277b146d": {
   "id": "661376da-185b-4f38-91c0-e159277b146d",
   "name": "Peyton",
@@ -1022,14 +1022,6 @@
   "league": "2A Black Forest",
   "mascot": "https://image.maxpreps.io/school-mascot/6/6/1/661376da-185b-4f38-91c0-e159277b146d.gif",
   "link": "https://www.maxpreps.com/co/peyton/peyton-panthers/basketball/"
- },
- "29a6c238-5d46-43fa-9041-4077aa73af4a": {
-  "id": "29a6c238-5d46-43fa-9041-4077aa73af4a",
-  "name": "Ellicott",
-  "cls": "2A",
-  "league": null,
-  "mascot": "https://image.maxpreps.io/school-mascot/2/9/a/29a6c238-5d46-43fa-9041-4077aa73af4a.gif",
-  "link": "https://www.maxpreps.com/co/calhan/ellicott-thunderhawks/basketball/"
  },
  "44e8069c-0172-443c-ad3c-5fd94371116f": {
   "id": "44e8069c-0172-443c-ad3c-5fd94371116f",
@@ -1054,6 +1046,14 @@
   "league": "2A Black Forest",
   "mascot": "https://image.maxpreps.io/school-mascot/3/e/9/3e90f7f4-1c88-433c-b728-7ac73a6370bd.gif",
   "link": "https://www.maxpreps.com/co/rush/miami-yoder-buffaloes/basketball/"
+ },
+ "01caee00-bc2d-49b4-9dba-0d0346049493": {
+  "id": "01caee00-bc2d-49b4-9dba-0d0346049493",
+  "name": "South Park",
+  "cls": "2A",
+  "league": "3A/2A/1A West Central",
+  "mascot": "https://image.maxpreps.io/school-mascot/0/1/c/01caee00-bc2d-49b4-9dba-0d0346049493.gif",
+  "link": "https://www.maxpreps.com/co/fairplay/south-park-burros/basketball/"
  },
  "d9e79a8a-dd81-4702-9546-9fa11f9122ce": {
   "id": "d9e79a8a-dd81-4702-9546-9fa11f9122ce",
@@ -1151,14 +1151,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/0/c/3/0c3c3132-1df8-47e8-bcc4-809bdbe9e216.gif",
   "link": "https://www.maxpreps.com/co/windsor/windsor-charter-academy-firebirds/basketball/"
  },
- "522e30f5-81f3-4536-9108-79d2b0fcadab": {
-  "id": "522e30f5-81f3-4536-9108-79d2b0fcadab",
-  "name": "William Smith",
-  "cls": "3A",
-  "league": "4A/3A/2A Foothills",
-  "mascot": "https://image.maxpreps.io/school-mascot/5/2/2/522e30f5-81f3-4536-9108-79d2b0fcadab.gif",
-  "link": "https://www.maxpreps.com/co/aurora/william-smith-eagles/basketball/"
- },
  "b7eca574-0466-4db9-9ecd-424a2ce9fa6a": {
   "id": "b7eca574-0466-4db9-9ecd-424a2ce9fa6a",
   "name": "Lamar",
@@ -1166,6 +1158,14 @@
   "league": "3A/2A Tri-Peaks",
   "mascot": "https://image.maxpreps.io/school-mascot/b/7/e/b7eca574-0466-4db9-9ecd-424a2ce9fa6a.gif",
   "link": "https://www.maxpreps.com/co/lamar/lamar-thunder/basketball/"
+ },
+ "522e30f5-81f3-4536-9108-79d2b0fcadab": {
+  "id": "522e30f5-81f3-4536-9108-79d2b0fcadab",
+  "name": "William Smith",
+  "cls": "3A",
+  "league": "4A/3A/2A Foothills",
+  "mascot": "https://image.maxpreps.io/school-mascot/5/2/2/522e30f5-81f3-4536-9108-79d2b0fcadab.gif",
+  "link": "https://www.maxpreps.com/co/aurora/william-smith-eagles/basketball/"
  },
  "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a": {
   "id": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",

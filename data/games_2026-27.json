@@ -6127,14 +6127,14 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/game/centauri-la-jara-co-vs-dumas-tx/12-5-2026/?c=18af0c9a-4205-42fe-b00d-f5d45bf4a7ec",
   "interstate": true,
   "away": {
-   "sid": "02a93e15-75ea-44a1-b17c-c8108d19497a",
-   "name": "Centauri",
-   "score": 63
-  },
-  "home": {
    "sid": "3a07b229-5d8f-453d-992b-19bc8cb1d55b",
    "name": "Dumas",
    "score": 69
+  },
+  "home": {
+   "sid": "02a93e15-75ea-44a1-b17c-c8108d19497a",
+   "name": "Centauri",
+   "score": 63
   }
  },
  {
@@ -19537,14 +19537,14 @@
   "url": "https://www.maxpreps.com/co/basketball/game/pine-creek-colorado-springs-vs-pueblo-county/12-17-2026/?c=b9f8b25b-bdfd-44a0-a556-e8078798de0e",
   "interstate": false,
   "away": {
-   "sid": "4a52a63c-4370-4a3f-9d6b-d366133e1856",
-   "name": "Pueblo County",
-   "score": 50
-  },
-  "home": {
    "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
    "name": "Pine Creek",
    "score": 74
+  },
+  "home": {
+   "sid": "4a52a63c-4370-4a3f-9d6b-d366133e1856",
+   "name": "Pueblo County",
+   "score": 50
   }
  },
  {
@@ -20754,24 +20754,6 @@
   }
  },
  {
-  "id": "6196389c-9506-420c-adbb-7dd5adf7cfd1",
-  "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
-  "url": "https://www.maxpreps.com/co/basketball/game/arickaree-anton-vs-manzanola/12-18-2026/?c=6196389c-9506-420c-adbb-7dd5adf7cfd1",
-  "interstate": false,
-  "away": {
-   "sid": "afb45009-4018-45bd-80de-944f4df92977",
-   "name": "Manzanola",
-   "score": null
-  },
-  "home": {
-   "sid": "ee918fd9-d1af-4fe3-9fb6-a9fedf01eb4c",
-   "name": "Arickaree",
-   "score": null
-  }
- },
- {
   "id": "624cb49d-e2ef-4c67-bceb-1c6b07182dcf",
   "date": "2026-12-18",
   "state": "boxscore",
@@ -21013,14 +20995,14 @@
   "url": "https://www.maxpreps.com/co/basketball/game/lamar-vs-salida/12-18-2026/?c=7c68ab20-0891-4b46-8c13-09f2d23ce424",
   "interstate": false,
   "away": {
-   "sid": "b7eca574-0466-4db9-9ecd-424a2ce9fa6a",
-   "name": "Lamar",
-   "score": 64
-  },
-  "home": {
    "sid": "df36804f-8506-4b62-92cc-9a758f3359f6",
    "name": "Salida",
    "score": 36
+  },
+  "home": {
+   "sid": "b7eca574-0466-4db9-9ecd-424a2ce9fa6a",
+   "name": "Lamar",
+   "score": 64
   }
  },
  {
@@ -22867,14 +22849,14 @@
   "url": "https://www.maxpreps.com/co/basketball/game/pine-creek-colorado-springs-vs-widefield-colorado-springs/12-19-2026/?c=7567d713-0717-4544-86ac-0ed4416bcd29",
   "interstate": false,
   "away": {
-   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
-   "name": "Pine Creek",
-   "score": 77
-  },
-  "home": {
    "sid": "3f60fea5-5fc2-4de7-bd2f-6c1132e1518d",
    "name": "Widefield",
    "score": 31
+  },
+  "home": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
+   "score": 77
   }
  },
  {
@@ -23083,14 +23065,14 @@
   "url": "https://www.maxpreps.com/co/basketball/game/la-junta-vs-salida/12-19-2026/?c=993080a9-4772-495e-8525-1d42e5cef0b9",
   "interstate": false,
   "away": {
-   "sid": "df36804f-8506-4b62-92cc-9a758f3359f6",
-   "name": "Salida",
-   "score": 51
-  },
-  "home": {
    "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
    "name": "La Junta",
    "score": 46
+  },
+  "home": {
+   "sid": "df36804f-8506-4b62-92cc-9a758f3359f6",
+   "name": "Salida",
+   "score": 51
   }
  },
  {
@@ -23175,12 +23157,12 @@
   "away": {
    "sid": "b7eca574-0466-4db9-9ecd-424a2ce9fa6a",
    "name": "Lamar",
-   "score": 54
+   "score": 48
   },
   "home": {
    "sid": "ab4be2fa-87a9-40bd-9da4-f0b6e9d121d9",
    "name": "Buena Vista",
-   "score": 50
+   "score": 30
   }
  },
  {
@@ -23276,19 +23258,19 @@
  {
   "id": "bf9575d5-03a2-4fdc-9e71-7b210374027c",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/ellicott-calhan-vs-south-park-fairplay/12-19-2026/?c=bf9575d5-03a2-4fdc-9e71-7b210374027c",
   "interstate": false,
   "away": {
    "sid": "29a6c238-5d46-43fa-9041-4077aa73af4a",
    "name": "Ellicott",
-   "score": null
+   "score": 64
   },
   "home": {
    "sid": "01caee00-bc2d-49b4-9dba-0d0346049493",
    "name": "South Park",
-   "score": null
+   "score": 43
   }
  },
  {
@@ -23857,14 +23839,14 @@
   "url": "https://www.maxpreps.com/co/basketball/game/fountain-fort-carson-vs-mountain-vista-highlands-ranch/12-22-2026/?c=312c3c76-70c1-4891-803f-04f02a9744f9",
   "interstate": false,
   "away": {
-   "sid": "f593737a-134a-4c94-8360-78b59e9915e4",
-   "name": "Mountain Vista",
-   "score": 68
-  },
-  "home": {
    "sid": "0490a0f1-bdf3-4fc5-b76d-c3efe98096e1",
    "name": "Fountain-Fort Carson",
    "score": 57
+  },
+  "home": {
+   "sid": "f593737a-134a-4c94-8360-78b59e9915e4",
+   "name": "Mountain Vista",
+   "score": 68
   }
  },
  {
@@ -24267,7 +24249,7 @@
   "id": "0bf3d3ea-47b7-4c39-9915-83cf13265fa6",
   "date": "2027-01-05",
   "state": "pregame",
-  "details": "7p",
+  "details": "7:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/northridge-greeley-vs-windsor/1-5-2027/?c=0bf3d3ea-47b7-4c39-9915-83cf13265fa6",
   "interstate": false,
   "away": {

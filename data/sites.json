@@ -621,7 +621,7 @@
 },
 "0ab3691b-16e2-4d5a-ba70-20e1a71df336": {
 "n": 0,
-"t": "Broomfield High School"
+"t": "Broomfield Legends Tournament"
 },
 "0ab745a1-4157-4b09-abcf-5cefb51e0ea8": {
 "n": 0,
@@ -3077,7 +3077,7 @@
 },
 "312c3c76-70c1-4891-803f-04f02a9744f9": {
 "n": 0,
-"t": "Home Game Fill in For EC/Legend Tournament"
+"t": "Mountain Vista High School"
 },
 "313f76ca-ba2b-47d4-8d0f-8695f5420b28": {
 "n": 0,
@@ -5500,7 +5500,7 @@
 "t": ""
 },
 "5927399a-f6fb-4f29-b56f-674dd49f593a": {
-"n": 1,
+"n": 0,
 "t": "Mullen High School"
 },
 "5955abea-7315-43da-94a8-dda491e46dc5": {
@@ -6692,7 +6692,7 @@
 "t": ""
 },
 "6bf42bad-a184-42d7-8326-094ffd78627a": {
-"n": 0,
+"n": 1,
 "t": "Denver Christian School"
 },
 "6c342e3f-d0d0-497e-9019-ba3c741f9e41": {
@@ -6800,7 +6800,7 @@
 "t": ""
 },
 "6dc005b2-e6f0-4ea7-9c58-6e7a0f993943": {
-"n": 1,
+"n": 0,
 "t": ""
 },
 "6dc0a26c-7614-4a97-a610-37810549723c": {
@@ -7280,7 +7280,7 @@
 "t": ""
 },
 "7567d713-0717-4544-86ac-0ed4416bcd29": {
-"n": 1,
+"n": 0,
 "t": "Pueblo East High School"
 },
 "756c5a87-a230-4b24-b995-009fc5e5d863": {
@@ -7708,7 +7708,7 @@
 "t": ""
 },
 "7c68ab20-0891-4b46-8c13-09f2d23ce424": {
-"n": 1,
+"n": 0,
 "t": ""
 },
 "7c8703c6-f63d-410e-8655-bde871af925b": {
@@ -8072,7 +8072,7 @@
 "t": ""
 },
 "8258160a-a846-4ad3-96ae-f6d89541c506": {
-"n": 1,
+"n": 0,
 "t": "Cherry Creek High School"
 },
 "825f0d99-4f2d-43ee-8974-5338307b52e2": {
@@ -9032,7 +9032,7 @@
 "t": ""
 },
 "9252fd1f-752d-4675-bc61-0a0542d5213d": {
-"n": 1,
+"n": 0,
 "t": ""
 },
 "925d9bcf-3f4d-4134-b0f0-63811989f72e": {
@@ -9193,7 +9193,7 @@
 },
 "944a2d0b-aae2-4af0-8613-60736c7ac867": {
 "n": 0,
-"t": "To Be Announced"
+"t": "Husky Hoops Classic"
 },
 "944c3013-3f7f-4d94-b394-e7b39a9b6639": {
 "n": 0,
@@ -9528,7 +9528,7 @@
 "t": ""
 },
 "993080a9-4772-495e-8525-1d42e5cef0b9": {
-"n": 1,
+"n": 0,
 "t": ""
 },
 "99385ad6-4550-4338-aff3-5c701e59ecfc": {
@@ -10759,6 +10759,10 @@
 "n": 0,
 "t": ""
 },
+"ae63ae94-4717-4dcb-bd0d-fc5bf1a0e3c6": {
+"n": 0,
+"t": ""
+},
 "ae6662ad-26e9-4902-886b-d08ab073d2d0": {
 "n": 0,
 "t": ""
@@ -11364,7 +11368,7 @@
 "t": ""
 },
 "b9f8b25b-bdfd-44a0-a556-e8078798de0e": {
-"n": 1,
+"n": 0,
 "t": "Pueblo East High School"
 },
 "b9fe38bd-10e1-4c83-83ae-1cf65e70a88a": {
@@ -11876,6 +11880,10 @@
 "t": "Mustang Stampede Tournament"
 },
 "c30be12a-6d3b-4129-b068-0e715e2c250c": {
+"n": 0,
+"t": ""
+},
+"c30ecebd-3639-45a1-90e3-cf85011bb275": {
 "n": 0,
 "t": ""
 },
@@ -13864,7 +13872,7 @@
 "t": "Fairview Tournament"
 },
 "e37e8327-6a18-4bb7-b7d3-f7d738e23599": {
-"n": 0,
+"n": 1,
 "t": "Lamar Community Building"
 },
 "e390266d-c515-4041-b99f-5a2e47b20393": {
@@ -14101,7 +14109,7 @@
 },
 "e6a619ec-821f-4508-aa40-54b0998ffdb3": {
 "n": 0,
-"t": "To Be Announced"
+"t": "Husky Hoops Classic"
 },
 "e6a7e369-11f2-407a-aea5-0da6477078cf": {
 "n": 0,
@@ -14673,7 +14681,7 @@
 },
 "efea12af-b985-42b2-9eb8-019013d4ccbe": {
 "n": 0,
-"t": "Husky Hoops Classic @ Blue Valley Northwest (KS)"
+"t": "Husky Hoops Classic"
 },
 "f0307715-51e1-4fdd-9ac0-a6db40b09036": {
 "n": 0,
