@@ -22014,24 +22014,6 @@
   }
  },
  {
-  "id": "91c634a1-9415-4922-853a-83d869585613",
-  "date": "2026-12-21",
-  "state": "boxscore",
-  "details": "Final",
-  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/del-norte-co-vs-milken-los-angeles-ca/12-21-2026/?c=91c634a1-9415-4922-853a-83d869585613",
-  "interstate": true,
-  "away": {
-   "sid": "eec89945-146a-46b9-ab48-29f7550875f2",
-   "name": "Milken",
-   "score": 35
-  },
-  "home": {
-   "sid": "385c621e-cdd8-4a34-99fa-c6554b376899",
-   "name": "Del Norte",
-   "score": 58
-  }
- },
- {
   "id": "e9d933be-b960-4012-b012-0448be3a6c1f",
   "date": "2026-12-21",
   "state": "boxscore",
