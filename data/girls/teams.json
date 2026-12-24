@@ -1847,14 +1847,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/6/3/5/635d8faf-c5f5-4861-a4e0-e6c189142eee.gif",
   "link": "https://www.maxpreps.com/co/denver/rocky-mountain-prep-smart-ocelotls/basketball/girls/"
  },
- "8a4fe083-6c84-4f51-b382-1162867f2ce8": {
-  "id": "8a4fe083-6c84-4f51-b382-1162867f2ce8",
-  "name": "Montezuma-Cortez",
-  "cls": "4A",
-  "league": "4A/3A Intermountain",
-  "mascot": "https://image.maxpreps.io/school-mascot/8/a/4/8a4fe083-6c84-4f51-b382-1162867f2ce8.gif",
-  "link": "https://www.maxpreps.com/co/cortez/montezuma-cortez-panthers/basketball/girls/"
- },
  "043936f9-8b35-4585-92a0-9096ab595a1a": {
   "id": "043936f9-8b35-4585-92a0-9096ab595a1a",
   "name": "DSST: Elevate Northeast",
@@ -1862,6 +1854,14 @@
   "league": "4A/3A/2A Pioneer",
   "mascot": "https://image.maxpreps.io/school-mascot/0/4/3/043936f9-8b35-4585-92a0-9096ab595a1a.gif",
   "link": "https://www.maxpreps.com/co/denver/dsst-elevate-northeast-bulldogs/basketball/girls/"
+ },
+ "8a4fe083-6c84-4f51-b382-1162867f2ce8": {
+  "id": "8a4fe083-6c84-4f51-b382-1162867f2ce8",
+  "name": "Montezuma-Cortez",
+  "cls": "4A",
+  "league": "4A/3A Intermountain",
+  "mascot": "https://image.maxpreps.io/school-mascot/8/a/4/8a4fe083-6c84-4f51-b382-1162867f2ce8.gif",
+  "link": "https://www.maxpreps.com/co/cortez/montezuma-cortez-panthers/basketball/girls/"
  },
  "9226a496-2bd0-40ec-bf36-ce78a7d8401d": {
   "id": "9226a496-2bd0-40ec-bf36-ce78a7d8401d",
@@ -2311,6 +2311,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/8/d/2/8d23186b-e9ea-4300-8d7e-2f12709a11fd.gif",
   "link": "https://www.maxpreps.com/co/littleton/dakota-ridge-eagles/basketball/girls/"
  },
+ "43f3ab55-3671-4600-a263-d4a7a399837e": {
+  "id": "43f3ab55-3671-4600-a263-d4a7a399837e",
+  "name": "Grand Junction Central",
+  "cls": "5A",
+  "league": "6A/5A Southwestern",
+  "mascot": "https://image.maxpreps.io/school-mascot/4/3/f/43f3ab55-3671-4600-a263-d4a7a399837e.gif",
+  "link": "https://www.maxpreps.com/co/grand-junction/central-warriors/basketball/girls/"
+ },
  "13aa0c40-fd3a-45fa-a360-151ed862a848": {
   "id": "13aa0c40-fd3a-45fa-a360-151ed862a848",
   "name": "Glenwood Springs",
@@ -2334,14 +2342,6 @@
   "league": "6A/5A City",
   "mascot": "https://image.maxpreps.io/school-mascot/8/e/9/8e944855-07c8-41bf-96b0-e836232e3f21.gif",
   "link": "https://www.maxpreps.com/co/denver/regis-groff-fusion/basketball/girls/"
- },
- "43f3ab55-3671-4600-a263-d4a7a399837e": {
-  "id": "43f3ab55-3671-4600-a263-d4a7a399837e",
-  "name": "Grand Junction Central",
-  "cls": "5A",
-  "league": "6A/5A Southwestern",
-  "mascot": "https://image.maxpreps.io/school-mascot/4/3/f/43f3ab55-3671-4600-a263-d4a7a399837e.gif",
-  "link": "https://www.maxpreps.com/co/grand-junction/central-warriors/basketball/girls/"
  },
  "3f60fea5-5fc2-4de7-bd2f-6c1132e1518d": {
   "id": "3f60fea5-5fc2-4de7-bd2f-6c1132e1518d",

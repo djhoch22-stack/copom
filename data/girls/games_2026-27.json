@@ -18020,19 +18020,19 @@
  {
   "id": "8029f246-a52c-490f-b189-d6a82bc006dc",
   "date": "2026-12-17",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/durango-co-vs-escalante-tierra-amarilla-nm/12-17-2026/?c=8029f246-a52c-490f-b189-d6a82bc006dc",
   "interstate": true,
   "away": {
    "sid": "966cdae7-d43d-433f-be58-a97c512296be",
    "name": "Escalante",
-   "score": null
+   "score": 18
   },
   "home": {
    "sid": "231f38a5-899d-4ec8-9b56-0c3f138e3f19",
    "name": "Durango",
-   "score": null
+   "score": 45
   }
  },
  {
@@ -19778,7 +19778,7 @@
   "home": {
    "sid": "03e5d00e-f2e7-4da3-b32f-1e3dfeb41414",
    "name": "Springfield",
-   "score": 55
+   "score": 54
   }
  },
  {
@@ -21620,19 +21620,19 @@
  {
   "id": "ebd2e86f-79f6-4357-88e0-6fc3e574ce7d",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/central-warriors-grand-junction-vs-montezuma-cortez/12-19-2026/?c=ebd2e86f-79f6-4357-88e0-6fc3e574ce7d",
   "interstate": false,
   "away": {
    "sid": "8a4fe083-6c84-4f51-b382-1162867f2ce8",
    "name": "Montezuma-Cortez",
-   "score": null
+   "score": 14
   },
   "home": {
    "sid": "43f3ab55-3671-4600-a263-d4a7a399837e",
    "name": "Grand Junction Central",
-   "score": null
+   "score": 46
   }
  },
  {
@@ -27050,6 +27050,24 @@
   "home": {
    "sid": "da3a3935-f5c8-4a21-b746-52705707a946",
    "name": "Centennial",
+   "score": null
+  }
+ },
+ {
+  "id": "2bf04dc5-fadc-420d-a024-6d5c5435eacd",
+  "date": "2027-01-09",
+  "state": "pregame",
+  "details": "3p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/brush-vs-skyview-academy-highlands-ranch/1-9-2027/?c=2bf04dc5-fadc-420d-a024-6d5c5435eacd",
+  "interstate": false,
+  "away": {
+   "sid": "6959ae45-8c1b-4019-bf62-27e827ee2223",
+   "name": "SkyView Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "ff305552-aa76-46d0-b745-77bd214d5326",
+   "name": "Brush",
    "score": null
   }
  },
@@ -41115,7 +41133,7 @@
   "id": "4751057d-b06e-4866-9793-18325e381a60",
   "date": "2027-01-26",
   "state": "pregame",
-  "details": "6p",
+  "details": "4:30p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/hayden-vs-west-grand-kremmling/1-26-2027/?c=4751057d-b06e-4866-9793-18325e381a60",
   "interstate": false,
   "away": {

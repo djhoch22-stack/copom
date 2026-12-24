@@ -10,7 +10,7 @@
 "packard": {
 "games": 283,
 "correct": 219,
-"mae": 12.59,
+"mae": 12.58,
 "brier": 0.1631
 },
 "unmatched": [

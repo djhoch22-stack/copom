@@ -23499,7 +23499,7 @@
   "away": {
    "sid": "b9758cb8-26af-464c-a57a-42b874a4ec4f",
    "name": "Northglenn",
-   "score": 63
+   "score": 62
   },
   "home": {
    "sid": "02c69be8-79f3-4104-9e4a-cfb255ede34f",
@@ -23991,6 +23991,24 @@
    "sid": "73780a96-6525-4691-8e0b-8829b3c2265b",
    "name": "Valley",
    "score": 44
+  }
+ },
+ {
+  "id": "11b12b28-a4e0-44fb-bc2d-dc69d242e212",
+  "date": "2026-12-23",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/denver-west-co-vs-sports-leadership-and-management-henderson-nv/12-23-2026/?c=11b12b28-a4e0-44fb-bc2d-dc69d242e212",
+  "interstate": true,
+  "away": {
+   "sid": "efd342e2-abcb-47c4-a8f3-912810a1b3a9",
+   "name": "Sports Leadership & Management",
+   "score": 51
+  },
+  "home": {
+   "sid": "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed",
+   "name": "Denver West",
+   "score": 80
   }
  },
  {
@@ -35924,6 +35942,24 @@
   "home": {
    "sid": "185a9fef-024c-49ca-8a50-aecf832c4bd4",
    "name": "Sierra Grande",
+   "score": null
+  }
+ },
+ {
+  "id": "53e8a265-38cf-438c-8823-a5389f8e4398",
+  "date": "2027-01-16",
+  "state": "pregame",
+  "details": "2:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/soroco-oak-creek-vs-south-park-fairplay/1-16-2027/?c=53e8a265-38cf-438c-8823-a5389f8e4398",
+  "interstate": false,
+  "away": {
+   "sid": "01caee00-bc2d-49b4-9dba-0d0346049493",
+   "name": "South Park",
+   "score": null
+  },
+  "home": {
+   "sid": "50f01791-7b80-4e83-8cd9-203c8f046ac4",
+   "name": "Soroco",
    "score": null
   }
  },
@@ -47898,6 +47934,24 @@
   }
  },
  {
+  "id": "709ea911-1b27-4143-a0c6-3b940fab6796",
+  "date": "2027-01-29",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/basketball/game/south-baca-campo-vilas-pritchett-vs-springfield/1-29-2027/?c=709ea911-1b27-4143-a0c6-3b940fab6796",
+  "interstate": false,
+  "away": {
+   "sid": "fc87fc0c-d32a-4747-9e81-6f3a2cda10ab",
+   "name": "SB (CO-OP)",
+   "score": null
+  },
+  "home": {
+   "sid": "03e5d00e-f2e7-4da3-b32f-1e3dfeb41414",
+   "name": "Springfield",
+   "score": null
+  }
+ },
+ {
   "id": "70c066b1-df7a-4519-b2fa-d42305bfea33",
   "date": "2027-01-29",
   "state": "pregame",
@@ -58226,6 +58280,24 @@
   "home": {
    "sid": "da845d5b-320e-4978-8b3c-328564747420",
    "name": "Lewis-Palmer",
+   "score": null
+  }
+ },
+ {
+  "id": "bd0fae34-9cd2-4a20-b72d-c73abe261d6a",
+  "date": "2027-02-09",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/springfield-co-vs-stanton-county-johnson-ks/2-9-2027/?c=bd0fae34-9cd2-4a20-b72d-c73abe261d6a",
+  "interstate": true,
+  "away": {
+   "sid": "f5fb2ece-d3c5-4c1e-973c-eedf38519cd7",
+   "name": "Stanton County",
+   "score": null
+  },
+  "home": {
+   "sid": "03e5d00e-f2e7-4da3-b32f-1e3dfeb41414",
+   "name": "Springfield",
    "score": null
   }
  },
@@ -69818,6 +69890,24 @@
   "home": {
    "sid": "7dc3bb19-ddc9-427d-ace5-252b59985941",
    "name": "Eagle Valley",
+   "score": null
+  }
+ },
+ {
+  "id": "df08539b-f738-4777-893f-c4e82371640f",
+  "date": "2027-02-27",
+  "state": "pregame",
+  "details": "1p",
+  "url": "https://www.maxpreps.com/co/basketball/game/springfield-vs-stratton/2-27-2027/?c=df08539b-f738-4777-893f-c4e82371640f",
+  "interstate": false,
+  "away": {
+   "sid": "8c11b87c-d7e2-41da-9d18-dda7d955874b",
+   "name": "Stratton",
+   "score": null
+  },
+  "home": {
+   "sid": "03e5d00e-f2e7-4da3-b32f-1e3dfeb41414",
+   "name": "Springfield",
    "score": null
   }
  },

@@ -1615,14 +1615,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/7/c/4/7c49b7e0-0e59-47db-ba29-127d1676aa25.gif",
   "link": "https://www.maxpreps.com/co/severance/severance-silver-knights/basketball/"
  },
- "a7dc1163-695f-4a68-8049-ef8bd630c21b": {
-  "id": "a7dc1163-695f-4a68-8049-ef8bd630c21b",
-  "name": "Eaton",
-  "cls": "4A",
-  "league": "4A/3A Patriot Peaks",
-  "mascot": "https://image.maxpreps.io/school-mascot/a/7/d/a7dc1163-695f-4a68-8049-ef8bd630c21b.gif",
-  "link": "https://www.maxpreps.com/co/eaton/eaton-fightin-reds/basketball/"
- },
  "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed": {
   "id": "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed",
   "name": "Denver West",
@@ -1630,6 +1622,14 @@
   "league": "6A/5A City",
   "mascot": "https://image.maxpreps.io/school-mascot/7/e/a/7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed.gif",
   "link": "https://www.maxpreps.com/co/denver/denver-west-cowboys/basketball/"
+ },
+ "a7dc1163-695f-4a68-8049-ef8bd630c21b": {
+  "id": "a7dc1163-695f-4a68-8049-ef8bd630c21b",
+  "name": "Eaton",
+  "cls": "4A",
+  "league": "4A/3A Patriot Peaks",
+  "mascot": "https://image.maxpreps.io/school-mascot/a/7/d/a7dc1163-695f-4a68-8049-ef8bd630c21b.gif",
+  "link": "https://www.maxpreps.com/co/eaton/eaton-fightin-reds/basketball/"
  },
  "8acfc8ae-f44a-4243-ba84-af76bd9ce97d": {
   "id": "8acfc8ae-f44a-4243-ba84-af76bd9ce97d",
