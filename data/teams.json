@@ -2135,14 +2135,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/b/1/2/b1243bb8-19b0-44dd-b02b-13dd58eee073.gif",
   "link": "https://www.maxpreps.com/co/lakewood/bear-creek-bears/basketball/"
  },
- "64cfb957-0139-45b5-a4ad-ef6c601e7482": {
-  "id": "64cfb957-0139-45b5-a4ad-ef6c601e7482",
-  "name": "Longmont",
-  "cls": "5A",
-  "league": "6A/5A Granite Peaks",
-  "mascot": "https://image.maxpreps.io/school-mascot/6/4/c/64cfb957-0139-45b5-a4ad-ef6c601e7482.gif",
-  "link": "https://www.maxpreps.com/co/longmont/longmont-trojans/basketball/"
- },
  "b546dc91-9e87-490c-888f-53ffb790475e": {
   "id": "b546dc91-9e87-490c-888f-53ffb790475e",
   "name": "Ponderosa",
@@ -2150,6 +2142,14 @@
   "league": "6A/5A/4A Continental",
   "mascot": "https://image.maxpreps.io/school-mascot/b/5/4/b546dc91-9e87-490c-888f-53ffb790475e.gif",
   "link": "https://www.maxpreps.com/co/parker/ponderosa-jaguars/basketball/"
+ },
+ "64cfb957-0139-45b5-a4ad-ef6c601e7482": {
+  "id": "64cfb957-0139-45b5-a4ad-ef6c601e7482",
+  "name": "Longmont",
+  "cls": "5A",
+  "league": "6A/5A Granite Peaks",
+  "mascot": "https://image.maxpreps.io/school-mascot/6/4/c/64cfb957-0139-45b5-a4ad-ef6c601e7482.gif",
+  "link": "https://www.maxpreps.com/co/longmont/longmont-trojans/basketball/"
  },
  "8e944855-07c8-41bf-96b0-e836232e3f21": {
   "id": "8e944855-07c8-41bf-96b0-e836232e3f21",

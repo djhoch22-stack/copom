@@ -21650,7 +21650,7 @@
   "home": {
    "sid": "2be929ef-7e3a-4018-9795-1b44c00b272c",
    "name": "Rangely",
-   "score": 32
+   "score": 33
   }
  },
  {
@@ -21787,14 +21787,14 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/assumption-louisville-ky-vs-overland-aurora-co/12-21-2026/?c=45986050-0350-4a1a-8952-a9be7da13c85",
   "interstate": true,
   "away": {
-   "sid": "aae62c61-022f-4b0d-9697-b3d28d9be96b",
-   "name": "Assumption",
-   "score": 47
-  },
-  "home": {
    "sid": "eaaa5e10-049b-498f-bcbf-4d69d988928d",
    "name": "Overland",
    "score": 57
+  },
+  "home": {
+   "sid": "aae62c61-022f-4b0d-9697-b3d28d9be96b",
+   "name": "Assumption",
+   "score": 47
   }
  },
  {
@@ -23799,7 +23799,7 @@
   "id": "35326bc0-ec62-4ec5-a4f9-d8bcbe2651c2",
   "date": "2027-01-06",
   "state": "pregame",
-  "details": "6p",
+  "details": "7p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/palmer-colorado-springs-vs-rampart-colorado-springs/1-6-2027/?c=35326bc0-ec62-4ec5-a4f9-d8bcbe2651c2",
   "interstate": false,
   "away": {
