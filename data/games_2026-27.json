@@ -47250,24 +47250,6 @@
   }
  },
  {
-  "id": "0ee8cd22-02e6-43f6-b32b-6251ac6a0f5f",
-  "date": "2027-01-29",
-  "state": "pregame",
-  "details": "7:30p",
-  "url": "https://www.maxpreps.com/co/basketball/game/center-vs-sanford/1-29-2027/?c=0ee8cd22-02e6-43f6-b32b-6251ac6a0f5f",
-  "interstate": false,
-  "away": {
-   "sid": "f4169033-cb3b-4de3-89d6-ccb65f28cbcc",
-   "name": "Center",
-   "score": null
-  },
-  "home": {
-   "sid": "3bfdca67-f23c-44c3-96f6-5726e6aef8bd",
-   "name": "Sanford",
-   "score": null
-  }
- },
- {
   "id": "100a80d3-2bf7-4d0f-b944-fc69d05b95d6",
   "date": "2027-01-29",
   "state": "pregame",
@@ -49046,6 +49028,24 @@
   "home": {
    "sid": "53bc8be1-e5f1-4012-a932-2b94094b0403",
    "name": "Creede",
+   "score": null
+  }
+ },
+ {
+  "id": "0ee8cd22-02e6-43f6-b32b-6251ac6a0f5f",
+  "date": "2027-01-30",
+  "state": "pregame",
+  "details": "7:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/center-vs-sanford/1-30-2027/?c=0ee8cd22-02e6-43f6-b32b-6251ac6a0f5f",
+  "interstate": false,
+  "away": {
+   "sid": "f4169033-cb3b-4de3-89d6-ccb65f28cbcc",
+   "name": "Center",
+   "score": null
+  },
+  "home": {
+   "sid": "3bfdca67-f23c-44c3-96f6-5726e6aef8bd",
+   "name": "Sanford",
    "score": null
   }
  },
@@ -52794,24 +52794,6 @@
   }
  },
  {
-  "id": "1e193cbb-80c8-4588-b284-9931e6b47a6a",
-  "date": "2027-02-04",
-  "state": "pregame",
-  "details": "6p",
-  "url": "https://www.maxpreps.com/co/basketball/game/center-vs-ignacio/2-4-2027/?c=1e193cbb-80c8-4588-b284-9931e6b47a6a",
-  "interstate": false,
-  "away": {
-   "sid": "f4169033-cb3b-4de3-89d6-ccb65f28cbcc",
-   "name": "Center",
-   "score": null
-  },
-  "home": {
-   "sid": "44e8069c-0172-443c-ad3c-5fd94371116f",
-   "name": "Ignacio",
-   "score": null
-  }
- },
- {
   "id": "22a9637f-0c45-4659-b7c4-2ac7d5cc0662",
   "date": "2027-02-04",
   "state": "pregame",
@@ -53946,24 +53928,6 @@
   }
  },
  {
-  "id": "0d8222f7-8680-45f7-a143-cf0fabd0b438",
-  "date": "2027-02-05",
-  "state": "pregame",
-  "details": "6p",
-  "url": "https://www.maxpreps.com/co/basketball/game/aguilar-vs-center/2-5-2027/?c=0d8222f7-8680-45f7-a143-cf0fabd0b438",
-  "interstate": false,
-  "away": {
-   "sid": "f4169033-cb3b-4de3-89d6-ccb65f28cbcc",
-   "name": "Center",
-   "score": null
-  },
-  "home": {
-   "sid": "2e3a4d5d-71ef-4bca-b01f-98619c692a3a",
-   "name": "Aguilar",
-   "score": null
-  }
- },
- {
   "id": "0ed653de-6097-4900-a5e4-df9766f19710",
   "date": "2027-02-05",
   "state": "pregame",
@@ -54050,6 +54014,24 @@
   "home": {
    "sid": "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d",
    "name": "Air Academy",
+   "score": null
+  }
+ },
+ {
+  "id": "1e193cbb-80c8-4588-b284-9931e6b47a6a",
+  "date": "2027-02-05",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/basketball/game/center-vs-ignacio/2-5-2027/?c=1e193cbb-80c8-4588-b284-9931e6b47a6a",
+  "interstate": false,
+  "away": {
+   "sid": "f4169033-cb3b-4de3-89d6-ccb65f28cbcc",
+   "name": "Center",
+   "score": null
+  },
+  "home": {
+   "sid": "44e8069c-0172-443c-ad3c-5fd94371116f",
+   "name": "Ignacio",
    "score": null
   }
  },
@@ -62658,6 +62640,24 @@
   }
  },
  {
+  "id": "913da414-3208-42ed-88ab-f29633e0b871",
+  "date": "2027-02-13",
+  "state": "pregame",
+  "details": "2p",
+  "url": "https://www.maxpreps.com/co/basketball/game/center-vs-crested-butte/2-13-2027/?c=913da414-3208-42ed-88ab-f29633e0b871",
+  "interstate": false,
+  "away": {
+   "sid": "d26d79bd-6c4d-4711-99f3-459a45518e7f",
+   "name": "Crested Butte",
+   "score": null
+  },
+  "home": {
+   "sid": "f4169033-cb3b-4de3-89d6-ccb65f28cbcc",
+   "name": "Center",
+   "score": null
+  }
+ },
+ {
   "id": "9454cb05-73ec-4a87-887d-de3ee2490066",
   "date": "2027-02-13",
   "state": "pregame",
@@ -66474,6 +66474,24 @@
   }
  },
  {
+  "id": "815e6268-b212-4dcd-96ed-97b73d4e94c4",
+  "date": "2027-02-19",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/basketball/game/center-vs-del-norte/2-19-2027/?c=815e6268-b212-4dcd-96ed-97b73d4e94c4",
+  "interstate": false,
+  "away": {
+   "sid": "385c621e-cdd8-4a34-99fa-c6554b376899",
+   "name": "Del Norte",
+   "score": null
+  },
+  "home": {
+   "sid": "f4169033-cb3b-4de3-89d6-ccb65f28cbcc",
+   "name": "Center",
+   "score": null
+  }
+ },
+ {
   "id": "872a81e9-4428-46b3-80ca-327420662d97",
   "date": "2027-02-19",
   "state": "pregame",
@@ -67557,7 +67575,7 @@
   "id": "54127ae1-86d4-4213-9b5b-27e006fce0d1",
   "date": "2027-02-20",
   "state": "pregame",
-  "details": "1p",
+  "details": "7p",
   "url": "https://www.maxpreps.com/co/basketball/game/center-vs-hoehne/2-20-2027/?c=54127ae1-86d4-4213-9b5b-27e006fce0d1",
   "interstate": false,
   "away": {
