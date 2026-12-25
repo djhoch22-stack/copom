@@ -9,7 +9,7 @@
   var CLASSES = BB ? ["5A", "4A", "3A", "2A", "1A"] : ["6A", "5A", "4A", "3A", "2A", "1A"];
   var SECT = BB ? "baseball" : GIRLS ? "girls" : "boys";
   // newest first; the first one is the section's home. Add a season here once its data folder exists.
-  var SEASONS = { boys: ["2026-27", "2025-26"], girls: ["2026-27", "2025-26"], baseball: ["2025-26"] };
+  var SEASONS = { boys: ["2026-27", "2025-26", "2024-25"], girls: ["2026-27", "2025-26", "2024-25"], baseball: ["2025-26"] };
   var asked = (location.pathname.match(/\/(\d{4}-\d{2})(\/|$)/) || [])[1];
   var PAST = SEASONS[SECT].indexOf(asked) > 0 ? asked : "";      // an archived season is showing
   function base(sect, season) { return (sect === "boys" ? "" : "/" + sect) + (SEASONS[sect].indexOf(season) > 0 ? "/" + season : ""); }
