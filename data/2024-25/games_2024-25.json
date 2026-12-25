@@ -42362,6 +42362,24 @@
   }
  },
  {
+  "id": "a2caeaf5-3832-4bbd-8769-c51b1936aad5",
+  "date": "2025-01-25",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/local/contest/default.aspx?contestid=a2caeaf5-3832-4bbd-8769-c51b1936aad5&ssid=20ea215d-54ce-4502-8305-748bdc872d49",
+  "interstate": false,
+  "away": {
+   "sid": "b37259e1-6857-4566-a3d4-887bd2ef28b6",
+   "name": "Antonito",
+   "score": 44
+  },
+  "home": {
+   "sid": "54a0f0f2-3e84-4244-8fa4-3ea48e39fe2f",
+   "name": "Lake City",
+   "score": 36
+  }
+ },
+ {
   "id": "a815fca6-58cd-4351-8e59-4e6b16b865ac",
   "date": "2025-01-25",
   "state": "boxscore",
