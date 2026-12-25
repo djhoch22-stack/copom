@@ -1,0 +1,1185 @@
+{
+ "01162227-0e33-4963-83d9-5aa35b83e37e": {
+  "back": 1.17,
+  "name": "Alamosa",
+  "rating": 6.511
+ },
+ "02a93e15-75ea-44a1-b17c-c8108d19497a": {
+  "back": -1.07,
+  "name": "Centauri",
+  "rating": -8.631
+ },
+ "02c69be8-79f3-4104-9e4a-cfb255ede34f": {
+  "back": 0.92,
+  "name": "Niwot",
+  "rating": 7.16
+ },
+ "03e5d00e-f2e7-4da3-b32f-1e3dfeb41414": {
+  "back": -3.77,
+  "name": "Springfield",
+  "rating": -26.397
+ },
+ "0426e15b-6cbb-4fdd-a847-2ce6d75e232a": {
+  "back": 0.67,
+  "name": "Canon City",
+  "rating": 13.748
+ },
+ "0490a0f1-bdf3-4fc5-b76d-c3efe98096e1": {
+  "back": 0.07,
+  "name": "Fountain-Fort Carson",
+  "rating": 2.983
+ },
+ "0516fbd0-7738-4c13-8b0c-9a879d14d648": {
+  "back": -4.52,
+  "name": "Englewood",
+  "rating": -24.745
+ },
+ "07cf77d1-0a30-44f3-b2f2-d6b5f13c5055": {
+  "back": 1.37,
+  "name": "Timnath",
+  "rating": 6.996
+ },
+ "082a8433-9bb4-44f0-aebc-2405d777946b": {
+  "back": -3.39,
+  "name": "Kiowa",
+  "rating": -17.569
+ },
+ "0b513515-8577-4c6d-bb8f-1c270417f4bf": {
+  "back": 3.06,
+  "name": "Mead",
+  "rating": 13.104
+ },
+ "0cd0a830-fa27-4319-a234-f044e298526e": {
+  "back": -0.7,
+  "name": "Akron",
+  "rating": 1.037
+ },
+ "0ce47956-eefe-4f66-8cac-5c00d95a1de6": {
+  "back": 0.81,
+  "name": "Wray",
+  "rating": 1.813
+ },
+ "0efc3aac-4b5a-49c4-a219-c7aa78250d14": {
+  "name": "D'Evelyn",
+  "rating": 16.311
+ },
+ "0fbcf7fe-0f63-4a16-adf4-7a31ca35d1da": {
+  "back": -0.06,
+  "name": "Bennett",
+  "rating": -4.841
+ },
+ "1181bc80-fd66-40e1-813e-5ee0ea8e9e07": {
+  "back": 1.57,
+  "name": "Estes Park",
+  "rating": 8.914
+ },
+ "120cb071-7331-47df-bd7f-5b01705dff32": {
+  "back": 1.1,
+  "name": "Berthoud",
+  "rating": 0.702
+ },
+ "121b539c-2bfb-4f56-8037-a9676862edf6": {
+  "back": -2.44,
+  "name": "Northridge",
+  "rating": -17.633
+ },
+ "129ee3dd-eb92-4ccc-9090-935f79349349": {
+  "back": -4.02,
+  "name": "Colorado Springs Christian",
+  "rating": -18.657
+ },
+ "12ed6d04-8e53-4719-908a-cc84ec29b070": {
+  "back": 1.12,
+  "name": "Dawson School",
+  "rating": 3.529
+ },
+ "13aa0c40-fd3a-45fa-a360-151ed862a848": {
+  "back": -0.46,
+  "name": "Glenwood Springs",
+  "rating": -5.258
+ },
+ "140b4d76-5705-4404-874b-285e01cda680": {
+  "back": -1.19,
+  "name": "Haxtun",
+  "rating": 1.679
+ },
+ "148d1f6d-2fec-4e76-961c-48894506347b": {
+  "back": 2.81,
+  "name": "The Classical Academy",
+  "rating": 17.911
+ },
+ "15008d05-c55e-4b9a-837d-93733ee4036a": {
+  "name": "Sedgwick County",
+  "rating": -18.004
+ },
+ "16b78082-e049-4de1-a3dd-1c7ccf08f683": {
+  "back": 0.67,
+  "name": "Heritage",
+  "rating": 12.295
+ },
+ "17f4c2fc-6fc7-42b8-bf85-9c5b00ba732c": {
+  "back": 2.58,
+  "name": "Prospect Ridge Academy",
+  "rating": 15.201
+ },
+ "185a9fef-024c-49ca-8a50-aecf832c4bd4": {
+  "back": -3.7,
+  "name": "Sierra Grande",
+  "rating": -32.455
+ },
+ "18edffff-550c-4764-b1fa-7d36cca9bfaf": {
+  "name": "Rye",
+  "rating": -3.776
+ },
+ "19352a72-40e8-4e3a-af09-28808cee6f3f": {
+  "name": "ThunderRidge",
+  "rating": 10.223
+ },
+ "1b21f2d3-5afb-48c7-9ee1-ce6ab02b3d6e": {
+  "back": -0.66,
+  "name": "Pagosa Springs",
+  "rating": -1.989
+ },
+ "1c1a349b-c15c-4f88-86d0-1b1569a4a9e6": {
+  "back": -5.2,
+  "name": "Mitchell",
+  "rating": -25.846
+ },
+ "1c92b4b4-e4f6-4eb4-94f6-f81008af4f9e": {
+  "back": -1.34,
+  "name": "Cedaredge",
+  "rating": -6.6
+ },
+ "1cb1e706-200c-4948-a602-63167254ebe4": {
+  "back": -1.37,
+  "name": "Hoehne",
+  "rating": -13.249
+ },
+ "1d98da0a-9c99-415f-b36c-0732dd96b742": {
+  "back": -2.6,
+  "name": "Rocky Ford",
+  "rating": -21.625
+ },
+ "1ee87b1e-5f95-4c75-93b2-bf2d4da1123b": {
+  "back": -1.42,
+  "name": "Strasburg",
+  "rating": -7.425
+ },
+ "1f20d8b0-d95d-4849-a162-486747a00231": {
+  "back": -1.59,
+  "name": "Gunnison",
+  "rating": -7.435
+ },
+ "1f979532-8a7a-4067-ad3b-1470f47eb80f": {
+  "back": 1.81,
+  "name": "Rocky Mountain",
+  "rating": 17.058
+ },
+ "2032d409-e130-4e24-9c6a-0119c963273c": {
+  "back": -4.38,
+  "name": "St. Mary's",
+  "rating": -18.153
+ },
+ "214c93ce-c79b-495e-be95-f3e97c550794": {
+  "back": 0.62,
+  "name": "Elizabeth",
+  "rating": 8.817
+ },
+ "231f38a5-899d-4ec8-9b56-0c3f138e3f19": {
+  "back": 1.13,
+  "name": "Durango",
+  "rating": 17.135
+ },
+ "240db584-e76c-4398-85bd-6b3301ce194e": {
+  "back": 3.03,
+  "name": "Lutheran",
+  "rating": 18.208
+ },
+ "245d027e-07fe-4178-833f-3ab565503d12": {
+  "back": 1.9,
+  "name": "Pueblo Central",
+  "rating": 12.188
+ },
+ "25bae5ad-9d5c-4263-b771-3159c5eb79c3": {
+  "back": 3.87,
+  "name": "Mullen",
+  "rating": 13.862
+ },
+ "263edc98-8d16-4552-b610-75c42db00285": {
+  "back": -1.4,
+  "name": "Valley",
+  "rating": -4.984
+ },
+ "26836240-7aaa-4b29-9547-7aa9f546e388": {
+  "back": 2.33,
+  "name": "Monarch",
+  "rating": 8.595
+ },
+ "2827c0df-5e4f-477c-89d1-aa83ebae3fb1": {
+  "back": 4.69,
+  "name": "Chatfield",
+  "rating": 20.564
+ },
+ "28c9d755-4f48-483d-8eb3-aa44defe38a3": {
+  "back": -2.09,
+  "name": "Wheat Ridge",
+  "rating": -13.469
+ },
+ "29a6c238-5d46-43fa-9041-4077aa73af4a": {
+  "back": -2.33,
+  "name": "Ellicott",
+  "rating": -17.784
+ },
+ "2a6a942e-1eb4-438a-89f7-959f555cca5c": {
+  "back": 0.03,
+  "name": "Lakewood",
+  "rating": -2.742
+ },
+ "2b6eca49-8ad2-4455-b995-cd1e6e3a3626": {
+  "back": -3.16,
+  "name": "Platte Canyon",
+  "rating": -16.62
+ },
+ "2be929ef-7e3a-4018-9795-1b44c00b272c": {
+  "back": -3.1,
+  "name": "Rangely",
+  "rating": -20.395
+ },
+ "2c26ccdf-2d85-4f23-bab9-990a68677be8": {
+  "back": 2.38,
+  "name": "Legend",
+  "rating": 19.327
+ },
+ "2d4e9019-1354-41c6-a2d9-8d7915d296fd": {
+  "back": -0.76,
+  "name": "Poudre",
+  "rating": -0.859
+ },
+ "2db357ed-5384-4f2c-8cdc-0c45323859a7": {
+  "back": 1.13,
+  "name": "Pueblo South",
+  "rating": 13.656
+ },
+ "2efe1823-fcb8-4445-a7af-bda14223bb97": {
+  "back": 0.93,
+  "name": "Sterling",
+  "rating": 5.86
+ },
+ "2ffb2809-94ad-4f52-9425-b918046fbeaf": {
+  "back": -1.08,
+  "name": "Skyview",
+  "rating": -6.149
+ },
+ "3344a816-da96-4b3e-bbe4-19eb4f0a0477": {
+  "back": 1.79,
+  "name": "Olathe",
+  "rating": 1.208
+ },
+ "336a6bcb-8a66-4538-8198-339dfe999261": {
+  "back": 2.47,
+  "name": "Grand Junction",
+  "rating": 19.28
+ },
+ "361e978c-7308-4786-bc31-6d1b5102cc1b": {
+  "back": -0.04,
+  "name": "Coal Ridge",
+  "rating": 5.178
+ },
+ "3747e998-d7dc-41ce-bca3-a15fa7f239c6": {
+  "back": -4.8,
+  "name": "Evangel Christian Academy",
+  "rating": -19.269
+ },
+ "37703556-8ce1-4ad9-838c-30227d9bb15c": {
+  "back": 0.3,
+  "name": "Skyline",
+  "rating": -3.429
+ },
+ "385c621e-cdd8-4a34-99fa-c6554b376899": {
+  "name": "Del Norte",
+  "rating": -19.873
+ },
+ "39d045c4-e9d3-4481-9dcb-de5bf3e30eb1": {
+  "back": 1.97,
+  "name": "Colorado Academy",
+  "rating": 13.378
+ },
+ "3bfdca67-f23c-44c3-96f6-5726e6aef8bd": {
+  "back": -1.73,
+  "name": "Sanford",
+  "rating": -12.385
+ },
+ "3c9f3dc3-cfb1-45b3-8b58-62d710a8e52b": {
+  "back": -0.94,
+  "name": "Rifle",
+  "rating": -4.668
+ },
+ "3f60fea5-5fc2-4de7-bd2f-6c1132e1518d": {
+  "back": -1.0,
+  "name": "Widefield",
+  "rating": 6.651
+ },
+ "4005c12f-c995-4b7d-b0e4-8176c750e898": {
+  "back": -0.78,
+  "name": "Pomona",
+  "rating": -2.032
+ },
+ "4123e113-ddda-4002-ac1f-9d57222ea09e": {
+  "name": "Pueblo West",
+  "rating": 11.507
+ },
+ "41e13505-bf11-49af-8819-ae2754b20ffc": {
+  "name": "Harrison",
+  "rating": -4.647
+ },
+ "43f3ab55-3671-4600-a263-d4a7a399837e": {
+  "back": 2.97,
+  "name": "Grand Junction Central",
+  "rating": 10.943
+ },
+ "44e8069c-0172-443c-ad3c-5fd94371116f": {
+  "name": "Ignacio",
+  "rating": -9.371
+ },
+ "45abcf6b-c2a7-4506-807c-bf4c91571571": {
+  "back": -0.8,
+  "name": "Green Mountain",
+  "rating": -6.273
+ },
+ "467c56fe-e9ac-4214-90c1-ac4d55460cd0": {
+  "back": 4.5,
+  "name": "Doherty",
+  "rating": 14.703
+ },
+ "48e2db0c-2e71-478e-b86b-e2afd71d6f7f": {
+  "back": -0.76,
+  "name": "Littleton",
+  "rating": -8.549
+ },
+ "49540692-4da9-4a2e-8d54-d80628ac50c5": {
+  "back": 2.82,
+  "name": "Legacy",
+  "rating": 19.097
+ },
+ "495b3419-9841-4502-ba6b-1aaa35b0030b": {
+  "back": -1.95,
+  "name": "Steamboat Springs",
+  "rating": -17.919
+ },
+ "4a52a63c-4370-4a3f-9d6b-d366133e1856": {
+  "back": -0.05,
+  "name": "Pueblo County",
+  "rating": 20.443
+ },
+ "4a9d2b92-2083-424b-8d70-5cc61809f4a6": {
+  "back": 0.56,
+  "name": "Discovery Canyon",
+  "rating": 11.667
+ },
+ "4b2d450f-5481-4ec7-9b07-50137f36aa89": {
+  "back": -6.18,
+  "name": "Manual",
+  "rating": -34.44
+ },
+ "505c4d42-803d-482e-a4ad-f1cb519d3dac": {
+  "back": 1.85,
+  "name": "Vista Ridge",
+  "rating": 5.209
+ },
+ "50ae4f98-6f32-4a0c-984c-9048782fd06a": {
+  "back": 1.24,
+  "name": "Aspen",
+  "rating": 10.353
+ },
+ "50bf4dd3-23fd-4224-a5d2-0f210e872884": {
+  "back": 1.8,
+  "name": "Flatirons Academy",
+  "rating": 17.134
+ },
+ "53f48294-7796-42d2-a335-9d9f1e12b06e": {
+  "back": -0.29,
+  "name": "La Junta",
+  "rating": -0.786
+ },
+ "5692308f-6390-46e8-aea4-7ed60acd84b1": {
+  "back": 0.5,
+  "name": "Northfield",
+  "rating": 8.938
+ },
+ "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b": {
+  "back": 1.25,
+  "name": "University",
+  "rating": 25.887
+ },
+ "58d3f76e-6759-44d4-81b6-618acf95086c": {
+  "back": 1.07,
+  "name": "Silver Creek",
+  "rating": 6.541
+ },
+ "5bab759e-429a-4293-9d62-a4a99c8afbc2": {
+  "back": 1.5,
+  "name": "Brighton",
+  "rating": 14.178
+ },
+ "5d00dc90-6f67-49ba-8387-18796f500fa8": {
+  "back": 0.75,
+  "name": "Erie",
+  "rating": 17.878
+ },
+ "5e89b8d7-695a-48de-9914-1f5de4af3f2f": {
+  "name": "Chaparral",
+  "rating": 21.126
+ },
+ "5fce7c6a-0528-4e37-a8d8-f94b4e2ec5ff": {
+  "back": 4.3,
+  "name": "Boulder",
+  "rating": 17.288
+ },
+ "609a6fa4-9a46-44fc-81e4-cec788948b22": {
+  "back": -1.92,
+  "name": "Pueblo East",
+  "rating": 0.379
+ },
+ "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a": {
+  "back": 0.09,
+  "name": "Jefferson Academy",
+  "rating": -2.281
+ },
+ "6282d43d-978c-46ba-b608-3336f65e9c2f": {
+  "back": 2.06,
+  "name": "Loveland",
+  "rating": 6.012
+ },
+ "64cfb957-0139-45b5-a4ad-ef6c601e7482": {
+  "back": 0.11,
+  "name": "Longmont",
+  "rating": 3.252
+ },
+ "64e2299c-9afb-442d-a9b6-89c968861d16": {
+  "back": 1.01,
+  "name": "Horizon",
+  "rating": 7.094
+ },
+ "6566b8e2-b6b3-40fe-a846-dfc683df16c5": {
+  "back": -0.77,
+  "name": "Liberty",
+  "rating": 0.951
+ },
+ "65e08729-f100-4847-9ac1-57bef8eaea0a": {
+  "name": "Westminster",
+  "rating": -9.394
+ },
+ "661376da-185b-4f38-91c0-e159277b146d": {
+  "back": -2.07,
+  "name": "Peyton",
+  "rating": -3.38
+ },
+ "687c9cec-c338-448c-8f07-96901152d592": {
+  "back": -1.56,
+  "name": "Wiley",
+  "rating": -11.926
+ },
+ "68c1b979-4b85-4953-80e8-6fdfa82d7908": {
+  "back": 2.01,
+  "name": "Centaurus",
+  "rating": 6.392
+ },
+ "6959ae45-8c1b-4019-bf62-27e827ee2223": {
+  "back": -0.14,
+  "name": "SkyView Academy",
+  "rating": 0.472
+ },
+ "6a940f6e-3870-4e39-b541-19d3c8021e98": {
+  "back": -0.21,
+  "name": "Mountain Range",
+  "rating": -4.765
+ },
+ "6ab502cf-e820-4953-9570-d3ae10ed7930": {
+  "name": "Middle Park",
+  "rating": -29.079
+ },
+ "6d10ed9a-1460-4bba-9114-812cc61709d2": {
+  "name": "Greeley Central",
+  "rating": -15.436
+ },
+ "6ea529bd-efc2-4bf1-bc84-6a18d165cb78": {
+  "back": -0.19,
+  "name": "Burlington",
+  "rating": -9.071
+ },
+ "70639266-8986-4730-9981-f4d9fcf54fa0": {
+  "back": -4.01,
+  "name": "La Veta",
+  "rating": -24.581
+ },
+ "7071fa44-7ae6-48cd-a82c-fd17d8ffc042": {
+  "back": -6.09,
+  "name": "Elbert",
+  "rating": -36.208
+ },
+ "71023e82-34bd-4184-b587-fbebfe64ed2f": {
+  "back": 0.92,
+  "name": "Roosevelt",
+  "rating": 13.296
+ },
+ "73109268-cd89-43e3-afa9-c0c70d2595ca": {
+  "back": -0.69,
+  "name": "Fairview",
+  "rating": 11.957
+ },
+ "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5": {
+  "back": -2.82,
+  "name": "Fort Lupton",
+  "rating": -16.674
+ },
+ "79d34174-313c-4a67-9f9a-0169e998c448": {
+  "back": -2.44,
+  "name": "Rangeview",
+  "rating": -15.294
+ },
+ "7a22b55e-b14c-4cbc-b6df-d8b71ca4f984": {
+  "back": -4.01,
+  "name": "Aurora Central",
+  "rating": -23.998
+ },
+ "7aa5e0a8-e293-4d9a-b2a6-d1fcf1aac07f": {
+  "back": 0.43,
+  "name": "Manitou Springs",
+  "rating": -2.787
+ },
+ "7ba35fec-9e5b-4e8e-839f-015b1028322b": {
+  "back": -2.65,
+  "name": "Custer County",
+  "rating": -21.017
+ },
+ "7c49b7e0-0e59-47db-ba29-127d1676aa25": {
+  "name": "Severance",
+  "rating": 10.922
+ },
+ "7dc3bb19-ddc9-427d-ace5-252b59985941": {
+  "back": 2.4,
+  "name": "Eagle Valley",
+  "rating": 12.152
+ },
+ "7dc6b963-65d2-44a8-aab7-ae6030bbd594": {
+  "back": 1.13,
+  "name": "McClave",
+  "rating": 6.138
+ },
+ "7f68b41e-9a7f-41a7-bacf-3986f84af52d": {
+  "back": 1.26,
+  "name": "Greeley West",
+  "rating": 1.642
+ },
+ "816b8308-0ccb-4c1a-850b-a3b9025976bc": {
+  "back": 3.38,
+  "name": "Dayspring Christian Academy",
+  "rating": 14.857
+ },
+ "81c99f04-fdb3-4cba-b311-de9a0a30c1a7": {
+  "back": 1.47,
+  "name": "Fruita Monument",
+  "rating": 16.352
+ },
+ "81f93bab-1d9f-47d9-b02c-d93529c2be16": {
+  "back": -2.68,
+  "name": "Granada",
+  "rating": -24.687
+ },
+ "821b5e42-b848-4d97-a193-ca8eea4873c0": {
+  "back": -0.54,
+  "name": "Delta",
+  "rating": 6.132
+ },
+ "8366109f-c3a4-48fc-95f6-b7ac13682546": {
+  "back": -3.33,
+  "name": "Cheyenne Wells",
+  "rating": -24.47
+ },
+ "83767669-6918-4f7a-ab97-5b33f8fa30bd": {
+  "back": -2.06,
+  "name": "Meeker",
+  "rating": -12.15
+ },
+ "849cef7b-1f6b-4b69-8bed-8c9a07bcbdb1": {
+  "back": -1.03,
+  "name": "Sand Creek",
+  "rating": -5.764
+ },
+ "84b7ac80-c0d0-46e8-85a3-8e8b12fcf13f": {
+  "back": -0.67,
+  "name": "Woodland Park",
+  "rating": -4.354
+ },
+ "84cca0c4-525c-4db8-bf1f-e1647ab540c2": {
+  "back": 4.89,
+  "name": "Valor Christian",
+  "rating": 21.912
+ },
+ "84e6412a-5363-4072-9c07-cfee59a3c3b9": {
+  "name": "Palmer",
+  "rating": -18.543
+ },
+ "84ef9770-57d5-4019-97b9-093e645511e0": {
+  "back": 1.85,
+  "name": "Fort Collins",
+  "rating": 16.642
+ },
+ "85d9d35f-300e-40ff-846a-30959f695778": {
+  "back": -1.39,
+  "name": "Peetz",
+  "rating": -12.833
+ },
+ "8652eb31-dee7-499a-b972-bc26602ee015": {
+  "back": 3.98,
+  "name": "Denver South",
+  "rating": 18.032
+ },
+ "86d0b4e6-d370-4123-9efe-7f3acac8425d": {
+  "back": 0.79,
+  "name": "Mountain View",
+  "rating": 0.276
+ },
+ "875b3bd1-ecec-43fe-b129-c5f3ab6715d4": {
+  "back": 1.81,
+  "name": "Wiggins",
+  "rating": 0.94
+ },
+ "878bc1cc-004f-4ed9-9567-5bb085757c5a": {
+  "back": 1.48,
+  "name": "Denver East",
+  "rating": 7.161
+ },
+ "88bd94be-9944-4d01-b5d5-494208d85d7d": {
+  "back": -0.08,
+  "name": "Liberty Common",
+  "rating": 2.087
+ },
+ "88c3c3b5-826c-4d83-9ea7-7e41d69dd2f1": {
+  "back": 1.86,
+  "name": "Columbine",
+  "rating": 9.007
+ },
+ "8a4fe083-6c84-4f51-b382-1162867f2ce8": {
+  "back": 0.71,
+  "name": "Montezuma-Cortez",
+  "rating": 10.298
+ },
+ "8aaed8e0-22d8-40b4-8982-93c7ca91f5b0": {
+  "back": -0.78,
+  "name": "Bayfield",
+  "rating": -5.621
+ },
+ "8c11b87c-d7e2-41da-9d18-dda7d955874b": {
+  "back": -2.16,
+  "name": "Stratton",
+  "rating": -11.461
+ },
+ "8d23186b-e9ea-4300-8d7e-2f12709a11fd": {
+  "back": 0.25,
+  "name": "Dakota Ridge",
+  "rating": 5.059
+ },
+ "8ed24c52-d56c-4f00-bb15-de52fe3ac72f": {
+  "back": -4.18,
+  "name": "Holyoke",
+  "rating": -25.154
+ },
+ "8f8afde7-94d8-44ce-a881-323561a5fd32": {
+  "back": 3.16,
+  "name": "Palmer Ridge",
+  "rating": 13.385
+ },
+ "9226a496-2bd0-40ec-bf36-ce78a7d8401d": {
+  "back": -3.05,
+  "name": "Arvada",
+  "rating": -18.718
+ },
+ "96068b35-992b-45d1-920e-7d8ae6136466": {
+  "back": -1.24,
+  "name": "Conifer",
+  "rating": -0.649
+ },
+ "983a699f-d569-4ca2-a82b-26ea72197bb8": {
+  "back": 4.16,
+  "name": "Cheyenne Mountain",
+  "rating": 17.987
+ },
+ "9b9cb33a-422b-4ad5-ab60-c66466884453": {
+  "back": -5.87,
+  "name": "Jefferson",
+  "rating": -35.545
+ },
+ "9c2ddb14-73fb-4d93-a72a-edafd7305932": {
+  "back": 4.62,
+  "name": "Ralston Valley",
+  "rating": 21.211
+ },
+ "9cbf4e97-16ec-4381-a0a9-e78cb8bb8b53": {
+  "back": -0.77,
+  "name": "Pueblo Centennial",
+  "rating": 1.02
+ },
+ "9de9e915-42f9-47f7-a4a9-4a0cab5adafe": {
+  "back": 1.18,
+  "name": "Las Animas",
+  "rating": 3.059
+ },
+ "9edce627-8361-4768-9a95-62a04a6aa819": {
+  "back": 2.58,
+  "name": "Fort Morgan",
+  "rating": 12.025
+ },
+ "9ef4b280-6838-43fa-81ce-ba7a716ed44c": {
+  "back": -5.8,
+  "name": "Florence",
+  "rating": -28.897
+ },
+ "9f24de51-b44b-4c94-a932-a672f9cc03a8": {
+  "back": -4.79,
+  "name": "Hinkley",
+  "rating": -31.166
+ },
+ "9f3f1334-5695-4e1c-af1e-03126b42803f": {
+  "name": "Cherokee Trail",
+  "rating": 7.907
+ },
+ "a004a0e7-e21c-427d-af42-9d396202839f": {
+  "name": "Montrose",
+  "rating": 2.553
+ },
+ "a3b2f8b9-72f5-4ec1-a036-ca1d00f4f71f": {
+  "back": -2.5,
+  "name": "Gateway",
+  "rating": -11.572
+ },
+ "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d": {
+  "back": 1.79,
+  "name": "Grandview",
+  "rating": 16.707
+ },
+ "a46b22b3-ce71-4c45-96cd-be965ac402ab": {
+  "back": -2.44,
+  "name": "Montbello",
+  "rating": -13.5
+ },
+ "a63b943b-9cf7-4df2-b17d-0df1469594cf": {
+  "back": 0.95,
+  "name": "Frederick",
+  "rating": -3.054
+ },
+ "a7746bd4-9a72-47f0-bd1c-8eaecd0ede9e": {
+  "name": "Rock Canyon",
+  "rating": 7.735
+ },
+ "a786fcd0-34de-424c-89d8-52c3f4b3356d": {
+  "back": -2.4,
+  "name": "Grand Valley",
+  "rating": -16.891
+ },
+ "a7da089f-993f-4fe0-876a-1d2e4d4d139b": {
+  "back": 0.75,
+  "name": "Highlands Ranch",
+  "rating": -0.125
+ },
+ "a7dc1163-695f-4a68-8049-ef8bd630c21b": {
+  "back": 1.6,
+  "name": "Eaton",
+  "rating": 19.306
+ },
+ "a90d79b3-1aa1-4e61-8602-15f16d3dd2ca": {
+  "back": -3.37,
+  "name": "DSST: Montview",
+  "rating": -20.621
+ },
+ "a930e9ea-e68b-4bc7-9349-355dd84fbc2a": {
+  "back": 1.09,
+  "name": "Castle View",
+  "rating": 8.284
+ },
+ "a9fc7c55-1200-4b8d-a37f-d3f79533e7b6": {
+  "name": "Calhan",
+  "rating": -22.005
+ },
+ "aa443f5a-ca25-46c2-add4-3cb6c6401da1": {
+  "back": -0.88,
+  "name": "Mesa Ridge",
+  "rating": -4.222
+ },
+ "aaa035d1-2aca-477c-8b67-2bf63aa1307c": {
+  "back": 2.5,
+  "name": "Kent Denver",
+  "rating": 8.342
+ },
+ "aab08346-2648-403c-8a98-4e43fece39a5": {
+  "back": -1.65,
+  "name": "Eads",
+  "rating": -5.638
+ },
+ "ab4be2fa-87a9-40bd-9da4-f0b6e9d121d9": {
+  "back": -0.83,
+  "name": "Buena Vista",
+  "rating": -2.864
+ },
+ "ab7b3032-0711-446b-9e98-61879e397f86": {
+  "back": -1.35,
+  "name": "The Academy",
+  "rating": -4.597
+ },
+ "abc06c1a-757c-4e63-8271-7f6698536ebd": {
+  "back": 2.48,
+  "name": "Windsor",
+  "rating": 14.501
+ },
+ "afa48f27-67fe-4db3-a779-05ee8c6f667e": {
+  "back": 1.46,
+  "name": "Rampart",
+  "rating": 8.855
+ },
+ "aff0ae97-7ab5-4326-8018-dc21cfcc7d38": {
+  "back": 2.92,
+  "name": "Monte Vista",
+  "rating": 15.249
+ },
+ "b0467b55-20fc-4853-bfaf-b16fdf08da3c": {
+  "back": -1.85,
+  "name": "Rocky Mountain Lutheran",
+  "rating": -12.971
+ },
+ "b1243bb8-19b0-44dd-b02b-13dd58eee073": {
+  "name": "Bear Creek",
+  "rating": 1.521
+ },
+ "b319bf22-54d9-464c-b756-f622e68000e9": {
+  "back": 1.73,
+  "name": "Yuma",
+  "rating": 10.232
+ },
+ "b3232d85-f465-460f-b28e-ebfd555a013b": {
+  "back": 3.11,
+  "name": "Resurrection Christian",
+  "rating": 13.072
+ },
+ "b3fb649f-94af-446b-8c4b-07d010bce7f9": {
+  "back": 5.12,
+  "name": "Pine Creek",
+  "rating": 29.532
+ },
+ "b45846c2-dd22-46b4-b1d9-0d30642bb469": {
+  "back": 1.06,
+  "name": "Regis Jesuit",
+  "rating": 27.781
+ },
+ "b4dfd3de-45e6-4074-97fd-d65bfff1e6e5": {
+  "back": 0.64,
+  "name": "Prairie View",
+  "rating": 4.103
+ },
+ "b546dc91-9e87-490c-888f-53ffb790475e": {
+  "back": 3.31,
+  "name": "Ponderosa",
+  "rating": 23.045
+ },
+ "b5745ee8-624e-4b58-b3b2-364457663e1e": {
+  "back": -0.87,
+  "name": "Lincoln",
+  "rating": -8.613
+ },
+ "b5ad38cf-8474-4595-b301-2e0121ca8cdf": {
+  "name": "Wellington",
+  "rating": 9.226
+ },
+ "b6de05c7-7213-4ae0-85c8-a021192bd3c0": {
+  "back": 0.39,
+  "name": "Douglas County",
+  "rating": 12.877
+ },
+ "b7eca574-0466-4db9-9ecd-424a2ce9fa6a": {
+  "back": 1.07,
+  "name": "Lamar",
+  "rating": 2.289
+ },
+ "b8645bc1-d4d9-46d3-bffc-83efa91ecbd4": {
+  "back": -3.49,
+  "name": "Kennedy",
+  "rating": -22.285
+ },
+ "b9758cb8-26af-464c-a57a-42b874a4ec4f": {
+  "back": -1.59,
+  "name": "Northglenn",
+  "rating": -11.855
+ },
+ "b97e0246-ee3b-4ca1-9ed8-7a9c9f16627d": {
+  "back": -0.25,
+  "name": "Roaring Fork",
+  "rating": -2.296
+ },
+ "ba66e15f-d7cc-41ed-863b-ac23a7db55f0": {
+  "back": -1.96,
+  "name": "Moffat County",
+  "rating": -15.869
+ },
+ "beda9b76-2528-4fe5-9232-71f6fbc07cdb": {
+  "back": 0.81,
+  "name": "Riverdale Ridge",
+  "rating": 6.466
+ },
+ "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d": {
+  "back": 0.2,
+  "name": "Alameda",
+  "rating": -0.436
+ },
+ "c31fd22c-3b94-466b-8fbf-b30b6c3bfb14": {
+  "back": -5.57,
+  "name": "Weldon Valley",
+  "rating": -36.617
+ },
+ "c3d0b30b-6473-4b23-a241-055ab523ede8": {
+  "back": 2.07,
+  "name": "Arapahoe",
+  "rating": 7.985
+ },
+ "c4edbc57-72b5-4266-9bd2-2ddacadaab2a": {
+  "back": -1.18,
+  "name": "Summit",
+  "rating": -7.465
+ },
+ "c5b0553b-97b2-480b-9e86-6c8f591a04f6": {
+  "back": 0.22,
+  "name": "Cherry Creek",
+  "rating": 16.031
+ },
+ "c5e7c30d-ed08-4786-91b7-86fbf05ff98c": {
+  "back": 0.18,
+  "name": "Thomas Jefferson",
+  "rating": -2.468
+ },
+ "c74faed9-428d-42ef-ba10-5b1586e37620": {
+  "back": 2.94,
+  "name": "Falcon",
+  "rating": 21.96
+ },
+ "cb82cd23-cad0-4354-889a-300a7f07d0ec": {
+  "back": 1.67,
+  "name": "Fowler",
+  "rating": 3.79
+ },
+ "ce472070-ab61-4539-b53b-a9f3877d3e0a": {
+  "back": -3.3,
+  "name": "Caliche",
+  "rating": -17.85
+ },
+ "cf3b27bb-2400-4496-a9e0-019be9b93ca1": {
+  "back": -2.88,
+  "name": "Prairie",
+  "rating": -14.374
+ },
+ "d140cb1e-e89a-4b60-a916-1b131fb5465c": {
+  "back": 3.03,
+  "name": "Vista PEAK Prep",
+  "rating": 13.907
+ },
+ "d2f9099d-71dc-4d11-a6f9-51ae89924180": {
+  "back": 2.76,
+  "name": "Forge Christian",
+  "rating": 28.336
+ },
+ "d5bba468-dea6-425e-accf-0419e634d356": {
+  "back": -1.11,
+  "name": "Front Range Christian",
+  "rating": -1.988
+ },
+ "d5c99992-c3b6-4e47-bf39-5d671f822a8f": {
+  "back": -0.43,
+  "name": "Standley Lake",
+  "rating": -2.586
+ },
+ "d63c2c97-a95a-43eb-9516-4eabaa7c67b0": {
+  "back": 2.3,
+  "name": "Eaglecrest",
+  "rating": 9.457
+ },
+ "d7836466-a642-4937-9037-fd29d524b2c0": {
+  "back": -0.17,
+  "name": "Coronado",
+  "rating": -1.541
+ },
+ "da845d5b-320e-4978-8b3c-328564747420": {
+  "back": -0.83,
+  "name": "Lewis-Palmer",
+  "rating": 0.592
+ },
+ "dad61692-28b6-4d09-b34b-47b658d7befb": {
+  "back": -0.03,
+  "name": "North Fork",
+  "rating": -3.323
+ },
+ "db002565-071a-4747-a995-648fb965b837": {
+  "back": 0.95,
+  "name": "Palisade",
+  "rating": 21.477
+ },
+ "dc75169e-8bdf-440f-9401-b16f51719e21": {
+  "back": 2.37,
+  "name": "Peak to Peak",
+  "rating": 12.01
+ },
+ "de0c0cd6-d503-4120-8840-a79993c4ac89": {
+  "name": "Thornton",
+  "rating": -29.377
+ },
+ "df36804f-8506-4b62-92cc-9a758f3359f6": {
+  "back": -2.31,
+  "name": "Salida",
+  "rating": -16.45
+ },
+ "df7b70c1-0f2f-4bdd-9408-dfe5d2cc7168": {
+  "back": -0.62,
+  "name": "Denver North",
+  "rating": 2.123
+ },
+ "e2419c43-4738-442a-8ce7-faaa242be730": {
+  "back": 2.45,
+  "name": "Fossil Ridge",
+  "rating": 14.66
+ },
+ "e3e39402-889b-48ae-8d52-8dfe48d07e7c": {
+  "back": 2.61,
+  "name": "Denver Christian",
+  "rating": 16.027
+ },
+ "e4554552-3a57-43cd-ba07-809c58d05e3f": {
+  "back": -2.03,
+  "name": "Crowley County",
+  "rating": -6.145
+ },
+ "e60114a8-dadb-4ba9-b3ee-c2bf4c8b6e30": {
+  "back": -3.02,
+  "name": "Briggsdale",
+  "rating": -25.184
+ },
+ "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b": {
+  "back": 6.43,
+  "name": "Golden",
+  "rating": 29.743
+ },
+ "e71bf117-e972-4d79-a73b-45a33bd2c9c4": {
+  "back": 0.09,
+  "name": "Platte Valley",
+  "rating": -1.463
+ },
+ "e7b8ecd0-c030-4884-a63a-4fe4ff55b783": {
+  "back": 6.38,
+  "name": "Broomfield",
+  "rating": 31.332
+ },
+ "e7f1f792-3649-489e-9f81-62000a6a4d64": {
+  "name": "Bruce Randolph",
+  "rating": -26.374
+ },
+ "e9a1a770-a960-4dc8-a602-30a6844b9e19": {
+  "back": 3.55,
+  "name": "Arvada West",
+  "rating": 30.285
+ },
+ "e9f52206-8619-4d0d-b3a0-fae002eb05a6": {
+  "back": 0.71,
+  "name": "George Washington",
+  "rating": 0.88
+ },
+ "eaaa5e10-049b-498f-bcbf-4d69d988928d": {
+  "back": -2.6,
+  "name": "Overland",
+  "rating": -16.416
+ },
+ "ecc8f3e5-0ffa-4bbb-be06-b20da6c5fa45": {
+  "back": -2.65,
+  "name": "Thompson Valley",
+  "rating": -10.481
+ },
+ "f0056773-b1d6-4745-b718-d95bf93e79c0": {
+  "name": "Battle Mountain",
+  "rating": -3.306
+ },
+ "f05f1b10-f0fd-4470-8dd6-dd8e02438a68": {
+  "back": 1.78,
+  "name": "Weld Central",
+  "rating": 6.318
+ },
+ "f0a7d8d9-ed57-4fb9-8225-d75a7c25768f": {
+  "back": 0.1,
+  "name": "Smoky Hill",
+  "rating": -3.028
+ },
+ "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d": {
+  "back": 1.16,
+  "name": "Air Academy",
+  "rating": -0.54
+ },
+ "f357c5a0-ff74-4e44-b3ab-2beb9df9e2da": {
+  "back": -0.05,
+  "name": "Otis",
+  "rating": -4.42
+ },
+ "f3e3af9b-7d82-4bb1-95a6-05118a0d2442": {
+  "back": 0.93,
+  "name": "Merino",
+  "rating": 5.299
+ },
+ "f4169033-cb3b-4de3-89d6-ccb65f28cbcc": {
+  "back": -4.55,
+  "name": "Center",
+  "rating": -28.021
+ },
+ "f593737a-134a-4c94-8360-78b59e9915e4": {
+  "back": 2.08,
+  "name": "Mountain Vista",
+  "rating": 20.444
+ },
+ "f65a891f-44c2-4e99-9cbe-38ba58674134": {
+  "name": "Limon",
+  "rating": 6.508
+ },
+ "f9e97af5-5eca-409a-95e4-078dcf85f684": {
+  "name": "Denver Academy",
+  "rating": -21.891
+ },
+ "fbf54026-b6cc-41c1-ab0d-fb58d237846a": {
+  "back": 4.68,
+  "name": "Holy Family",
+  "rating": 24.238
+ },
+ "fc61d1ec-fc03-4746-bf15-5ee97266f252": {
+  "back": -1.74,
+  "name": "Simla",
+  "rating": -6.478
+ },
+ "fd710ff8-2aa5-458a-bddd-26d93a12fcd6": {
+  "back": -1.02,
+  "name": "Byers",
+  "rating": -8.703
+ },
+ "fe288624-de4e-4378-96d2-7dec49472efa": {
+  "back": -1.31,
+  "name": "Lyons",
+  "rating": -0.992
+ },
+ "fe7111c3-ab5c-4268-bfc1-954645f6979a": {
+  "back": 2.4,
+  "name": "Evergreen",
+  "rating": 13.056
+ },
+ "ff305552-aa76-46d0-b745-77bd214d5326": {
+  "name": "Brush",
+  "rating": 3.401
+ },
+ "ff460529-7a6f-407c-a50c-f113563a2420": {
+  "name": "Adams City",
+  "rating": -7.479
+ },
+ "fff45abb-61d8-4dcf-a567-4ad9c49176f0": {
+  "back": 0.15,
+  "name": "Highland",
+  "rating": -6.11
+ }
+}
