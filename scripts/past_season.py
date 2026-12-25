@@ -42,8 +42,9 @@ def main():
         if not rl.get("rankings") or len(listed) >= (rl.get("totalCount") or 0):
             break
         page += 1
+    # an old-style /local/ link means MaxPreps no longer has the page; the team's opponents still list its games
     with ThreadPoolExecutor(3) as ex:
-        pages = dict(zip(listed, ex.map(lambda kv: cached(kv[0], kv[1]["teamLink"]), listed.items())))
+        pages = dict(zip(listed, ex.map(lambda kv: "" if "/local/" in kv[1]["teamLink"] else cached(kv[0], kv[1]["teamLink"]), listed.items())))
 
     teams, league_ids, no_class = {}, {}, []
     for sid, r in listed.items():
@@ -73,9 +74,14 @@ def main():
         for tr in ROW_RE.findall(pages[sid]):
             cid, url = one(r"\?c=([0-9a-f-]{36})", tr), one(r'href="([^"]*/game/[^"]*)"', tr)
             dm = re.search(r"/(\d+)-(\d+)-(\d{4})/", url)
+            dm = dm and (dm[3], dm[1], dm[2])
+            if not cid:                       # a game against a team with an old-style page: no year in the link
+                cid, url = one(r"contestid=([0-9a-f-]{36})", tr), one(r'href="(/local/contest/[^"]*)"', tr)
+                md = re.search(r'aria-label="(\d+)/(\d+) ', tr)
+                dm = md and (int(SEASON[:4]) + (int(md[1]) < 7), md[1], md[2])
             if not cid or not dm:
                 continue
-            date = f"{dm.group(3)}-{int(dm.group(1)):02d}-{int(dm.group(2)):02d}"
+            date = f"{dm[0]}-{int(dm[1]):02d}-{int(dm[2]):02d}"
             if not START <= date <= END:
                 continue
             opath = one(r'OpponentLink[^>]*href="([^"]*)"', tr)
@@ -90,8 +96,8 @@ def main():
             g["opp"][sid] = (osid, raw.replace("*", "").strip(), "***" in raw)
             if sm:
                 hi, lo = sorted((int(sm.group(1)), int(sm.group(2))), reverse=True)
-                if hi == lo and res in ("W", "L") and re.search(r"\(FF\)|forfeit", tr, re.I):
-                    hi, lo = 2, 0             # a forfeit entered as 0-0: use the official 2-0 so the winner gets the win
+                if hi == lo and res in ("W", "L") and (hi == 0 or re.search(r"\(FF\)|forfeit", tr, re.I)):
+                    hi, lo, g["ff"] = 2, 0, True    # a forfeit entered as 0-0: use the official 2-0 so the winner gets the win
                 sc = {sid: lo, osid: hi} if res == "L" else {sid: hi, osid: lo}
                 if g["score"] and g["score"] != sc:
                     odd.append(cid)
