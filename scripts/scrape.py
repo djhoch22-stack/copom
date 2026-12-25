@@ -141,6 +141,9 @@ def main():
     if SEASON == config.SEASON:
         print("teams…", file=sys.stderr)
         teams = scrape_teams()
+        if config.BASEBALL:          # MaxPreps lists schools without a team; keep the ones with games
+            playing = {g[s]["sid"] for g in games.values() for s in ("away", "home")}
+            teams = {i: t for i, t in teams.items() if i in playing}
         print(f"{len(teams)} teams, {sum(1 for t in teams.values() if t['league'])} with league", file=sys.stderr)
         json.dump(teams, open(os.path.join(DATA, "teams.json"), "w"), indent=1)
 

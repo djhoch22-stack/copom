@@ -78,6 +78,23 @@ jobs:
           TZ: America/Denver
         run: |
           for g in boys girls; do COPOM_GENDER=$g python3 scripts/compare.py || echo "compare ($g) failed; skipped"; done
+      - name: Baseball (March 1 to June 6; a failure here never holds up basketball)
+        id: baseball
+        continue-on-error: true
+        env:
+          TZ: America/Denver
+          COPOM_GENDER: baseball
+        run: |
+          today=$(date +%F)
+          if [[ "$today" < "2027-03-01" || "$today" > "2027-06-06" ]]; then echo "out of season; skip"; exit 0; fi
+          python3 scripts/scrape.py 2026-27
+          if [ "${{ inputs.full || github.event.schedule == '7 13 * * *' }}" = "true" ]; then
+            python3 scripts/sites.py
+            python3 scripts/outside.py
+            if [ "${{ inputs.tune }}" = "true" ] || [ "$(date +%u)" = "1" ]; then python3 scripts/tune.py; fi
+          fi
+          python3 scripts/model.py
+          python3 scripts/pitchers.py
       - name: Commit if changed
         run: |
           # Commit as the repo owner (GitHub's private noreply address): Vercel's free plan blocks
@@ -96,3 +113,6 @@ jobs:
             sleep 10
           done
           exit 1
+      - name: Report a baseball failure (after everything else is saved)
+        if: ${{ steps.baseball.outcome == 'failure' }}
+        run: echo "The baseball step failed; see its log above."; exit 1

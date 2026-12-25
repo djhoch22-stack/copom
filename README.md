@@ -13,10 +13,13 @@ Update: `./update.sh` (`./update.sh --tune` to re-tune too; GitHub Actions tunes
 
 ## Baseball
 
-`COPOM_GENDER=baseball` runs the same scripts for boys baseball (`data/baseball/`, `site/data/baseball/`, pages under `/baseball`). Differences: scores are rated on a square-root scale (see `core.py`), home advantage is tuned from wins, and there are no possessions, bracket odds or Packard comparison. `scripts/pitchers.py` (run after `model.py`) reads each game's stats page and writes `pitchers.json` for the starting-pitcher picker on the matchup page; saved projections don't use starters.
+`COPOM_GENDER=baseball` runs the same scripts for boys baseball (`data/baseball/`, `site/data/baseball/`, pages under `/baseball`). Differences: scores are rated on a square-root scale (see `core.py`), home advantage is tuned from wins, and there are no possessions, bracket odds or Packard comparison. `scripts/pitchers.py` (run after `model.py`) reads each game's stats page and writes `pitchers.json` and `lineups.json` for the starting-pitcher and lineup pickers on the matchup page; saved projections don't use them.
 
-- Finished season (2026, shown until 2027 games start): `past_season.py` → `prior.py` → `outside.py` → `tune.py` → `backfill.py` → `model.py` → `pitchers.py`
-- Live season (from March 2027): set `SEASON` for baseball to `"2026-27"` in `config.py`, run `prior.py` once and delete `data/baseball/proj_history.json`, then `scrape.py` → `sites.py` → `outside.py` → `tune.py` → `model.py` → `pitchers.py` on each update. **Not in the GitHub Actions workflow yet.**
+- Live season (2027): GitHub Actions updates it on every run from March 1 to June 6, 2027 (the "Baseball" step in `update.yml`), and re-tunes it on Mondays. The site switches `/baseball/` to it on March 1 (`BASEBALL_OPENS` in `site/app.js`). Until then `/baseball/` shows 2026.
+- Finished seasons sit in `data/baseball/<season>/` and `site/data/baseball/<season>/`: `past_season.py` → `prior.py` → `outside.py` → `tune.py` → `backfill.py` → `model.py` → `pitchers.py`
+- Next season (2028): add its season and class ids to `config.py`, move the 2027 files into `2026-27/` folders, change `CURRENT`, `LIVE`, `BASEBALL_OPENS` and the dates in `update.yml`, run `prior.py` once, and copy last season's `params.json` in as the starting settings.
+
+`scripts/winchance_test.py` (basketball) checks whether win chances are too cautious once teams have 8+ games. It changes nothing.
 
 ## Past seasons
 

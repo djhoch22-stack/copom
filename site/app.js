@@ -9,13 +9,15 @@
   var CLASSES = BB ? ["5A", "4A", "3A", "2A", "1A"] : ["6A", "5A", "4A", "3A", "2A", "1A"];
   var SECT = BB ? "baseball" : GIRLS ? "girls" : "boys";
   // newest first; the first one is the section's home. Add a season here once its data folder exists.
-  var SEASONS = { boys: ["2026-27", "2025-26", "2024-25"], girls: ["2026-27", "2025-26", "2024-25"], baseball: ["2025-26"] };
+  var SEASONS = { boys: ["2026-27", "2025-26", "2024-25"], girls: ["2026-27", "2025-26", "2024-25"], baseball: ["2025-26", "2024-25", "2022-23", "2021-22"] };
+  var LIVE = "2026-27", BASEBALL_OPENS = "2027-03-01";  // the live season's data sits in the section's main folder; finished ones in <season>/
+  if (iso(new Date()) >= BASEBALL_OPENS) SEASONS.baseball.unshift(LIVE);          // until then /baseball/ shows the last finished season
   var asked = (location.pathname.match(/\/(\d{4}-\d{2})(\/|$)/) || [])[1];
   var PAST = SEASONS[SECT].indexOf(asked) > 0 ? asked : "";      // an archived season is showing
   function base(sect, season) { return (sect === "boys" ? "" : "/" + sect) + (SEASONS[sect].indexOf(season) > 0 ? "/" + season : ""); }
   function seasonLabel(sect, s) { return sect === "baseball" ? "20" + s.slice(5) : s.replace("-", "–"); }   // baseball is a spring sport: 2025-26 = 2026
   var P = base(SECT, PAST);                            // URL prefix for this section's pages
-  var DATA = "/data" + P + "/";
+  var SHOWN = PAST || SEASONS[SECT][0], DATA = "/data" + base(SECT, "") + (SHOWN === LIVE ? "" : "/" + SHOWN) + "/";
   var SPORT = BB ? "baseball" : "basketball", LABEL = BB ? "Varsity baseball" : (GIRLS ? "Girls" : "Boys") + " varsity basketball";
   var UNITS = BB ? "runs" : "points", SITEWORD = BB ? "field" : "floor";
   function season() { return seasonLabel(SECT, D.meta.season); }
@@ -78,12 +80,100 @@
       "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",  // 3A University
       "d2f9099d-71dc-4d11-a6f9-51ae89924180",  // 2A Forge Christian
       "50bf4dd3-23fd-4224-a5d2-0f210e872884"   // 1A Flatirons Academy
+    ],
+    "baseball/2024-25": [
+      "c5b0553b-97b2-480b-9e86-6c8f591a04f6",
+      "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b",
+      "361e978c-7308-4786-bc31-6d1b5102cc1b",
+      "d2f9099d-71dc-4d11-a6f9-51ae89924180",
+      "0cd0a830-fa27-4319-a234-f044e298526e"
+    ],
+    "baseball/2022-23": [
+      "84cca0c4-525c-4db8-bf1f-e1647ab540c2",
+      "7c49b7e0-0e59-47db-ba29-127d1676aa25",
+      "a7dc1163-695f-4a68-8049-ef8bd630c21b",
+      "e3e39402-889b-48ae-8d52-8dfe48d07e7c",
+      "140b4d76-5705-4404-874b-285e01cda680"
+    ],
+    "baseball/2021-22": [
+      "e7b8ecd0-c030-4884-a63a-4fe4ff55b783",
+      "b546dc91-9e87-490c-888f-53ffb790475e",
+      "a7dc1163-695f-4a68-8049-ef8bd630c21b",
+      "f65a891f-44c2-4e99-9cbe-38ba58674134",
+      "f3e3af9b-7d82-4bb1-95a6-05118a0d2442"
     ]
   };
-  function champ(id) {                     // trophy shown after a state champion's name
-    if ((CHAMPS[SECT + "/" + D.meta.season] || []).indexOf(id) < 0) return "";
-    var tip = "20" + D.meta.season.slice(5) + " " + T[id].cls + " state champion";
-    return ' <span class="champ" role="img" aria-label="' + tip + '" title="' + tip + '">🏆</span>';
+  // State runners-up (silver trophy), same layout.
+  var RUNNERS = {
+    "boys/2025-26": [
+      "9c2ddb14-73fb-4d93-a72a-edafd7305932",  // 6A Ralston Valley
+      "58d3f76e-6759-44d4-81b6-618acf95086c",  // 5A Silver Creek
+      "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",  // 4A University
+      "d2f9099d-71dc-4d11-a6f9-51ae89924180",  // 3A Forge Christian
+      "f65a891f-44c2-4e99-9cbe-38ba58674134",  // 2A Limon
+      "8366109f-c3a4-48fc-95f6-b7ac13682546"   // 1A Cheyenne Wells
+    ],
+    "boys/2024-25": [
+      "84cca0c4-525c-4db8-bf1f-e1647ab540c2",  // 6A Valor Christian
+      "45abcf6b-c2a7-4506-807c-bf4c91571571",  // 5A Green Mountain
+      "39d045c4-e9d3-4481-9dcb-de5bf3e30eb1",  // 4A Colorado Academy
+      "1ee87b1e-5f95-4c75-93b2-bf2d4da1123b",  // 3A Strasburg
+      "e4554552-3a57-43cd-ba07-809c58d05e3f",  // 2A Crowley County
+      "50bf4dd3-23fd-4224-a5d2-0f210e872884"   // 1A Flatirons Academy
+    ],
+    "girls/2025-26": [
+      "5692308f-6390-46e8-aea4-7ed60acd84b1",  // 6A Northfield
+      "45abcf6b-c2a7-4506-807c-bf4c91571571",  // 5A Green Mountain
+      "aaa035d1-2aca-477c-8b67-2bf63aa1307c",  // 4A Kent Denver
+      "b319bf22-54d9-464c-b756-f622e68000e9",  // 3A Yuma
+      "f3e3af9b-7d82-4bb1-95a6-05118a0d2442",  // 2A Merino
+      "f1576c33-7ec2-472c-9f3f-350e260f9a29"   // 1A Flagler
+    ],
+    "girls/2024-25": [
+      "2c26ccdf-2d85-4f23-bab9-990a68677be8",  // 6A Legend
+      "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d",  // 5A Air Academy
+      "821b5e42-b848-4d97-a193-ca8eea4873c0",  // 4A Delta
+      "e3e39402-889b-48ae-8d52-8dfe48d07e7c",  // 3A Denver Christian
+      "15008d05-c55e-4b9a-837d-93733ee4036a",  // 2A Sedgwick County
+      "3f9ae016-01e0-46ad-9cbc-9fa56908f3b9"   // 1A Idalia
+    ],
+    "baseball/2025-26": [
+      "e9a1a770-a960-4dc8-a602-30a6844b9e19",  // 5A Arvada West
+      "c74faed9-428d-42ef-ba10-5b1586e37620",  // 4A Falcon
+      "0efc3aac-4b5a-49c4-a219-c7aa78250d14",  // 3A D'Evelyn
+      "aff0ae97-7ab5-4326-8018-dc21cfcc7d38",  // 2A Monte Vista
+      "0cd0a830-fa27-4319-a234-f044e298526e"   // 1A Akron
+    ],
+    "baseball/2024-25": [
+      "b45846c2-dd22-46b4-b1d9-0d30642bb469",  // 5A Regis Jesuit
+      "983a699f-d569-4ca2-a82b-26ea72197bb8",  // 4A Cheyenne Mountain
+      "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",  // 3A University
+      "e3e39402-889b-48ae-8d52-8dfe48d07e7c",  // 2A Denver Christian
+      "50bf4dd3-23fd-4224-a5d2-0f210e872884"   // 1A Flatirons Academy
+    ],
+    "baseball/2022-23": [
+      "9f3f1334-5695-4e1c-af1e-03126b42803f",  // 5A Cherokee Trail
+      "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b",  // 4A Golden
+      "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",  // 3A University
+      "f65a891f-44c2-4e99-9cbe-38ba58674134",  // 2A Limon
+      "50bf4dd3-23fd-4224-a5d2-0f210e872884"   // 1A Flatirons Academy
+    ],
+    "baseball/2021-22": [
+      "49540692-4da9-4a2e-8d54-d80628ac50c5",  // 5A Legacy
+      "983a699f-d569-4ca2-a82b-26ea72197bb8",  // 4A Cheyenne Mountain
+      "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",  // 3A University
+      "2032d409-e130-4e24-9c6a-0119c963273c",  // 2A St. Mary's
+      "402e30c8-eb1c-483f-a852-e87a55d4175f"   // 1A Holly
+    ]
+  };
+  function finish(id) {                    // "2026 5A state champion" / "... state runner-up", or "" for everyone else
+    var k = SECT + "/" + D.meta.season, won = (CHAMPS[k] || []).indexOf(id) >= 0;
+    return won || (RUNNERS[k] || []).indexOf(id) >= 0 ? "20" + D.meta.season.slice(5) + " " + T[id].cls + " state " + (won ? "champion" : "runner-up") : "";
+  }
+  function champ(id) {                     // gold trophy after a state champion's name, silver after the runner-up's
+    var tip = finish(id);
+    if (!tip) return "";
+    return ' <span class="champ' + (/champion$/.test(tip) ? "" : " second") + '" role="img" aria-label="' + tip + '" title="' + tip + '">🏆</span>';
   }
   function teamLink(id, name) {
     return id && T[id] ? '<a href="' + P + '/?team=' + id + '" data-nav>' + esc(T[id].name) + "</a>" + champ(id) : esc(name);
@@ -108,13 +198,13 @@
     return 0.5 * (1 + (z >= 0 ? y : -y));
   }
   function toRuns(x) { var m = D.meta; x = Math.max(x, 0); return (x * x + m.runV) / (m.runK * m.runK) - m.runC; }   // mirrors core.to_runs
-  // he / ae: how much the home / away starting pitcher lowers the other team's score (baseball, square-root run scale)
-  function project(hid, aid, neutral, he, ae) {
+  // he / ae: runs taken off the other team by the home / away starting pitcher; hl / al: runs added by a lineup change (baseball, square-root run scale)
+  function project(hid, aid, neutral, he, ae, hl, al) {
     var m = D.meta, hc = neutral ? 0 : m.hca;
     var hp = m.mu + m.O[hid] - m.D[aid] + hc / 2, ap = m.mu + m.O[aid] - m.D[hid] - hc / 2;
     if (m.eff) { var poss = m.t0 + m.T[hid] + m.T[aid]; hp *= poss / 100; ap *= poss / 100; }
     if (m.totalShrink != null) { var tot = m.avgTotal + m.totalShrink * (hp + ap - m.avgTotal), mar = hp - ap; hp = (tot + mar) / 2; ap = (tot - mar) / 2; }
-    hp -= ae || 0; ap -= he || 0;
+    hp += (hl || 0) - (ae || 0); ap += (al || 0) - (he || 0);
     var margin = hp - ap, p = ncdf(margin / m.sigma);
     if (BB) { hp = toRuns(hp); ap = toRuns(ap); margin = hp - ap; }
     var hs = Math.round(hp), as = Math.round(ap);
@@ -299,7 +389,7 @@
     var tile = function (k, v, r) { return '<div class="tile"><div class="k">' + k + '</div><div class="v">' + v + '</div><div class="r">' + (r || "&nbsp;") + "</div></div>"; };
     main.innerHTML =
       '<p class="kicker"><a href="' + P + '/" data-nav>Rankings</a> · ' + esc(t.league || "Class " + t.cls) + "</p>" +
-      '<div class="team-head">' + logo(t) + "<div><h1>" + esc(t.name) + champ(t.id) + '</h1><div class="meta"><span class="cls">' + t.cls + "</span> &nbsp;#" + t.rank + " in Colorado · #" + t.crank + " of " + clsCount + " in " + t.cls + (champ(t.id) ? " · <b>20" + D.meta.season.slice(5) + " " + t.cls + " state champion</b>" : "") +
+      '<div class="team-head">' + logo(t) + "<div><h1>" + esc(t.name) + champ(t.id) + '</h1><div class="meta"><span class="cls">' + t.cls + "</span> &nbsp;#" + t.rank + " in Colorado · #" + t.crank + " of " + clsCount + " in " + t.cls + (champ(t.id) ? " · <b>" + finish(t.id) + "</b>" : "") +
       (t.link ? ' · <a href="' + esc(t.link) + '" target="_blank" rel="noopener">MaxPreps</a>' : "") + "</div></div></div>" +
       (prov(t) ? '<div class="note"><b>Provisional.</b> ' + esc(t.name) + " has " + t.n + " rated game" + (t.n === 1 ? "" : "s") + "; its rating still leans on last season (prior " + sgn(t.prior) + ").</div>" : "") +
       '<div class="tiles">' +
@@ -403,7 +493,8 @@
   }
 
   /* ---- starting pitchers (baseball matchups) ---- */
-  var PITCH = null;                 // {team id: [pitcher]}, loaded the first time the matchup page opens
+  var PITCH = null, BATS = null;    // {team id: [pitcher]} and {w: runs per unit, t: {team id: [hitter]}}, loaded the first time the matchup page opens
+  function avg3(x) { return x == null || isNaN(x) ? "—" : x.toFixed(3).replace(/^0/, ""); }
   function dayAdd(d, n) { var x = new Date(d + "T12:00:00Z"); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); }
   function mdy(d) { return new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }); }
   function restDays(p) { return p >= 86 ? 3 : p >= 61 ? 2 : p >= 36 ? 1 : 0; }      // CHSAA varsity table
@@ -432,7 +523,8 @@
       '<div><label for="th">Home / team 2</label><select id="th"><option value="">Select a team…</option>' + opts + '</select></div></div>' +
       (BB ? '<div class="mu-pick mu-sp" id="sp" hidden><div><label for="pa">Starting pitcher, team 1</label><select id="pa"></select><p class="meta" id="pai"></p></div>' +
         '<div><label for="pd">Game date</label><input type="date" id="pd"></div>' +
-        '<div><label for="ph">Starting pitcher, team 2</label><select id="ph"></select><p class="meta" id="phi"></p></div></div>' : "") +
+        '<div><label for="ph">Starting pitcher, team 2</label><select id="ph"></select><p class="meta" id="phi"></p></div></div>' +
+        '<div class="mu-lu" id="lu" hidden><details id="la"><summary></summary><div class="lu-list"></div></details><details id="lh"><summary></summary><div class="lu-list"></div></details></div>' : "") +
       '<div class="mu-out" id="mo"></div></div>';
     var ta = document.getElementById("ta"), th = document.getElementById("th"), site = document.getElementById("site");
     ta.value = p.get("a") && T[p.get("a")] ? p.get("a") : "";
@@ -442,6 +534,39 @@
     if (sp) {
       sp.d.value = /^\d{4}-\d{2}-\d{2}$/.test(p.get("d") || "") ? p.get("d") : D.meta.asof;
       if (!PITCH) fetch(DATA + "pitchers.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (x) { PITCH = x; if (document.getElementById("pa") === sp.a) draw(); });
+      if (!BATS) fetch(DATA + "lineups.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (x) { BATS = x.t ? x : { w: 0, t: {} }; if (document.getElementById("pa") === sp.a) draw(); });
+      ["a", "h"].forEach(function (k) {        // lineup check boxes: remember who was switched in or out
+        var box = document.getElementById("l" + k);
+        box.addEventListener("change", function (e) { var i = e.target.value, w = lu[k].flip, at = w.indexOf(i); if (at < 0) w.push(i); else w.splice(at, 1); draw(); });
+        box.addEventListener("click", function (e) { if (e.target.closest("button")) { lu[k].flip = []; draw(); } });
+      });
+    }
+    // lineups: the usual nine unless changed. flip = hitters switched in or out, kept in the link
+    var lu = { a: { flip: (p.get("la") || "").split(".").filter(Boolean) }, h: { flip: (p.get("lh") || "").split(".").filter(Boolean) } };
+    function lineups(A, H) {
+      var wrap = document.getElementById("lu"), out = {};
+      wrap.hidden = !(BATS && A && H && A !== H && (BATS.t[A.id] || BATS.t[H.id]));
+      if (!BATS) return out;
+      [["a", A], ["h", H]].forEach(function (x) {
+        var k = x[0], t = x[1], box = document.getElementById("l" + k), list = (t && BATS.t[t.id]) || [], L = lu[k];
+        if (L.team && L.team !== (t && t.id)) L.flip = [];
+        L.flip = L.flip.filter(function (i) { return list.some(function (b) { return b.id === i; }); });
+        var on = list.filter(function (b) { return !!b.u !== (L.flip.indexOf(b.id) >= 0); });
+        if (t && L.team !== t.id) box.querySelector(".lu-list").innerHTML = '<p class="meta"></p>' + list.map(function (b) {
+          return '<label><input type="checkbox" value="' + b.id + '"><span>' + esc(b.n) + '</span><span class="meta">' + avg3(b.h / b.ab) + " avg · " + avg3((b.h + b.bb) / (b.ab + b.bb + b.sf)) + " OBP · " + b.pa + " PA</span></label>";
+        }).join("") + '<button type="button">Back to the usual lineup</button>';
+        L.team = t && t.id;
+        box.hidden = !list.length;
+        if (!list.length) return;
+        Array.prototype.forEach.call(box.querySelectorAll("input"), function (c) { c.checked = on.some(function (b) { return b.id === c.value; }); });
+        var n = on.length, e = 0;
+        list.forEach(function (b) { e += (on.indexOf(b) >= 0 ? b.r : 0) - (b.u ? b.r : 0); });
+        box.querySelector("summary").innerHTML = "Lineup, " + esc(t.name) + ': <b class="' + (n === 9 ? "" : "rest-bad") + '">' + (n !== 9 ? n + " of 9 picked" : L.flip.length ? L.flip.length / 2 + (L.flip.length === 2 ? " change" : " changes") : "usual nine") + "</b>";
+        box.querySelector(".lu-list .meta").textContent = n === 9 ? "Uncheck a hitter, then check the replacement." : n < 9 ? "Pick " + (9 - n) + " more. Until then the usual nine is used." : "Take out " + (n - 9) + ". Until then the usual nine is used.";
+        box.querySelector("button").hidden = !L.flip.length;
+        out[k] = { flip: L.flip, e: n === 9 ? BATS.w * e / 9 : 0, changed: n === 9 && L.flip.length > 0 };
+      });
+      return out;
     }
     function pickers(A, H) {                 // fill the pitcher menus; returns the chosen pitchers
       var box = document.getElementById("sp"), out = {};
@@ -467,11 +592,15 @@
       history.replaceState(null, "", P + "/?view=matchups" + (A ? "&a=" + A.id : "") + (H ? "&h=" + H.id : "") + (A || H ? "&site=" + s : ""));
       var pk = sp ? pickers(A, H) : {};
       if (pk.a || pk.h) history.replaceState(null, "", location.pathname + location.search + (pk.a ? "&pa=" + pk.a.id : "") + (pk.h ? "&ph=" + pk.h.id : "") + "&d=" + sp.d.value);
+      var lk = sp ? lineups(A, H) : {};
+      if (sp && !BATS) lk = { a: { flip: lu.a.flip }, h: { flip: lu.h.flip } };       // still loading: keep the link's changes
+      ["a", "h"].forEach(function (k) { if (lk[k] && lk[k].flip.length) history.replaceState(null, "", location.pathname + location.search + "&l" + k + "=" + lk[k].flip.join(".")); });
       if (!A || !H) { document.getElementById("mo").innerHTML = '<p class="empty">Choose ' + (!A && !H ? "two teams" : "a second team") + " to see the projection.</p>"; return; }
       if (A === H) { document.getElementById("mo").innerHTML = '<p class="empty">Pick two different teams.</p>'; return; }
       var ea = pk.a ? pk.a.e : 0, eh = pk.h ? pk.h.e : 0;
-      function run(x, y) { return s === "a" ? project(A.id, H.id, false, x, y) : project(H.id, A.id, s === "n", y, x); }
-      var r = run(ea, eh), r0 = pk.a || pk.h ? run(0, 0) : null;
+      var la = lk.a && lk.a.e || 0, lh = lk.h && lk.h.e || 0, swapped = (lk.a && lk.a.changed) || (lk.h && lk.h.changed);
+      function run(x, y, u, v) { return s === "a" ? project(A.id, H.id, false, x, y, u, v) : project(H.id, A.id, s === "n", y, x, v, u); }
+      var r = run(ea, eh, la, lh), r0 = pk.a || pk.h || swapped ? run(0, 0, 0, 0) : null;
       var pa = s === "a" ? r.hp : 1 - r.hp, sa = s === "a" ? r.hs : r.as, sh = s === "a" ? r.as : r.hs;
       var cmp = [["NetRtg", "em", -1, sgn], ["ORtg", "o", -1, f1], ["DRtg", "d", 1, f1], ["SOS", "sos", -1, sgn], ["Record", null]];
       document.getElementById("mo").innerHTML =
@@ -482,7 +611,7 @@
           var x = A[c[1]], y = H[c[1]], bx = x != null && y != null && c[2] * (x - y) < 0, by = x != null && y != null && c[2] * (y - x) < 0;
           return '<tr><td class="' + (bx ? "better" : "") + '">' + c[3](x) + '</td><td class="k">' + c[0] + '</td><td class="' + (by ? "better" : "") + '">' + c[3](y) + "</td></tr>";
         }).join("") + "</tbody></table>" +
-        (r0 ? '<p class="meta">With these starters, <b>' + esc(A.name) + "</b> has a <b>" + odds(pa) + "</b> chance, compared with " + odds(s === "a" ? r0.hp : 1 - r0.hp) + " using team ratings alone.</p>" : "") +
+        (r0 ? '<p class="meta">With ' + (swapped ? (pk.a || pk.h ? "these starters and lineups" : "these lineups") : "these starters") + ", <b>" + esc(A.name) + "</b> has a <b>" + odds(pa) + "</b> chance, compared with " + odds(s === "a" ? r0.hp : 1 - r0.hp) + " using team ratings alone.</p>" : "") +
         '<p class="meta">Projected margin ' + Math.abs(r.m).toFixed(1) + " " + UNITS + ". About two-thirds of games finish within " + Math.round(BB ? D.meta.sdRuns || 7 : D.meta.sigma) + " " + UNITS + " of the projected margin.</p>" +
         (r.rr != null ? '<p class="meta">Chance the game ends by run rule: <b>' + pct(r.rr) + "</b> (20 runs after 3 innings, 15 after 4, 10 after 5).</p>" : "");
     }
@@ -505,12 +634,15 @@
       "<p>A projected score combines both teams’ ratings with home-field advantage, which is small: about a <b>" + Math.round(100 * ncdf(m.hca / m.sigma)) + "%</b> win chance between equal teams. Win chances use the projected margin and how far real results land from it (two-thirds of games finish within about " + Math.round(m.sdRuns || 7) + " runs).</p>" +
       (m.rr ? "<p><b>Run rule.</b> Colorado games end early at 20 runs after 3 innings, 15 after 4 or 10 after 5, and " + pct(m.rrShare) + " of projected games finished 10 or more runs apart. The matchup page shows that chance for any two teams, based on the projected margin and total runs. Final scores already include shortened games, so projected scores do too.</p>" : "") +
       "<h2>Starting pitchers</h2>" +
-      "<p>Saved projections and the scoreboard use team ratings alone, because starters aren’t announced ahead of time. On the matchup page you can pick each team’s starter. A pitcher is rated on strikeouts, walks and hit batters per batter faced, adjusted for the lineups he faced and compared with the rest of his own staff. Pitchers with few innings are pulled close to their team’s average. A better starter lowers the other team’s projected runs.</p>" +
+      "<p>Saved projections and the scoreboard use team ratings alone, because starters and lineups aren’t announced ahead of time. On the matchup page you can pick each team’s starter. A pitcher is rated on strikeouts, walks and hit batters per batter faced, adjusted for the lineups he faced and compared with the rest of his own staff. Pitchers with few innings are pulled close to their team’s average. A better starter lowers the other team’s projected runs.</p>" +
       "<p>When this was tested on 1,221 games from April 15, 2026 on, knowing the starters raised correct picks from 77.5% to 78.5%. It usually moves a win chance by about 2 points, more when one team has a clear ace. MaxPreps rarely marks who started, so the number of starts is an estimate: the pitcher who threw the most pitches gets the start.</p>" +
       "<p>Rest follows the CHSAA varsity table (2023–24 bulletin): 86–110 pitches need 3 days, 61–85 need 2, 36–60 need 1, and 35 or fewer need none, with a day off after pitching two days in a row. Pitch counts are what schools entered on MaxPreps, so check with the team before relying on them.</p>" +
+      "<h2>Lineups</h2>" +
+      "<p>The matchup page also starts each team with its usual nine: the hitters with the most plate appearances over its last 10 games. Switch hitters in and out to see the effect. Each hitter is rated on hits, extra bases, walks and hit by pitches per plate appearance. Hitters with few plate appearances are pulled toward what players with that much playing time usually do, which for subs is well below the team’s average.</p>" +
+      "<p>Expect small changes. Across 7,489 games from 2022, 2023, 2025 and 2026, teams missing regulars did score less, but losing the best hitter to a sub costs only about 0.4 runs a game, and knowing the lineups barely changed how often the favorite was right (77.6% to 77.7%). Batting order and fielding aren’t included.</p>" +
       "<h2>How accurate it is</h2>" +
       "<p>Each " + esc(season()) + " projection was made using only games played before that day." + (m.gradedAll ? " Across all " + m.gradedAll + " projected games the favorite won <b>" + pct(m.correctAll / m.gradedAll) + "</b>. When both teams had " + m.minGames + "+ rated games, it won " + pct(m.correct / m.graded) + " of " + m.graded + "." : "") + "</p>" +
-      (t ? "<p>The model’s settings were chosen by replaying the season day by day and keeping what predicted best. Because they were picked on this same season, expect next season’s accuracy to be a little lower.</p>" : "") +
+      (t && SHOWN === LIVE ? "<p>The settings started from the ones that predicted 2022, 2023, 2025 and 2026 best. Every Monday, once enough games are in, the model replays this season day by day and switches only if other settings would have predicted clearly better.</p>" : t ? "<p>The model’s settings were chosen by replaying the season day by day and keeping what predicted best. Because they were picked on this same season, expect next season’s accuracy to be a little lower.</p>" : "") +
       "<h2>Data</h2>" +
       "<p>Schedules, scores, classes and leagues come from public MaxPreps pages. Missing or wrong scores should be fixed on MaxPreps by the school.</p></div>";
   }
