@@ -24030,96 +24030,6 @@
   }
  },
  {
-  "id": "1b3b5834-54d8-4daa-adeb-aac43187c9f6",
-  "date": "2027-01-02",
-  "state": "pregame",
-  "details": "2:30p",
-  "url": "https://www.maxpreps.com/co/basketball/game/chatfield-littleton-vs-cherry-creek-greenwood-village/1-2-2027/?c=1b3b5834-54d8-4daa-adeb-aac43187c9f6",
-  "interstate": false,
-  "away": {
-   "sid": "2827c0df-5e4f-477c-89d1-aa83ebae3fb1",
-   "name": "Chatfield",
-   "score": null
-  },
-  "home": {
-   "sid": "c5b0553b-97b2-480b-9e86-6c8f591a04f6",
-   "name": "Cherry Creek",
-   "score": null
-  }
- },
- {
-  "id": "20a5eb6e-408e-4deb-a26a-1df8c4378ec2",
-  "date": "2027-01-02",
-  "state": "pregame",
-  "details": "12:30p",
-  "url": "https://www.maxpreps.com/co/basketball/game/chaparral-parker-vs-horizon-thornton/1-2-2027/?c=20a5eb6e-408e-4deb-a26a-1df8c4378ec2",
-  "interstate": false,
-  "away": {
-   "sid": "5e89b8d7-695a-48de-9914-1f5de4af3f2f",
-   "name": "Chaparral",
-   "score": null
-  },
-  "home": {
-   "sid": "64e2299c-9afb-442d-a9b6-89c968861d16",
-   "name": "Horizon",
-   "score": null
-  }
- },
- {
-  "id": "24ef052f-0397-4675-ac0b-9572f3b46410",
-  "date": "2027-01-02",
-  "state": "pregame",
-  "details": "1p",
-  "url": "https://www.maxpreps.com/co/basketball/game/rocky-mountain-fort-collins-vs-severance/1-2-2027/?c=24ef052f-0397-4675-ac0b-9572f3b46410",
-  "interstate": false,
-  "away": {
-   "sid": "7c49b7e0-0e59-47db-ba29-127d1676aa25",
-   "name": "Severance",
-   "score": null
-  },
-  "home": {
-   "sid": "1f979532-8a7a-4067-ad3b-1470f47eb80f",
-   "name": "Rocky Mountain",
-   "score": null
-  }
- },
- {
-  "id": "2ed5a355-2507-4c5d-b029-802058ff87d9",
-  "date": "2027-01-02",
-  "state": "pregame",
-  "details": "2p",
-  "url": "https://www.maxpreps.com/co/basketball/game/eaglecrest-centennial-vs-mountain-vista-highlands-ranch/1-2-2027/?c=2ed5a355-2507-4c5d-b029-802058ff87d9",
-  "interstate": false,
-  "away": {
-   "sid": "f593737a-134a-4c94-8360-78b59e9915e4",
-   "name": "Mountain Vista",
-   "score": null
-  },
-  "home": {
-   "sid": "d63c2c97-a95a-43eb-9516-4eabaa7c67b0",
-   "name": "Eaglecrest",
-   "score": null
-  }
- },
- {
-  "id": "dbc568fc-dfa0-4acd-833c-85d91ef47fda",
-  "date": "2027-01-02",
-  "state": "pregame",
-  "details": "2:30p",
-  "url": "https://www.maxpreps.com/co/basketball/game/mullen-denver-vs-regis-jesuit-aurora/1-2-2027/?c=dbc568fc-dfa0-4acd-833c-85d91ef47fda",
-  "interstate": false,
-  "away": {
-   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
-   "name": "Regis Jesuit",
-   "score": null
-  },
-  "home": {
-   "sid": "25bae5ad-9d5c-4263-b771-3159c5eb79c3",
-   "name": "Mullen",
-   "score": null
-  }
- },
- {
   "id": "1e29e17f-1b6e-4171-8f9d-e181c304c00c",
   "date": "2027-01-04",
   "state": "pregame",
@@ -69998,6 +69908,96 @@
   "home": {
    "sid": "b97e0246-ee3b-4ca1-9ed8-7a9c9f16627d",
    "name": "Roaring Fork",
+   "score": null
+  }
+ },
+ {
+  "id": "1b3b5834-54d8-4daa-adeb-aac43187c9f6",
+  "date": "2027-03-15",
+  "state": "pregame",
+  "details": "2:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/chatfield-littleton-vs-cherry-creek-greenwood-village/1-2-2027/?c=1b3b5834-54d8-4daa-adeb-aac43187c9f6",
+  "interstate": false,
+  "away": {
+   "sid": "2827c0df-5e4f-477c-89d1-aa83ebae3fb1",
+   "name": "Chatfield",
+   "score": null
+  },
+  "home": {
+   "sid": "c5b0553b-97b2-480b-9e86-6c8f591a04f6",
+   "name": "Cherry Creek",
+   "score": null
+  }
+ },
+ {
+  "id": "20a5eb6e-408e-4deb-a26a-1df8c4378ec2",
+  "date": "2027-03-15",
+  "state": "pregame",
+  "details": "12:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/chaparral-parker-vs-horizon-thornton/1-2-2027/?c=20a5eb6e-408e-4deb-a26a-1df8c4378ec2",
+  "interstate": false,
+  "away": {
+   "sid": "5e89b8d7-695a-48de-9914-1f5de4af3f2f",
+   "name": "Chaparral",
+   "score": null
+  },
+  "home": {
+   "sid": "64e2299c-9afb-442d-a9b6-89c968861d16",
+   "name": "Horizon",
+   "score": null
+  }
+ },
+ {
+  "id": "24ef052f-0397-4675-ac0b-9572f3b46410",
+  "date": "2027-03-15",
+  "state": "pregame",
+  "details": "1p",
+  "url": "https://www.maxpreps.com/co/basketball/game/rocky-mountain-fort-collins-vs-severance/1-2-2027/?c=24ef052f-0397-4675-ac0b-9572f3b46410",
+  "interstate": false,
+  "away": {
+   "sid": "7c49b7e0-0e59-47db-ba29-127d1676aa25",
+   "name": "Severance",
+   "score": null
+  },
+  "home": {
+   "sid": "1f979532-8a7a-4067-ad3b-1470f47eb80f",
+   "name": "Rocky Mountain",
+   "score": null
+  }
+ },
+ {
+  "id": "2ed5a355-2507-4c5d-b029-802058ff87d9",
+  "date": "2027-03-15",
+  "state": "pregame",
+  "details": "2p",
+  "url": "https://www.maxpreps.com/co/basketball/game/eaglecrest-centennial-vs-mountain-vista-highlands-ranch/1-2-2027/?c=2ed5a355-2507-4c5d-b029-802058ff87d9",
+  "interstate": false,
+  "away": {
+   "sid": "f593737a-134a-4c94-8360-78b59e9915e4",
+   "name": "Mountain Vista",
+   "score": null
+  },
+  "home": {
+   "sid": "d63c2c97-a95a-43eb-9516-4eabaa7c67b0",
+   "name": "Eaglecrest",
+   "score": null
+  }
+ },
+ {
+  "id": "dbc568fc-dfa0-4acd-833c-85d91ef47fda",
+  "date": "2027-03-15",
+  "state": "pregame",
+  "details": "2:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/mullen-denver-vs-regis-jesuit-aurora/1-2-2027/?c=dbc568fc-dfa0-4acd-833c-85d91ef47fda",
+  "interstate": false,
+  "away": {
+   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
+   "name": "Regis Jesuit",
+   "score": null
+  },
+  "home": {
+   "sid": "25bae5ad-9d5c-4263-b771-3159c5eb79c3",
+   "name": "Mullen",
    "score": null
   }
  }
