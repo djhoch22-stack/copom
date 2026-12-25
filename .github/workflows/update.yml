@@ -78,7 +78,7 @@ jobs:
           TZ: America/Denver
         run: |
           for g in boys girls; do COPOM_GENDER=$g python3 scripts/compare.py || echo "compare ($g) failed; skipped"; done
-      - name: Baseball (once a day from January 1, every run March 1 to June 6; a failure here never holds up basketball)
+      - name: Baseball (once a day until March, every run March 1 to June 6; a failure here never holds up basketball)
         id: baseball
         continue-on-error: true
         env:
@@ -87,8 +87,8 @@ jobs:
         run: |
           today=$(date +%F)
           daily="${{ inputs.full || github.event.schedule == '7 13 * * *' }}"
-          if [[ "$today" < "2027-01-01" || "$today" > "2027-06-06" ]]; then echo "out of season; skip"; exit 0; fi
-          # January and February: no games yet, so the 6am run (or a manual "full" run) is enough to pick up new schedules
+          if [[ "$today" < "2026-12-25" || "$today" > "2027-06-06" ]]; then echo "out of season; skip"; exit 0; fi
+          # Before March: no games yet, so the 6am run (or a manual "full" run) is enough to pick up new schedules
           if [[ "$today" < "2027-03-01" && "$daily" != "true" ]]; then echo "preseason; the 6am run does this"; exit 0; fi
           python3 scripts/scrape.py 2026-27
           if [ "$daily" = "true" ]; then

@@ -10,7 +10,7 @@
   // newest first; the first one is the section's home. Add a season here once its data folder exists.
   var SEASONS = { boys: ["2026-27", "2025-26", "2024-25", "2023-24", "2022-23", "2021-22"], girls: ["2026-27", "2025-26", "2024-25", "2023-24", "2022-23", "2021-22"],
     baseball: ["2025-26", "2024-25", "2023-24", "2022-23", "2021-22"] };
-  var LIVE = "2026-27", BASEBALL_OPENS = "2027-01-01";  // the live season's data sits in the section's main folder; finished ones in <season>/
+  var LIVE = "2026-27", BASEBALL_OPENS = "2026-12-25";  // the live season's data sits in the section's main folder; finished ones in <season>/
   if (iso(new Date()) >= BASEBALL_OPENS) SEASONS.baseball.unshift(LIVE);          // until then /baseball/ shows the last finished season
   var asked = (location.pathname.match(/\/(\d{4}-\d{2})(\/|$)/) || [])[1];
   var PAST = SEASONS[SECT].indexOf(asked) > 0 ? asked : "";      // an archived season is showing
