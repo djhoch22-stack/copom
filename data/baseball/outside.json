@@ -1,9 +1,9 @@
 {
 "opponents": {
-"7425f644-63c3-4f07-9766-b2a1b26fc12a": {
-"rating": 30.61,
-"name": "Spain Park",
-"record": "35-10-0",
+"541aeea2-fce9-41fb-a02b-9d8e810c24a7": {
+"rating": 36.65,
+"name": "Hewitt-Trussville",
+"record": "34-9-0",
 "st": "al",
 "season": "last"
 },
@@ -14,17 +14,17 @@
 "st": "al",
 "season": "last"
 },
-"541aeea2-fce9-41fb-a02b-9d8e810c24a7": {
-"rating": 36.65,
-"name": "Hewitt-Trussville",
-"record": "34-9-0",
+"7425f644-63c3-4f07-9766-b2a1b26fc12a": {
+"rating": 30.61,
+"name": "Spain Park",
+"record": "35-10-0",
 "st": "al",
 "season": "last"
 },
-"adeb03a3-95a9-4c42-8dfb-d4acbed42a74": {
-"rating": 31.79,
-"name": "Queen Creek",
-"record": "28-5-0",
+"c4454f7f-ff83-484b-b4d9-e1067914cb96": {
+"rating": 5.32,
+"name": "Willow Canyon",
+"record": "11-16-0",
 "st": "az",
 "season": "last"
 },
@@ -32,6 +32,20 @@
 "rating": 18.77,
 "name": "Chaparral",
 "record": "14-14-0",
+"st": "az",
+"season": "last"
+},
+"dcee3e98-3af7-4a1a-8f61-8c5ba7982f1b": {
+"rating": 13.64,
+"name": "Tolleson",
+"record": "14-12-0",
+"st": "az",
+"season": "last"
+},
+"736c08de-8f87-4a10-a526-04899584b0f0": {
+"rating": 12.55,
+"name": "Lake Havasu",
+"record": "19-9-0",
 "st": "az",
 "season": "last"
 },
@@ -56,10 +70,10 @@
 "st": "az",
 "season": "last"
 },
-"c4454f7f-ff83-484b-b4d9-e1067914cb96": {
-"rating": 5.32,
-"name": "Willow Canyon",
-"record": "11-16-0",
+"adeb03a3-95a9-4c42-8dfb-d4acbed42a74": {
+"rating": 31.79,
+"name": "Queen Creek",
+"record": "28-5-0",
 "st": "az",
 "season": "last"
 },
@@ -74,20 +88,6 @@
 "rating": 21.67,
 "name": "Saguaro",
 "record": "25-8-0",
-"st": "az",
-"season": "last"
-},
-"736c08de-8f87-4a10-a526-04899584b0f0": {
-"rating": 12.55,
-"name": "Lake Havasu",
-"record": "19-9-0",
-"st": "az",
-"season": "last"
-},
-"dcee3e98-3af7-4a1a-8f61-8c5ba7982f1b": {
-"rating": 13.64,
-"name": "Tolleson",
-"record": "14-12-0",
 "st": "az",
 "season": "last"
 },
@@ -119,6 +119,13 @@
 "st": "ks",
 "season": "last"
 },
+"00cd7f8d-e88e-4864-b5b8-59b63eee293e": {
+"rating": -16.37,
+"name": "Goodland",
+"record": "4-15-0",
+"st": "ks",
+"season": "last"
+},
 "dd4d9238-7f7f-46ac-906d-a06b39f0c43e": {
 "rating": 1.24,
 "name": "Colby",
@@ -130,13 +137,6 @@
 "rating": -24.9,
 "name": "Decatur Community",
 "record": "0-15-0",
-"st": "ks",
-"season": "last"
-},
-"00cd7f8d-e88e-4864-b5b8-59b63eee293e": {
-"rating": -16.37,
-"name": "Goodland",
-"record": "4-15-0",
 "st": "ks",
 "season": "last"
 },
