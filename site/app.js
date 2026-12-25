@@ -10,7 +10,7 @@
   // newest first; the first one is the section's home. Add a season here once its data folder exists.
   var SEASONS = { boys: ["2026-27", "2025-26", "2024-25", "2023-24", "2022-23", "2021-22"], girls: ["2026-27", "2025-26", "2024-25", "2023-24", "2022-23", "2021-22"],
     baseball: ["2025-26", "2024-25", "2023-24", "2022-23", "2021-22"] };
-  var LIVE = "2026-27", BASEBALL_OPENS = "2026-12-25";  // the live season's data sits in the section's main folder; finished ones in <season>/
+  var LIVE = "2026-27", BASEBALL_OPENS = "2026-12-25", FIRST_GAMES = "2027-03-06";  // the live season's data sits in the section's main folder; finished ones in <season>/. FIRST_GAMES: CHSAA's first baseball contest date
   if (iso(new Date()) >= BASEBALL_OPENS) SEASONS.baseball.unshift(LIVE);          // until then /baseball/ shows the last finished season
   var asked = (location.pathname.match(/\/(\d{4}-\d{2})(\/|$)/) || [])[1];
   var PAST = SEASONS[SECT].indexOf(asked) > 0 ? asked : "";      // an archived season is showing
@@ -365,8 +365,8 @@
 
   // Projected final record as whole games: wins rounded, losses = the rest, so the two always add up to the games counted.
   function projWL(t) { var w = Math.round(t.xw); return w + "–" + (Math.round(t.xw + t.xl) - w); }
-  // Baseball: a team shows its projected record until it has played a game.
-  function unplayed(t) { return BB && !done() && !t.w && !t.l && !t.tie && !t.n && t.xw + t.xl > 0; }
+  // Baseball: until CHSAA's first contest date every team shows its projected record; from that day, its real one.
+  function unplayed(t) { return BB && SHOWN === LIVE && iso(new Date()) < FIRST_GAMES && t.xw + t.xl > 0; }
   function recCell(t) { return unplayed(t) ? '<span class="pwl" title="Projected record from the games posted so far">' + projWL(t) + "</span>" : wl(t); }
 
   // ---------- views ----------
@@ -388,7 +388,7 @@
       (m.graded ? "<span>Favorites won <b>" + pct(m.correct / m.graded) + "</b> of " + m.graded + " projected games</span>" : "") +
       "<span>" + (done() ? "Final " + season() + " ratings" : fmtDate(m.asof, true) + " snapshot") + "</span></div>" +
       (early ? '<div class="note"><b>Early-season ratings.</b> Treat a team’s rank as provisional until it has played ' + m.minGames + " rated games. Last season’s rating sets each team’s starting point and fades out completely by " + fade() + " rated games.</div>" : "") +
-      (D.teams.some(unplayed) ? '<div class="note">' + (m.ratedGames ? "Records in gray italics are projected, for teams that haven’t played yet." : "<b>Preseason.</b> Records are projected from the games posted on MaxPreps so far. Some schools have posted only a few, so totals will grow. Each team switches to its real record once it plays.") + "</div>" : "") +
+      (D.teams.some(unplayed) ? '<div class="note"><b>Preseason.</b> Records are projected from the games posted on MaxPreps so far, and update daily as schools add more. Real records start March 6, CHSAA’s first day of games.</div>' : "") +
       '<div class="card"><div class="controls">' +
       '<div class="seg" id="clsSeg"><button data-c="">All</button>' + CLASSES.map(function (c) { return '<button data-c="' + c + '">' + c + "</button>"; }).join("") + "</div>" +
       '<div class="seg" id="rkSeg" title="Which ranking to show"></div>' +
@@ -421,7 +421,7 @@
       var rkSeg = document.getElementById("rkSeg");
       rkSeg.style.display = R.cls ? "" : "none";
       rkSeg.innerHTML = R.cls ? '<button data-m="state" class="' + (byClass ? "" : "on") + '">State rank</button><button data-m="class" class="' + (byClass ? "on" : "") + '">' + R.cls + " rank</button>" : "";
-      var preseason = D.teams.some(unplayed) && !D.teams.some(function (t) { return t.w || t.l; });
+      var preseason = D.teams.some(unplayed);
       var hasT = D.teams.some(function (t) { return t.t != null; });      // no tempo in baseball or archived seasons
       var cols = [
         byClass ? ["crank", R.cls, 1] : ["rank", "Rk", 1], ["name", "Team", 1, "l"], ["cls", "Class", 1, "hide-sm"],
