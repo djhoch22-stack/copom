@@ -13,20 +13,20 @@ Update: `./update.sh` (`./update.sh --tune` to re-tune too; GitHub Actions tunes
 
 ## Baseball
 
-`COPOM_GENDER=baseball` runs the same scripts for boys baseball (`data/baseball/`, `site/data/baseball/`, pages under `/baseball`). Differences: scores are rated on a square-root scale (see `core.py`), home advantage is tuned from wins, and there are no possessions, bracket odds or Packard comparison. `scripts/pitchers.py` (run after `model.py`) reads each game's stats page and writes `pitchers.json` and `lineups.json` for the starting-pitcher and lineup pickers on the matchup page; saved projections don't use them.
+`COPOM_GENDER=baseball` runs the same scripts for boys baseball (`data/baseball/`, `site/data/baseball/`, pages under `/baseball`). Differences: scores are rated on a square-root scale (see `core.py`), home advantage is tuned from wins, and there are no possessions, bracket odds or Packard comparison. `scripts/pitchers.py` (run after `model.py`) reads each game's stats page and writes `pitchers.json` and `lineups.json` for the starting-pitcher and lineup pickers on the matchup page; saved projections don't use them. `scripts/players.py` (run after `pitchers.py`) turns the same box scores into `players.json`: wOBA, wRC+, FIP, FIP− and an estimated WAR for the Players page.
 
 - Live season (2027): GitHub Actions updates it on every run from March 1 to June 6, 2027 (the "Baseball" step in `update.yml`), and re-tunes it on Mondays. The site switches `/baseball/` to it on March 1 (`BASEBALL_OPENS` in `site/app.js`). Until then `/baseball/` shows 2026.
-- Finished seasons sit in `data/baseball/<season>/` and `site/data/baseball/<season>/`: `past_season.py` → `prior.py` → `outside.py` → `tune.py` → `backfill.py` → `model.py` → `pitchers.py`
+- Finished seasons sit in `data/baseball/<season>/` and `site/data/baseball/<season>/`: `past_season.py` → `prior.py` → `outside.py` → `tune.py` → `backfill.py` → `model.py` → `pitchers.py` → `players.py`
 - Next season (2028): add its season and class ids to `config.py`, move the 2027 files into `2026-27/` folders, change `CURRENT`, `LIVE`, `BASEBALL_OPENS` and the dates in `update.yml`, run `prior.py` once, and copy last season's `params.json` in as the starting settings.
 
 `scripts/winchance_test.py` (basketball) checks whether win chances are too cautious once teams have 8+ games. It changes nothing.
 
 ## Past seasons
 
-Finished seasons are kept at `/2025-26/`, `/2024-25/` and the same under `/girls/` (the season menu in the page bar). They use final scores only, no box scores, so ratings are per game. To add one (example: 2023-24), add its MaxPreps class ids to `scripts/config.py`, then for each of `COPOM_GENDER=boys` and `girls`:
+Finished seasons are kept at `/2025-26/` back to `/2021-22/` and the same under `/girls/` (the season menu in the page bar). They use final scores only, no box scores, so ratings are per game. To add one (example: 2020-21), add its MaxPreps class ids to `scripts/config.py`, then for each of `COPOM_GENDER=boys` and `girls`:
 
 ```
-export COPOM_SEASON=2023-24
+export COPOM_SEASON=2020-21
 python3 scripts/past_season.py && python3 scripts/prior.py && python3 scripts/outside.py
 python3 scripts/tune.py && python3 scripts/backfill.py && python3 scripts/model.py
 ```
