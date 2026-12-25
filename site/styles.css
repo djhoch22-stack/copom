@@ -227,3 +227,4 @@ tbody tr:last-child td { border-bottom: 0; }
   #pl .pl-n { max-width: 128px; white-space: normal; }
   .tpl tr > :nth-child(1) { position: sticky; left: 0; z-index: 2; background: var(--card); box-shadow: 1px 0 0 var(--line); }
 }
+.pwl { color: var(--ink3); font-style: italic; }
