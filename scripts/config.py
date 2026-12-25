@@ -21,6 +21,7 @@ if GENDER == "boys":
     SEASONS = {
         "2026-27": dict(ssid="a5dadf08-21fb-4889-bd84-1d0c6816e29a", start=dt.date(2026, 11, 20), end=dt.date(2027, 3, 15)),
         "2025-26": dict(ssid="ee7cf537-7394-4430-88ca-becaabda286c", start=dt.date(2025, 11, 20), end=dt.date(2026, 3, 21)),
+        "2024-25": dict(ssid="", start=dt.date(2024, 11, 20), end=dt.date(2025, 3, 22)),
     }
     CLASSES = {
         "1A": "27f343be-02bb-4827-bf35-61ad8e98e418",
@@ -38,6 +39,15 @@ if GENDER == "boys":
             "4A": "533d237d-804b-4cc0-90c9-a777819f4e88",
             "5A": "ff12ed64-4704-473c-904f-631d76dbf9f8",
             "6A": "b5574a0c-7571-4d9a-bef0-86f91417c2e5",
+        }
+    elif SEASON == "2024-25":
+        CLASSES = {
+            "1A": "e12b24b8-5d53-4b9a-a92c-207fd8051ae1",
+            "2A": "ec951f44-c1f0-4718-a319-981fb9aa3725",
+            "3A": "a37fb56d-f9dc-444c-8dba-93f279277c0b",
+            "4A": "447d34e2-cf0e-41ca-8ee4-1e17184c7d91",
+            "5A": "1c06b4c5-9acb-4c6c-8f34-f105ecb39f2b",
+            "6A": "db656809-b4ee-4f28-b8f5-8df79fdc6323",
         }
 elif BASEBALL:
     DATA = os.path.join(ROOT, "data", "baseball")
@@ -71,6 +81,7 @@ else:
     SEASONS = {
         "2026-27": dict(ssid="e3e91f97-0b3e-4627-9b25-52d957e3aad5", start=dt.date(2026, 11, 20), end=dt.date(2027, 3, 15)),
         "2025-26": dict(ssid="", start=dt.date(2025, 11, 20), end=dt.date(2026, 3, 21)),
+        "2024-25": dict(ssid="", start=dt.date(2024, 11, 20), end=dt.date(2025, 3, 22)),
     }
     CLASSES = {
         "1A": "5fd14ebf-ede0-434c-a94b-0733e9b1724d",
@@ -88,6 +99,15 @@ else:
             "4A": "45bf2a17-2a6f-4aec-b58c-437802b955d5",
             "5A": "17e086cc-ba14-427d-9371-18623a2d6afb",
             "6A": "2d1f49eb-d241-407f-9999-0e4a9f0f3916",
+        }
+    elif SEASON == "2024-25":
+        CLASSES = {
+            "1A": "2470e29c-6e44-47f1-a392-b98aa00c0b19",
+            "2A": "5804a5e6-bb5d-4b8e-9503-f989aeadface",
+            "3A": "8920444f-2d13-4ebb-aa61-5a3ced4a38b8",
+            "4A": "438a19a5-466d-40f6-bd3d-2e6cf0ca7328",
+            "5A": "a145f8e5-6859-4fdb-9ecb-c6ecf3e6eff5",
+            "6A": "34ad5deb-c435-4400-9ac1-83de02bea1d9",
         }
 
 if PAST:
