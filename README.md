@@ -10,3 +10,10 @@ KenPom/IndyPom-style opponent-adjusted ratings for every CHSAA boys varsity bask
 - `site/` — static site (no build): `index.html`, `app.js`, `styles.css`. Views via `?view=` (rankings, scoreboard, matchups, method) and `?team=<schoolId>`.
 
 Update: `./update.sh` (`./update.sh --tune` to re-tune too; GitHub Actions tunes on the Monday 3:15am run, or via Run workflow → tune) (then deploy `site/`). Preview: `cd site && python3 -m http.server 8731`.
+
+## Baseball
+
+`COPOM_GENDER=baseball` runs the same scripts for boys baseball (`data/baseball/`, `site/data/baseball/`, pages under `/baseball`). Differences: scores are rated on a square-root scale (see `core.py`), home advantage is tuned from wins, and there are no possessions, bracket odds or Packard comparison. Starting pitchers are not modeled.
+
+- Finished season (2026, shown until 2027 games start): `past_season.py` → `prior.py` → `outside.py` → `tune.py` → `backfill.py` → `model.py`
+- Live season (from March 2027): set `SEASON` for baseball to `"2026-27"` in `config.py`, run `prior.py` once and delete `data/baseball/proj_history.json`, then `scrape.py` → `sites.py` → `outside.py` → `tune.py` → `model.py` on each update. **Not in the GitHub Actions workflow yet.**
