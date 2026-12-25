@@ -61,11 +61,13 @@
     return 0.5 * (1 + (z >= 0 ? y : -y));
   }
   function toRuns(x) { var m = D.meta; x = Math.max(x, 0); return (x * x + m.runV) / (m.runK * m.runK) - m.runC; }   // mirrors core.to_runs
-  function project(hid, aid, neutral) {
+  // he / ae: how much the home / away starting pitcher lowers the other team's score (baseball, square-root run scale)
+  function project(hid, aid, neutral, he, ae) {
     var m = D.meta, hc = neutral ? 0 : m.hca;
     var hp = m.mu + m.O[hid] - m.D[aid] + hc / 2, ap = m.mu + m.O[aid] - m.D[hid] - hc / 2;
     if (m.eff) { var poss = m.t0 + m.T[hid] + m.T[aid]; hp *= poss / 100; ap *= poss / 100; }
     if (m.totalShrink != null) { var tot = m.avgTotal + m.totalShrink * (hp + ap - m.avgTotal), mar = hp - ap; hp = (tot + mar) / 2; ap = (tot - mar) / 2; }
+    hp -= ae || 0; ap -= he || 0;
     var margin = hp - ap, p = ncdf(margin / m.sigma);
     if (BB) { hp = toRuns(hp); ap = toRuns(ap); margin = hp - ap; }
     var hs = Math.round(hp), as = Math.round(ap);
@@ -353,6 +355,26 @@
     };
   }
 
+  /* ---- starting pitchers (baseball matchups) ---- */
+  var PITCH = null;                 // {team id: [pitcher]}, loaded the first time the matchup page opens
+  function dayAdd(d, n) { var x = new Date(d + "T12:00:00Z"); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); }
+  function mdy(d) { return new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }); }
+  function restDays(p) { return p >= 86 ? 3 : p >= 61 ? 2 : p >= 36 ? 1 : 0; }      // CHSAA varsity table
+  function odds(p) { return p < .005 ? "less than 1%" : p > .995 ? "over 99%" : pct(p); }
+  function innings(ip) { var t = Math.round(ip * 3); return Math.floor(t / 3) + (t % 3 ? "." + t % 3 : ""); }
+  function pitcherRest(p, date) {
+    var by = {}, last = "", missing = false;
+    p.o.forEach(function (o) { if (o[0] < date) { by[o[0]] = (by[o[0]] || 0) + (o[1] || 0); if (o[0] >= last) { missing = (o[0] === last && missing) || o[1] == null; last = o[0]; } } });
+    if (!last) return { txt: "No earlier outings this season." };
+    if (missing) return { txt: "Last pitched " + mdy(last) + "; pitch count not entered." };
+    var n = by[last], before = by[dayAdd(last, -1)] || 0, need = restDays(n);
+    if (before) need = Math.max(need, 1, restDays(n + before));                // two days in a row: at least one day off
+    var ok = dayAdd(last, need + 1), txt = "Last pitched " + mdy(last) + ": " + n + " pitches" + (before ? " (" + before + " the day before)" : "") + ".";
+    if (date < ok) return { bad: true, txt: txt + " Needs rest, can pitch again " + mdy(ok) + "." };
+    if (last === dayAdd(date, -1)) return { txt: txt + " Pitched the day before, so limited to " + (60 - n) + " pitches." };
+    return { txt: txt + " Rested." };
+  }
+
   function viewMatchups() {
     setTitle("Matchups");
     var p = q(), sorted = D.teams.slice().sort(function (a, b) { return a.name.localeCompare(b.name); });
@@ -360,17 +382,49 @@
     main.innerHTML = '<p class="kicker">Matchups</p><h1>Project any game</h1><p class="sub">Pick two Colorado teams to see a projected score and win chance from current ratings.</p>' +
       '<div class="card"><div class="mu-pick"><div><label for="ta">Away / team 1</label><select id="ta"><option value="">Select a team…</option>' + opts + '</select></div>' +
       '<div><label for="site">Site</label><select id="site"><option value="h">Team 2 home</option><option value="n">Neutral</option><option value="a">Team 1 home</option></select></div>' +
-      '<div><label for="th">Home / team 2</label><select id="th"><option value="">Select a team…</option>' + opts + '</select></div></div><div class="mu-out" id="mo"></div></div>';
+      '<div><label for="th">Home / team 2</label><select id="th"><option value="">Select a team…</option>' + opts + '</select></div></div>' +
+      (BB ? '<div class="mu-pick mu-sp" id="sp" hidden><div><label for="pa">Starting pitcher, team 1</label><select id="pa"></select><p class="meta" id="pai"></p></div>' +
+        '<div><label for="pd">Game date</label><input type="date" id="pd"></div>' +
+        '<div><label for="ph">Starting pitcher, team 2</label><select id="ph"></select><p class="meta" id="phi"></p></div></div>' : "") +
+      '<div class="mu-out" id="mo"></div></div>';
     var ta = document.getElementById("ta"), th = document.getElementById("th"), site = document.getElementById("site");
     ta.value = p.get("a") && T[p.get("a")] ? p.get("a") : "";
     th.value = p.get("h") && T[p.get("h")] ? p.get("h") : "";
     site.value = p.get("site") || "h";
+    var sp = BB && { a: document.getElementById("pa"), h: document.getElementById("ph"), d: document.getElementById("pd"), want: { a: p.get("pa"), h: p.get("ph") }, team: {} };
+    if (sp) {
+      sp.d.value = /^\d{4}-\d{2}-\d{2}$/.test(p.get("d") || "") ? p.get("d") : D.meta.asof;
+      if (!PITCH) fetch(DATA + "pitchers.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (x) { PITCH = x; if (document.getElementById("pa") === sp.a) draw(); });
+    }
+    function pickers(A, H) {                 // fill the pitcher menus; returns the chosen pitchers
+      var box = document.getElementById("sp"), out = {};
+      box.hidden = !(PITCH && A && H && A !== H && (PITCH[A.id] || PITCH[H.id]));
+      if (!PITCH) return out;
+      [["a", A], ["h", H]].forEach(function (x) {
+        var k = x[0], t = x[1], el = sp[k], list = (t && PITCH[t.id]) || [], info = document.getElementById("p" + k + "i");
+        if (sp.team[k] !== (t && t.id)) {
+          el.innerHTML = '<option value="">Team average</option>' + list.map(function (q) { return '<option value="' + q.id + '">' + esc(q.n) + " · " + innings(q.ip) + " IP" + (q.gs ? " · " + q.gs + (q.gs === 1 ? " start" : " starts") : "") + "</option>"; }).join("");
+          el.disabled = !list.length; sp.team[k] = t && t.id;
+          el.value = list.some(function (q) { return q.id === sp.want[k]; }) ? sp.want[k] : ""; sp.want[k] = null;
+        }
+        var q = list.filter(function (q) { return q.id === el.value; })[0];
+        out[k] = q;
+        if (!q) { info.innerHTML = list.length ? "" : "No pitching stats on MaxPreps."; return; }
+        var r = pitcherRest(q, sp.d.value || D.meta.asof);
+        info.innerHTML = q.k + " strikeouts, " + q.bb + " walks in " + innings(q.ip) + ' innings.<br><span class="' + (r.bad ? "rest-bad" : "") + '">' + esc(r.txt) + "</span>";
+      });
+      return out;
+    }
     function draw() {
       var A = T[ta.value], H = T[th.value], s = site.value;
       history.replaceState(null, "", P + "/?view=matchups" + (A ? "&a=" + A.id : "") + (H ? "&h=" + H.id : "") + (A || H ? "&site=" + s : ""));
+      var pk = sp ? pickers(A, H) : {};
+      if (pk.a || pk.h) history.replaceState(null, "", location.pathname + location.search + (pk.a ? "&pa=" + pk.a.id : "") + (pk.h ? "&ph=" + pk.h.id : "") + "&d=" + sp.d.value);
       if (!A || !H) { document.getElementById("mo").innerHTML = '<p class="empty">Choose ' + (!A && !H ? "two teams" : "a second team") + " to see the projection.</p>"; return; }
       if (A === H) { document.getElementById("mo").innerHTML = '<p class="empty">Pick two different teams.</p>'; return; }
-      var r = s === "a" ? project(A.id, H.id, false) : project(H.id, A.id, s === "n");
+      var ea = pk.a ? pk.a.e : 0, eh = pk.h ? pk.h.e : 0;
+      function run(x, y) { return s === "a" ? project(A.id, H.id, false, x, y) : project(H.id, A.id, s === "n", y, x); }
+      var r = run(ea, eh), r0 = pk.a || pk.h ? run(0, 0) : null;
       var pa = s === "a" ? r.hp : 1 - r.hp, sa = s === "a" ? r.hs : r.as, sh = s === "a" ? r.as : r.hs;
       var cmp = [["NetRtg", "em", -1, sgn], ["ORtg", "o", -1, f1], ["DRtg", "d", 1, f1], ["SOS", "sos", -1, sgn], ["Record", null]];
       document.getElementById("mo").innerHTML =
@@ -381,10 +435,11 @@
           var x = A[c[1]], y = H[c[1]], bx = x != null && y != null && c[2] * (x - y) < 0, by = x != null && y != null && c[2] * (y - x) < 0;
           return '<tr><td class="' + (bx ? "better" : "") + '">' + c[3](x) + '</td><td class="k">' + c[0] + '</td><td class="' + (by ? "better" : "") + '">' + c[3](y) + "</td></tr>";
         }).join("") + "</tbody></table>" +
+        (r0 ? '<p class="meta">With these starters, <b>' + esc(A.name) + "</b> has a <b>" + odds(pa) + "</b> chance, compared with " + odds(s === "a" ? r0.hp : 1 - r0.hp) + " using team ratings alone.</p>" : "") +
         '<p class="meta">Projected margin ' + Math.abs(r.m).toFixed(1) + " " + UNITS + ". About two-thirds of games finish within " + Math.round(BB ? D.meta.sdRuns || 7 : D.meta.sigma) + " " + UNITS + " of the projected margin.</p>" +
         (r.rr != null ? '<p class="meta">Chance the game ends by run rule: <b>' + pct(r.rr) + "</b> (20 runs after 3 innings, 15 after 4, 10 after 5).</p>" : "");
     }
-    [ta, th, site].forEach(function (el) { el.onchange = draw; });
+    (sp ? [ta, th, site, sp.a, sp.h, sp.d] : [ta, th, site]).forEach(function (el) { el.onchange = draw; });
     draw();
   }
 
@@ -402,7 +457,10 @@
       "<h2>Projections</h2>" +
       "<p>A projected score combines both teams’ ratings with home-field advantage, which is small: about a <b>" + Math.round(100 * ncdf(m.hca / m.sigma)) + "%</b> win chance between equal teams. Win chances use the projected margin and how far real results land from it (two-thirds of games finish within about " + Math.round(m.sdRuns || 7) + " runs).</p>" +
       (m.rr ? "<p><b>Run rule.</b> Colorado games end early at 20 runs after 3 innings, 15 after 4 or 10 after 5, and " + pct(m.rrShare) + " of projected games finished 10 or more runs apart. The matchup page shows that chance for any two teams, based on the projected margin and total runs. Final scores already include shortened games, so projected scores do too.</p>" : "") +
-      "<p>Starting pitchers are <b>not</b> included yet. One ace can swing a high school game, so treat a close projection as a toss-up.</p>" +
+      "<h2>Starting pitchers</h2>" +
+      "<p>Saved projections and the scoreboard use team ratings alone, because starters aren’t announced ahead of time. On the matchup page you can pick each team’s starter. A pitcher is rated on strikeouts, walks and hit batters per batter faced, adjusted for the lineups he faced and compared with the rest of his own staff. Pitchers with few innings are pulled close to their team’s average. A better starter lowers the other team’s projected runs.</p>" +
+      "<p>When this was tested on 1,221 games from April 15, 2026 on, knowing the starters raised correct picks from 77.5% to 78.5%. It usually moves a win chance by about 2 points, more when one team has a clear ace. MaxPreps rarely marks who started, so the number of starts is an estimate: the pitcher who threw the most pitches gets the start.</p>" +
+      "<p>Rest follows the CHSAA varsity table (2023–24 bulletin): 86–110 pitches need 3 days, 61–85 need 2, 36–60 need 1, and 35 or fewer need none, with a day off after pitching two days in a row. Pitch counts are what schools entered on MaxPreps, so check with the team before relying on them.</p>" +
       "<h2>How accurate it is</h2>" +
       "<p>Each " + esc(season()) + " projection was made using only games played before that day." + (m.gradedAll ? " Across all " + m.gradedAll + " projected games the favorite won <b>" + pct(m.correctAll / m.gradedAll) + "</b>. When both teams had " + m.minGames + "+ rated games, it won " + pct(m.correct / m.graded) + " of " + m.graded + "." : "") + "</p>" +
       (t ? "<p>The model’s settings were chosen by replaying the season day by day and keeping what predicted best. Because they were picked on this same season, expect next season’s accuracy to be a little lower.</p>" : "") +
