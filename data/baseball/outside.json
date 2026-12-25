@@ -21,13 +21,6 @@
 "st": "al",
 "season": "last"
 },
-"b4e3bb27-2f5d-4b28-9640-65fee3e69d8f": {
-"rating": 17.07,
-"name": "Sunrise Mountain",
-"record": "20-10-0",
-"st": "az",
-"season": "last"
-},
 "bf733f50-1346-49aa-989f-0ab2fa06694c": {
 "rating": 9.86,
 "name": "Centennial",
@@ -42,38 +35,10 @@
 "st": "az",
 "season": "last"
 },
-"e6db1bc3-d49a-4c73-9bf8-67ad4dcbb916": {
-"rating": 15.72,
-"name": "Sunnyslope",
-"record": "13-14-0",
-"st": "az",
-"season": "last"
-},
-"c4454f7f-ff83-484b-b4d9-e1067914cb96": {
-"rating": 5.32,
-"name": "Willow Canyon",
-"record": "11-16-0",
-"st": "az",
-"season": "last"
-},
-"adeb03a3-95a9-4c42-8dfb-d4acbed42a74": {
-"rating": 31.79,
-"name": "Queen Creek",
-"record": "28-5-0",
-"st": "az",
-"season": "last"
-},
-"dcee3e98-3af7-4a1a-8f61-8c5ba7982f1b": {
-"rating": 13.64,
-"name": "Tolleson",
-"record": "14-12-0",
-"st": "az",
-"season": "last"
-},
-"736c08de-8f87-4a10-a526-04899584b0f0": {
-"rating": 12.55,
-"name": "Lake Havasu",
-"record": "19-9-0",
+"2ae4a059-2929-4914-96c8-e4bba82e2098": {
+"rating": 15.98,
+"name": "Cactus Shadows",
+"record": "20-7-0",
 "st": "az",
 "season": "last"
 },
@@ -84,11 +49,53 @@
 "st": "az",
 "season": "last"
 },
-"2ae4a059-2929-4914-96c8-e4bba82e2098": {
-"rating": 15.98,
-"name": "Cactus Shadows",
-"record": "20-7-0",
+"adeb03a3-95a9-4c42-8dfb-d4acbed42a74": {
+"rating": 31.79,
+"name": "Queen Creek",
+"record": "28-5-0",
 "st": "az",
+"season": "last"
+},
+"736c08de-8f87-4a10-a526-04899584b0f0": {
+"rating": 12.55,
+"name": "Lake Havasu",
+"record": "19-9-0",
+"st": "az",
+"season": "last"
+},
+"e6db1bc3-d49a-4c73-9bf8-67ad4dcbb916": {
+"rating": 15.72,
+"name": "Sunnyslope",
+"record": "13-14-0",
+"st": "az",
+"season": "last"
+},
+"b4e3bb27-2f5d-4b28-9640-65fee3e69d8f": {
+"rating": 17.07,
+"name": "Sunrise Mountain",
+"record": "20-10-0",
+"st": "az",
+"season": "last"
+},
+"dcee3e98-3af7-4a1a-8f61-8c5ba7982f1b": {
+"rating": 13.64,
+"name": "Tolleson",
+"record": "14-12-0",
+"st": "az",
+"season": "last"
+},
+"c4454f7f-ff83-484b-b4d9-e1067914cb96": {
+"rating": 5.32,
+"name": "Willow Canyon",
+"record": "11-16-0",
+"st": "az",
+"season": "last"
+},
+"7f4d50f0-8690-493c-b4bc-262b512e8851": {
+"rating": 19.73,
+"name": "Bonita Vista",
+"record": "22-10-0",
+"st": "ca",
 "season": "last"
 },
 "c6d9611d-a1aa-4653-9c3b-2d7e704626e8": {
@@ -133,6 +140,13 @@
 "st": "ks",
 "season": "last"
 },
+"f5fb2ece-d3c5-4c1e-973c-eedf38519cd7": {
+"rating": -10.84,
+"name": "Stanton County",
+"record": "13-8-0",
+"st": "ks",
+"season": "last"
+},
 "00cd7f8d-e88e-4864-b5b8-59b63eee293e": {
 "rating": -16.37,
 "name": "Goodland",
@@ -168,17 +182,17 @@
 "st": "ok",
 "season": "last"
 },
-"a53671fe-8767-43dd-b866-dbf987c14095": {
-"rating": 3.85,
-"name": "Central Magnet",
-"record": "17-24-3",
-"st": "tn",
-"season": "last"
-},
 "dd50ca47-c82a-4add-9b92-58c95edf91cb": {
 "rating": 14.96,
 "name": "Lausanne Collegiate",
 "record": "21-12-0",
+"st": "tn",
+"season": "last"
+},
+"a53671fe-8767-43dd-b866-dbf987c14095": {
+"rating": 3.85,
+"name": "Central Magnet",
+"record": "17-24-3",
 "st": "tn",
 "season": "last"
 },
