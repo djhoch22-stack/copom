@@ -38,8 +38,55 @@
   function logo(t, cls) {
     return t && t.mascot ? '<img class="logo ' + (cls || "") + '" loading="lazy" alt="" src="' + esc(t.mascot) + '?width=64&height=64&fit=bounds">' : '<span class="logo ph ' + (cls || "") + '"></span>';
   }
+  // State champions by section and season (from CHSAA's championship recaps). Add each new season's winners here.
+  var CHAMPS = {
+    "boys/2024-25": [
+      "d63c2c97-a95a-43eb-9516-4eabaa7c67b0",  // 6A Eaglecrest
+      "abc06c1a-757c-4e63-8271-7f6698536ebd",  // 5A Windsor
+      "aaa035d1-2aca-477c-8b67-2bf63aa1307c",  // 4A Kent Denver
+      "b3232d85-f465-460f-b28e-ebfd555a013b",  // 3A Resurrection Christian
+      "fc61d1ec-fc03-4746-bf15-5ee97266f252",  // 2A Simla
+      "7dc6b963-65d2-44a8-aab7-ae6030bbd594"   // 1A McClave
+    ],
+    "girls/2024-25": [
+      "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",  // 6A Grandview
+      "25bae5ad-9d5c-4263-b771-3159c5eb79c3",  // 5A Mullen
+      "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",  // 4A University
+      "b3232d85-f465-460f-b28e-ebfd555a013b",  // 3A Resurrection Christian
+      "f3e3af9b-7d82-4bb1-95a6-05118a0d2442",  // 2A Merino
+      "7dc6b963-65d2-44a8-aab7-ae6030bbd594"   // 1A McClave
+    ],
+    "boys/2025-26": [
+      "a7746bd4-9a72-47f0-bd1c-8eaecd0ede9e",  // 6A Rock Canyon
+      "240db584-e76c-4398-85bd-6b3301ce194e",  // 5A Lutheran
+      "aaa035d1-2aca-477c-8b67-2bf63aa1307c",  // 4A Kent Denver
+      "1ee87b1e-5f95-4c75-93b2-bf2d4da1123b",  // 3A Strasburg
+      "fc61d1ec-fc03-4746-bf15-5ee97266f252",  // 2A Simla
+      "7dc6b963-65d2-44a8-aab7-ae6030bbd594"   // 1A McClave
+    ],
+    "girls/2025-26": [
+      "a7da089f-993f-4fe0-876a-1d2e4d4d139b",  // 6A Highlands Ranch
+      "240db584-e76c-4398-85bd-6b3301ce194e",  // 5A Lutheran
+      "fbf54026-b6cc-41c1-ab0d-fb58d237846a",  // 4A Holy Family
+      "df36804f-8506-4b62-92cc-9a758f3359f6",  // 3A Salida
+      "fc61d1ec-fc03-4746-bf15-5ee97266f252",  // 2A Simla
+      "7dc6b963-65d2-44a8-aab7-ae6030bbd594"   // 1A McClave
+    ],
+    "baseball/2025-26": [
+      "b45846c2-dd22-46b4-b1d9-0d30642bb469",  // 5A Regis Jesuit
+      "4a52a63c-4370-4a3f-9d6b-d366133e1856",  // 4A Pueblo County
+      "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",  // 3A University
+      "d2f9099d-71dc-4d11-a6f9-51ae89924180",  // 2A Forge Christian
+      "50bf4dd3-23fd-4224-a5d2-0f210e872884"   // 1A Flatirons Academy
+    ]
+  };
+  function champ(id) {                     // trophy shown after a state champion's name
+    if ((CHAMPS[SECT + "/" + D.meta.season] || []).indexOf(id) < 0) return "";
+    var tip = "20" + D.meta.season.slice(5) + " " + T[id].cls + " state champion";
+    return ' <span class="champ" role="img" aria-label="' + tip + '" title="' + tip + '">🏆</span>';
+  }
   function teamLink(id, name) {
-    return id && T[id] ? '<a href="' + P + '/?team=' + id + '" data-nav>' + esc(T[id].name) + "</a>" : esc(name);
+    return id && T[id] ? '<a href="' + P + '/?team=' + id + '" data-nav>' + esc(T[id].name) + "</a>" + champ(id) : esc(name);
   }
   function fade() { var pr = D.meta.params; return pr ? Math.round(pr.prior_fade) : 8; }
   function prov(t) { return t.n < D.meta.minGames; }
@@ -252,7 +299,7 @@
     var tile = function (k, v, r) { return '<div class="tile"><div class="k">' + k + '</div><div class="v">' + v + '</div><div class="r">' + (r || "&nbsp;") + "</div></div>"; };
     main.innerHTML =
       '<p class="kicker"><a href="' + P + '/" data-nav>Rankings</a> · ' + esc(t.league || "Class " + t.cls) + "</p>" +
-      '<div class="team-head">' + logo(t) + "<div><h1>" + esc(t.name) + '</h1><div class="meta"><span class="cls">' + t.cls + "</span> &nbsp;#" + t.rank + " in Colorado · #" + t.crank + " of " + clsCount + " in " + t.cls +
+      '<div class="team-head">' + logo(t) + "<div><h1>" + esc(t.name) + champ(t.id) + '</h1><div class="meta"><span class="cls">' + t.cls + "</span> &nbsp;#" + t.rank + " in Colorado · #" + t.crank + " of " + clsCount + " in " + t.cls + (champ(t.id) ? " · <b>20" + D.meta.season.slice(5) + " " + t.cls + " state champion</b>" : "") +
       (t.link ? ' · <a href="' + esc(t.link) + '" target="_blank" rel="noopener">MaxPreps</a>' : "") + "</div></div></div>" +
       (prov(t) ? '<div class="note"><b>Provisional.</b> ' + esc(t.name) + " has " + t.n + " rated game" + (t.n === 1 ? "" : "s") + "; its rating still leans on last season (prior " + sgn(t.prior) + ").</div>" : "") +
       '<div class="tiles">' +
