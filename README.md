@@ -1,4 +1,4 @@
-# COPom — Colorado boys basketball ratings
+# COPom — Colorado basketball, baseball and softball ratings
 
 KenPom/IndyPom-style opponent-adjusted ratings for every CHSAA boys varsity basketball team.
 
@@ -18,6 +18,13 @@ Update: `./update.sh` (`./update.sh --tune` to re-tune too; GitHub Actions tunes
 - Live season (2027): GitHub Actions updates it once a day (6am) from December 25, 2026, then on every run from March 1 to June 6, 2027 (the "Baseball" step in `update.yml`), and re-tunes it on Mondays. The site switches `/baseball/` to it on December 25, 2026 (`BASEBALL_OPENS` in `site/app.js`). Until then `/baseball/` shows 2026. Until CHSAA's first contest date (`FIRST_GAMES`, March 6, 2027) the W–L column shows projected records.
 - Finished seasons sit in `data/baseball/<season>/` and `site/data/baseball/<season>/`: `past_season.py` → `prior.py` → `outside.py` → `tune.py` → `backfill.py` → `model.py` → `pitchers.py` → `players.py`
 - Next season (2028): add its season and class ids to `config.py`, move the 2027 files into `2026-27/` folders, change `CURRENT`, `LIVE`, `BASEBALL_OPENS`, `FIRST_GAMES` (also the date in the preseason note) and the dates in `update.yml`, run `prior.py` once, and copy last season's `params.json` in as the starting settings.
+
+## Softball
+
+`COPOM_GENDER=softball` runs the baseball code for softball (`data/softball/`, `site/data/softball/`, pages under `/softball`), with its own starting average, play values and pitcher/lineup effects (`SOFTBALL` in `config.py`, `core.py`, `pitchers.py` and `players.py`; `SB` in `site/app.js`). Differences from baseball: three classes (3A–5A), a 15/12/10 run rule after 3/4/5 innings, and no pitch-count or rest rules.
+
+- Softball is a fall sport. Season keys follow MaxPreps' school year, so `2026-27` is fall 2026 and the site labels it 2026. All six seasons (2021–2026) are finished and sit in `<season>/` folders. Build them with the same commands as a finished baseball season.
+- Next season (fall 2027, planned to open about May 1, 2027 once MaxPreps lists it): add `2027-28` with its season and class ids to `config.py`, run `prior.py` once, copy starting settings into `params.json`, add the season to `SEASONS.softball` and a first-contest date (CHSAA: August 12, 2027) in `site/app.js`, and add a softball step to `update.yml`.
 
 `scripts/winchance_test.py` (basketball) checks whether win chances are too cautious once teams have 8+ games. It changes nothing.
 

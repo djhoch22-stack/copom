@@ -1,0 +1,968 @@
+{
+ "e7b8ecd0-c030-4884-a63a-4fe4ff55b783": {
+  "name": "Broomfield",
+  "rating": 34.66,
+  "strength": 13.6987,
+  "record": "26-2-0"
+ },
+ "fbf54026-b6cc-41c1-ab0d-fb58d237846a": {
+  "name": "Holy Family",
+  "rating": 28.98,
+  "strength": 11.3174,
+  "record": "25-4-0"
+ },
+ "9f3f1334-5695-4e1c-af1e-03126b42803f": {
+  "name": "Cherokee Trail",
+  "rating": 23.79,
+  "strength": 11.491,
+  "record": "22-5-0"
+ },
+ "88c3c3b5-826c-4d83-9ea7-7e41d69dd2f1": {
+  "name": "Columbine",
+  "rating": 23.32,
+  "strength": 11.3599,
+  "record": "21-6-0"
+ },
+ "abc06c1a-757c-4e63-8271-7f6698536ebd": {
+  "name": "Windsor",
+  "rating": 23.3,
+  "strength": 9.6418,
+  "record": "26-3-0"
+ },
+ "8f8afde7-94d8-44ce-a881-323561a5fd32": {
+  "name": "Palmer Ridge",
+  "rating": 21.37,
+  "strength": 9.4167,
+  "record": "23-5-0"
+ },
+ "d63c2c97-a95a-43eb-9516-4eabaa7c67b0": {
+  "name": "Eaglecrest",
+  "rating": 21.35,
+  "strength": 10.0832,
+  "record": "22-6-0"
+ },
+ "240db584-e76c-4398-85bd-6b3301ce194e": {
+  "name": "Lutheran",
+  "rating": 21.25,
+  "strength": 9.3257,
+  "record": "23-5-0"
+ },
+ "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b": {
+  "name": "University",
+  "rating": 21.15,
+  "strength": 0.3242,
+  "record": "27-2-0"
+ },
+ "2c26ccdf-2d85-4f23-bab9-990a68677be8": {
+  "name": "Legend",
+  "rating": 20.38,
+  "strength": 10.8069,
+  "record": "23-6-0"
+ },
+ "5d00dc90-6f67-49ba-8387-18796f500fa8": {
+  "name": "Erie",
+  "rating": 19.44,
+  "strength": 9.8436,
+  "record": "21-6-0"
+ },
+ "a7dc1163-695f-4a68-8049-ef8bd630c21b": {
+  "name": "Eaton",
+  "rating": 16.39,
+  "strength": 3.9802,
+  "record": "24-5-0"
+ },
+ "214c93ce-c79b-495e-be95-f3e97c550794": {
+  "name": "Elizabeth",
+  "rating": 15.89,
+  "strength": 2.6959,
+  "record": "23-3-0"
+ },
+ "245d027e-07fe-4178-833f-3ab565503d12": {
+  "name": "Pueblo Central",
+  "rating": 15.42,
+  "strength": 6.2849,
+  "record": "22-6-0"
+ },
+ "a63b943b-9cf7-4df2-b17d-0df1469594cf": {
+  "name": "Frederick",
+  "rating": 15.22,
+  "strength": 6.7179,
+  "record": "19-8-0"
+ },
+ "84ef9770-57d5-4019-97b9-093e645511e0": {
+  "name": "Fort Collins",
+  "rating": 14.48,
+  "strength": 8.2111,
+  "record": "19-8-1"
+ },
+ "beda9b76-2528-4fe5-9232-71f6fbc07cdb": {
+  "name": "Riverdale Ridge",
+  "rating": 14.27,
+  "strength": 6.2755,
+  "record": "19-7-0"
+ },
+ "81c99f04-fdb3-4cba-b311-de9a0a30c1a7": {
+  "name": "Fruita Monument",
+  "rating": 12.38,
+  "strength": 4.0595,
+  "record": "18-7-0"
+ },
+ "84cca0c4-525c-4db8-bf1f-e1647ab540c2": {
+  "name": "Valor Christian",
+  "rating": 12.24,
+  "strength": 11.217,
+  "record": "16-11-0"
+ },
+ "ff305552-aa76-46d0-b745-77bd214d5326": {
+  "name": "Brush",
+  "rating": 11.93,
+  "strength": 0.2825,
+  "record": "20-7-0"
+ },
+ "b3fb649f-94af-446b-8c4b-07d010bce7f9": {
+  "name": "Pine Creek",
+  "rating": 11.86,
+  "strength": 0.8315,
+  "record": "20-5-0"
+ },
+ "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d": {
+  "name": "Grandview",
+  "rating": 11.75,
+  "strength": 9.937,
+  "record": "16-11-0"
+ },
+ "7c49b7e0-0e59-47db-ba29-127d1676aa25": {
+  "name": "Severance",
+  "rating": 11.69,
+  "strength": 1.8741,
+  "record": "20-5-2"
+ },
+ "64e2299c-9afb-442d-a9b6-89c968861d16": {
+  "name": "Horizon",
+  "rating": 11.63,
+  "strength": 6.7098,
+  "record": "18-9-0"
+ },
+ "2a6a942e-1eb4-438a-89f7-959f555cca5c": {
+  "name": "Lakewood",
+  "rating": 11.56,
+  "strength": 7.7458,
+  "record": "17-9-0"
+ },
+ "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d": {
+  "name": "Air Academy",
+  "rating": 11.37,
+  "strength": 6.0662,
+  "record": "18-8-1"
+ },
+ "336a6bcb-8a66-4538-8198-339dfe999261": {
+  "name": "Grand Junction",
+  "rating": 11.28,
+  "strength": 2.6064,
+  "record": "19-6-0"
+ },
+ "4123e113-ddda-4002-ac1f-9d57222ea09e": {
+  "name": "Pueblo West",
+  "rating": 11.05,
+  "strength": 4.6555,
+  "record": "19-8-0"
+ },
+ "983a699f-d569-4ca2-a82b-26ea72197bb8": {
+  "name": "Cheyenne Mountain",
+  "rating": 10.99,
+  "strength": 3.8275,
+  "record": "19-7-0"
+ },
+ "b5ad38cf-8474-4595-b301-2e0121ca8cdf": {
+  "name": "Wellington",
+  "rating": 10.82,
+  "strength": -1.0302,
+  "record": "22-5-1"
+ },
+ "4a52a63c-4370-4a3f-9d6b-d366133e1856": {
+  "name": "Pueblo County",
+  "rating": 10.8,
+  "strength": 4.0185,
+  "record": "18-7-0"
+ },
+ "e9a1a770-a960-4dc8-a602-30a6844b9e19": {
+  "name": "Arvada West",
+  "rating": 10.61,
+  "strength": 7.2528,
+  "record": "15-10-0"
+ },
+ "0efc3aac-4b5a-49c4-a219-c7aa78250d14": {
+  "name": "D'Evelyn",
+  "rating": 10.48,
+  "strength": 0.4134,
+  "record": "21-6-0"
+ },
+ "5e89b8d7-695a-48de-9914-1f5de4af3f2f": {
+  "name": "Chaparral",
+  "rating": 10.42,
+  "strength": 9.272,
+  "record": "15-12-0"
+ },
+ "2827c0df-5e4f-477c-89d1-aa83ebae3fb1": {
+  "name": "Chatfield",
+  "rating": 9.74,
+  "strength": 11.6631,
+  "record": "12-14-0"
+ },
+ "a7746bd4-9a72-47f0-bd1c-8eaecd0ede9e": {
+  "name": "Rock Canyon",
+  "rating": 9.39,
+  "strength": 5.4178,
+  "record": "16-10-0"
+ },
+ "30df1615-a478-4893-ba36-66a337257af4": {
+  "name": "Southeast Colorado",
+  "rating": 9.29,
+  "strength": -3.5812,
+  "record": "18-3-0"
+ },
+ "c5b0553b-97b2-480b-9e86-6c8f591a04f6": {
+  "name": "Cherry Creek",
+  "rating": 9.09,
+  "strength": 7.5413,
+  "record": "14-12-0"
+ },
+ "e2419c43-4738-442a-8ce7-faaa242be730": {
+  "name": "Fossil Ridge",
+  "rating": 9.05,
+  "strength": 12.2596,
+  "record": "11-15-1"
+ },
+ "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b": {
+  "name": "Golden",
+  "rating": 9.02,
+  "strength": 0.5341,
+  "record": "19-7-0"
+ },
+ "3f60fea5-5fc2-4de7-bd2f-6c1132e1518d": {
+  "name": "Widefield",
+  "rating": 8.69,
+  "strength": -3.1682,
+  "record": "23-4-0"
+ },
+ "b546dc91-9e87-490c-888f-53ffb790475e": {
+  "name": "Ponderosa",
+  "rating": 8.55,
+  "strength": 9.6576,
+  "record": "13-14-0"
+ },
+ "f593737a-134a-4c94-8360-78b59e9915e4": {
+  "name": "Mountain Vista",
+  "rating": 8.55,
+  "strength": 8.2992,
+  "record": "13-13-0"
+ },
+ "c3d0b30b-6473-4b23-a241-055ab523ede8": {
+  "name": "Arapahoe",
+  "rating": 8.4,
+  "strength": 9.1543,
+  "record": "14-13-0"
+ },
+ "49540692-4da9-4a2e-8d54-d80628ac50c5": {
+  "name": "Legacy",
+  "rating": 8.1,
+  "strength": 6.945,
+  "record": "14-12-0"
+ },
+ "0b513515-8577-4c6d-bb8f-1c270417f4bf": {
+  "name": "Mead",
+  "rating": 7.27,
+  "strength": 7.6366,
+  "record": "13-13-0"
+ },
+ "71023e82-34bd-4184-b587-fbebfe64ed2f": {
+  "name": "Roosevelt",
+  "rating": 6.81,
+  "strength": 2.5672,
+  "record": "17-10-0"
+ },
+ "120cb071-7331-47df-bd7f-5b01705dff32": {
+  "name": "Berthoud",
+  "rating": 6.42,
+  "strength": 3.6319,
+  "record": "16-11-0"
+ },
+ "fe288624-de4e-4378-96d2-7dec49472efa": {
+  "name": "Lyons",
+  "rating": 6.35,
+  "strength": -2.1263,
+  "record": "19-7-0"
+ },
+ "d2f9099d-71dc-4d11-a6f9-51ae89924180": {
+  "name": "Forge Christian",
+  "rating": 6.2,
+  "strength": -6.1869,
+  "record": "22-4-0"
+ },
+ "7f68b41e-9a7f-41a7-bacf-3986f84af52d": {
+  "name": "Greeley West",
+  "rating": 5.68,
+  "strength": 4.9846,
+  "record": "13-12-0"
+ },
+ "3c9f3dc3-cfb1-45b3-8b58-62d710a8e52b": {
+  "name": "Rifle",
+  "rating": 5.54,
+  "strength": -4.1492,
+  "record": "19-6-0"
+ },
+ "121b539c-2bfb-4f56-8037-a9676862edf6": {
+  "name": "Northridge",
+  "rating": 4.5,
+  "strength": 1.7782,
+  "record": "15-11-0"
+ },
+ "58d3f76e-6759-44d4-81b6-618acf95086c": {
+  "name": "Silver Creek",
+  "rating": 3.98,
+  "strength": 4.0351,
+  "record": "14-12-0"
+ },
+ "a004a0e7-e21c-427d-af42-9d396202839f": {
+  "name": "Montrose",
+  "rating": 3.77,
+  "strength": -1.3381,
+  "record": "15-9-0"
+ },
+ "b7eca574-0466-4db9-9ecd-424a2ce9fa6a": {
+  "name": "Lamar",
+  "rating": 3.76,
+  "strength": 1.3652,
+  "record": "14-12-0"
+ },
+ "1f979532-8a7a-4067-ad3b-1470f47eb80f": {
+  "name": "Rocky Mountain",
+  "rating": 3.62,
+  "strength": 5.5296,
+  "record": "10-13-0"
+ },
+ "148d1f6d-2fec-4e76-961c-48894506347b": {
+  "name": "The Classical Academy",
+  "rating": 3.56,
+  "strength": -2.7226,
+  "record": "19-8-0"
+ },
+ "5bab759e-429a-4293-9d62-a4a99c8afbc2": {
+  "name": "Brighton",
+  "rating": 3.56,
+  "strength": -0.0051,
+  "record": "15-10-0"
+ },
+ "9c2ddb14-73fb-4d93-a72a-edafd7305932": {
+  "name": "Ralston Valley",
+  "rating": 3.26,
+  "strength": 9.9728,
+  "record": "7-16-0"
+ },
+ "1ee87b1e-5f95-4c75-93b2-bf2d4da1123b": {
+  "name": "Strasburg",
+  "rating": 3.02,
+  "strength": -1.4453,
+  "record": "17-9-0"
+ },
+ "505c4d42-803d-482e-a4ad-f1cb519d3dac": {
+  "name": "Vista Ridge",
+  "rating": 2.93,
+  "strength": 1.1487,
+  "record": "14-10-0"
+ },
+ "db002565-071a-4747-a995-648fb965b837": {
+  "name": "Palisade",
+  "rating": 2.91,
+  "strength": 0.8749,
+  "record": "14-11-0"
+ },
+ "43f3ab55-3671-4600-a263-d4a7a399837e": {
+  "name": "Grand Junction Central",
+  "rating": 2.84,
+  "strength": 8.1542,
+  "record": "8-15-0"
+ },
+ "4a9d2b92-2083-424b-8d70-5cc61809f4a6": {
+  "name": "Discovery Canyon",
+  "rating": 2.2,
+  "strength": 10.4928,
+  "record": "7-18-0"
+ },
+ "6566b8e2-b6b3-40fe-a846-dfc683df16c5": {
+  "name": "Liberty",
+  "rating": 1.74,
+  "strength": 3.8383,
+  "record": "11-14-0"
+ },
+ "df7b70c1-0f2f-4bdd-9408-dfe5d2cc7168": {
+  "name": "Denver North",
+  "rating": 1.69,
+  "strength": -7.2068,
+  "record": "18-6-0"
+ },
+ "68c1b979-4b85-4953-80e8-6fdfa82d7908": {
+  "name": "Centaurus",
+  "rating": 1.69,
+  "strength": -10.647,
+  "record": "21-4-0"
+ },
+ "aa443f5a-ca25-46c2-add4-3cb6c6401da1": {
+  "name": "Mesa Ridge",
+  "rating": 1.63,
+  "strength": -2.7851,
+  "record": "15-9-1"
+ },
+ "5692308f-6390-46e8-aea4-7ed60acd84b1": {
+  "name": "Northfield",
+  "rating": 1.19,
+  "strength": -4.8695,
+  "record": "17-8-0"
+ },
+ "9cbf4e97-16ec-4381-a0a9-e78cb8bb8b53": {
+  "name": "Pueblo Centennial",
+  "rating": 1.03,
+  "strength": 1.4706,
+  "record": "12-13-0"
+ },
+ "02c69be8-79f3-4104-9e4a-cfb255ede34f": {
+  "name": "Niwot",
+  "rating": 0.83,
+  "strength": 7.6295,
+  "record": "7-16-0"
+ },
+ "26836240-7aaa-4b29-9547-7aa9f546e388": {
+  "name": "Monarch",
+  "rating": 0.83,
+  "strength": 4.7807,
+  "record": "9-14-0"
+ },
+ "a930e9ea-e68b-4bc7-9349-355dd84fbc2a": {
+  "name": "Castle View",
+  "rating": 0.65,
+  "strength": 6.6705,
+  "record": "8-15-0"
+ },
+ "45abcf6b-c2a7-4506-807c-bf4c91571571": {
+  "name": "Green Mountain",
+  "rating": 0.56,
+  "strength": -1.4123,
+  "record": "13-12-0"
+ },
+ "19352a72-40e8-4e3a-af09-28808cee6f3f": {
+  "name": "ThunderRidge",
+  "rating": 0.52,
+  "strength": 7.8357,
+  "record": "7-15-0"
+ },
+ "01162227-0e33-4963-83d9-5aa35b83e37e": {
+  "name": "Alamosa",
+  "rating": 0.22,
+  "strength": -3.0357,
+  "record": "16-11-0"
+ },
+ "b45846c2-dd22-46b4-b1d9-0d30642bb469": {
+  "name": "Regis Jesuit",
+  "rating": -0.08,
+  "strength": 6.0987,
+  "record": "6-13-0"
+ },
+ "65e08729-f100-4847-9ac1-57bef8eaea0a": {
+  "name": "Westminster",
+  "rating": -0.41,
+  "strength": 0.1597,
+  "record": "13-13-0"
+ },
+ "de0c0cd6-d503-4120-8840-a79993c4ac89": {
+  "name": "Thornton",
+  "rating": -0.45,
+  "strength": -12.3221,
+  "record": "20-4-1"
+ },
+ "821b5e42-b848-4d97-a193-ca8eea4873c0": {
+  "name": "Delta",
+  "rating": -1.58,
+  "strength": -4.1093,
+  "record": "16-10-0"
+ },
+ "8652eb31-dee7-499a-b972-bc26602ee015": {
+  "name": "Denver South",
+  "rating": -1.66,
+  "strength": -2.6882,
+  "record": "12-10-0"
+ },
+ "609a6fa4-9a46-44fc-81e4-cec788948b22": {
+  "name": "Pueblo East",
+  "rating": -2.1,
+  "strength": 0.3577,
+  "record": "11-14-0"
+ },
+ "64cfb957-0139-45b5-a4ad-ef6c601e7482": {
+  "name": "Longmont",
+  "rating": -2.12,
+  "strength": 5.992,
+  "record": "6-16-1"
+ },
+ "2efe1823-fcb8-4445-a7af-bda14223bb97": {
+  "name": "Sterling",
+  "rating": -2.17,
+  "strength": -1.4419,
+  "record": "13-13-0"
+ },
+ "9226a496-2bd0-40ec-bf36-ce78a7d8401d": {
+  "name": "Arvada",
+  "rating": -2.22,
+  "strength": -11.9177,
+  "record": "17-6-0"
+ },
+ "16b78082-e049-4de1-a3dd-1c7ccf08f683": {
+  "name": "Heritage",
+  "rating": -2.49,
+  "strength": 4.4442,
+  "record": "7-16-0"
+ },
+ "2db357ed-5384-4f2c-8cdc-0c45323859a7": {
+  "name": "Pueblo South",
+  "rating": -2.59,
+  "strength": 5.0273,
+  "record": "7-16-0"
+ },
+ "1c92b4b4-e4f6-4eb4-94f6-f81008af4f9e": {
+  "name": "Cedaredge",
+  "rating": -2.61,
+  "strength": -7.508,
+  "record": "15-7-0"
+ },
+ "231f38a5-899d-4ec8-9b56-0c3f138e3f19": {
+  "name": "Durango",
+  "rating": -2.61,
+  "strength": -0.3516,
+  "record": "11-12-0"
+ },
+ "53f48294-7796-42d2-a335-9d9f1e12b06e": {
+  "name": "La Junta",
+  "rating": -2.67,
+  "strength": -0.5257,
+  "record": "12-14-0"
+ },
+ "c74faed9-428d-42ef-ba10-5b1586e37620": {
+  "name": "Falcon",
+  "rating": -3.07,
+  "strength": 0.2069,
+  "record": "10-12-0"
+ },
+ "0490a0f1-bdf3-4fc5-b76d-c3efe98096e1": {
+  "name": "Fountain-Fort Carson",
+  "rating": -3.19,
+  "strength": -2.6618,
+  "record": "11-11-0"
+ },
+ "73109268-cd89-43e3-afa9-c0c70d2595ca": {
+  "name": "Fairview",
+  "rating": -3.34,
+  "strength": 2.2263,
+  "record": "8-15-0"
+ },
+ "25bae5ad-9d5c-4263-b771-3159c5eb79c3": {
+  "name": "Mullen",
+  "rating": -3.7,
+  "strength": -2.9119,
+  "record": "11-11-0"
+ },
+ "f0a7d8d9-ed57-4fb9-8225-d75a7c25768f": {
+  "name": "Smoky Hill",
+  "rating": -3.74,
+  "strength": 2.1294,
+  "record": "8-15-0"
+ },
+ "6282d43d-978c-46ba-b608-3336f65e9c2f": {
+  "name": "Loveland",
+  "rating": -4.31,
+  "strength": 2.8057,
+  "record": "7-16-0"
+ },
+ "b1243bb8-19b0-44dd-b02b-13dd58eee073": {
+  "name": "Bear Creek",
+  "rating": -5.02,
+  "strength": 7.0339,
+  "record": "4-19-0"
+ },
+ "b4dfd3de-45e6-4074-97fd-d65bfff1e6e5": {
+  "name": "Prairie View",
+  "rating": -5.12,
+  "strength": -2.8268,
+  "record": "10-13-0"
+ },
+ "07cf77d1-0a30-44f3-b2f2-d6b5f13c5055": {
+  "name": "Timnath",
+  "rating": -6.01,
+  "strength": -1.6648,
+  "record": "8-14-1"
+ },
+ "ab7b3032-0711-446b-9e98-61879e397f86": {
+  "name": "The Academy",
+  "rating": -6.1,
+  "strength": -4.5888,
+  "record": "11-13-0"
+ },
+ "b3232d85-f465-460f-b28e-ebfd555a013b": {
+  "name": "Resurrection Christian",
+  "rating": -6.33,
+  "strength": -1.4831,
+  "record": "7-13-0"
+ },
+ "da845d5b-320e-4978-8b3c-328564747420": {
+  "name": "Lewis-Palmer",
+  "rating": -6.61,
+  "strength": 7.2366,
+  "record": "3-20-0"
+ },
+ "b9758cb8-26af-464c-a57a-42b874a4ec4f": {
+  "name": "Northglenn",
+  "rating": -6.95,
+  "strength": -2.2392,
+  "record": "9-14-0"
+ },
+ "f05f1b10-f0fd-4470-8dd6-dd8e02438a68": {
+  "name": "Weld Central",
+  "rating": -7.06,
+  "strength": -2.3754,
+  "record": "10-16-0"
+ },
+ "b6de05c7-7213-4ae0-85c8-a021192bd3c0": {
+  "name": "Douglas County",
+  "rating": -7.15,
+  "strength": 1.7484,
+  "record": "6-17-0"
+ },
+ "28c9d755-4f48-483d-8eb3-aa44defe38a3": {
+  "name": "Wheat Ridge",
+  "rating": -7.24,
+  "strength": -5.0419,
+  "record": "9-12-1"
+ },
+ "6a940f6e-3870-4e39-b541-19d3c8021e98": {
+  "name": "Mountain Range",
+  "rating": -7.75,
+  "strength": -2.4106,
+  "record": "8-15-0"
+ },
+ "8d23186b-e9ea-4300-8d7e-2f12709a11fd": {
+  "name": "Dakota Ridge",
+  "rating": -7.77,
+  "strength": -3.1649,
+  "record": "8-14-0"
+ },
+ "ecc8f3e5-0ffa-4bbb-be06-b20da6c5fa45": {
+  "name": "Thompson Valley",
+  "rating": -8.09,
+  "strength": -1.9777,
+  "record": "8-15-0"
+ },
+ "7dc3bb19-ddc9-427d-ace5-252b59985941": {
+  "name": "Eagle Valley",
+  "rating": -8.1,
+  "strength": -4.7497,
+  "record": "8-13-1"
+ },
+ "e71bf117-e972-4d79-a73b-45a33bd2c9c4": {
+  "name": "Platte Valley",
+  "rating": -8.45,
+  "strength": -5.4322,
+  "record": "10-14-0"
+ },
+ "0426e15b-6cbb-4fdd-a847-2ce6d75e232a": {
+  "name": "Canon City",
+  "rating": -8.67,
+  "strength": -4.0017,
+  "record": "8-15-0"
+ },
+ "1f20d8b0-d95d-4849-a162-486747a00231": {
+  "name": "Gunnison",
+  "rating": -8.68,
+  "strength": -8.6228,
+  "record": "12-12-0"
+ },
+ "afa48f27-67fe-4db3-a779-05ee8c6f667e": {
+  "name": "Rampart",
+  "rating": -9.16,
+  "strength": 2.2934,
+  "record": "4-19-0"
+ },
+ "1d98da0a-9c99-415f-b36c-0732dd96b742": {
+  "name": "Rocky Ford",
+  "rating": -9.35,
+  "strength": 0.7368,
+  "record": "5-19-0"
+ },
+ "eaaa5e10-049b-498f-bcbf-4d69d988928d": {
+  "name": "Overland",
+  "rating": -9.68,
+  "strength": -14.1369,
+  "record": "9-7-0"
+ },
+ "dc75169e-8bdf-440f-9401-b16f51719e21": {
+  "name": "Peak to Peak",
+  "rating": -10.02,
+  "strength": -7.6276,
+  "record": "10-14-0"
+ },
+ "d7836466-a642-4937-9037-fd29d524b2c0": {
+  "name": "Coronado",
+  "rating": -10.15,
+  "strength": -4.1849,
+  "record": "8-16-0"
+ },
+ "6489b49d-d1d2-4645-989f-e6642fa9a97d": {
+  "name": "Wray/Yuma",
+  "rating": -10.28,
+  "strength": -12.5597,
+  "record": "13-11-0"
+ },
+ "263edc98-8d16-4552-b610-75c42db00285": {
+  "name": "Valley",
+  "rating": -10.45,
+  "strength": -1.594,
+  "record": "7-17-0"
+ },
+ "d140cb1e-e89a-4b60-a916-1b131fb5465c": {
+  "name": "Vista PEAK Prep",
+  "rating": -10.6,
+  "strength": -5.7205,
+  "record": "7-14-0"
+ },
+ "a7da089f-993f-4fe0-876a-1d2e4d4d139b": {
+  "name": "Highlands Ranch",
+  "rating": -11.22,
+  "strength": 4.9094,
+  "record": "1-20-0"
+ },
+ "878bc1cc-004f-4ed9-9567-5bb085757c5a": {
+  "name": "Denver East",
+  "rating": -11.23,
+  "strength": -7.9529,
+  "record": "8-13-0"
+ },
+ "2d4e9019-1354-41c6-a2d9-8d7915d296fd": {
+  "name": "Poudre",
+  "rating": -11.59,
+  "strength": 2.3285,
+  "record": "3-20-0"
+ },
+ "849cef7b-1f6b-4b69-8bed-8c9a07bcbdb1": {
+  "name": "Sand Creek",
+  "rating": -11.92,
+  "strength": -5.229,
+  "record": "8-16-0"
+ },
+ "0fbcf7fe-0f63-4a16-adf4-7a31ca35d1da": {
+  "name": "Bennett",
+  "rating": -12.27,
+  "strength": -8.835,
+  "record": "11-13-0"
+ },
+ "9ef4b280-6838-43fa-81ce-ba7a716ed44c": {
+  "name": "Florence",
+  "rating": -12.35,
+  "strength": -13.2831,
+  "record": "11-10-0"
+ },
+ "8a4fe083-6c84-4f51-b382-1162867f2ce8": {
+  "name": "Montezuma-Cortez",
+  "rating": -12.76,
+  "strength": -5.9529,
+  "record": "7-17-0"
+ },
+ "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5": {
+  "name": "Fort Lupton",
+  "rating": -13.66,
+  "strength": -8.7187,
+  "record": "8-14-0"
+ },
+ "96068b35-992b-45d1-920e-7d8ae6136466": {
+  "name": "Conifer",
+  "rating": -13.82,
+  "strength": -0.6818,
+  "record": "3-15-0"
+ },
+ "f65a891f-44c2-4e99-9cbe-38ba58674134": {
+  "name": "Limon",
+  "rating": -14.65,
+  "strength": -4.9825,
+  "record": "5-18-0"
+ },
+ "83767669-6918-4f7a-ab97-5b33f8fa30bd": {
+  "name": "Meeker",
+  "rating": -14.74,
+  "strength": -7.048,
+  "record": "6-16-0"
+ },
+ "86d0b4e6-d370-4123-9efe-7f3acac8425d": {
+  "name": "Mountain View",
+  "rating": -14.94,
+  "strength": -1.8367,
+  "record": "3-19-1"
+ },
+ "e9f52206-8619-4d0d-b3a0-fae002eb05a6": {
+  "name": "George Washington",
+  "rating": -14.99,
+  "strength": -6.8367,
+  "record": "6-16-0"
+ },
+ "4005c12f-c995-4b7d-b0e4-8176c750e898": {
+  "name": "Pomona",
+  "rating": -15.11,
+  "strength": -0.1132,
+  "record": "2-19-0"
+ },
+ "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d": {
+  "name": "Alameda",
+  "rating": -15.31,
+  "strength": -15.4597,
+  "record": "13-10-0"
+ },
+ "6ea529bd-efc2-4bf1-bc84-6a18d165cb78": {
+  "name": "Burlington",
+  "rating": -15.39,
+  "strength": -9.362,
+  "record": "7-15-0"
+ },
+ "ba66e15f-d7cc-41ed-863b-ac23a7db55f0": {
+  "name": "Moffat County",
+  "rating": -16.34,
+  "strength": -10.9068,
+  "record": "5-12-0"
+ },
+ "f0056773-b1d6-4745-b718-d95bf93e79c0": {
+  "name": "Battle Mountain",
+  "rating": -16.52,
+  "strength": -12.7299,
+  "record": "8-11-0"
+ },
+ "0516fbd0-7738-4c13-8b0c-9a879d14d648": {
+  "name": "Englewood",
+  "rating": -17.18,
+  "strength": -14.3291,
+  "record": "8-12-0"
+ },
+ "b8645bc1-d4d9-46d3-bffc-83efa91ecbd4": {
+  "name": "Kennedy",
+  "rating": -17.2,
+  "strength": -11.1877,
+  "record": "7-14-1"
+ },
+ "467c56fe-e9ac-4214-90c1-ac4d55460cd0": {
+  "name": "Doherty",
+  "rating": -17.29,
+  "strength": -0.783,
+  "record": "1-20-0"
+ },
+ "79d34174-313c-4a67-9f9a-0169e998c448": {
+  "name": "Rangeview",
+  "rating": -17.38,
+  "strength": -6.8255,
+  "record": "4-18-1"
+ },
+ "bd40fe15-6aea-4079-b9bd-5407d1f746b2": {
+  "name": "Basalt",
+  "rating": -17.62,
+  "strength": -7.6829,
+  "record": "5-18-0"
+ },
+ "ff460529-7a6f-407c-a50c-f113563a2420": {
+  "name": "Adams City",
+  "rating": -17.83,
+  "strength": -11.7144,
+  "record": "7-13-0"
+ },
+ "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a": {
+  "name": "Jefferson Academy",
+  "rating": -18.11,
+  "strength": -10.7977,
+  "record": "6-15-1"
+ },
+ "6d10ed9a-1460-4bba-9114-812cc61709d2": {
+  "name": "Greeley Central",
+  "rating": -18.57,
+  "strength": -2.9066,
+  "record": "2-21-0"
+ },
+ "84b7ac80-c0d0-46e8-85a3-8e8b12fcf13f": {
+  "name": "Woodland Park",
+  "rating": -19.02,
+  "strength": -11.4613,
+  "record": "5-14-0"
+ },
+ "5fce7c6a-0528-4e37-a8d8-f94b4e2ec5ff": {
+  "name": "Boulder",
+  "rating": -19.78,
+  "strength": -1.1124,
+  "record": "0-23-0"
+ },
+ "1c1a349b-c15c-4f88-86d0-1b1569a4a9e6": {
+  "name": "Mitchell",
+  "rating": -20.43,
+  "strength": -12.0086,
+  "record": "3-14-0"
+ },
+ "7a22b55e-b14c-4cbc-b6df-d8b71ca4f984": {
+  "name": "Aurora Central",
+  "rating": -21.07,
+  "strength": -14.8041,
+  "record": "5-13-0"
+ },
+ "bf13b20b-c4ce-44e0-b0e9-3167c62fe62f": {
+  "name": "Sierra",
+  "rating": -22.33,
+  "strength": -5.9892,
+  "record": "1-18-0"
+ },
+ "c5e7c30d-ed08-4786-91b7-86fbf05ff98c": {
+  "name": "Thomas Jefferson",
+  "rating": -22.58,
+  "strength": -6.166,
+  "record": "1-21-0"
+ },
+ "6ab502cf-e820-4953-9570-d3ae10ed7930": {
+  "name": "Middle Park",
+  "rating": -25.31,
+  "strength": -17.398,
+  "record": "5-14-0"
+ },
+ "84e6412a-5363-4072-9c07-cfee59a3c3b9": {
+  "name": "Palmer",
+  "rating": -26.05,
+  "strength": -8.4925,
+  "record": "0-16-0"
+ },
+ "8ed24c52-d56c-4f00-bb15-de52fe3ac72f": {
+  "name": "Holyoke",
+  "rating": -26.59,
+  "strength": -12.4341,
+  "record": "2-21-0"
+ },
+ "50ae4f98-6f32-4a0c-984c-9048782fd06a": {
+  "name": "Aspen",
+  "rating": -27.55,
+  "strength": -12.7553,
+  "record": "1-15-0"
+ },
+ "9b9cb33a-422b-4ad5-ab60-c66466884453": {
+  "name": "Jefferson",
+  "rating": -28.05,
+  "strength": -16.3482,
+  "record": "4-14-0"
+ },
+ "37703556-8ce1-4ad9-838c-30227d9bb15c": {
+  "name": "Skyline",
+  "rating": -30.02,
+  "strength": -12.6097,
+  "record": "0-14-0"
+ },
+ "b5745ee8-624e-4b58-b3b2-364457663e1e": {
+  "name": "Lincoln",
+  "rating": -33.43,
+  "strength": -16.1139,
+  "record": "0-15-0"
+ }
+}

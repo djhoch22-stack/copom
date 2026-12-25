@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""Baseball player stats for the Players page: wOBA, wRC+, FIP, FIP- and an estimated WAR -> <OUT>/players.json.
+"""Baseball and softball player stats for the Players page: wOBA, wRC+, FIP, FIP- and an estimated WAR -> <OUT>/players.json.
 
 Built from the box scores pitchers.py stores. Every run value below was measured on Colorado games
 (2022-2026), not taken from MLB. Opponent adjustment uses the site's own team ratings: a hitter gets
 credit for facing good run prevention, a pitcher for facing good offenses. There is no fielding,
 position or baserunning beyond steals in WAR, because schools rarely enter that data.
 
-Run after pitchers.py. Needs COPOM_GENDER=baseball.
+Run after pitchers.py. Needs COPOM_GENDER=baseball or softball.
 """
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import core
-from config import BASEBALL, DATA, OUT, SEASON
+from config import BASEBALL, DATA, OUT, SEASON, SOFTBALL
 
 # runs above an out, per event
 W = {"1b": 0.87, "2b": 1.18, "3b": 1.48, "hr": 1.63, "bb": 0.79, "hbp": 0.84, "roe": 0.93}
@@ -21,6 +21,10 @@ HIT_ADJ = 0.031                # runs per plate appearance, per point of the opp
 PIT_ADJ = 0.0192                     # runs per batter faced, per point of opponent offense rating
 SUB_HIT, SUB_PIT = 0.096, 0.025        # replacement level: what a typical sub does, runs per PA / batter below average
 RUNS_PER_WIN = 24.2            # from season records and run margins; high because blowouts add runs, not wins
+if SOFTBALL:                   # the same measurements on 2021-2026 softball games
+    W = {"1b": 0.88, "2b": 1.19, "3b": 1.47, "hr": 1.61, "bb": 0.85, "hbp": 0.93, "roe": 1.01}
+    FIP_HR, FIP_BB, FIP_K = 1.12, 0.38, 0.49
+    HIT_ADJ, PIT_ADJ, SUB_HIT, SUB_PIT, RUNS_PER_WIN = 0.036, 0.0182, 0.11, 0.03, 25.7
 MIN_PA, MIN_BF = 10, 10          # smaller samples are left out of the file
 
 
@@ -105,14 +109,14 @@ def build(teams, games, hit, store, O, D):
         saved = lgf * bf - fip_runs(v) + (p["x"] - lgfx * bf)
         war = (saved + SUB_PIT * bf) / RUNS_PER_WIN
         p_out.append([a, p["n"], sid, p["g"], p["gs"], round(ip, 2), int(bf), int(h), int(bb), int(hb), int(k), int(hr), int(er),
-                      round(7 * fip_runs(v) / ip + const, 2), round(100 * (rpa - saved / bf) / rpa), round(war, 2)])
+                      round(7 * fip_runs(v) / ip + const, 2), max(0, round(100 * (rpa - saved / bf) / rpa)), round(war, 2)])
     h_out.sort(key=lambda r: -r[15]); p_out.sort(key=lambda r: -r[-1])
     return {"lg": {"woba": round(ob(tot), 3), "rpa": round(rpa, 4), "era": round(era, 2), "k": round(tot[9] / tot[0], 3), "bb": round((tot[3] - tot[8]) / tot[0], 3),
                    "games": len(runs)}, "h": h_out, "p": p_out}
 
 
 def main():
-    assert BASEBALL, "set COPOM_GENDER=baseball"
+    assert BASEBALL, "set COPOM_GENDER=baseball or softball"
     teams, games, _ = core.load()
     meta = json.load(open(os.path.join(OUT, "data.json")))["meta"]
     out = build(teams, games, core.load_json(f"batting_{SEASON}.json", {}), core.load_json(f"pitching_{SEASON}.json", {}), meta["O"], meta["D"])

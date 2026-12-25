@@ -31,6 +31,14 @@
       "destination": "/"
     },
     {
+      "source": "/softball",
+      "destination": "/"
+    },
+    {
+      "source": "/softball/",
+      "destination": "/"
+    },
+    {
       "source": "/:season(\\d{4}-\\d{2})",
       "destination": "/"
     },
@@ -39,11 +47,11 @@
       "destination": "/"
     },
     {
-      "source": "/:sect(girls|baseball)/:season(\\d{4}-\\d{2})",
+      "source": "/:sect(girls|baseball|softball)/:season(\\d{4}-\\d{2})",
       "destination": "/"
     },
     {
-      "source": "/:sect(girls|baseball)/:season(\\d{4}-\\d{2})/",
+      "source": "/:sect(girls|baseball|softball)/:season(\\d{4}-\\d{2})/",
       "destination": "/"
     }
   ]
