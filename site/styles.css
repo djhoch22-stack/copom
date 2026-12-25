@@ -213,3 +213,17 @@ tbody tr:last-child td { border-bottom: 0; }
   #rk .team-cell a { max-width: 104px; }
   #rk thead th:nth-child(1) .tip { display: none; }
 }
+
+/* baseball players page */
+.pl-n { display: inline-flex; flex-direction: column; line-height: 1.25; }
+.pl-n small { color: var(--ink3); font-size: 12px; }
+.pl-n b { white-space: nowrap; }
+.mc { text-transform: none; }
+.chk { font-size: 13px; color: var(--ink2); display: inline-flex; gap: 6px; align-items: center; }
+#pl th .tip, .tpl th .tip { margin-left: 3px; }
+@media (max-width: 640px) {
+  #pl tr > :nth-child(1) { position: sticky; left: 0; z-index: 2; box-sizing: border-box; width: 38px; min-width: 38px; max-width: 38px; padding: 7px 4px 7px 8px; background: var(--card); }
+  #pl tr > :nth-child(2) { position: sticky; left: 38px; z-index: 2; background: var(--card); box-shadow: 1px 0 0 var(--line), 4px 0 6px -4px rgba(0,0,0,.18); }
+  #pl .pl-n { max-width: 128px; white-space: normal; }
+  .tpl tr > :nth-child(1) { position: sticky; left: 0; z-index: 2; background: var(--card); box-shadow: 1px 0 0 var(--line); }
+}

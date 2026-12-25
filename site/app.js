@@ -6,14 +6,15 @@
   var D, T = {}, byRank = [], main = document.getElementById("main");
   var GIRLS = /^\/girls(\/|$)/.test(location.pathname), BB = /^\/baseball(\/|$)/.test(location.pathname);
   var SITE = BB ? "COPom Baseball" : GIRLS ? "COPom Girls" : "COPom";
-  var CLASSES = BB ? ["5A", "4A", "3A", "2A", "1A"] : ["6A", "5A", "4A", "3A", "2A", "1A"];
   var SECT = BB ? "baseball" : GIRLS ? "girls" : "boys";
   // newest first; the first one is the section's home. Add a season here once its data folder exists.
-  var SEASONS = { boys: ["2026-27", "2025-26", "2024-25"], girls: ["2026-27", "2025-26", "2024-25"], baseball: ["2025-26", "2024-25", "2022-23", "2021-22"] };
+  var SEASONS = { boys: ["2026-27", "2025-26", "2024-25", "2023-24", "2022-23", "2021-22"], girls: ["2026-27", "2025-26", "2024-25", "2023-24", "2022-23", "2021-22"],
+    baseball: ["2025-26", "2024-25", "2023-24", "2022-23", "2021-22"] };
   var LIVE = "2026-27", BASEBALL_OPENS = "2027-03-01";  // the live season's data sits in the section's main folder; finished ones in <season>/
   if (iso(new Date()) >= BASEBALL_OPENS) SEASONS.baseball.unshift(LIVE);          // until then /baseball/ shows the last finished season
   var asked = (location.pathname.match(/\/(\d{4}-\d{2})(\/|$)/) || [])[1];
   var PAST = SEASONS[SECT].indexOf(asked) > 0 ? asked : "";      // an archived season is showing
+  var CLASSES = ["6A", "5A", "4A", "3A", "2A", "1A"].slice(BB || PAST === "2021-22" ? 1 : 0);   // basketball added 6A in 2022-23
   function base(sect, season) { return (sect === "boys" ? "" : "/" + sect) + (SEASONS[sect].indexOf(season) > 0 ? "/" + season : ""); }
   function seasonLabel(sect, s) { return sect === "baseball" ? "20" + s.slice(5) : s.replace("-", "–"); }   // baseball is a spring sport: 2025-26 = 2026
   var P = base(SECT, PAST);                            // URL prefix for this section's pages
@@ -42,6 +43,59 @@
   }
   // State champions by section and season (from CHSAA's championship recaps). Add each new season's winners here.
   var CHAMPS = {
+    "boys/2023-24": [
+      "84cca0c4-525c-4db8-bf1f-e1647ab540c2",  // 6A Valor Christian
+      "aa443f5a-ca25-46c2-add4-3cb6c6401da1",  // 5A Mesa Ridge
+      "b3232d85-f465-460f-b28e-ebfd555a013b",  // 4A Resurrection Christian
+      "b319bf22-54d9-464c-b756-f622e68000e9",  // 3A Yuma
+      "f65a891f-44c2-4e99-9cbe-38ba58674134",  // 2A Limon
+      "8366109f-c3a4-48fc-95f6-b7ac13682546"  // 1A Cheyenne Wells
+    ],
+    "boys/2022-23": [
+      "878bc1cc-004f-4ed9-9567-5bb085757c5a",  // 6A Denver East
+      "aa443f5a-ca25-46c2-add4-3cb6c6401da1",  // 5A Mesa Ridge
+      "fbf54026-b6cc-41c1-ab0d-fb58d237846a",  // 4A Holy Family
+      "d2f9099d-71dc-4d11-a6f9-51ae89924180",  // 3A Forge Christian
+      "0ce47956-eefe-4f66-8cac-5c00d95a1de6",  // 2A Wray
+      "160b93d8-0bf3-4cf4-99e2-32454b03eafb"  // 1A Denver Jewish Day
+    ],
+    "boys/2021-22": [
+      "19352a72-40e8-4e3a-af09-28808cee6f3f",  // 5A ThunderRidge
+      "da845d5b-320e-4978-8b3c-328564747420",  // 4A Lewis-Palmer
+      "50ae4f98-6f32-4a0c-984c-9048782fd06a",  // 3A Aspen
+      "b319bf22-54d9-464c-b756-f622e68000e9",  // 2A Yuma
+      "7dc6b963-65d2-44a8-aab7-ae6030bbd594"  // 1A McClave
+    ],
+    "girls/2023-24": [
+      "84cca0c4-525c-4db8-bf1f-e1647ab540c2",  // 6A Valor Christian
+      "71023e82-34bd-4184-b587-fbebfe64ed2f",  // 5A Roosevelt
+      "beda9b76-2528-4fe5-9232-71f6fbc07cdb",  // 4A Riverdale Ridge
+      "129ee3dd-eb92-4ccc-9090-935f79349349",  // 3A Colorado Springs Christian
+      "f3e3af9b-7d82-4bb1-95a6-05118a0d2442",  // 2A Merino
+      "e60114a8-dadb-4ba9-b3ee-c2bf4c8b6e30"  // 1A Briggsdale
+    ],
+    "girls/2022-23": [
+      "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",  // 6A Grandview
+      "71023e82-34bd-4184-b587-fbebfe64ed2f",  // 5A Roosevelt
+      "fbf54026-b6cc-41c1-ab0d-fb58d237846a",  // 4A Holy Family
+      "129ee3dd-eb92-4ccc-9090-935f79349349",  // 3A Colorado Springs Christian
+      "15008d05-c55e-4b9a-837d-93733ee4036a",  // 2A Sedgwick County
+      "e60114a8-dadb-4ba9-b3ee-c2bf4c8b6e30"  // 1A Briggsdale
+    ],
+    "girls/2021-22": [
+      "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",  // 5A Grandview
+      "25bae5ad-9d5c-4263-b771-3159c5eb79c3",  // 4A Mullen
+      "e71bf117-e972-4d79-a73b-45a33bd2c9c4",  // 3A Platte Valley
+      "8ed24c52-d56c-4f00-bb15-de52fe3ac72f",  // 2A Holyoke
+      "50bf4dd3-23fd-4224-a5d2-0f210e872884"  // 1A Flatirons Academy
+    ],
+    "baseball/2023-24": [
+      "c5b0553b-97b2-480b-9e86-6c8f591a04f6",  // 5A Cherry Creek
+      "fbf54026-b6cc-41c1-ab0d-fb58d237846a",  // 4A Holy Family
+      "a7dc1163-695f-4a68-8049-ef8bd630c21b",  // 3A Eaton
+      "e3e39402-889b-48ae-8d52-8dfe48d07e7c",  // 2A Denver Christian
+      "f3e3af9b-7d82-4bb1-95a6-05118a0d2442"  // 1A Merino
+    ],
     "boys/2024-25": [
       "d63c2c97-a95a-43eb-9516-4eabaa7c67b0",  // 6A Eaglecrest
       "abc06c1a-757c-4e63-8271-7f6698536ebd",  // 5A Windsor
@@ -105,6 +159,59 @@
   };
   // State runners-up (silver trophy), same layout.
   var RUNNERS = {
+    "boys/2023-24": [
+      "19352a72-40e8-4e3a-af09-28808cee6f3f",  // 6A ThunderRidge
+      "abc06c1a-757c-4e63-8271-7f6698536ebd",  // 5A Windsor
+      "aaa035d1-2aca-477c-8b67-2bf63aa1307c",  // 4A Kent Denver
+      "60072bf0-cdce-4dd5-a5b4-7f3be9b6cc74",  // 3A The Vanguard School
+      "3bfdca67-f23c-44c3-96f6-5726e6aef8bd",  // 2A Sanford
+      "7dc6b963-65d2-44a8-aab7-ae6030bbd594"  // 1A McClave
+    ],
+    "boys/2022-23": [
+      "e2419c43-4738-442a-8ce7-faaa242be730",  // 6A Fossil Ridge
+      "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d",  // 5A Air Academy
+      "b3232d85-f465-460f-b28e-ebfd555a013b",  // 4A Resurrection Christian
+      "df36804f-8506-4b62-92cc-9a758f3359f6",  // 3A Salida
+      "3bfdca67-f23c-44c3-96f6-5726e6aef8bd",  // 2A Sanford
+      "db4e8a5e-955a-460e-b27f-dbdc2ec70716"  // 1A Belleview Christian
+    ],
+    "boys/2021-22": [
+      "e2419c43-4738-442a-8ce7-faaa242be730",  // 5A Fossil Ridge
+      "2db357ed-5384-4f2c-8cdc-0c45323859a7",  // 4A Pueblo South
+      "02a93e15-75ea-44a1-b17c-c8108d19497a",  // 3A Centauri
+      "3bfdca67-f23c-44c3-96f6-5726e6aef8bd",  // 2A Sanford
+      "f3e3af9b-7d82-4bb1-95a6-05118a0d2442"  // 1A Merino
+    ],
+    "girls/2023-24": [
+      "b45846c2-dd22-46b4-b1d9-0d30642bb469",  // 6A Regis Jesuit
+      "5692308f-6390-46e8-aea4-7ed60acd84b1",  // 5A Northfield
+      "fbf54026-b6cc-41c1-ab0d-fb58d237846a",  // 4A Holy Family
+      "661376da-185b-4f38-91c0-e159277b146d",  // 3A Peyton
+      "6ea529bd-efc2-4bf1-bc84-6a18d165cb78",  // 2A Burlington
+      "8c11b87c-d7e2-41da-9d18-dda7d955874b"  // 1A Stratton
+    ],
+    "girls/2022-23": [
+      "26836240-7aaa-4b29-9547-7aa9f546e388",  // 6A Monarch
+      "abc06c1a-757c-4e63-8271-7f6698536ebd",  // 5A Windsor
+      "0efc3aac-4b5a-49c4-a219-c7aa78250d14",  // 4A D'Evelyn
+      "60072bf0-cdce-4dd5-a5b4-7f3be9b6cc74",  // 3A The Vanguard School
+      "f3e3af9b-7d82-4bb1-95a6-05118a0d2442",  // 2A Merino
+      "7dc6b963-65d2-44a8-aab7-ae6030bbd594"  // 1A McClave
+    ],
+    "girls/2021-22": [
+      "84cca0c4-525c-4db8-bf1f-e1647ab540c2",  // 5A Valor Christian
+      "abc06c1a-757c-4e63-8271-7f6698536ebd",  // 4A Windsor
+      "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",  // 3A University
+      "3bfdca67-f23c-44c3-96f6-5726e6aef8bd",  // 2A Sanford
+      "e60114a8-dadb-4ba9-b3ee-c2bf4c8b6e30"  // 1A Briggsdale
+    ],
+    "baseball/2023-24": [
+      "b45846c2-dd22-46b4-b1d9-0d30642bb469",  // 5A Regis Jesuit
+      "4a52a63c-4370-4a3f-9d6b-d366133e1856",  // 4A Pueblo County
+      "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",  // 3A University
+      "f65a891f-44c2-4e99-9cbe-38ba58674134",  // 2A Limon
+      "0cd0a830-fa27-4319-a234-f044e298526e"  // 1A Akron
+    ],
     "boys/2025-26": [
       "9c2ddb14-73fb-4d93-a72a-edafd7305932",  // 6A Ralston Valley
       "58d3f76e-6759-44d4-81b6-618acf95086c",  // 5A Silver Creek
@@ -180,7 +287,7 @@
   }
   function fade() { var pr = D.meta.params; return pr ? Math.round(pr.prior_fade) : 8; }
   function prov(t) { return t.n < D.meta.minGames; }
-  function go(url) { history.pushState(null, "", url); route(); window.scrollTo(0, 0); }
+  function go(url) { history.pushState(null, "", url); route(); if (!location.hash) window.scrollTo(0, 0); }
   function setTitle(s) { document.title = s ? s + " · " + SITE : SITE + " · Colorado " + SPORT + " ratings"; }
 
   document.addEventListener("click", function (e) {
@@ -424,7 +531,8 @@
         } else res = '<span class="dim">No score reported</span>';
         return '<tr><td class="l">' + fmtDate(g.date) + '</td><td class="l"><span class="team-cell">' + (g.n ? '<span title="Neutral site' + (g.tn ? ": " + esc(g.tn) : "") + '">n</span>' : home ? "vs" : "@") + " " + logo(o) + teamLink(oid, on) + '</span></td><td class="hide-sm">' + (o ? o.rank : "—") + '</td><td class="l">' + res + "</td><td>" + wp + "</td></tr>";
       }).join("") + "</tbody></table></div></div>" +
-      '<p class="meta" style="margin-top:10px">“n” marks a neutral site (no home-' + (BB ? "field" : "court") + ' edge); a tournament host keeps ' + (BB ? "it" : "home court") + '. Finals show the last projection made before game day. ' + (BB ? "Forfeits count in the record but not the ratings." : "Games against opponents without a MaxPreps rating are unrated.") + '</p>';
+      '<p class="meta" style="margin-top:10px">“n” marks a neutral site (no home-' + (BB ? "field" : "court") + ' edge); a tournament host keeps ' + (BB ? "it" : "home court") + '. Finals show the last projection made before game day. ' + (BB ? "Forfeits count in the record but not the ratings." : "Games against opponents without a MaxPreps rating are unrated.") + '</p>' + (BB ? '<div id="teamPl"></div>' : "");
+    if (BB) teamPlayers(id);
   }
 
   // rkCls: when set (e.g. "4A"), show each team's class rank instead of its state rank; teams from
@@ -619,6 +727,110 @@
     draw();
   }
 
+  // ---------- baseball player stats (players.json from scripts/players.py) ----------
+  var PL = null, PS = { who: "h", cls: "", qs: "", all: false, page: 0, sort: { h: "war", p: "war" }, dir: { h: -1, p: -1 } };
+  var PTIPS = {
+    war: "Estimated wins above replacement: how many more games the team won with this player than it would have with a typical sub. It counts hitting and steals, or pitching. It leaves out fielding and position, because schools rarely enter that data.",
+    wrc: "wRC+: total hitting value per plate appearance, adjusted for the opponents faced. 100 = Colorado average, 150 = 50% better.",
+    woba: "wOBA (weighted on-base average): like on-base percentage, but extra-base hits count for more, using run values measured from Colorado games. Not adjusted for opponents.",
+    fip: "FIP: what a pitcher's ERA would look like from strikeouts, walks, hit batters and home runs alone, per 7 innings. Lower is better. Not adjusted for opponents.",
+    fipm: "FIP−: the same idea adjusted for the opponents faced. 100 = Colorado average, 70 = 30% fewer runs. Lower is better.",
+    era: "Earned runs allowed per 7 innings, as entered on MaxPreps.", whip: "Walks plus hits allowed per inning.",
+    k: "Share of plate appearances that ended in a strikeout.", bb: "Share of plate appearances that ended in a walk."
+  };
+  function loadPlayers(then) {
+    if (PL) return then();
+    fetch(DATA + "players.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : { h: [], p: [] }; }).catch(function () { return { h: [], p: [] }; }).then(function (d) {
+      function n0(a, b) { return b ? a / b : null; }
+      PL = {
+        lg: d.lg,
+        h: d.h.map(function (x) { return { n: x[1], t: x[2], g: x[3], pa: x[4], avg: n0(x[6], x[5]), obp: n0(x[6] + x[8], x[5] + x[8] + x[9]), slg: n0(x[7], x[5]), hr: x[10], k: x[11] / x[4], bb: x[16] / x[4], sb: x[12], woba: x[13], wrc: x[14], war: x[15] }; }),
+        p: d.p.map(function (x) { return { n: x[1], t: x[2], g: x[3], gs: x[4], ip: x[5], k: x[10] / x[6], bb: x[8] / x[6], whip: n0(x[7] + x[8], x[5]), era: 7 * x[12] / x[5], fip: x[13], fipm: x[14], war: x[15] }; })
+      };
+      ["h", "p"].forEach(function (w) {
+        PL[w] = PL[w].filter(function (x) { return T[x.t]; });
+        PL[w].forEach(function (x) { x.team = T[x.t].name; x.cls = T[x.t].cls; x.q = w === "h" ? x.pa >= 2 * T[x.t].n : x.ip >= T[x.t].n; });   // enough playing time to compare
+      });
+      then();
+    });
+  }
+  function f2(x) { return x == null ? "—" : x.toFixed(2); }
+  function p1(x) { return (100 * x).toFixed(1) + "%"; }
+  function whole(x) { return String(x); }
+  function war1(x) { return Math.abs(x) < 0.05 ? "0.0" : f1(x); }
+  var PCOLS = {       // [key, label, best direction, format, extra class]
+    h: [["war", "WAR", -1, war1, "em"], ["wrc", "wRC+", -1, whole], ["woba", "wOBA", -1, avg3], ["g", "G", -1, whole, "sep"], ["pa", "PA", -1, whole], ["avg", "AVG", -1, avg3, "sep"], ["obp", "OBP", -1, avg3], ["slg", "SLG", -1, avg3], ["hr", "HR", -1, whole, "sep"], ["sb", "SB", -1, whole], ["bb", "BB%", -1, p1, "sep"], ["k", "K%", 1, p1]],
+    p: [["war", "WAR", -1, war1, "em"], ["fipm", "FIP−", 1, whole], ["fip", "FIP", 1, f2], ["era", "ERA", 1, f2], ["g", "G", -1, whole, "sep"], ["gs", "GS", -1, whole], ["ip", "IP", -1, innings], ["k", "K%", -1, p1, "sep"], ["bb", "BB%", 1, p1], ["whip", "WHIP", 1, f2]]
+  };
+  function pHead(who, sort, dir) {
+    return PCOLS[who].map(function (c) {
+      var on = sort === c[0];
+      return "<th" + (sort ? ' data-k="' + c[0] + '" data-d="' + c[2] + '"' : "") + ' class="' + (c[4] === "sep" ? "sep" : "") + (sort ? "" : " nosort") + (on ? " sorted" : "") + '">' + c[1] + (PTIPS[c[0]] ? '<span class="tip" tabindex="0" role="button" aria-label="What is ' + c[1] + '?" data-tip="' + esc(PTIPS[c[0]]) + '">i</span>' : "") + (on ? '<span class="arr">' + (dir === c[2] ? "▼" : "▲") + "</span>" : "") + "</th>";
+    }).join("").replace(/>(wOBA|wRC\+)/g, '><span class="mc">$1</span>');
+  }
+  function pCells(who, x) {
+    return PCOLS[who].map(function (c) { return '<td class="' + (c[4] === "em" ? "em " + (war1(x.war) === "0.0" ? "" : emCls(x.war)) : c[4] || "") + '">' + c[3](x[c[0]]) + "</td>"; }).join("");
+  }
+  function viewPlayers() {
+    setTitle("Players");
+    var p = q();
+    if (!PL) { main.innerHTML = '<p class="loading">Loading player stats…</p>'; loadPlayers(function () { if (q().get("view") === "players") viewPlayers(); }); return; }
+    PS.who = p.get("who") === "pitchers" ? "p" : "h";
+    PS.cls = CLASSES.indexOf(p.get("class")) >= 0 ? p.get("class") : "";
+    var any = PL.h.length || PL.p.length;
+    main.innerHTML = '<p class="kicker">' + LABEL + " · " + esc(season()) + "</p><h1>Player stats</h1>" +
+      '<p class="sub">Hitters and pitchers rated on what they did and who they faced. <a href="' + P + '/?view=method#players">How it works</a></p>' +
+      (!any ? '<div class="note">Player stats appear once teams have entered enough box scores on MaxPreps.</div>' :
+      '<div class="card"><div class="controls"><div class="seg" id="plWho"><button data-w="h">Hitters</button><button data-w="p">Pitchers</button></div>' +
+      '<div class="seg" id="plCls"><button data-c="">All</button>' + CLASSES.map(function (c) { return '<button data-c="' + c + '">' + c + "</button>"; }).join("") + "</div>" +
+      '<input type="search" id="plq" placeholder="Search players" aria-label="Search players or schools">' +
+      '<label class="chk"><input type="checkbox" id="plAll"> <span id="plAllT"></span></label>' +
+      '<span class="spacer"></span><span class="count" id="plCnt"></span></div>' +
+      '<div class="tbl-wrap"><table id="pl"><thead></thead><tbody></tbody></table></div><div class="pager" id="plPg"></div></div>' +
+      '<p class="meta" style="margin-top:10px">Stats are what each school entered on MaxPreps, so a player whose team skipped some box scores is short on games, innings and WAR. ERA and FIP are per 7 innings.</p>');
+    if (!any) return;
+    document.getElementById("plq").value = PS.qs; document.getElementById("plAll").checked = PS.all;
+    function sync() { history.replaceState(null, "", P + "/?view=players" + (PS.who === "p" ? "&who=pitchers" : "") + (PS.cls ? "&class=" + PS.cls : "")); }
+    document.getElementById("plWho").onclick = function (e) { var b = e.target.closest("button"); if (b) { PS.who = b.dataset.w; PS.page = 0; sync(); draw(); } };
+    document.getElementById("plCls").onclick = function (e) { var b = e.target.closest("button"); if (b) { PS.cls = b.dataset.c; PS.page = 0; sync(); draw(); } };
+    document.getElementById("plq").oninput = function (e) { PS.qs = e.target.value; PS.page = 0; draw(); };
+    document.getElementById("plAll").onchange = function (e) { PS.all = e.target.checked; PS.page = 0; draw(); };
+    draw();
+    function draw() {
+      var w = PS.who, k = PS.sort[w], dir = PS.dir[w], needle = PS.qs.trim().toLowerCase();
+      Array.prototype.forEach.call(document.querySelectorAll("#plWho button"), function (b) { b.classList.toggle("on", b.dataset.w === w); });
+      Array.prototype.forEach.call(document.querySelectorAll("#plCls button"), function (b) { b.classList.toggle("on", b.dataset.c === PS.cls); });
+      document.getElementById("plAllT").textContent = w === "h" ? "Include part-time (under 2 PA per team game)" : "Include part-time (under 1 inning per team game)";
+      var pool = PL[w].filter(function (x) { return (PS.all || x.q) && (!PS.cls || x.cls === PS.cls); });
+      pool.sort(function (a, b) { var x = a[k], y = b[k]; if (x == null) return 1; if (y == null) return -1; return (typeof x === "string" ? dir * x.localeCompare(y) : dir * (x - y)) || b.war - a.war; });
+      pool.forEach(function (x, i) { x.i = i + 1; });
+      var rows = pool.filter(function (x) { return !needle || x.n.toLowerCase().indexOf(needle) >= 0 || x.team.toLowerCase().indexOf(needle) >= 0; });
+      var pages = Math.max(1, Math.ceil(rows.length / PAGE)); PS.page = Math.min(PS.page, pages - 1);
+      document.querySelector("#pl thead").innerHTML = '<tr><th class="nosort">#</th><th class="l nosort">Player</th>' + pHead(w, k, dir) + "</tr>";
+      document.querySelector("#pl tbody").innerHTML = rows.slice(PS.page * PAGE, (PS.page + 1) * PAGE).map(function (x) {
+        return "<tr><td>" + x.i + '</td><td class="l"><span class="team-cell">' + logo(T[x.t]) + '<span class="pl-n"><b>' + esc(x.n) + '</b><small><a href="' + P + "/?team=" + x.t + '" data-nav>' + esc(x.team) + "</a> ·&nbsp;" + x.cls + "</small></span></span></td>" + pCells(w, x) + "</tr>";
+      }).join("") || '<tr><td colspan="14" class="l dim">No players match.</td></tr>';
+      document.getElementById("plCnt").textContent = rows.length + (w === "h" ? " hitters" : " pitchers");
+      document.getElementById("plPg").innerHTML = rows.length > PAGE ? "<span>" + (PS.page * PAGE + 1) + "–" + Math.min(rows.length, (PS.page + 1) * PAGE) + " of " + rows.length + '</span><span><button id="plPv"' + (PS.page ? "" : " disabled") + '>Previous</button> <button id="plNx"' + (PS.page < pages - 1 ? "" : " disabled") + ">Next</button></span>" : "";
+      var pv = document.getElementById("plPv"), nx = document.getElementById("plNx");
+      if (pv) pv.onclick = function () { PS.page--; draw(); };
+      if (nx) nx.onclick = function () { PS.page++; draw(); };
+      Array.prototype.forEach.call(document.querySelectorAll("#pl th[data-k]"), function (th) {
+        th.onclick = function () { if (k === th.dataset.k) PS.dir[w] = -dir; else { PS.sort[w] = th.dataset.k; PS.dir[w] = +th.dataset.d; } PS.page = 0; draw(); };
+      });
+    }
+  }
+  function teamPlayers(id) {               // hitters and pitchers under a team's schedule
+    loadPlayers(function () {
+      var el = document.getElementById("teamPl"); if (!el || q().get("team") !== id) return;
+      el.innerHTML = [["h", "Hitters"], ["p", "Pitchers"]].map(function (w) {
+        var rows = PL[w[0]].filter(function (x) { return x.t === id; }).sort(function (a, b) { return b.war - a.war; });
+        return !rows.length ? "" : "<h2>" + w[1] + '</h2><div class="card"><div class="tbl-wrap"><table class="tpl"><thead><tr><th class="l nosort">Player</th>' + pHead(w[0]) + "</tr></thead><tbody>" +
+          rows.map(function (x) { return '<tr><td class="l">' + esc(x.n) + "</td>" + pCells(w[0], x) + "</tr>"; }).join("") + "</tbody></table></div></div>";
+      }).join("") + (PL.h.some(function (x) { return x.t === id; }) ? '<p class="meta" style="margin-top:10px">Players with 10 or more plate appearances or batters faced, from the box scores entered on MaxPreps.</p>' : "");
+    });
+  }
+
   function viewMethodBaseball() {
     setTitle("Methodology");
     var m = D.meta, t = m.tune;
@@ -640,6 +852,11 @@
       "<h2>Lineups</h2>" +
       "<p>The matchup page also starts each team with its usual nine: the hitters with the most plate appearances over its last 10 games. Switch hitters in and out to see the effect. Each hitter is rated on hits, extra bases, walks and hit by pitches per plate appearance. Hitters with few plate appearances are pulled toward what players with that much playing time usually do, which for subs is well below the team’s average.</p>" +
       "<p>Expect small changes. Across 7,489 games from 2022, 2023, 2025 and 2026, teams missing regulars did score less, but losing the best hitter to a sub costs only about 0.4 runs a game, and knowing the lineups barely changed how often the favorite was right (77.6% to 77.7%). Batting order and fielding aren’t included.</p>" +
+      '<h2 id="players">Player stats</h2>' +
+      "<p>The Players page uses the box scores schools enter on MaxPreps. The value of each play was measured from Colorado games, not borrowed from the major leagues. Compared with an out, a walk is worth about 0.8 runs, a single 0.9, a double 1.2, a triple 1.5 and a home run 1.6.</p>" +
+      "<p><b>wOBA</b> adds up those values per plate appearance on the scale of on-base percentage. <b>wRC+</b> puts it on a scale where 100 is the Colorado average, and adjusts for the teams a hitter faced.</p>" +
+      "<p><b>FIP</b> looks only at strikeouts, walks, hit batters and home runs, scaled to look like an ERA. <b>FIP−</b> also adjusts for opponents, and lower is better. FIP is used because runs allowed depend heavily on the defense. Among pitchers on the same staff, first-half FIP said more about second-half runs allowed than first-half runs allowed did.</p>" +
+      "<p><b>WAR</b> is an estimate of the wins a player added over a typical sub. It counts hitting and stolen bases for hitters, and FIP for pitchers. A pitcher who also hits is listed in both tables, so add the two. It leaves out fielding, position and other baserunning, because schools rarely enter enough to measure them. A gap of a few tenths between two players doesn’t mean much. If a team skipped some box scores, its players’ WAR is too low.</p>" +
       "<h2>How accurate it is</h2>" +
       "<p>Each " + esc(season()) + " projection was made using only games played before that day." + (m.gradedAll ? " Across all " + m.gradedAll + " projected games the favorite won <b>" + pct(m.correctAll / m.gradedAll) + "</b>. When both teams had " + m.minGames + "+ rated games, it won " + pct(m.correct / m.graded) + " of " + m.graded + "." : "") + "</p>" +
       (t && SHOWN === LIVE ? "<p>The settings started from the ones that predicted 2022, 2023, 2025 and 2026 best. Every Monday, once enough games are in, the model replays this season day by day and switches only if other settings would have predicted clearly better.</p>" : t ? "<p>The model’s settings were chosen by replaying the season day by day and keeping what predicted best. Because they were picked on this same season, expect next season’s accuracy to be a little lower.</p>" : "") +
@@ -801,13 +1018,14 @@
     });
     var fg = document.getElementById("footGender"); if (fg) fg.textContent = LABEL.toLowerCase();
     var tl = document.querySelector('.nav a[data-view="tournament"]'); if ((BB || PAST) && tl) tl.remove();   // no bracket odds for baseball or past seasons
+    var pn = document.querySelector('.nav a[data-view="players"]'); if (!BB && pn) pn.remove();
     var sel = document.getElementById("season");
     if (sel && SEASONS[SECT].length > 1) {
       sel.innerHTML = SEASONS[SECT].map(function (s) { return '<option value="' + s + '">' + seasonLabel(SECT, s) + "</option>"; }).join("");
       sel.value = PAST || SEASONS[SECT][0]; sel.hidden = false;
       sel.onchange = function () {           // same page in the other season; a date belongs to one season only
         var p = q(), keep = new URLSearchParams();
-        ["view", "team", "class", "rank", "a", "h", "site"].forEach(function (k) { if (p.get(k) && !(p.get("view") === "tournament" && sel.selectedIndex)) keep.set(k, p.get(k)); });
+        ["view", "team", "class", "rank", "a", "h", "site", "who"].forEach(function (k) { if (p.get(k) && !(p.get("view") === "tournament" && sel.selectedIndex)) keep.set(k, p.get(k)); });
         location.href = base(SECT, sel.value) + "/" + (keep.toString() ? "?" + keep.toString() : "");
       };
     }
@@ -822,6 +1040,7 @@
         var v = p.get(k); if (!v) return;
         if (toBB !== BB && k === "date") return;
         if (toBB && (v === "6A" || v === "tournament")) return;
+        if (!toBB && v === "players") return;
         keep.set(k, v);
       });
       return keep.toString() ? "?" + keep.toString() : "";
@@ -839,6 +1058,7 @@
     else if (v === "scoreboard") viewScoreboard();
     else if (v === "matchups") viewMatchups();
     else if (v === "method") viewMethod();
+    else if (v === "players" && BB) viewPlayers();
     else if (v === "tournament" && !BB && !PAST) viewTournament();
     else viewRankings();
     if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
