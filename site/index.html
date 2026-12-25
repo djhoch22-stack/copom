@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>COPom · Colorado basketball ratings</title>
 <meta name="description" content="Opponent-adjusted ratings, projections and schedules for every Colorado high school boys and girls basketball and baseball team.">
-<link rel="stylesheet" href="/styles.css?v=21">
+<link rel="stylesheet" href="/styles.css?v=22">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -16,17 +16,22 @@
       <svg class="brand-mark" viewBox="0 0 210 156" width="35" height="26" aria-hidden="true"><clipPath id="brandClip"><rect x="0" y="0" width="210" height="156" rx="6"/></clipPath><rect x="0" y="0" width="210" height="156" rx="6" fill="#ffd100"/><g clip-path="url(#brandClip)"><g fill="none" stroke="#002868" stroke-width="8"><line x1="105" y1="0" x2="105" y2="156"/><circle cx="105" cy="78" r="33" fill="#ffd100" stroke="none"/><path d="M125.5 62.0 A26 26 0 1 0 125.5 94.0" stroke="#bf0a30" stroke-width="13" stroke-linecap="butt"/><g stroke-width="3.5"><circle cx="105" cy="78" r="13" fill="#ffd100"/><line x1="105" y1="65" x2="105" y2="91"/><line x1="92" y1="78" x2="118" y2="78"/><path d="M97 68 Q102 78 97 88"/><path d="M113 68 Q108 78 113 88"/></g><rect x="-4" y="58" width="40" height="40"/><path d="M0 30 H12 A48 48 0 0 1 12 126 H0"/><rect x="174" y="58" width="40" height="40"/><path d="M210 30 H198 A48 48 0 0 0 198 126 H210"/></g></g></svg>
       <span id="brandName">COPom</span>
     </a>
-    <div class="gsw" role="group" aria-label="Boys basketball, girls basketball or baseball">
-      <a href="/" data-g="boys" data-reload>Boys</a><a href="/girls/" data-g="girls" data-reload>Girls</a><a href="/baseball/" data-g="baseball" data-reload>Baseball</a>
-    </div>
-    <nav class="nav" aria-label="Main">
+    <nav class="gsw" aria-label="Sport">
+      <a href="/" data-g="boys" data-reload><span>Boys</span> Basketball</a>
+      <a href="/girls/" data-g="girls" data-reload><span>Girls</span> Basketball</a>
+      <a href="/baseball/" data-g="baseball" data-reload>Baseball</a>
+    </nav>
+  </div>
+  <div class="bar"><div class="wrap bar-in">
+    <nav class="nav" aria-label="Pages">
       <a href="/" data-view="rankings">Rankings</a>
       <a href="/?view=scoreboard" data-view="scoreboard">Scoreboard</a>
       <a href="/?view=matchups" data-view="matchups">Matchups</a>
       <a href="/?view=tournament" data-view="tournament">State Tournament</a>
       <a href="/?view=method" data-view="method">Methodology</a>
     </nav>
-  </div>
+    <select class="season" id="season" aria-label="Season" hidden></select>
+  </div></div>
 </header>
 <main id="main" class="wrap"><p class="loading">Loading season data…</p></main>
 <footer class="foot wrap">
@@ -34,6 +39,6 @@
   <a href="/?view=method">Methodology</a>
   <br><span class="disclaim">Independent project. Not affiliated with or endorsed by KenPom, MaxPreps or CHSAA.</span>
 </footer>
-<script src="/app.js?v=21"></script>
+<script src="/app.js?v=22"></script>
 </body>
 </html>
