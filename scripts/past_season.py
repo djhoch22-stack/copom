@@ -90,6 +90,8 @@ def main():
             g["opp"][sid] = (osid, raw.replace("*", "").strip(), "***" in raw)
             if sm:
                 hi, lo = sorted((int(sm.group(1)), int(sm.group(2))), reverse=True)
+                if hi == lo and res in ("W", "L") and re.search(r"\(FF\)|forfeit", tr, re.I):
+                    hi, lo = 2, 0             # a forfeit entered as 0-0: use the official 2-0 so the winner gets the win
                 sc = {sid: lo, osid: hi} if res == "L" else {sid: hi, osid: lo}
                 if g["score"] and g["score"] != sc:
                     odd.append(cid)
