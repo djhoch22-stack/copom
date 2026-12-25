@@ -98,6 +98,7 @@ tbody tr:last-child td { border-bottom: 0; }
 .game .nm:has(.champ) { display: flex; gap: 4px; }                 /* long names shorten, the trophy stays */
 .game .nm:has(.champ) a { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .champ { font-size: .9em; white-space: nowrap; }
+.champ.second { filter: grayscale(1) brightness(1.15); }            /* runner-up: silver */
 .game .rk { font-size: 12px; color: var(--ink3); width: 28px; text-align: right; flex: none; font-variant-numeric: tabular-nums; }
 .game .sc { font-weight: 800; font-variant-numeric: tabular-nums; width: 30px; text-align: right; }
 .game .wp { font-size: 12px; color: var(--ink2); width: 40px; text-align: right; font-variant-numeric: tabular-nums; }
@@ -115,6 +116,14 @@ tbody tr:last-child td { border-bottom: 0; }
 .mu-sp[hidden] { display: none; }
 .mu-sp input { font: inherit; font-size: 14px; padding: 5px 8px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); }
 .mu-sp .meta { margin: 6px 0 0; }
+.mu-lu { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; align-items: start; padding: 0 16px 14px; }
+.mu-lu[hidden] { display: none; }
+.mu-lu details { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; min-width: 0; }
+.mu-lu summary { cursor: pointer; font-size: 14px; }
+.mu-lu label { display: flex; align-items: center; gap: 8px; padding: 5px 0; border-top: 1px solid var(--line); font-size: 14px; cursor: pointer; }
+.mu-lu label .meta { margin: 0 0 0 auto; text-align: right; white-space: nowrap; font-size: 12px; }
+.mu-lu p.meta { margin: 8px 0; }
+.mu-lu button { font: inherit; font-size: 13px; margin-top: 8px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); cursor: pointer; }
 .rest-bad { color: var(--bad); font-weight: 600; }
 .mu-out { padding: 6px 16px 20px; }
 .mu-score { display: grid; grid-template-columns: 2fr 1fr 2fr; align-items: center; gap: 10px; text-align: center; margin: 8px 0 12px; }
@@ -147,7 +156,7 @@ tbody tr:last-child td { border-bottom: 0; }
   .nav { flex-wrap: wrap; flex: 1 1 0; min-width: 0; gap: 2px; }
   .nav a { padding: 6px 8px; font-size: 13px; }
   #tn .team-cell a { max-width: 120px; overflow: hidden; text-overflow: ellipsis; display: inline-block; vertical-align: middle; }
-  .mu-pick { grid-template-columns: 1fr; }
+  .mu-pick, .mu-lu { grid-template-columns: 1fr; }
   .hide-sm { display: none; }
   th, td { padding: 7px 6px; }
   #rk .team-cell a { max-width: 128px; overflow: hidden; text-overflow: ellipsis; display: inline-block; vertical-align: middle; }
