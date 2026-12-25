@@ -200,7 +200,8 @@ for g in games:
             if g["id"] in hist and hist[g["id"]].get("asof", "") < g["date"]:
                 rec_g["pj"] = hist[g["id"]]
         elif g["state"] == "pregame":
-            if n_rated[idx[h]] >= 1 and n_rated[idx[a]] >= 1:
+            # baseball opens two months before its first game, so it projects from the preseason ratings right away
+            if BASEBALL or (n_rated[idx[h]] >= 1 and n_rated[idx[a]] >= 1):
                 rec_g["pj"] = project(h, a, R.neutral(g))
     if not (rec_g["a"] or rec_g["h"]):
         continue
