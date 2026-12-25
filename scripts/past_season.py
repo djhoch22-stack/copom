@@ -27,6 +27,13 @@ def cached(name, url):
     return open(p).read()
 
 
+def full(link):
+    """MaxPreps leaves the year out of its newest season's links; add it so every season's look alike."""
+    if not link or "/local/" in link or re.search(r"/\d\d-\d\d/", link):
+        return link
+    return re.sub(r"(/schedule)?/?$", "", link) + f"/{SEASON_SLUG}/schedule/"
+
+
 def one(pat, s, default=""):
     m = re.search(pat, s, re.S)
     return html.unescape(m.group(1)) if m else default
@@ -38,6 +45,7 @@ def main():
     while True:
         rl = next_data(cached(f"rankings_{page}", mp("co", f"{SEASON_SLUG}/rankings/{page}/")))["rankingsListData"]
         for r in rl.get("rankings") or []:
+            r["teamLink"] = full(r["teamLink"])
             listed[r["schoolId"]] = r
         if not rl.get("rankings") or len(listed) >= (rl.get("totalCount") or 0):
             break
@@ -84,7 +92,7 @@ def main():
             date = f"{dm[0]}-{int(dm[1]):02d}-{int(dm[2]):02d}"
             if not START <= date <= END:
                 continue
-            opath = one(r'OpponentLink[^>]*href="([^"]*)"', tr)
+            opath = full(one(r'OpponentLink[^>]*href="([^"]*)"', tr))
             osid = by_path.get(opath) or one(r"/school-mascot/\w/\w/\w/([0-9a-f-]{36})", tr) or str(uuid.uuid5(uuid.NAMESPACE_URL, opath or cid))
             raw = one(r'class="name">([^<]*)', tr)
             hat = one(r'class="hat">([^<]*)', tr).strip()

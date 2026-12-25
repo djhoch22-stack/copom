@@ -1,14 +1,16 @@
 """Shared settings. COPOM_GENDER=girls switches every script to girls basketball, and
-COPOM_GENDER=baseball to boys baseball (MaxPreps URLs, season/class IDs, and separate
-data/output folders); default is boys basketball."""
+COPOM_GENDER=baseball or softball to those sports (MaxPreps URLs, season/class IDs, and
+separate data/output folders); default is boys basketball."""
 import os, datetime as dt
 
 GENDER = os.environ.get("COPOM_GENDER", "boys")
-assert GENDER in ("boys", "girls", "baseball"), GENDER
-BASEBALL = GENDER == "baseball"
+assert GENDER in ("boys", "girls", "baseball", "softball"), GENDER
+SOFTBALL = GENDER == "softball"
+BASEBALL = GENDER == "baseball" or SOFTBALL    # softball runs on the baseball code; SOFTBALL marks its own settings
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # The live season in every sport. Until its data exists, the site opens baseball on the newest finished season.
-CURRENT = "2026-27"
+# Softball is a fall sport: "2026-27" is fall 2026, already finished, so its next live season is 2027-28.
+CURRENT = "2027-28" if SOFTBALL else "2026-27"
 SEASON = os.environ.get("COPOM_SEASON", CURRENT)                       # season being worked on
 PRIOR_SEASON = f"{int(SEASON[:4]) - 1}-{SEASON[2:4]}"                    # season its starting ratings come from
 PAST = SEASON != CURRENT and SEASON < CURRENT     # an archived season: kept in its own <season>/ folder
@@ -77,6 +79,44 @@ if GENDER == "boys":
             "4A": "2cff85eb-bd0f-4924-a0ad-18c0406a8edd",
             "5A": "88a9fe73-5eda-434d-8aec-7d69554d70ff",
         }
+elif SOFTBALL:
+    DATA = os.path.join(ROOT, "data", "softball")
+    OUT = os.path.join(ROOT, "site", "data", "softball")
+    SPORT = "softball/fall"
+    SEASONS = {f"{y}-{y - 1999}": dict(ssid="", start=dt.date(y, 8, 1), end=dt.date(y, 10, 31)) for y in range(2021, 2027)}
+    # class ids change every season
+    CLASSES = {
+        "2026-27": {
+            "3A": "91f52e68-71d5-4cec-afa8-30fd7b356933",
+            "4A": "c4f7bfd4-fa63-4e52-a422-76946e67677d",
+            "5A": "82d1f244-1fd9-44f6-a572-de8989a58bcc",
+        },
+        "2025-26": {
+            "3A": "a8bc1240-ac66-4d36-9a0c-caac42e14aa3",
+            "4A": "b8308550-452b-4e92-9b38-0a2bfa2fd7c5",
+            "5A": "3e89e8d8-5dd5-4717-8f65-875381a2dc21",
+        },
+        "2024-25": {
+            "3A": "0194d3f7-683f-4387-a2bf-1894381547f7",
+            "4A": "6e72fe79-07d2-42f4-a6ff-0f757531bf07",
+            "5A": "4f8eb86f-026b-4eef-9727-b869ecffdd8a",
+        },
+        "2023-24": {
+            "3A": "5adf9049-a143-4d05-aa3e-bad3287ac1a4",
+            "4A": "eb7a87b0-5f93-48d8-a206-bc94ed22fabf",
+            "5A": "32f1c9a1-40e1-40c8-b5e0-095140fb7e59",
+        },
+        "2022-23": {
+            "3A": "3e799f05-3db9-4117-88b4-f1896050c368",
+            "4A": "3091ff2b-f46d-40dc-8258-96e0a7d47b6b",
+            "5A": "926d2813-30e7-4777-97f5-062970c671c2",
+        },
+        "2021-22": {
+            "3A": "9a014250-3f1c-4925-8e02-67d77d569548",
+            "4A": "047d2990-7071-4d18-a005-37fb0833b82b",
+            "5A": "e87bf753-596b-4b4b-a75a-8f5ee43714a6",
+        },
+    }[SEASON]
 elif BASEBALL:
     DATA = os.path.join(ROOT, "data", "baseball")
     OUT = os.path.join(ROOT, "site", "data", "baseball")

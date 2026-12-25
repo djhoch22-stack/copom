@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Baseball pitchers and hitters for the matchup page: reads each game's MaxPreps stats page (new games only),
+"""Baseball and softball pitchers and hitters for the matchup page: reads each game's MaxPreps stats page (new games only),
 rates every pitcher against his own staff and every hitter against his own team, and writes
 <OUT>/pitchers.json and <OUT>/lineups.json.
 
@@ -14,13 +14,13 @@ log loss 0.4305 -> 0.4238. The same edge had no effect on the pitcher's own team
 Hitters: runs above an out per plate appearance (WEIGHTS), pulled by BAT_SHRINK plate appearances
 toward what hitters with that much playing time usually do (subs hit well below the team average). LINEUP turns a lineup's average edge over the usual nine into runs.
 
-Run after model.py. Needs COPOM_GENDER=baseball.
+Run after model.py. Needs COPOM_GENDER=baseball or softball.
 """
 import datetime as dt, json, os, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import core
-from config import BASEBALL, DATA, OUT, SEASON
+from config import BASEBALL, DATA, OUT, SEASON, SOFTBALL, SPORT
 from scrape import get
 
 SHRINK = 250.0           # batters faced
@@ -32,6 +32,9 @@ BAT_SHRINK = 60.0        # plate appearances
 BENCH, REGULAR = -0.094, 0.112   # starting point vs the team average: BENCH + REGULAR * share of an everyday hitter's plate appearances
 LINEUP = 20.0            # square-root run scale per unit of average lineup edge, measured from games regulars missed
 WEIGHTS = {"Hits": .70, "Doubles": .30, "Triples": .57, "HomeRuns": .95, "BaseOnBalls": .55, "HitByPitch": .55, "ReachedOnError": .35}
+if SOFTBALL:             # measured on 2021-2026 softball: aces throw two-thirds of the innings, so a named starter moves a game less
+    SHRINK, EFFECT, EDGE_AVG = 120.0, 36.0, 0.0033     # each season tested with the effect learned on the others: winners 82.8% -> 83.3%
+    BENCH, REGULAR, LINEUP = -0.124, 0.147, 29.0
 USUAL_GAMES = 10         # the usual nine: most plate appearances over the team's last games
 STORE = os.path.join(DATA, f"pitching_{SEASON}.json")
 BATS = os.path.join(DATA, f"batting_{SEASON}.json")
@@ -118,7 +121,7 @@ def bats(tabs, path):
 def update_store(teams, games, today):
     store = json.load(open(STORE)) if os.path.exists(STORE) else {}
     hit = json.load(open(BATS)) if os.path.exists(BATS) else {}
-    path = {t["link"].split("maxpreps.com/")[1].split("/baseball")[0]: s for s, t in teams.items()}
+    path = {t["link"].split("maxpreps.com/")[1].split("/" + SPORT)[0]: s for s, t in teams.items()}
     recent = (today - dt.timedelta(days=RETRY_DAYS)).isoformat()
 
     def todo(g):
@@ -208,7 +211,7 @@ def build_lineups(teams, games, hit):
 
 
 def main():
-    assert BASEBALL, "set COPOM_GENDER=baseball"
+    assert BASEBALL, "set COPOM_GENDER=baseball or softball"
     teams, games, _ = core.load()
     site = json.load(open(os.path.join(OUT, "data.json")))["meta"]
     store, hit = update_store(teams, games, dt.date.fromisoformat(site["asof"]))

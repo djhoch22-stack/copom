@@ -8,7 +8,7 @@ import json, math, os, sys, datetime as dt
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from config import ROOT, DATA, OUT, GENDER, BASEBALL, PAST, SEASON, PRIOR_SEASON
+from config import ROOT, DATA, OUT, GENDER, BASEBALL, SOFTBALL, PAST, SEASON, PRIOR_SEASON
 
 DEFAULT_PARAMS = {
     "half_life": 45.0,      # days; recency weight halves every half_life days (floor 50%)
@@ -23,7 +23,7 @@ DEFAULT_SIGMA = 12.5
 # Baseball is rated on a square-root scale: x = RUN_K * sqrt(runs + RUN_C). The 12th run says less
 # than the 2nd, and expected runs can't go negative. It beat plain runs (and logs) out of sample.
 RUN_K, RUN_C = 4.0, 0.375
-RUN_MU = 9.9                # average score on that scale in 2026: the baseline until games are played
+RUN_MU = 10.7 if SOFTBALL else 9.9     # average score on that scale: the baseline until games are played
 if BASEBALL:
     # home_edge replaces the fitted home term when predicting: home teams win more often but skip
     # their last at-bat when ahead, so run margins hide their edge. tune.py picks it from wins.
