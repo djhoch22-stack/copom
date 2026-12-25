@@ -21,6 +21,14 @@
     {
       "source": "/girls/",
       "destination": "/"
+    },
+    {
+      "source": "/baseball",
+      "destination": "/"
+    },
+    {
+      "source": "/baseball/",
+      "destination": "/"
     }
   ]
 }

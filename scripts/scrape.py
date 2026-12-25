@@ -8,11 +8,12 @@ data/cache/ so re-runs only refetch recent/future days.
 import json, os, re, sys, time, html, base64, uuid, datetime as dt, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import config
 from config import ROOT, DATA, SEASONS, CLASSES, GENDER, mp
 CACHE = os.path.join(DATA, "cache")
 os.makedirs(CACHE, exist_ok=True)
 
-SEASON = sys.argv[1] if len(sys.argv) > 1 else "2026-27"
+SEASON = sys.argv[1] if len(sys.argv) > 1 else config.SEASON
 SSID = SEASONS[SEASON]["ssid"]
 SEASON_START, SEASON_END = SEASONS[SEASON]["start"], SEASONS[SEASON]["end"]
 SEASON_SLUG = SEASON[2:4] + "-" + SEASON[5:7]     # "26-27"
@@ -137,7 +138,7 @@ def main():
     print(f"{len(games)} games", file=sys.stderr)
     json.dump(sorted(games.values(), key=lambda g: (g["date"], g["id"])),
               open(os.path.join(DATA, f"games_{SEASON}.json"), "w"), indent=1)
-    if SEASON == "2026-27":
+    if SEASON == config.SEASON:
         print("teams…", file=sys.stderr)
         teams = scrape_teams()
         print(f"{len(teams)} teams, {sum(1 for t in teams.values() if t['league'])} with league", file=sys.stderr)

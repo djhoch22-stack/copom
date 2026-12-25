@@ -1,10 +1,17 @@
-"""Shared settings. COPOM_GENDER=girls switches every script to girls basketball
-(MaxPreps URLs, season/class IDs, and separate data/output folders); default is boys."""
+"""Shared settings. COPOM_GENDER=girls switches every script to girls basketball, and
+COPOM_GENDER=baseball to boys baseball (MaxPreps URLs, season/class IDs, and separate
+data/output folders); default is boys basketball."""
 import os, datetime as dt
 
 GENDER = os.environ.get("COPOM_GENDER", "boys")
-assert GENDER in ("boys", "girls"), GENDER
+assert GENDER in ("boys", "girls", "baseball"), GENDER
+BASEBALL = GENDER == "baseball"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SEASON, PRIOR_SEASON = "2026-27", "2025-26"     # season being rated / season its starting ratings come from
+if BASEBALL:
+    # The finished 2026 season until 2027 games start (first ones March 5, 2027); then change this to "2026-27".
+    SEASON = os.environ.get("COPOM_SEASON", "2025-26")
+    PRIOR_SEASON = {"2026-27": "2025-26", "2025-26": "2024-25"}[SEASON]
 
 if GENDER == "boys":
     DATA = os.path.join(ROOT, "data")
@@ -22,6 +29,31 @@ if GENDER == "boys":
         "5A": "a761adf1-cacf-4b48-9652-fe5b4ce08e51",
         "6A": "ad680c25-6629-4d87-aaa1-4a857cd58de5",
     }
+elif BASEBALL:
+    DATA = os.path.join(ROOT, "data", "baseball")
+    OUT = os.path.join(ROOT, "site", "data", "baseball")
+    SPORT = "baseball"
+    SEASONS = {
+        "2026-27": dict(ssid="0e872276-ae3c-4868-8b66-cb53e9727cfb", start=dt.date(2027, 3, 1), end=dt.date(2027, 6, 5)),
+        "2025-26": dict(ssid="1278779e-84df-4e60-8d03-db0024535aa6", start=dt.date(2026, 3, 1), end=dt.date(2026, 5, 31)),
+    }
+    # class ids change every season
+    CLASSES = {
+        "2026-27": {
+            "1A": "463bb320-9ad2-4d4d-a730-8b994f447932",
+            "2A": "d6816607-d73c-4626-b0c6-3fecd32fd14b",
+            "3A": "02021c92-f29f-4caf-a251-3d7a529462f6",
+            "4A": "49753043-f019-46f7-8002-e12e27d35c0c",
+            "5A": "6edb7101-2b22-4617-b7de-c45926564548",
+        },
+        "2025-26": {
+            "1A": "44700ca7-4825-465e-90d1-dd63dd676165",
+            "2A": "c58b665b-2b3c-402e-9f64-cdbbbaeaf52e",
+            "3A": "d8b9b460-f266-4933-88c8-f4c721d051af",
+            "4A": "bc52ff32-8b3d-40c8-ad59-4117d7db57db",
+            "5A": "0fef1d75-f709-496a-987c-51afae314dd4",
+        },
+    }[SEASON]
 else:
     DATA = os.path.join(ROOT, "data", "girls")
     OUT = os.path.join(ROOT, "site", "data", "girls")

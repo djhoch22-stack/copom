@@ -9,6 +9,7 @@ home court). Writes data/sites.json: {contest_id: {"n": 0|1, "t": tournament nam
 import json, os, re, sys, time, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from scrape import get, DATA
+from config import BASEBALL
 
 ROW_RE = re.compile(r'<tr class="[^"]*">(.*?)</tr>', re.S)
 CID_RE = re.compile(r'\?c=([0-9a-f-]{36})')
@@ -59,7 +60,8 @@ def main():
         else:
             # only one Colorado schedule lists it (opponent out of state / unclassified): neutral only if
             # it's a tournament game listed as "vs" away from this team's own gym is unknowable -> keep 0
-            n = 0
+            # (baseball: treat those as neutral; they are nearly all spring-break trips)
+            n = 1 if BASEBALL and tour else 0
         rec = {"n": n, "t": loc_all.get(cid, "") if tour else ""}
         if sites.get(cid) != rec:
             changed += 1
