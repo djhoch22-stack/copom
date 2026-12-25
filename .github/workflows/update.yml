@@ -96,6 +96,8 @@ jobs:
             python3 scripts/outside.py
             if [ "${{ inputs.tune }}" = "true" ] || [ "$(date +%u)" = "1" ]; then python3 scripts/tune.py; fi
           fi
+          # starting ratings: last season without its seniors; reads the new rosters daily Feb 22 - Mar 31
+          if [ "$daily" = "true" ]; then python3 scripts/start.py; fi
           python3 scripts/model.py
           python3 scripts/pitchers.py
           python3 scripts/players.py

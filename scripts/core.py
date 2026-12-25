@@ -51,7 +51,9 @@ def projection(f, hp, ap, sigma):
 def load():
     teams = json.load(open(os.path.join(DATA, "teams.json")))
     games = json.load(open(os.path.join(DATA, f"games_{SEASON}.json")))
-    prior_raw = json.load(open(os.path.join(DATA, f"prior_{PRIOR_SEASON}.json")))
+    # baseball: start.py's starting ratings (last season's rating + returning players) once they exist
+    start = os.path.join(DATA, f"start_{SEASON}.json")
+    prior_raw = json.load(open(start if os.path.exists(start) else os.path.join(DATA, f"prior_{PRIOR_SEASON}.json")))
     return teams, games, prior_raw
 
 

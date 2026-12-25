@@ -4,8 +4,8 @@
  "params": {
   "half_life": 150.0,
   "blowout": 11.0,
-  "prior_games": 2.5,
-  "prior_fade": 8,
+  "prior_games": 3.0,
+  "prior_fade": 15,
   "ridge": 0.25,
   "oos_weight": 1.0,
   "mode": "pts",

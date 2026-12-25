@@ -17,7 +17,8 @@ Update: `./update.sh` (`./update.sh --tune` to re-tune too; GitHub Actions tunes
 
 - Live season (2027): GitHub Actions updates it once a day (6am) from December 25, 2026, then on every run from March 1 to June 6, 2027 (the "Baseball" step in `update.yml`), and re-tunes it on Mondays. The site switches `/baseball/` to it on December 25, 2026 (`BASEBALL_OPENS` in `site/app.js`). Until then `/baseball/` shows 2026. Until CHSAA's first contest date (`FIRST_GAMES`, March 6, 2027) the W–L column shows projected records.
 - Finished seasons sit in `data/baseball/<season>/` and `site/data/baseball/<season>/`: `past_season.py` → `prior.py` → `outside.py` → `tune.py` → `backfill.py` → `model.py` → `pitchers.py` → `players.py`
-- Next season (2028): add its season and class ids to `config.py`, move the 2027 files into `2026-27/` folders, change `CURRENT`, `LIVE`, `BASEBALL_OPENS`, `FIRST_GAMES` (also the date in the preseason note) and the dates in `update.yml`, run `prior.py` once, and copy last season's `params.json` in as the starting settings.
+- `rosters.py` — class years from MaxPreps rosters → `data/baseball/<season>/rosters.json` (run once per finished season). `start.py` — 2027 starting ratings: last season's rating blended with what the returning (non-senior) players produced → `data/baseball/start_2026-27.json`, used in place of the prior file. The 6am run rebuilds it, and reads the new rosters daily from February 22 to March 31 to add freshman share and transfers
+- Next season (2028): run `rosters.py` for 2027 after the season, update the roster dates in `start.py`, then add its season and class ids to `config.py`, move the 2027 files into `2026-27/` folders, change `CURRENT`, `LIVE`, `BASEBALL_OPENS`, `FIRST_GAMES` (also the date in the preseason note) and the dates in `update.yml`, run `prior.py` once, and copy last season's `params.json` in as the starting settings.
 
 ## Softball
 

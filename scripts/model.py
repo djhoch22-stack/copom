@@ -21,10 +21,10 @@ import numpy as np
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import core
-from config import DATA, OUT, GENDER, ROOT, BASEBALL, PAST, SEASONS
+from config import DATA, OUT, GENDER, ROOT, BASEBALL, SOFTBALL, PAST, SEASONS
 
 SEASON = core.SEASON
-MODEL_VERSION = "1.0" if BASEBALL else "1.2"
+MODEL_VERSION = "1.0" if BASEBALL and (PAST or SOFTBALL) else "1.1" if BASEBALL else "1.2"
 MIN_GAMES_RANKED = 4
 
 today = dt.date.fromisoformat(os.environ.get("COPOM_TODAY", dt.date.today().isoformat()))
