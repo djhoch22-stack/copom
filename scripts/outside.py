@@ -8,7 +8,14 @@ page through that state's MaxPreps rankings (this season, then last season) unti
 """
 import json, os, re, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from scrape import get, next_data, DATA, SEASON, mp
+from concurrent.futures import ThreadPoolExecutor
+from scrape import get, next_data, DATA, SEASON, SEASON_SLUG, mp
+from config import BASEBALL, PRIOR_SEASON
+
+LAST = PRIOR_SEASON[2:4] + "-" + PRIOR_SEASON[5:7] + "/"
+# MaxPreps' bare /rankings/ is the season under way; a finished season needs its own path
+CUR = SEASON_SLUG + "/" if BASEBALL else ""
+WORKERS = 3 if BASEBALL else 1          # states fetched at once
 
 PLACEHOLDER = {"varsity opponent", "tba", "opponent", "lprc"}
 
@@ -66,10 +73,15 @@ def main():
     print(f"{len(need)} outside opponents across {sorted(by_state)}", file=sys.stderr)
 
     out = {}
-    for st, sids in sorted(by_state.items()):
-        cur = rankings(st, "", sids)
+    def fetch(kv):
+        st, sids = kv
+        cur = rankings(st, CUR, sids)
         missing = sids - set(cur)
-        last = rankings(st, "25-26/", missing) if missing else {}
+        return st, sids, cur, rankings(st, LAST, missing) if missing else {}
+
+    with ThreadPoolExecutor(WORKERS) as ex:
+        found = list(ex.map(fetch, sorted(by_state.items())))
+    for st, sids, cur, last in found:
         for sid in sids:
             if sid in cur:
                 out[sid] = dict(cur[sid], st=st, season="cur")
@@ -78,7 +90,7 @@ def main():
         print(f"  {st}: {len(sids)} wanted, {sum(1 for s in sids if s in out)} rated", file=sys.stderr)
 
     # Colorado classified teams' current MaxPreps ratings, to map MaxPreps' scale onto ours
-    co_cur = rankings("co", "", None)
+    co_cur = rankings("co", CUR, None)
     co_cur = {k: v["rating"] for k, v in co_cur.items() if k in teams}
     json.dump({"opponents": out, "co_current": co_cur}, open(os.path.join(DATA, "outside.json"), "w"), indent=0)
     print(f"{len(out)}/{len(need)} outside opponents rated; {len(co_cur)} CO calibration teams")

@@ -4,12 +4,11 @@ Model: points scored by team A vs team B
     pts = mu + O_A - D_B + hca * (home_A - home_B) / 2
 fit by weighted ridge regression (normal equations) over rated finals before `asof`.
 """
-import json, os, sys, datetime as dt
+import json, math, os, sys, datetime as dt
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from config import ROOT, DATA, OUT, GENDER
-SEASON = "2026-27"
+from config import ROOT, DATA, OUT, GENDER, BASEBALL, SEASON, PRIOR_SEASON
 
 DEFAULT_PARAMS = {
     "half_life": 45.0,      # days; recency weight halves every half_life days (floor 50%)
@@ -21,12 +20,38 @@ DEFAULT_PARAMS = {
     "mode": "pts",          # "pts" = points per game; "eff" = per 100 possessions + tempo
 }
 DEFAULT_SIGMA = 12.5
+# Baseball is rated on a square-root scale: x = RUN_K * sqrt(runs + RUN_C). The 12th run says less
+# than the 2nd, and expected runs can't go negative. It beat plain runs (and logs) out of sample.
+RUN_K, RUN_C = 4.0, 0.375
+RUN_MU = 9.9                # average score on that scale in 2026: the baseline until games are played
+if BASEBALL:
+    # home_edge replaces the fitted home term when predicting: home teams win more often but skip
+    # their last at-bat when ahead, so run margins hide their edge. tune.py picks it from wins.
+    DEFAULT_PARAMS.update(blowout=11.0, ridge=2.0, prior_games=0.5, prior_fade=15.0, home_edge=0.5)
+    DEFAULT_SIGMA = 4.2
+
+
+def to_runs(f, x):
+    """Expected runs for a fitted square-root-scale score x (f = a fit from Rater.fit)."""
+    return (np.maximum(x, 0.0) ** 2 + f["resid_var"]) / RUN_K ** 2 - RUN_C
+
+
+def projection(f, hp, ap, sigma):
+    """Projected score and home win chance from a predict() pair, as saved for the site."""
+    p = 0.5 * (1 + math.erf((hp - ap) / sigma / math.sqrt(2)))
+    if BASEBALL:
+        hp, ap = float(to_runs(f, hp)), float(to_runs(f, ap))
+    hs, as_ = round(hp), round(ap)
+    if hs == as_:
+        if hp >= ap: hs += 1
+        else: as_ += 1
+    return {"hs": hs, "as": as_, "hp": round(p, 3), "m": round(hp - ap, 1)}
 
 
 def load():
     teams = json.load(open(os.path.join(DATA, "teams.json")))
     games = json.load(open(os.path.join(DATA, f"games_{SEASON}.json")))
-    prior_raw = json.load(open(os.path.join(DATA, "prior_2025-26.json")))
+    prior_raw = json.load(open(os.path.join(DATA, f"prior_{PRIOR_SEASON}.json")))
     return teams, games, prior_raw
 
 
@@ -95,6 +120,8 @@ class Rater:
         self.g_h = np.array([self.idx[g["home"]["sid"]] for g in rg], dtype=int)
         self.g_as = np.array([g["away"]["score"] for g in rg], dtype=float)
         self.g_hs = np.array([g["home"]["score"] for g in rg], dtype=float)
+        if BASEBALL:
+            self.g_as, self.g_hs = RUN_K * np.sqrt(self.g_as + RUN_C), RUN_K * np.sqrt(self.g_hs + RUN_C)
         self.g_neu = np.array([self.neutral(g) for g in rg], dtype=float)
         self.g_co = self.is_co[self.g_a] & self.is_co[self.g_h]          # both teams classified CO
         # possessions: observed where a box score exists, else estimated from the score
@@ -114,7 +141,7 @@ class Rater:
 
     def rated(self, g):
         return is_final(g) and g["away"]["sid"] in self.idx and g["home"]["sid"] in self.idx \
-            and g["away"]["sid"] != g["home"]["sid"]
+            and g["away"]["sid"] != g["home"]["sid"] and not g.get("ff")      # forfeits carry no score information
 
     def _weights(self, sel, asof_ord, params):
         hs, as_ = self.g_hs[sel], self.g_as[sel]
@@ -154,6 +181,8 @@ class Rater:
         di = np.arange(N)
         M[di, di] += pw; r[di] += pw * target
         M[N + di, N + di] += pw; r[N + di] += pw * target
+        if BASEBALL:
+            M[MU, MU] += 2.0; r[MU] += 2.0 * RUN_MU
         M[MU, MU] += 1e-6; M[HC, HC] += 1e-6
         x = np.linalg.solve(M, r)
         return x[:N], x[N:2 * N], x[MU], x[HC]
@@ -190,7 +219,7 @@ class Rater:
         n_co = n_rated[:nc]
         mask = (~np.isnan(self.pr)) & (n_co >= 5)
         pr_mean = np.nanmean(self.pr)
-        dflt = 0.5 * (1.8 if eff else 1.0)
+        dflt = 0.43 if BASEBALL else 0.5 * (1.8 if eff else 1.0)
         slope = float(np.polyfit(self.pr[mask] - pr_mean, em1[mask], 1)[0]) if mask.sum() > 30 else dflt
         slope = min(max(slope, 0.3 * (1.8 if eff else 1)), 1.5 * (1.8 if eff else 1))
         prior_em = np.where(np.isnan(self.pr), np.nan, (self.pr - pr_mean) * slope)
@@ -219,6 +248,11 @@ class Rater:
             res["avg_total"] = 2 * float(mu) * (res["t0"] + 2 * float(np.mean(res["T"][:nc]))) / 100
         else:
             res["avg_total"] = 2 * float(mu)
+        if BASEBALL:
+            hp, ap = self._raw_predict(res, self.g_h[sel], self.g_a[sel], self.g_neu[sel])
+            r = np.concatenate([self.g_hs[sel] - hp, self.g_as[sel] - ap])
+            res["resid_var"] = float(np.mean(r ** 2)) if len(r) >= 1000 else 9.0
+            res["hca"] = float(params["home_edge"])
         res["total_shrink"] = float(params.get("total_shrink", 1.0))
         return res
 

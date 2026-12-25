@@ -21,13 +21,16 @@ import numpy as np
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import core
-from config import DATA, OUT, GENDER, ROOT
+from config import DATA, OUT, GENDER, ROOT, BASEBALL, SEASONS
 
 SEASON = core.SEASON
-MODEL_VERSION = "1.2"
+MODEL_VERSION = "1.0" if BASEBALL else "1.2"
 MIN_GAMES_RANKED = 4
 
 today = dt.date.fromisoformat(os.environ.get("COPOM_TODAY", dt.date.today().isoformat()))
+
+if BASEBALL:                # a finished season stays rated as of its last day
+    today = min(today, SEASONS[SEASON]["end"])
 
 teams, games, prior_raw = core.load()
 R = core.Rater(teams, games, prior_raw)
@@ -50,6 +53,8 @@ if EFF:
 else:
     scale = 1.0
 adjO, adjD = (mu + O) * scale, (mu - D) * scale
+if BASEBALL:
+    adjO, adjD = core.to_runs(fit, mu + O), core.to_runs(fit, mu - D)
 em = adjO - adjD
 # AdjT: possessions per game vs an average-tempo Colorado opponent. Boys get it from the fit;
 # girls (points mode) fit the same tempo model on its own just for display.
@@ -63,6 +68,8 @@ cls_med = {c: None for c in sorted({t["cls"] for t in teams.values()})}
 # win-probability spread: the tuned out-of-sample value when available (in-sample residuals are too optimistic)
 if TUNE and TUNE.get("sigma"):
     sigma = float(TUNE["sigma"])
+elif BASEBALL:
+    sigma = core.DEFAULT_SIGMA
 else:
     res = []
     for g in rated_games:
@@ -77,6 +84,8 @@ def ncdf(z):
 
 def project(hid, aid, neutral=False):
     hp, ap = R.predict(fit, idx[hid], idx[aid], 1 if neutral else 0)
+    if BASEBALL:
+        return core.projection(fit, float(hp), float(ap), sigma)
     hp, ap = float(hp), float(ap)
     margin = hp - ap
     p = ncdf(margin / sigma)
@@ -107,7 +116,7 @@ for c in cls_med:
     for r, i in enumerate(members):
         cls_rank[ids[i]] = r + 1
 
-rec = {t: {"w": 0, "l": 0, "pf": 0, "pa": 0, "gp": 0, "xw": 0.0, "xl": 0.0, "opp": [], "played": [], "lw": 0.0, "lx": 0.0, "lg": 0} for t in ids}
+rec = {t: {"w": 0, "l": 0, "pf": 0, "pa": 0, "gp": 0, "xw": 0.0, "xl": 0.0, "opp": [], "played": [], "lw": 0.0, "lx": 0.0, "lg": 0, "tie": 0} for t in ids}
 for g in games:
     for side, other in (("home", "away"), ("away", "home")):
         t = g[side]["sid"]
@@ -116,16 +125,19 @@ for g in games:
         o = g[other]["sid"]
         if is_final(g):
             s, os_ = g[side]["score"], g[other]["score"]
-            r = rec[t]; r["gp"] += 1; r["pf"] += s; r["pa"] += os_
+            r = rec[t]
+            if not g.get("ff"):          # a forfeit counts in the record, not in run averages or schedule strength
+                r["gp"] += 1; r["pf"] += s; r["pa"] += os_
             if s > os_: r["w"] += 1; r["xw"] += 1
             elif s < os_: r["l"] += 1; r["xl"] += 1
-            if o in idx:
+            else: r["tie"] += 1
+            if o in idx and not g.get("ff"):
                 r["opp"].append(o); r["played"].append(o)
                 if rated(g):
                     # luck: actual wins minus the wins these final ratings expect from the same games
                     pj = project(g["home"]["sid"], g["away"]["sid"], R.neutral(g))
                     r["lx"] += pj["hp"] if side == "home" else 1 - pj["hp"]
-                    r["lw"] += 1 if s > os_ else 0
+                    r["lw"] += 1 if s > os_ else 0.5 if s == os_ else 0
                     r["lg"] += 1
         elif g["state"] == "pregame" and o in idx and dt.date.fromisoformat(g["date"]) >= today:
             pj = project(g["home"]["sid"], g["away"]["sid"], R.neutral(g))
@@ -157,9 +169,10 @@ for t in ids:
         "sos": round(sos, 1) if sos is not None else None,
         "soso": r1(np.mean(adjO[pl])) if pl else None, "sosd": r1(np.mean(adjD[pl])) if pl else None,
         "ncsos": r1(np.mean(em[nc])) if nc else None,
-        "t": r1(adjT[i]),
+        "t": None if BASEBALL else r1(adjT[i]),
+        **({"tie": r["tie"]} if r["tie"] else {}),
         "luck": round((r["lw"] - r["lx"]) / r["lg"], 3) if r["lg"] else None,
-        "prior": round(float(prior_em[i] * scale), 1),
+        "prior": round(float(core.to_runs(fit, mu + prior_em[i] / 2) - core.to_runs(fit, mu - prior_em[i] / 2)) if BASEBALL else float(prior_em[i] * scale), 1),
     })
 # a rank for every stat, KenPom style (1 = best / toughest / fastest / luckiest)
 for k, sign in (("o", -1), ("d", 1), ("t", -1), ("luck", -1), ("sos", -1), ("soso", -1), ("sosd", 1), ("ncsos", -1)):
@@ -174,6 +187,8 @@ for g in games:
              "a": a if a in teams else None, "an": g["away"]["name"], "as": g["away"]["score"],
              "h": h if h in teams else None, "hn": g["home"]["name"], "hs": g["home"]["score"],
              "url": g["url"]}
+    if g.get("ff"):
+        rec_g["ff"] = 1
     site = R.sites.get(g["id"], {})
     if site.get("n"):
         rec_g["n"] = 1
@@ -194,8 +209,12 @@ for g in games:
 # projection accuracy on finals that had a saved pregame projection
 graded = [g for g in out_games if g["st"] == "F" and g.get("pj") and g["pj"].get("q")]
 graded_all = [g for g in out_games if g["st"] == "F" and g.get("pj")]
+if BASEBALL:                # ties and forfeits don't grade a projection
+    graded, graded_all = ([g for g in x if g["hs"] != g["as"] and not g.get("ff")] for x in (graded, graded_all))
 correct_all = sum(1 for g in graded_all if (g["pj"]["hp"] >= 0.5) == (g["hs"] > g["as"]))
 correct = sum(1 for g in graded if (g["pj"]["hp"] >= 0.5) == (g["hs"] > g["as"]))
+
+sd_runs = round(float(np.sqrt(np.mean([(g["hs"] - g["as"] - g["pj"]["m"]) ** 2 for g in graded_all]))), 1) if BASEBALL and graded_all else None
 
 meta = {
     "season": SEASON, "gender": GENDER, "version": MODEL_VERSION, "asof": today.isoformat(),
@@ -209,6 +228,7 @@ meta = {
     "params": PARAMS, "tune": ({k: TUNE.get(k) for k in ("tuned", "accepted", "metrics", "metrics4", "default", "tried")} if TUNE else None),
     "graded": len(graded), "correct": correct, "gradedAll": len(graded_all), "correctAll": correct_all,
     # model params the browser needs for the matchup tool
+    **({"runK": core.RUN_K, "runC": core.RUN_C, "runV": round(fit["resid_var"], 3), "sdRuns": sd_runs} if BASEBALL else {}),
     "O": {t: round(float(O[idx[t]]), 3) for t in ids}, "D": {t: round(float(D[idx[t]]), 3) for t in ids},
     **({"T": {t: round(float(T[idx[t]]), 2) for t in ids}, "t0": round(t0, 2)} if EFF else {}),
 }

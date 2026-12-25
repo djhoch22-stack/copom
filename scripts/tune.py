@@ -24,6 +24,10 @@ GRID = {
     "oos_weight": [1, 2, 4, 8, 16],
     "mode": ["pts", "eff"],
 }
+if core.BASEBALL:
+    GRID.update(blowout=[6, 8, 11, 15, 25], ridge=[0.25, 0.5, 1.0, 2.0, 3.5, 6.0], mode=["pts"],
+                home_edge=[0.0, 0.25, 0.5, 0.75, 1.0, 1.5])      # on the square-root scale
+SIGMAS = np.arange(2.0, 14.01, 0.1) if core.BASEBALL else np.arange(6.0, 26.01, 0.25)
 LIMITS = {k: (min(v), max(v)) for k, v in GRID.items() if not isinstance(v[0], str)}
 
 
@@ -35,7 +39,7 @@ def best_sigma(pm, am):
     """Sigma minimizing log loss of P(home wins) = Phi(pred/sigma)."""
     won = (am > 0).astype(float)
     best = None
-    for s in np.arange(6.0, 26.01, 0.25):
+    for s in SIGMAS:
         p = np.clip(ncdf(pm / s), 1e-4, 1 - 1e-4)
         ll = -np.mean(won * np.log(p) + (1 - won) * np.log(1 - p))
         if best is None or ll < best[1]:
@@ -45,6 +49,9 @@ def best_sigma(pm, am):
 
 def score(R, params):
     pm, am, ng = R.backtest(params, min_games=1)
+    if core.BASEBALL:                     # ties can't grade a win chance
+        d = am != 0
+        pm, am, ng = pm[d], am[d], ng[d]
     s, ll = best_sigma(pm, am)
     return ll, s, pm, am, ng
 
@@ -52,13 +59,16 @@ def score(R, params):
 def metrics(pm, am, sigma):
     won = am > 0
     p = np.clip(ncdf(pm / sigma), 1e-4, 1 - 1e-4)
-    return {
+    m = {
         "games": int(len(pm)),
         "logloss": round(float(-np.mean(won * np.log(p) + (~won) * np.log(1 - p))), 4),
         "brier": round(float(np.mean((p - won) ** 2)), 4),
         "accuracy": round(float(np.mean((pm > 0) == won)), 4),
         "mae": round(float(np.mean(np.abs(am - pm))), 2),
     }
+    if core.BASEBALL:
+        del m["mae"]                      # it would be on the square-root scale, not runs
+    return m
 
 
 def main():
@@ -66,6 +76,9 @@ def main():
     R = core.Rater(teams, games, prior_raw)
     current, prev = core.load_params()
 
+    if len(R.rg) < MIN_GAMES:
+        print(f"fewer than {MIN_GAMES} games; keeping current settings")
+        return
     base_ll, base_sigma, pm, am, ng = score(R, current)
     n = len(pm)
     print(f"out-of-sample games: {n}; current log loss {base_ll:.4f} (sigma {base_sigma})")
