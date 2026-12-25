@@ -1,0 +1,1332 @@
+{
+"opponents": {
+"1e415348-0b4c-4a8b-90ad-0889e666102e": {
+"rating": 37.24,
+"name": "Bob Jones",
+"record": "32-4-0",
+"st": "al",
+"season": "cur"
+},
+"a91fc638-8be3-47f4-b2b6-5e8d3d5d630a": {
+"rating": 32.76,
+"name": "Northside",
+"record": "26-4-0",
+"st": "ar",
+"season": "cur"
+},
+"ad9a06b1-01d1-4f23-a4d1-879e8d7f80a7": {
+"rating": 34.48,
+"name": "Conway",
+"record": "26-8-0",
+"st": "ar",
+"season": "cur"
+},
+"19a47fff-304e-438b-ad34-fc3d34c52a99": {
+"rating": 29.89,
+"name": "Desert Vista",
+"record": "24-6-0",
+"st": "az",
+"season": "cur"
+},
+"1670fdcd-ddab-4423-8e52-c8093aaa8d03": {
+"rating": 0.61,
+"name": "Corona del Sol",
+"record": "6-20-0",
+"st": "az",
+"season": "cur"
+},
+"08641db6-a56e-49e9-992d-8b41fd17fc5a": {
+"rating": 12.78,
+"name": "Saguaro",
+"record": "17-11-0",
+"st": "az",
+"season": "cur"
+},
+"c4fafe04-319c-4460-8ca6-13309eb4b797": {
+"rating": 19.46,
+"name": "Millennium",
+"record": "19-12-0",
+"st": "az",
+"season": "cur"
+},
+"5b5b00c1-5dc3-4fda-a43e-e7ccf0c2242c": {
+"rating": 14.01,
+"name": "Deer Valley",
+"record": "18-9-0",
+"st": "az",
+"season": "cur"
+},
+"b7f949cd-ef6b-4ef1-9bb0-3842d735a87a": {
+"rating": 14.91,
+"name": "Cibola",
+"record": "19-9-0",
+"st": "az",
+"season": "cur"
+},
+"1c175a62-0fc6-44ff-bcb9-a9934eed3ba7": {
+"rating": 11.2,
+"name": "Casteel",
+"record": "19-11-0",
+"st": "az",
+"season": "cur"
+},
+"f7f28f64-f921-47ae-a443-b8ae1016df79": {
+"rating": 16.15,
+"name": "Chandler",
+"record": "15-13-0",
+"st": "az",
+"season": "cur"
+},
+"fb4704d4-ac4d-4937-81bd-94679adffca0": {
+"rating": 12.74,
+"name": "Red Mountain",
+"record": "21-8-0",
+"st": "az",
+"season": "cur"
+},
+"792d4707-faf7-4f00-b84e-1e2b69058bca": {
+"rating": -1.97,
+"name": "Westwood",
+"record": "6-18-0",
+"st": "az",
+"season": "cur"
+},
+"643a8f19-47aa-42a2-b5a4-0f52421f80b9": {
+"rating": 36.95,
+"name": "Mission Hills",
+"record": "23-9-0",
+"st": "ca",
+"season": "cur"
+},
+"2e23d3aa-85c4-40b5-9665-936cdf575fa3": {
+"rating": 26.06,
+"name": "Paramount",
+"record": "21-8-0",
+"st": "ca",
+"season": "cur"
+},
+"9559b2b2-4391-43bf-9b32-785a49d2005b": {
+"rating": 13.24,
+"name": "Canyon",
+"record": "14-14-0",
+"st": "ca",
+"season": "cur"
+},
+"7d3ac08d-c052-426d-9e4e-fe02cd3fb169": {
+"rating": 4.95,
+"name": "Valley View",
+"record": "15-14-0",
+"st": "ca",
+"season": "cur"
+},
+"3eb7c80a-9e86-4bbd-8f05-1799589b055b": {
+"rating": 23.49,
+"name": "Marlborough",
+"record": "15-13-0",
+"st": "ca",
+"season": "cur"
+},
+"12da820e-75ef-4f09-8d86-e4482c5119b8": {
+"rating": 11.99,
+"name": "Whitney",
+"record": "19-10-0",
+"st": "ca",
+"season": "cur"
+},
+"9ef67997-7f5d-4899-b500-2d0b5c758105": {
+"rating": 24.39,
+"name": "Westview",
+"record": "19-12-0",
+"st": "ca",
+"season": "cur"
+},
+"041ef7b7-089b-4e7d-9c9c-9ff1f833f829": {
+"rating": 23.13,
+"name": "Chico",
+"record": "21-10-0",
+"st": "ca",
+"season": "cur"
+},
+"c17546ed-7f7e-4324-8919-ddd0da2bb553": {
+"rating": 13.52,
+"name": "Liberty",
+"record": "17-9-0",
+"st": "ca",
+"season": "cur"
+},
+"f8a54c04-e88d-4bd2-831d-fd355f791540": {
+"rating": 15.61,
+"name": "Palisades",
+"record": "17-13-0",
+"st": "ca",
+"season": "cur"
+},
+"6089f6a4-f1e9-46cc-b64f-c5302d41e69d": {
+"rating": 24.26,
+"name": "Long Beach Poly",
+"record": "20-10-0",
+"st": "ca",
+"season": "cur"
+},
+"667c4ebf-1b54-4218-b94f-986d64da301b": {
+"rating": 12.8,
+"name": "Shalhevet",
+"record": "20-9-0",
+"st": "ca",
+"season": "cur"
+},
+"aee02b65-fc57-439b-8813-d07409c356d6": {
+"rating": 8.39,
+"name": "Fresno",
+"record": "19-10-0",
+"st": "ca",
+"season": "cur"
+},
+"f8a146fc-198e-4220-b0fc-ee145a8a81d9": {
+"rating": 36.86,
+"name": "Bishop O'Dowd",
+"record": "24-7-0",
+"st": "ca",
+"season": "cur"
+},
+"f3fa43cb-747b-4ced-936a-37a3b7d937b3": {
+"rating": 5.72,
+"name": "Loma Linda Academy",
+"record": "25-3-0",
+"st": "ca",
+"season": "cur"
+},
+"f60cf593-eddc-4900-b1c9-b6362f852856": {
+"rating": 7.18,
+"name": "Huntington Beach",
+"record": "17-13-0",
+"st": "ca",
+"season": "cur"
+},
+"06021b72-58b7-484c-9f61-6d01e9339063": {
+"rating": 29.58,
+"name": "Fairmont Prep",
+"record": "22-9-0",
+"st": "ca",
+"season": "cur"
+},
+"409e6a3e-4a3e-4c8e-a476-c3f1b2228b7f": {
+"rating": -10.12,
+"name": "Mt. Eden",
+"record": "4-18-0",
+"st": "ca",
+"season": "cur"
+},
+"10e14341-97f5-44d8-a0ee-c1a080c7c1e6": {
+"rating": 16.6,
+"name": "Bishop Alemany",
+"record": "11-16-0",
+"st": "ca",
+"season": "cur"
+},
+"0fd8c041-f615-4b4b-b8d1-640ea770ee69": {
+"rating": 9.82,
+"name": "Rolling Hills Prep",
+"record": "13-14-0",
+"st": "ca",
+"season": "cur"
+},
+"edb194cb-a04d-44bf-a09f-fc78a93e8c6f": {
+"rating": 44.18,
+"name": "St. Mary's",
+"record": "26-6-0",
+"st": "ca",
+"season": "cur"
+},
+"563eecc0-cf95-4a59-b198-8e3bc8a92d0b": {
+"rating": -18.9,
+"name": "Napa Christian",
+"record": "3-6-0",
+"st": "ca",
+"season": "cur"
+},
+"8ef17125-fc50-4509-b551-0b2328150163": {
+"rating": 10.15,
+"name": "Campbell Hall",
+"record": "11-17-0",
+"st": "ca",
+"season": "cur"
+},
+"c818c8d1-de8a-42ec-955d-64aaaa280577": {
+"rating": -14.01,
+"name": "Newbury Park Adventist",
+"record": "7-7-0",
+"st": "ca",
+"season": "cur"
+},
+"d4fe60f7-f2dc-4500-8930-a6564a8b4789": {
+"rating": 0.97,
+"name": "Muir",
+"record": "8-15-0",
+"st": "ca",
+"season": "cur"
+},
+"54a0f0f2-3e84-4244-8fa4-3ea48e39fe2f": {
+"rating": -29.57,
+"name": "Lake City",
+"record": "4-10-0",
+"st": "co",
+"season": "cur"
+},
+"721624e9-8fac-401e-88db-eaad309b6de1": {
+"rating": -33.4,
+"name": "Liberty Tree Academy",
+"record": "1-10-0",
+"st": "co",
+"season": "cur"
+},
+"975d4a84-4b26-4138-a974-5a12f99b939a": {
+"rating": -25.58,
+"name": "Two Roads Charter School",
+"record": "2-7-0",
+"st": "co",
+"season": "cur"
+},
+"68f0bdd3-4343-41f1-8cde-aeb8b0d390ec": {
+"rating": -18.54,
+"name": "Ascent Classical Academy",
+"record": "7-8-0",
+"st": "co",
+"season": "cur"
+},
+"dc4ca9fb-cc15-46a5-bb87-66f6fae6755e": {
+"rating": -30.7,
+"name": "Sheridan",
+"record": "1-18-0",
+"st": "co",
+"season": "last"
+},
+"c011b60f-c696-4c79-ab40-0398291d8e7b": {
+"rating": -15.5,
+"name": "DSST: College View",
+"record": "10-10-0",
+"st": "co",
+"season": "last"
+},
+"00cd7f8d-e88e-4864-b5b8-59b63eee293e": {
+"rating": 17.68,
+"name": "Goodland",
+"record": "21-5-0",
+"st": "ks",
+"season": "cur"
+},
+"1625539e-50c6-40ca-bc9f-3d089f4b1c4d": {
+"rating": -16.15,
+"name": "Deerfield",
+"record": "5-16-0",
+"st": "ks",
+"season": "cur"
+},
+"f5fb2ece-d3c5-4c1e-973c-eedf38519cd7": {
+"rating": 4.77,
+"name": "Stanton County",
+"record": "12-9-0",
+"st": "ks",
+"season": "cur"
+},
+"778e9aab-0284-4abe-85f9-8c2bb6217a33": {
+"rating": -0.84,
+"name": "Elkhart",
+"record": "11-11-0",
+"st": "ks",
+"season": "cur"
+},
+"b61e8666-c33a-4979-9d14-7faa048d4872": {
+"rating": -1.9,
+"name": "Greeley County",
+"record": "10-11-0",
+"st": "ks",
+"season": "cur"
+},
+"4b4ca505-72cb-4e56-af15-3d0ccb7d70ad": {
+"rating": -4.4,
+"name": "Syracuse",
+"record": "6-15-0",
+"st": "ks",
+"season": "cur"
+},
+"15334d76-8827-4b5f-90ff-85f18830da3f": {
+"rating": -3.59,
+"name": "Ulysses",
+"record": "4-17-0",
+"st": "ks",
+"season": "cur"
+},
+"dd4d9238-7f7f-46ac-906d-a06b39f0c43e": {
+"rating": 15.44,
+"name": "Colby",
+"record": "15-7-0",
+"st": "ks",
+"season": "cur"
+},
+"e626fa10-06ac-4691-a308-a52da8c5e40a": {
+"rating": 10.08,
+"name": "Olathe East",
+"record": "10-11-0",
+"st": "ks",
+"season": "cur"
+},
+"4aa069f8-732b-4294-b3ee-25b7e260a4e9": {
+"rating": 4.02,
+"name": "Garden City",
+"record": "9-12-0",
+"st": "ks",
+"season": "cur"
+},
+"74f9a12d-7567-4271-9747-c15e5eceb7cb": {
+"rating": 14.27,
+"name": "Norton",
+"record": "17-5-0",
+"st": "ks",
+"season": "cur"
+},
+"1b1253a9-a3a6-4eb6-8024-b5d343e2b276": {
+"rating": -21.3,
+"name": "Weskan",
+"record": "4-17-0",
+"st": "ks",
+"season": "cur"
+},
+"bfe2e22d-8f9b-45b2-9c96-a425f94c92b1": {
+"rating": -4.52,
+"name": "Cheylin",
+"record": "10-12-0",
+"st": "ks",
+"season": "cur"
+},
+"b9a86c16-68a0-4faa-8894-bbaee70d6667": {
+"rating": -5.41,
+"name": "Moscow",
+"record": "11-6-0",
+"st": "ks",
+"season": "cur"
+},
+"a8d0a93f-d9d5-429c-b6fc-80978e54879f": {
+"rating": -11.17,
+"name": "St. Francis",
+"record": "3-18-0",
+"st": "ks",
+"season": "cur"
+},
+"c3459357-5cd5-4255-aa8b-cd7c188d805c": {
+"rating": -21.15,
+"name": "Rolla",
+"record": "4-13-0",
+"st": "ks",
+"season": "cur"
+},
+"42891bc6-173e-4c91-a0ae-660750a913b0": {
+"rating": 5.6,
+"name": "Scott",
+"record": "11-11-0",
+"st": "ks",
+"season": "cur"
+},
+"e77831cd-8216-4b30-bd1d-5e563998a6ba": {
+"rating": 25.57,
+"name": "Mt. Zion Prep Academy",
+"record": "21-11-0",
+"st": "md",
+"season": "last"
+},
+"227016ec-21ba-4049-a1b3-4577c13654f2": {
+"rating": 41.82,
+"name": "Bullis",
+"record": "24-8-0",
+"st": "md",
+"season": "cur"
+},
+"87dab2bd-21a2-4327-a46b-0a062aeb3f60": {
+"rating": 21.29,
+"name": "Park Hill South",
+"record": "12-11-0",
+"st": "mo",
+"season": "cur"
+},
+"56c1ef2c-2bc3-4830-a77f-704d44194420": {
+"rating": 2.43,
+"name": "South Platte",
+"record": "16-7-0",
+"st": "ne",
+"season": "cur"
+},
+"ff2def4c-7ad0-45d0-9b33-03e419d8d508": {
+"rating": 1.64,
+"name": "Alliance",
+"record": "9-16-0",
+"st": "ne",
+"season": "cur"
+},
+"a8513bf2-263c-4f27-9f1b-dfcea460c611": {
+"rating": 3.47,
+"name": "McCook",
+"record": "10-13-0",
+"st": "ne",
+"season": "cur"
+},
+"39db8ff9-6b72-4b30-9dbb-b3eb54923426": {
+"rating": -18.45,
+"name": "Creek Valley",
+"record": "5-13-0",
+"st": "ne",
+"season": "cur"
+},
+"8bacafde-f681-4e2b-8573-c5921373e512": {
+"rating": -13.81,
+"name": "Garden County",
+"record": "7-17-0",
+"st": "ne",
+"season": "cur"
+},
+"e0b6b496-1362-4415-997f-344cd61f3ae6": {
+"rating": -25.79,
+"name": "Banner County",
+"record": "3-19-0",
+"st": "ne",
+"season": "cur"
+},
+"d6f09ff7-ddc1-4a88-ad7c-539f28e6a418": {
+"rating": 14.64,
+"name": "Omaha Westside",
+"record": "14-13-0",
+"st": "ne",
+"season": "cur"
+},
+"b721be7a-1999-4fb6-a874-bdca7a312b87": {
+"rating": -9.03,
+"name": "Mitchell",
+"record": "4-19-0",
+"st": "ne",
+"season": "cur"
+},
+"16070f3d-b41e-4927-8b8e-8b1f5c8e85a4": {
+"rating": 3.91,
+"name": "Chase County",
+"record": "10-11-0",
+"st": "ne",
+"season": "cur"
+},
+"7fc5e377-a2d8-454d-9fa5-f09a15bdd021": {
+"rating": 2.01,
+"name": "Perkins County",
+"record": "13-11-0",
+"st": "ne",
+"season": "cur"
+},
+"cc543395-e2d1-4e68-abcc-6371cf6d2bd1": {
+"rating": -13.36,
+"name": "Potter-Dix",
+"record": "7-14-0",
+"st": "ne",
+"season": "cur"
+},
+"eb216f83-c48f-47a9-8006-a7a79b4a4033": {
+"rating": 3.7,
+"name": "Leyton",
+"record": "21-4-0",
+"st": "ne",
+"season": "cur"
+},
+"72e439c0-a283-4ea6-b9af-2e2b9aa62587": {
+"rating": 11.85,
+"name": "Scottsbluff",
+"record": "16-10-0",
+"st": "ne",
+"season": "cur"
+},
+"c49dfa01-5e0d-41ec-a5be-35a04732140b": {
+"rating": 28.5,
+"name": "Skutt Catholic",
+"record": "28-2-0",
+"st": "ne",
+"season": "cur"
+},
+"ee59587f-0ebd-4643-8f82-c06e46025e14": {
+"rating": 21.35,
+"name": "Sidney",
+"record": "26-2-0",
+"st": "ne",
+"season": "cur"
+},
+"6fc85de6-241a-4f2c-a971-15882af94687": {
+"rating": 27,
+"name": "West Orange",
+"record": "20-10-0",
+"st": "nj",
+"season": "cur"
+},
+"967214ed-761b-47d1-964a-4a28a4feddd8": {
+"rating": 31.98,
+"name": "Farmington",
+"record": "26-5-0",
+"st": "nm",
+"season": "cur"
+},
+"a9df8285-e855-4240-b6f8-e3255018ce45": {
+"rating": 27.95,
+"name": "Volcano Vista",
+"record": "24-6-0",
+"st": "nm",
+"season": "cur"
+},
+"f73ad36a-86d3-4759-b747-18ebf2d7a299": {
+"rating": -7.12,
+"name": "Legacy Academy",
+"record": "15-11-0",
+"st": "nm",
+"season": "cur"
+},
+"2ec2de50-c07f-41b0-8e6d-25d63d84a5c7": {
+"rating": 10.85,
+"name": "Piedra Vista",
+"record": "10-17-0",
+"st": "nm",
+"season": "cur"
+},
+"7ba1a0c7-54b9-4217-bc9d-f6cef21035cd": {
+"rating": 13.45,
+"name": "Bloomfield",
+"record": "19-10-0",
+"st": "nm",
+"season": "cur"
+},
+"57c52112-481f-4636-8987-ae1325bde64e": {
+"rating": 21.63,
+"name": "Navajo Prep",
+"record": "25-9-0",
+"st": "nm",
+"season": "cur"
+},
+"69bdcd27-a2bf-4ea9-8e98-bfa4c958010e": {
+"rating": -1.55,
+"name": "Clayton",
+"record": "16-12-0",
+"st": "nm",
+"season": "cur"
+},
+"6f29aff8-7e9f-4c80-b460-07d133fef2af": {
+"rating": -24.71,
+"name": "Raton",
+"record": "0-18-0",
+"st": "nm",
+"season": "cur"
+},
+"51134ce0-a978-4899-9765-21ebefc64a2b": {
+"rating": -1.36,
+"name": "Springer",
+"record": "16-12-0",
+"st": "nm",
+"season": "cur"
+},
+"252eb79d-904b-41d0-860a-ebbaa3f200b1": {
+"rating": -4.13,
+"name": "Des Moines",
+"record": "15-13-0",
+"st": "nm",
+"season": "cur"
+},
+"b4459db0-1479-49fa-99b3-53d89db3985b": {
+"rating": 1.6,
+"name": "Questa",
+"record": "19-11-0",
+"st": "nm",
+"season": "cur"
+},
+"ae1556db-5aa1-419b-aa2f-069ef235a7af": {
+"rating": 33.51,
+"name": "Kirtland Central",
+"record": "29-3-0",
+"st": "nm",
+"season": "cur"
+},
+"f480e4b9-2895-4df8-b501-685f169ee4f9": {
+"rating": 6.84,
+"name": "Aztec",
+"record": "14-15-0",
+"st": "nm",
+"season": "cur"
+},
+"966cdae7-d43d-433f-be58-a97c512296be": {
+"rating": -6.15,
+"name": "Escalante",
+"record": "10-19-0",
+"st": "nm",
+"season": "cur"
+},
+"ae1f9d96-5fbd-41fe-ba1d-8c75cde89631": {
+"rating": -8.97,
+"name": "Rehoboth Christian",
+"record": "12-14-0",
+"st": "nm",
+"season": "cur"
+},
+"604992cb-bed4-477c-8692-a341a3f8aa1d": {
+"rating": 19,
+"name": "Liberty",
+"record": "16-11-0",
+"st": "nv",
+"season": "cur"
+},
+"51a2940c-2544-44b4-9319-b593b1a16e92": {
+"rating": 29.81,
+"name": "Centennial",
+"record": "19-6-0",
+"st": "nv",
+"season": "cur"
+},
+"28c755b1-440b-4a62-90e1-444fd153b68b": {
+"rating": 3.11,
+"name": "Cimarron-Memorial",
+"record": "17-7-0",
+"st": "nv",
+"season": "cur"
+},
+"43661967-79db-4b48-8bcf-33c953df8aa8": {
+"rating": 12.8,
+"name": "Coronado",
+"record": "14-10-0",
+"st": "nv",
+"season": "cur"
+},
+"87d5b812-bcf3-498e-b99a-51ea86b11c01": {
+"rating": 3.6,
+"name": "Somerset Academy Losee",
+"record": "19-7-0",
+"st": "nv",
+"season": "cur"
+},
+"8df6a159-3382-4442-82cf-ca0b15c03adb": {
+"rating": 13.01,
+"name": "Desert Pines",
+"record": "15-8-0",
+"st": "nv",
+"season": "cur"
+},
+"b65a7629-a801-4d0a-b5ae-0e55fe21327f": {
+"rating": 5.16,
+"name": "Foothill",
+"record": "11-13-0",
+"st": "nv",
+"season": "cur"
+},
+"91445e99-c945-46a5-ac5f-22afa5d9cf0e": {
+"rating": 18.42,
+"name": "Shadow Ridge",
+"record": "17-7-0",
+"st": "nv",
+"season": "cur"
+},
+"3e9086f9-7750-40c6-b113-5618afd70fa8": {
+"rating": 28.02,
+"name": "Mary Louis Academy",
+"record": "6-4-0",
+"st": "ny",
+"season": "cur"
+},
+"f2a0a7f4-6a40-4e03-b5c6-5d3ca3c63e8c": {
+"rating": 29.17,
+"name": "Liverpool",
+"record": "23-2-0",
+"st": "ny",
+"season": "cur"
+},
+"e04b259d-f919-452f-8f29-9da4a3680760": {
+"rating": 33.81,
+"name": "Cardinal O'Hara",
+"record": "24-3-0",
+"st": "ny",
+"season": "cur"
+},
+"66e686d5-2994-473b-92ff-3496f5e00e87": {
+"rating": 11.49,
+"name": "Medgar Evers College Prep",
+"record": "19-7-0",
+"st": "ny",
+"season": "cur"
+},
+"fb5d1479-b979-4a0f-919d-028d3eb1729d": {
+"rating": 38.07,
+"name": "St. Joseph-by-the-Sea",
+"record": "21-6-0",
+"st": "ny",
+"season": "cur"
+},
+"255ba299-9de6-41b3-b921-5b98f1d9960b": {
+"rating": 10.06,
+"name": "Boise City",
+"record": "19-6-0",
+"st": "ok",
+"season": "cur"
+},
+"e2ec4860-1c8e-434f-8b2d-19069b61d263": {
+"rating": 18.17,
+"name": "Union",
+"record": "13-9-0",
+"st": "ok",
+"season": "cur"
+},
+"c645130f-bba8-42c1-a71b-a9ac055ec629": {
+"rating": 5.36,
+"name": "Altus",
+"record": "11-15-0",
+"st": "ok",
+"season": "cur"
+},
+"903abaeb-6474-497e-aab6-66659d5fc86e": {
+"rating": 26.29,
+"name": "Choctaw",
+"record": "24-1-0",
+"st": "ok",
+"season": "cur"
+},
+"22b60f74-5346-4814-9f84-2622220b3840": {
+"rating": 28.87,
+"name": "Willamette",
+"record": "21-9-0",
+"st": "or",
+"season": "cur"
+},
+"3d512010-3885-464f-95dc-a21ace4b651f": {
+"rating": 26.06,
+"name": "Springfield",
+"record": "20-9-0",
+"st": "or",
+"season": "cur"
+},
+"d1107566-740b-4cd8-b07b-627a97bbb304": {
+"rating": 2.65,
+"name": "Mountainside",
+"record": "7-16-0",
+"st": "or",
+"season": "cur"
+},
+"a0698fd4-d4ab-4183-bd70-d1e307b57e3a": {
+"rating": 6,
+"name": "McDowell",
+"record": "5-18-0",
+"st": "pa",
+"season": "cur"
+},
+"53223042-4c3a-4b9a-a8da-e6d9e3386190": {
+"rating": 16.22,
+"name": "Harpeth Hall",
+"record": "19-12-0",
+"st": "tn",
+"season": "cur"
+},
+"dd7f6cd3-513d-4052-afd4-928ea646ddd0": {
+"rating": 30.88,
+"name": "Steele",
+"record": "29-9-0",
+"st": "tx",
+"season": "cur"
+},
+"c4703c75-6b43-4b62-b068-0b33feb607f9": {
+"rating": 29.65,
+"name": "Wagner",
+"record": "26-6-0",
+"st": "tx",
+"season": "cur"
+},
+"a8d510cb-cd3a-4898-bbcb-9db80b5e484c": {
+"rating": 41.11,
+"name": "Liberty",
+"record": "34-7-0",
+"st": "tx",
+"season": "cur"
+},
+"33ab004d-54eb-40f3-9ebd-466fe9c7fbfc": {
+"rating": 19.26,
+"name": "Saint Mary's Hall",
+"record": "34-4-0",
+"st": "tx",
+"season": "cur"
+},
+"8a8898e5-5604-4c8e-854e-a0f45a452893": {
+"rating": 22.16,
+"name": "Hardin-Jefferson",
+"record": "26-11-0",
+"st": "tx",
+"season": "cur"
+},
+"25d7c03e-f96a-405a-b2e0-9f4fc52f4365": {
+"rating": 22.5,
+"name": "Plano West",
+"record": "18-16-0",
+"st": "tx",
+"season": "cur"
+},
+"a9ea4d9b-9c0b-4bc5-a09d-e3be5d6db188": {
+"rating": 41.14,
+"name": "Hebron",
+"record": "34-3-0",
+"st": "tx",
+"season": "cur"
+},
+"d5f51dcb-2d47-42bd-afe3-1c7f09df9d7c": {
+"rating": -10.89,
+"name": "San Juan",
+"record": "3-19-0",
+"st": "ut",
+"season": "cur"
+},
+"7531f0bb-421e-4027-946d-63e1cd787ea5": {
+"rating": -1.7,
+"name": "American Heritage",
+"record": "15-9-0",
+"st": "ut",
+"season": "cur"
+},
+"a8037bbe-2388-4819-ba02-d4f7922fd0dd": {
+"rating": 8.98,
+"name": "Monument Valley",
+"record": "21-3-0",
+"st": "ut",
+"season": "cur"
+},
+"273f8b06-966b-42bb-a904-cbb0f27dd7bc": {
+"rating": 14.99,
+"name": "Emery",
+"record": "17-9-0",
+"st": "ut",
+"season": "cur"
+},
+"62b7e759-fb43-46a7-bcdc-a21294964452": {
+"rating": -15.73,
+"name": "Monticello",
+"record": "4-15-0",
+"st": "ut",
+"season": "cur"
+},
+"4cc6eb03-5d9e-4ac8-bdec-b489991b76c3": {
+"rating": -5.51,
+"name": "Uintah",
+"record": "6-18-0",
+"st": "ut",
+"season": "cur"
+},
+"aa58ac13-d802-4826-853d-d04500f8e8f2": {
+"rating": 3.35,
+"name": "Manila",
+"record": "14-12-0",
+"st": "ut",
+"season": "cur"
+},
+"51c00459-a37c-4e8b-977d-53a42c3a2fc0": {
+"rating": -2.99,
+"name": "Union",
+"record": "7-18-0",
+"st": "ut",
+"season": "cur"
+},
+"0a237b69-071a-46e8-aaf2-e16fbcdbe4bc": {
+"rating": 10.78,
+"name": "Desert Hills",
+"record": "10-13-0",
+"st": "ut",
+"season": "cur"
+},
+"594d2f49-40ba-416b-bd15-c2ccbfdfecd2": {
+"rating": -12.53,
+"name": "Altamont",
+"record": "5-17-0",
+"st": "ut",
+"season": "cur"
+},
+"555f0542-ddab-4bc1-a44d-3fc0020f01b4": {
+"rating": 25.03,
+"name": "East",
+"record": "26-4-0",
+"st": "wy",
+"season": "cur"
+},
+"2642447c-64ef-4f53-91f7-2f06d01a0536": {
+"rating": 5.04,
+"name": "Laramie",
+"record": "15-12-0",
+"st": "wy",
+"season": "cur"
+},
+"cf814072-a1b2-4e60-92ee-b9d101dc1cd7": {
+"rating": 18.6,
+"name": "Campbell County",
+"record": "20-7-0",
+"st": "wy",
+"season": "cur"
+},
+"70f18da4-cd44-4aed-bbe8-98b29dba02f0": {
+"rating": 7.89,
+"name": "Little Snake River",
+"record": "19-9-0",
+"st": "wy",
+"season": "cur"
+},
+"ccc5793a-6f5a-4b6e-bdb0-d0f6218dbf11": {
+"rating": -9.99,
+"name": "Saratoga",
+"record": "6-13-0",
+"st": "wy",
+"season": "cur"
+},
+"50ee21d6-8b89-4f3e-bac2-4124a53504c3": {
+"rating": -0.82,
+"name": "Burns",
+"record": "11-17-0",
+"st": "wy",
+"season": "cur"
+},
+"867859e7-05e0-488e-91e4-a0d8071ddd52": {
+"rating": -6.53,
+"name": "Encampment",
+"record": "9-14-0",
+"st": "wy",
+"season": "cur"
+},
+"bc1888a5-4dbe-4920-8cef-ffe20ac578ef": {
+"rating": 7.72,
+"name": "Central",
+"record": "15-9-0",
+"st": "wy",
+"season": "cur"
+},
+"7ae05781-35ed-447c-a05f-10236e63f173": {
+"rating": -2.74,
+"name": "Newcastle",
+"record": "10-14-0",
+"st": "wy",
+"season": "cur"
+}
+},
+"co_current": {
+"f3e3af9b-7d82-4bb1-95a6-05118a0d2442": 40.57,
+"84cca0c4-525c-4db8-bf1f-e1647ab540c2": 39.76,
+"9f3f1334-5695-4e1c-af1e-03126b42803f": 37.03,
+"71023e82-34bd-4184-b587-fbebfe64ed2f": 36.08,
+"beda9b76-2528-4fe5-9232-71f6fbc07cdb": 35.49,
+"2c26ccdf-2d85-4f23-bab9-990a68677be8": 34.62,
+"c5b0553b-97b2-480b-9e86-6c8f591a04f6": 34.04,
+"e60114a8-dadb-4ba9-b3ee-c2bf4c8b6e30": 30.09,
+"b45846c2-dd22-46b4-b1d9-0d30642bb469": 29.85,
+"129ee3dd-eb92-4ccc-9090-935f79349349": 29.57,
+"a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d": 27.58,
+"f22e9ad9-f68e-4aeb-ad0f-d13814cb080d": 26.77,
+"25bae5ad-9d5c-4263-b771-3159c5eb79c3": 26.73,
+"b3fb649f-94af-446b-8c4b-07d010bce7f9": 26.67,
+"64e2299c-9afb-442d-a9b6-89c968861d16": 26.38,
+"8c11b87c-d7e2-41da-9d18-dda7d955874b": 26.08,
+"50bf4dd3-23fd-4224-a5d2-0f210e872884": 26.07,
+"fbf54026-b6cc-41c1-ab0d-fb58d237846a": 25.58,
+"0b513515-8577-4c6d-bb8f-1c270417f4bf": 24.52,
+"a7746bd4-9a72-47f0-bd1c-8eaecd0ede9e": 24.22,
+"0efc3aac-4b5a-49c4-a219-c7aa78250d14": 23.76,
+"a63b943b-9cf7-4df2-b17d-0df1469594cf": 23.3,
+"c3d0b30b-6473-4b23-a241-055ab523ede8": 23.01,
+"15008d05-c55e-4b9a-837d-93733ee4036a": 22.37,
+"9c2ddb14-73fb-4d93-a72a-edafd7305932": 22.33,
+"19352a72-40e8-4e3a-af09-28808cee6f3f": 22.18,
+"b319bf22-54d9-464c-b756-f622e68000e9": 22.1,
+"fc61d1ec-fc03-4746-bf15-5ee97266f252": 21.85,
+"5692308f-6390-46e8-aea4-7ed60acd84b1": 21.62,
+"a7da089f-993f-4fe0-876a-1d2e4d4d139b": 21.49,
+"b3232d85-f465-460f-b28e-ebfd555a013b": 21.35,
+"661376da-185b-4f38-91c0-e159277b146d": 21.26,
+"5acbfcf9-3e61-4d32-a75d-41bc48731b52": 20.55,
+"abc06c1a-757c-4e63-8271-7f6698536ebd": 20.12,
+"6ea529bd-efc2-4bf1-bc84-6a18d165cb78": 19.98,
+"7dc6b963-65d2-44a8-aab7-ae6030bbd594": 19.17,
+"a786fcd0-34de-424c-89d8-52c3f4b3356d": 18.99,
+"88c3c3b5-826c-4d83-9ea7-7e41d69dd2f1": 18.68,
+"1b21f2d3-5afb-48c7-9ee1-ce6ab02b3d6e": 18.66,
+"f64ca37d-6116-427d-b10f-9932fe8e07fc": 18.17,
+"58070c0a-5c1d-4ba2-b64f-24a97dab3e4b": 18.08,
+"39d045c4-e9d3-4481-9dcb-de5bf3e30eb1": 17.91,
+"467c56fe-e9ac-4214-90c1-ac4d55460cd0": 17.83,
+"86d0b4e6-d370-4123-9efe-7f3acac8425d": 17.82,
+"878bc1cc-004f-4ed9-9567-5bb085757c5a": 17.52,
+"81c99f04-fdb3-4cba-b311-de9a0a30c1a7": 17.51,
+"84ef9770-57d5-4019-97b9-093e645511e0": 17.43,
+"e7b8ecd0-c030-4884-a63a-4fe4ff55b783": 17.13,
+"1f979532-8a7a-4067-ad3b-1470f47eb80f": 17.09,
+"0cd0a830-fa27-4319-a234-f044e298526e": 16.9,
+"5e89b8d7-695a-48de-9914-1f5de4af3f2f": 16.77,
+"02a93e15-75ea-44a1-b17c-c8108d19497a": 16.2,
+"a004a0e7-e21c-427d-af42-9d396202839f": 16.01,
+"45abcf6b-c2a7-4506-807c-bf4c91571571": 15.96,
+"121b539c-2bfb-4f56-8037-a9676862edf6": 15.95,
+"d140cb1e-e89a-4b60-a916-1b131fb5465c": 15.83,
+"5d00dc90-6f67-49ba-8387-18796f500fa8": 15.02,
+"fff45abb-61d8-4dcf-a567-4ad9c49176f0": 14.94,
+"26836240-7aaa-4b29-9547-7aa9f546e388": 14.69,
+"2827c0df-5e4f-477c-89d1-aa83ebae3fb1": 14.5,
+"d5c99992-c3b6-4e47-bf39-5d671f822a8f": 14.47,
+"dc75169e-8bdf-440f-9401-b16f51719e21": 13.83,
+"2be929ef-7e3a-4018-9795-1b44c00b272c": 13.67,
+"d63c2c97-a95a-43eb-9516-4eabaa7c67b0": 13.64,
+"875b3bd1-ecec-43fe-b129-c5f3ab6715d4": 13.63,
+"3f9ae016-01e0-46ad-9cbc-9fa56908f3b9": 13.56,
+"4123e113-ddda-4002-ac1f-9d57222ea09e": 13.41,
+"821b5e42-b848-4d97-a193-ca8eea4873c0": 13.12,
+"1ee87b1e-5f95-4c75-93b2-bf2d4da1123b": 13.06,
+"816b8308-0ccb-4c1a-850b-a3b9025976bc": 12.99,
+"3bfdca67-f23c-44c3-96f6-5726e6aef8bd": 12.96,
+"aaa035d1-2aca-477c-8b67-2bf63aa1307c": 12.77,
+"240db584-e76c-4398-85bd-6b3301ce194e": 12.43,
+"1cb1e706-200c-4948-a602-63167254ebe4": 12.27,
+"e9a1a770-a960-4dc8-a602-30a6844b9e19": 12.26,
+"e2419c43-4738-442a-8ce7-faaa242be730": 12.24,
+"f593737a-134a-4c94-8360-78b59e9915e4": 12.19,
+"a7dc1163-695f-4a68-8049-ef8bd630c21b": 12.11,
+"da845d5b-320e-4978-8b3c-328564747420": 12.07,
+"f65a891f-44c2-4e99-9cbe-38ba58674134": 11.3,
+"2d4e9019-1354-41c6-a2d9-8d7915d296fd": 11.18,
+"e3e39402-889b-48ae-8d52-8dfe48d07e7c": 10.99,
+"8f8afde7-94d8-44ce-a881-323561a5fd32": 10.77,
+"2032d409-e130-4e24-9c6a-0119c963273c": 10.49,
+"b6de05c7-7213-4ae0-85c8-a021192bd3c0": 10.39,
+"7c49b7e0-0e59-47db-ba29-127d1676aa25": 10.33,
+"ecc8f3e5-0ffa-4bbb-be06-b20da6c5fa45": 9.94,
+"2ffb2809-94ad-4f52-9425-b918046fbeaf": 9.69,
+"79d34174-313c-4a67-9f9a-0169e998c448": 9.62,
+"a930e9ea-e68b-4bc7-9349-355dd84fbc2a": 9.59,
+"cf3b27bb-2400-4496-a9e0-019be9b93ca1": 8.94,
+"eaaa5e10-049b-498f-bcbf-4d69d988928d": 8.84,
+"6566b8e2-b6b3-40fe-a846-dfc683df16c5": 8.79,
+"b7f5ed8b-6694-4da9-a67c-e284792d865b": 8.34,
+"48e2db0c-2e71-478e-b86b-e2afd71d6f7f": 8.23,
+"aab08346-2648-403c-8a98-4e43fece39a5": 8.17,
+"0490a0f1-bdf3-4fc5-b76d-c3efe98096e1": 8.13,
+"fe7111c3-ab5c-4268-bfc1-954645f6979a": 8.08,
+"99cae712-d711-49a3-985b-4d887a497df9": 8.05,
+"afa48f27-67fe-4db3-a779-05ee8c6f667e": 7.98,
+"aff0ae97-7ab5-4326-8018-dc21cfcc7d38": 7.96,
+"db002565-071a-4747-a995-648fb965b837": 7.89,
+"b97e0246-ee3b-4ca1-9ed8-7a9c9f16627d": 7.52,
+"8a4fe083-6c84-4f51-b382-1162867f2ce8": 7.48,
+"148d1f6d-2fec-4e76-961c-48894506347b": 7.36,
+"505c4d42-803d-482e-a4ad-f1cb519d3dac": 7.32,
+"65e08729-f100-4847-9ac1-57bef8eaea0a": 7.3,
+"0ce47956-eefe-4f66-8cac-5c00d95a1de6": 7.23,
+"8652eb31-dee7-499a-b972-bc26602ee015": 7.13,
+"43f3ab55-3671-4600-a263-d4a7a399837e": 6.43,
+"8366109f-c3a4-48fc-95f6-b7ac13682546": 6.37,
+"0426e15b-6cbb-4fdd-a847-2ce6d75e232a": 6.28,
+"49540692-4da9-4a2e-8d54-d80628ac50c5": 6.23,
+"64cfb957-0139-45b5-a4ad-ef6c601e7482": 6.09,
+"07cf77d1-0a30-44f3-b2f2-d6b5f13c5055": 5.78,
+"60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a": 5.78,
+"082a8433-9bb4-44f0-aebc-2405d777946b": 5.55,
+"c5bb987d-1071-4d10-9a67-e4d445c28724": 5.11,
+"b1243bb8-19b0-44dd-b02b-13dd58eee073": 4.97,
+"ba66e15f-d7cc-41ed-863b-ac23a7db55f0": 4.88,
+"ce472070-ab61-4539-b53b-a9f3877d3e0a": 4.79,
+"f357c5a0-ff74-4e44-b3ab-2beb9df9e2da": 4.3,
+"1c92b4b4-e4f6-4eb4-94f6-f81008af4f9e": 4.15,
+"3747e998-d7dc-41ce-bca3-a15fa7f239c6": 4.08,
+"231f38a5-899d-4ec8-9b56-0c3f138e3f19": 3.99,
+"df36804f-8506-4b62-92cc-9a758f3359f6": 3.95,
+"df7b70c1-0f2f-4bdd-9408-dfe5d2cc7168": 3.55,
+"58d3f76e-6759-44d4-81b6-618acf95086c": 3.55,
+"5fce7c6a-0528-4e37-a8d8-f94b4e2ec5ff": 3.54,
+"3344a816-da96-4b3e-bbe4-19eb4f0a0477": 3.52,
+"e9f52206-8619-4d0d-b3a0-fae002eb05a6": 3.42,
+"01162227-0e33-4963-83d9-5aa35b83e37e": 3.31,
+"44e8069c-0172-443c-ad3c-5fd94371116f": 3.28,
+"301d0984-c8bd-4040-834a-970a8978651f": 3.11,
+"101b361e-3ca6-4c72-85d4-2315c58e9271": 2.75,
+"e6c8617b-2d7b-49ea-8083-5f7c92f27c8b": 2.48,
+"73109268-cd89-43e3-afa9-c0c70d2595ca": 2.41,
+"b546dc91-9e87-490c-888f-53ffb790475e": 2.35,
+"4a52a63c-4370-4a3f-9d6b-d366133e1856": 2.23,
+"cb82cd23-cad0-4354-889a-300a7f07d0ec": 2.16,
+"dd5162d0-f2c2-4816-b76a-5218c204a3cf": 2.14,
+"fc87fc0c-d32a-4747-9e81-6f3a2cda10ab": 1.46,
+"8d23186b-e9ea-4300-8d7e-2f12709a11fd": 1.44,
+"ab4be2fa-87a9-40bd-9da4-f0b6e9d121d9": 1.39,
+"9f15b66c-6dc0-41a0-80e0-be8d346e5e6d": 1.38,
+"c74faed9-428d-42ef-ba10-5b1586e37620": 1.32,
+"6d10ed9a-1460-4bba-9114-812cc61709d2": 1.07,
+"b4dfd3de-45e6-4074-97fd-d65bfff1e6e5": 0.87,
+"02c69be8-79f3-4104-9e4a-cfb255ede34f": 0.85,
+"3f60fea5-5fc2-4de7-bd2f-6c1132e1518d": 0.73,
+"c4edbc57-72b5-4266-9bd2-2ddacadaab2a": 0.67,
+"b0467b55-20fc-4853-bfaf-b16fdf08da3c": 0.53,
+"13aa0c40-fd3a-45fa-a360-151ed862a848": 0.26,
+"0fbcf7fe-0f63-4a16-adf4-7a31ca35d1da": 0.23,
+"f3b1ae9e-b185-4b4e-8dc0-02143acaab61": 0.16,
+"60072bf0-cdce-4dd5-a5b4-7f3be9b6cc74": 0.13,
+"b7eca574-0466-4db9-9ecd-424a2ce9fa6a": 0.12,
+"37703556-8ce1-4ad9-838c-30227d9bb15c": 0.01,
+"16b78082-e049-4de1-a3dd-1c7ccf08f683": -0.39,
+"120cb071-7331-47df-bd7f-5b01705dff32": -0.61,
+"646a705f-574d-4ba7-b033-366309da8364": -0.87,
+"84e6412a-5363-4072-9c07-cfee59a3c3b9": -0.93,
+"dd8c6af2-9d94-4216-8858-7dbc1469959f": -0.94,
+"4005c12f-c995-4b7d-b0e4-8176c750e898": -0.97,
+"9de9e915-42f9-47f7-a4a9-4a0cab5adafe": -1.17,
+"68c1b979-4b85-4953-80e8-6fdfa82d7908": -1.27,
+"43296db3-4ae8-4d2d-aed9-1ac694eb61e0": -1.39,
+"609a6fa4-9a46-44fc-81e4-cec788948b22": -1.43,
+"2a6a942e-1eb4-438a-89f7-959f555cca5c": -1.46,
+"8ed24c52-d56c-4f00-bb15-de52fe3ac72f": -1.53,
+"385c621e-cdd8-4a34-99fa-c6554b376899": -1.82,
+"83767669-6918-4f7a-ab97-5b33f8fa30bd": -1.85,
+"ee918fd9-d1af-4fe3-9fb6-a9fedf01eb4c": -1.85,
+"2efe1823-fcb8-4445-a7af-bda14223bb97": -2,
+"4a9d2b92-2083-424b-8d70-5cc61809f4a6": -2.11,
+"7dc3bb19-ddc9-427d-ace5-252b59985941": -2.13,
+"03e5d00e-f2e7-4da3-b32f-1e3dfeb41414": -2.19,
+"6282d43d-978c-46ba-b608-3336f65e9c2f": -2.25,
+"e71bf117-e972-4d79-a73b-45a33bd2c9c4": -2.4,
+"a112e9ad-f5f5-4d59-8dbb-5faaa3831208": -2.76,
+"0880525a-5931-4425-a1d8-4351b2f38f57": -3.23,
+"fd710ff8-2aa5-458a-bddd-26d93a12fcd6": -3.24,
+"6a940f6e-3870-4e39-b541-19d3c8021e98": -3.39,
+"d7836466-a642-4937-9037-fd29d524b2c0": -3.63,
+"8b326d11-6680-410a-b00d-32c29002ec3c": -3.69,
+"f4169033-cb3b-4de3-89d6-ccb65f28cbcc": -4.15,
+"361e978c-7308-4786-bc31-6d1b5102cc1b": -4.23,
+"140b4d76-5705-4404-874b-285e01cda680": -4.36,
+"9edce627-8361-4768-9a95-62a04a6aa819": -4.37,
+"f1576c33-7ec2-472c-9f3f-350e260f9a29": -4.56,
+"0c3c3132-1df8-47e8-bcc4-809bdbe9e216": -4.6,
+"c5e7c30d-ed08-4786-91b7-86fbf05ff98c": -4.7,
+"9b9cb33a-422b-4ad5-ab60-c66466884453": -4.81,
+"c75aa9ae-1ea2-4d9c-9830-d99fda104e45": -4.92,
+"ff305552-aa76-46d0-b745-77bd214d5326": -4.96,
+"b8645bc1-d4d9-46d3-bffc-83efa91ecbd4": -5.16,
+"ff460529-7a6f-407c-a50c-f113563a2420": -5.22,
+"336a6bcb-8a66-4538-8198-339dfe999261": -5.24,
+"214c93ce-c79b-495e-be95-f3e97c550794": -5.42,
+"aa443f5a-ca25-46c2-add4-3cb6c6401da1": -5.53,
+"1ab0b232-338a-47e1-88bd-165af036c94b": -5.78,
+"f05f1b10-f0fd-4470-8dd6-dd8e02438a68": -5.86,
+"bc5c8332-38f2-4db3-b6cc-d49683710e2b": -5.99,
+"263edc98-8d16-4552-b610-75c42db00285": -5.99,
+"8e944855-07c8-41bf-96b0-e836232e3f21": -6.34,
+"29a6c238-5d46-43fa-9041-4077aa73af4a": -6.36,
+"7f68b41e-9a7f-41a7-bacf-3986f84af52d": -6.57,
+"28c9d755-4f48-483d-8eb3-aa44defe38a3": -6.78,
+"88bd94be-9944-4d01-b5d5-494208d85d7d": -6.99,
+"fe288624-de4e-4378-96d2-7dec49472efa": -7.23,
+"17f4c2fc-6fc7-42b8-bf85-9c5b00ba732c": -7.33,
+"09e0002c-a37b-44a2-ad59-de82d9c707fe": -7.39,
+"3e88d705-5634-4681-b0fc-c10eebba7eb9": -7.47,
+"81f93bab-1d9f-47d9-b02c-d93529c2be16": -7.52,
+"a9fc7c55-1200-4b8d-a37f-d3f79533e7b6": -7.54,
+"f0a7d8d9-ed57-4fb9-8225-d75a7c25768f": -7.66,
+"e698c6fa-4ba4-4dba-840d-fb424be64465": -7.68,
+"ab7b3032-0711-446b-9e98-61879e397f86": -7.73,
+"3a1fea54-4bca-4e89-adae-4193b6958941": -8,
+"7aa5e0a8-e293-4d9a-b2a6-d1fcf1aac07f": -8.21,
+"e4554552-3a57-43cd-ba07-809c58d05e3f": -8.37,
+"7e17e24d-d3c9-428f-9132-edb90b033c9f": -8.43,
+"1f20d8b0-d95d-4849-a162-486747a00231": -8.61,
+"6ab502cf-e820-4953-9570-d3ae10ed7930": -8.72,
+"b9758cb8-26af-464c-a57a-42b874a4ec4f": -8.82,
+"5bab759e-429a-4293-9d62-a4a99c8afbc2": -8.97,
+"d2f9099d-71dc-4d11-a6f9-51ae89924180": -8.99,
+"f2561371-e9d6-4ec1-b427-cf94926d7e9c": -9.13,
+"983a699f-d569-4ca2-a82b-26ea72197bb8": -9.2,
+"a0db72cd-e84f-44b5-be8a-d6d2db433760": -9.23,
+"664dc4ac-b9e6-4afc-931e-5b2b0022938f": -9.27,
+"de0c0cd6-d503-4120-8840-a79993c4ac89": -9.32,
+"5dd9b0ac-3de5-4bdf-bbda-7426858f77af": -9.34,
+"c31fd22c-3b94-466b-8fbf-b30b6c3bfb14": -9.38,
+"2ab5a4da-ea95-4a3e-9050-3ba6e2e0bb42": -9.56,
+"6959ae45-8c1b-4019-bf62-27e827ee2223": -9.59,
+"4b2d450f-5481-4ec7-9b07-50137f36aa89": -9.78,
+"f0056773-b1d6-4745-b718-d95bf93e79c0": -10.18,
+"c7254ab3-51ba-4caf-aeab-ae703b8e0da0": -10.53,
+"b5735eab-c12c-4f90-a34f-48a3692e1b12": -10.62,
+"d26d79bd-6c4d-4711-99f3-459a45518e7f": -10.67,
+"ac03cf7a-8c47-4b33-8cbf-51057049c72f": -10.7,
+"dad61692-28b6-4d09-b34b-47b658d7befb": -10.7,
+"495b3419-9841-4502-ba6b-1aaa35b0030b": -10.83,
+"84b7ac80-c0d0-46e8-85a3-8e8b12fcf13f": -11.2,
+"7a22b55e-b14c-4cbc-b6df-d8b71ca4f984": -11.22,
+"402e30c8-eb1c-483f-a852-e87a55d4175f": -11.4,
+"3c9f3dc3-cfb1-45b3-8b58-62d710a8e52b": -11.54,
+"185a9fef-024c-49ca-8a50-aecf832c4bd4": -11.65,
+"7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed": -11.71,
+"1d98da0a-9c99-415f-b36c-0732dd96b742": -11.8,
+"2b6eca49-8ad2-4455-b995-cd1e6e3a3626": -12.13,
+"b6d869c1-d16b-4054-aeab-cd7a30fc0a7d": -12.45,
+"7071fa44-7ae6-48cd-a82c-fd17d8ffc042": -12.52,
+"9f2ff6e4-d88c-47d3-8a85-c34261c6c967": -12.67,
+"245d027e-07fe-4178-833f-3ab565503d12": -13.01,
+"28f890ca-d904-4cc8-81ff-8b304492195a": -13.04,
+"bf13b20b-c4ce-44e0-b0e9-3167c62fe62f": -13.05,
+"53f48294-7796-42d2-a335-9d9f1e12b06e": -13.4,
+"b962b27d-da29-410b-9456-aba59fed2a7a": -13.79,
+"687c9cec-c338-448c-8f07-96901152d592": -14.03,
+"0516fbd0-7738-4c13-8b0c-9a879d14d648": -14.25,
+"53bc8be1-e5f1-4012-a932-2b94094b0403": -14.46,
+"9226a496-2bd0-40ec-bf36-ce78a7d8401d": -14.56,
+"27827a76-199c-4976-b845-62a848635f24": -14.56,
+"02dd99eb-67ab-49f7-b15c-24bbfe4905af": -14.59,
+"b5ad38cf-8474-4595-b301-2e0121ca8cdf": -14.62,
+"a4ccba72-6169-45b7-90cb-32babcd41c86": -14.63,
+"4a71c94e-a863-4b9e-bfbb-d066d5831e9c": -14.65,
+"96068b35-992b-45d1-920e-7d8ae6136466": -14.65,
+"8aaed8e0-22d8-40b4-8982-93c7ca91f5b0": -14.7,
+"63cba988-8f8e-429e-9cb0-7fb99be9e1d3": -15.04,
+"9cbf4e97-16ec-4381-a0a9-e78cb8bb8b53": -15.24,
+"70639266-8986-4730-9981-f4d9fcf54fa0": -15.77,
+"7ba35fec-9e5b-4e8e-839f-015b1028322b": -15.84,
+"41e13505-bf11-49af-8819-ae2754b20ffc": -15.98,
+"50f01791-7b80-4e83-8cd9-203c8f046ac4": -16.07,
+"b5745ee8-624e-4b58-b3b2-364457663e1e": -16.25,
+"45ad47ae-aae5-4420-86a2-9e0d827c9315": -16.32,
+"2db357ed-5384-4f2c-8cdc-0c45323859a7": -16.43,
+"73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5": -16.66,
+"12ed6d04-8e53-4719-908a-cc84ec29b070": -17.01,
+"22b20741-743a-4d97-8171-747f162ef9da": -17.11,
+"01caee00-bc2d-49b4-9dba-0d0346049493": -17.12,
+"73fa3965-cdd7-4ccf-adcd-384395605ffa": -17.35,
+"a3b2f8b9-72f5-4ec1-a036-ca1d00f4f71f": -17.56,
+"50ae4f98-6f32-4a0c-984c-9048782fd06a": -17.72,
+"849cef7b-1f6b-4b69-8bed-8c9a07bcbdb1": -18.16,
+"85d9d35f-300e-40ff-846a-30959f695778": -18.62,
+"d2d05fda-8739-4ef7-a735-797b91450c95": -18.91,
+"907cccd0-3503-449c-bce3-a0600c24a14f": -18.92,
+"c13e9385-38a9-4d2d-b1df-c5421e0e6f5d": -18.94,
+"18edffff-550c-4764-b1fa-7d36cca9bfaf": -19.52,
+"3e90f7f4-1c88-433c-b728-7ac73a6370bd": -19.69,
+"d507a921-cd17-4e1a-a84d-b6618ceb7512": -19.71,
+"f28d1355-ffc2-4574-ad71-0592ea580298": -19.77,
+"9f24de51-b44b-4c94-a932-a672f9cc03a8": -20.06,
+"bd40fe15-6aea-4079-b9bd-5407d1f746b2": -20.4,
+"a90d79b3-1aa1-4e61-8602-15f16d3dd2ca": -20.51,
+"5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d": -21.84,
+"8acfc8ae-f44a-4243-ba84-af76bd9ce97d": -21.94,
+"74ccf00b-8448-46a2-9f1d-a122af85e6ba": -21.97,
+"e7f1f792-3649-489e-9f81-62000a6a4d64": -22.22,
+"9ef4b280-6838-43fa-81ce-ba7a716ed44c": -23.09,
+"75c8ee44-b8f5-41ff-beee-6ec93aec2e93": -23.14,
+"da3a3935-f5c8-4a21-b746-52705707a946": -23.38,
+"b8047003-bcb9-4966-b8f0-b3ce4e57e0cb": -23.48,
+"0f61a56f-8252-471a-b04e-b8f139050ec0": -24.26,
+"d9d833d0-85bb-45fe-a958-18d2050b86ee": -24.79,
+"1c1a349b-c15c-4f88-86d0-1b1569a4a9e6": -24.98,
+"db4e8a5e-955a-460e-b27f-dbdc2ec70716": -25.37,
+"b81d07ca-6ba0-4645-a88c-c389e6b39dc7": -25.4,
+"c748b2c8-0d27-465b-b179-7345bb8f4477": -25.58,
+"9af00783-fde1-433e-9262-edc853c820f5": -25.72,
+"3e8a7e44-0351-4fc0-b491-49565ac1fdf8": -25.84,
+"bdba454a-b153-4374-91d5-34301739927c": -27.12,
+"54b95dd8-c2a0-4f0c-92c6-1defa9958b3a": -27.14,
+"28326ec5-1ee1-4e11-b7af-5f8aa0669ff9": -27.32,
+"635d8faf-c5f5-4861-a4e0-e6c189142eee": -27.85,
+"b303b39e-a21a-4d1b-966b-06ff7ea48318": -29.2,
+"14c158ec-abfe-4bf5-bf47-f0a575f562bb": -29.62,
+"e165a8d3-8dc1-458e-b048-ec31bc286813": -33.44,
+"0912615e-bbf7-4a1b-9d7a-10d8a0ff6075": -34.86,
+"fea807bd-fdb5-483d-bb95-22cc4cd55d4e": -34.96,
+"b37259e1-6857-4566-a3d4-887bd2ef28b6": -35.22
+}
+}
