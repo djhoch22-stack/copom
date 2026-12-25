@@ -8,7 +8,7 @@ import json, math, os, sys, datetime as dt
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from config import ROOT, DATA, OUT, GENDER, BASEBALL, SEASON, PRIOR_SEASON
+from config import ROOT, DATA, OUT, GENDER, BASEBALL, PAST, SEASON, PRIOR_SEASON
 
 DEFAULT_PARAMS = {
     "half_life": 45.0,      # days; recency weight halves every half_life days (floor 50%)

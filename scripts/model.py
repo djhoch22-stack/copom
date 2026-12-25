@@ -21,7 +21,7 @@ import numpy as np
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import core
-from config import DATA, OUT, GENDER, ROOT, BASEBALL, SEASONS
+from config import DATA, OUT, GENDER, ROOT, BASEBALL, PAST, SEASONS
 
 SEASON = core.SEASON
 MODEL_VERSION = "1.0" if BASEBALL else "1.2"
@@ -29,7 +29,7 @@ MIN_GAMES_RANKED = 4
 
 today = dt.date.fromisoformat(os.environ.get("COPOM_TODAY", dt.date.today().isoformat()))
 
-if BASEBALL:                # a finished season stays rated as of its last day
+if BASEBALL or PAST:        # a finished season stays rated as of its last day
     today = min(today, SEASONS[SEASON]["end"])
 
 teams, games, prior_raw = core.load()
@@ -169,7 +169,7 @@ for t in ids:
         "sos": round(sos, 1) if sos is not None else None,
         "soso": r1(np.mean(adjO[pl])) if pl else None, "sosd": r1(np.mean(adjD[pl])) if pl else None,
         "ncsos": r1(np.mean(em[nc])) if nc else None,
-        "t": None if BASEBALL else r1(adjT[i]),
+        "t": None if BASEBALL or PAST else r1(adjT[i]),
         **({"tie": r["tie"]} if r["tie"] else {}),
         "luck": round((r["lw"] - r["lx"]) / r["lg"], 3) if r["lg"] else None,
         "prior": round(float(core.to_runs(fit, mu + prior_em[i] / 2) - core.to_runs(fit, mu - prior_em[i] / 2)) if BASEBALL else float(prior_em[i] * scale), 1),
@@ -216,6 +216,19 @@ correct = sum(1 for g in graded if (g["pj"]["hp"] >= 0.5) == (g["hs"] > g["as"])
 
 sd_runs = round(float(np.sqrt(np.mean([(g["hs"] - g["as"] - g["pj"]["m"]) ** 2 for g in graded_all]))), 1) if BASEBALL and graded_all else None
 
+def run_rule_fit(gs):
+    """Chance a game ends 10+ runs apart (a run-rule finish), from its projected margin and total runs: logistic fit."""
+    X = np.array([[1.0, abs(g["pj"]["m"]), g["pj"]["hs"] + g["pj"]["as"]] for g in gs])
+    y = np.array([abs(g["hs"] - g["as"]) >= 10 for g in gs], float)
+    w = np.zeros(3)
+    for _ in range(50):
+        p = 1 / (1 + np.exp(-X @ w))
+        w += np.linalg.solve((X * (p * (1 - p))[:, None]).T @ X + 1e-6 * np.eye(3), X.T @ (y - p))
+    return [round(float(v), 4) for v in w], round(float(y.mean()), 3)
+
+
+run_rule = run_rule_fit(graded_all) if BASEBALL and len(graded_all) >= 200 else None
+
 meta = {
     "season": SEASON, "gender": GENDER, "version": MODEL_VERSION, "asof": today.isoformat(),
     "mu": round(float(mu), 1), "hca": round(float(hca), 2), "sigma": round(sigma, 1),
@@ -228,7 +241,8 @@ meta = {
     "params": PARAMS, "tune": ({k: TUNE.get(k) for k in ("tuned", "accepted", "metrics", "metrics4", "default", "tried")} if TUNE else None),
     "graded": len(graded), "correct": correct, "gradedAll": len(graded_all), "correctAll": correct_all,
     # model params the browser needs for the matchup tool
-    **({"runK": core.RUN_K, "runC": core.RUN_C, "runV": round(fit["resid_var"], 3), "sdRuns": sd_runs} if BASEBALL else {}),
+    **({"runK": core.RUN_K, "runC": core.RUN_C, "runV": round(fit["resid_var"], 3), "sdRuns": sd_runs,
+        **({"rr": run_rule[0], "rrShare": run_rule[1]} if run_rule else {})} if BASEBALL else {}),
     "O": {t: round(float(O[idx[t]]), 3) for t in ids}, "D": {t: round(float(D[idx[t]]), 3) for t in ids},
     **({"T": {t: round(float(T[idx[t]]), 2) for t in ids}, "t0": round(t0, 2)} if EFF else {}),
 }

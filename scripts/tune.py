@@ -28,6 +28,8 @@ if core.BASEBALL:
     GRID.update(blowout=[6, 8, 11, 15, 25], ridge=[0.25, 0.5, 1.0, 2.0, 3.5, 6.0], mode=["pts"],
                 home_edge=[0.0, 0.25, 0.5, 0.75, 1.0, 1.5])      # on the square-root scale
 SIGMAS = np.arange(2.0, 14.01, 0.1) if core.BASEBALL else np.arange(6.0, 26.01, 0.25)
+if core.PAST:                                 # archived seasons have no box scores, so no possessions
+    GRID["mode"] = ["pts"]
 LIMITS = {k: (min(v), max(v)) for k, v in GRID.items() if not isinstance(v[0], str)}
 
 
