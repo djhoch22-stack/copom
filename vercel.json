@@ -29,6 +29,22 @@
     {
       "source": "/baseball/",
       "destination": "/"
+    },
+    {
+      "source": "/:season(\\d{4}-\\d{2})",
+      "destination": "/"
+    },
+    {
+      "source": "/:season(\\d{4}-\\d{2})/",
+      "destination": "/"
+    },
+    {
+      "source": "/:sect(girls|baseball)/:season(\\d{4}-\\d{2})",
+      "destination": "/"
+    },
+    {
+      "source": "/:sect(girls|baseball)/:season(\\d{4}-\\d{2})/",
+      "destination": "/"
     }
   ]
 }

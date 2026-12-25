@@ -7,11 +7,12 @@ GENDER = os.environ.get("COPOM_GENDER", "boys")
 assert GENDER in ("boys", "girls", "baseball"), GENDER
 BASEBALL = GENDER == "baseball"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SEASON, PRIOR_SEASON = "2026-27", "2025-26"     # season being rated / season its starting ratings come from
-if BASEBALL:
-    # The finished 2026 season until 2027 games start (first ones March 5, 2027); then change this to "2026-27".
-    SEASON = os.environ.get("COPOM_SEASON", "2025-26")
-    PRIOR_SEASON = {"2026-27": "2025-26", "2025-26": "2024-25"}[SEASON]
+# The season each section of the site opens on. Baseball shows the finished 2026 season until 2027 games
+# start (first ones March 5, 2027); then change it to "2026-27".
+CURRENT = "2025-26" if BASEBALL else "2026-27"
+SEASON = os.environ.get("COPOM_SEASON", CURRENT)                       # season being worked on
+PRIOR_SEASON = f"{int(SEASON[:4]) - 1}-{SEASON[2:4]}"                    # season its starting ratings come from
+PAST = SEASON != CURRENT and SEASON < CURRENT     # an archived season: kept in its own <season>/ folder
 
 if GENDER == "boys":
     DATA = os.path.join(ROOT, "data")
@@ -19,7 +20,7 @@ if GENDER == "boys":
     SPORT = "basketball"                       # MaxPreps path segment after /<state>/
     SEASONS = {
         "2026-27": dict(ssid="a5dadf08-21fb-4889-bd84-1d0c6816e29a", start=dt.date(2026, 11, 20), end=dt.date(2027, 3, 15)),
-        "2025-26": dict(ssid="ee7cf537-7394-4430-88ca-becaabda286c", start=dt.date(2025, 11, 20), end=dt.date(2026, 3, 15)),
+        "2025-26": dict(ssid="ee7cf537-7394-4430-88ca-becaabda286c", start=dt.date(2025, 11, 20), end=dt.date(2026, 3, 21)),
     }
     CLASSES = {
         "1A": "27f343be-02bb-4827-bf35-61ad8e98e418",
@@ -29,6 +30,15 @@ if GENDER == "boys":
         "5A": "a761adf1-cacf-4b48-9652-fe5b4ce08e51",
         "6A": "ad680c25-6629-4d87-aaa1-4a857cd58de5",
     }
+    if SEASON == "2025-26":
+        CLASSES = {
+            "1A": "e35db2ed-358c-4ddf-8f22-e4aab3c0a5a2",
+            "2A": "1220982b-a5f1-454a-9669-c5c4b4f92d7f",
+            "3A": "1b9a20e5-c2e4-4db0-acbd-e8e31c39c3d3",
+            "4A": "533d237d-804b-4cc0-90c9-a777819f4e88",
+            "5A": "ff12ed64-4704-473c-904f-631d76dbf9f8",
+            "6A": "b5574a0c-7571-4d9a-bef0-86f91417c2e5",
+        }
 elif BASEBALL:
     DATA = os.path.join(ROOT, "data", "baseball")
     OUT = os.path.join(ROOT, "site", "data", "baseball")
@@ -60,6 +70,7 @@ else:
     SPORT = "basketball/girls"
     SEASONS = {
         "2026-27": dict(ssid="e3e91f97-0b3e-4627-9b25-52d957e3aad5", start=dt.date(2026, 11, 20), end=dt.date(2027, 3, 15)),
+        "2025-26": dict(ssid="", start=dt.date(2025, 11, 20), end=dt.date(2026, 3, 21)),
     }
     CLASSES = {
         "1A": "5fd14ebf-ede0-434c-a94b-0733e9b1724d",
@@ -69,7 +80,18 @@ else:
         "5A": "18c4379b-60e4-4e18-8be5-2cf27fa5543f",
         "6A": "6748582f-7246-4e18-8626-e7294dd85046",
     }
+    if SEASON == "2025-26":
+        CLASSES = {
+            "1A": "6b130aab-96fe-4601-a0ff-f1f0be414893",
+            "2A": "9d9aa225-161d-4231-8a50-0ff88b895ee9",
+            "3A": "cc5b0d4b-9aaa-4898-91c3-9b565cb7d1e8",
+            "4A": "45bf2a17-2a6f-4aec-b58c-437802b955d5",
+            "5A": "17e086cc-ba14-427d-9371-18623a2d6afb",
+            "6A": "2d1f49eb-d241-407f-9999-0e4a9f0f3916",
+        }
 
+if PAST:
+    DATA, OUT = os.path.join(DATA, SEASON), os.path.join(OUT, SEASON)
 os.makedirs(DATA, exist_ok=True)
 os.makedirs(OUT, exist_ok=True)
 

@@ -10,12 +10,12 @@ import json, os, re, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from concurrent.futures import ThreadPoolExecutor
 from scrape import get, next_data, DATA, SEASON, SEASON_SLUG, mp
-from config import BASEBALL, PRIOR_SEASON
+from config import BASEBALL, PAST, PRIOR_SEASON
 
 LAST = PRIOR_SEASON[2:4] + "-" + PRIOR_SEASON[5:7] + "/"
 # MaxPreps' bare /rankings/ is the season under way; a finished season needs its own path
-CUR = SEASON_SLUG + "/" if BASEBALL else ""
-WORKERS = 3 if BASEBALL else 1          # states fetched at once
+CUR = SEASON_SLUG + "/" if BASEBALL or PAST else ""
+WORKERS = 3 if BASEBALL or PAST else 1          # states fetched at once
 
 PLACEHOLDER = {"varsity opponent", "tba", "opponent", "lprc"}
 
