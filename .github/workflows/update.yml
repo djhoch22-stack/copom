@@ -95,6 +95,7 @@ jobs:
           fi
           python3 scripts/model.py
           python3 scripts/pitchers.py
+          python3 scripts/players.py
       - name: Commit if changed
         run: |
           # Commit as the repo owner (GitHub's private noreply address): Vercel's free plan blocks

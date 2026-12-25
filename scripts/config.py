@@ -21,6 +21,9 @@ if GENDER == "boys":
         "2026-27": dict(ssid="a5dadf08-21fb-4889-bd84-1d0c6816e29a", start=dt.date(2026, 11, 20), end=dt.date(2027, 3, 15)),
         "2025-26": dict(ssid="ee7cf537-7394-4430-88ca-becaabda286c", start=dt.date(2025, 11, 20), end=dt.date(2026, 3, 21)),
         "2024-25": dict(ssid="", start=dt.date(2024, 11, 20), end=dt.date(2025, 3, 22)),
+        "2023-24": dict(ssid="", start=dt.date(2023, 11, 20), end=dt.date(2024, 3, 20)),
+        "2022-23": dict(ssid="", start=dt.date(2022, 11, 20), end=dt.date(2023, 3, 20)),
+        "2021-22": dict(ssid="", start=dt.date(2021, 11, 20), end=dt.date(2022, 3, 20)),
     }
     CLASSES = {
         "1A": "27f343be-02bb-4827-bf35-61ad8e98e418",
@@ -48,6 +51,32 @@ if GENDER == "boys":
             "5A": "1c06b4c5-9acb-4c6c-8f34-f105ecb39f2b",
             "6A": "db656809-b4ee-4f28-b8f5-8df79fdc6323",
         }
+    elif SEASON == "2023-24":
+        CLASSES = {
+            "1A": "98550306-1fd7-4bdb-94ed-9e2e5b37df39",
+            "2A": "71c01eb0-22d2-4763-b927-b389847e4f45",
+            "3A": "100e611b-6e72-41c3-b18d-6cf7c9a53c2c",
+            "4A": "2f034c1b-df4e-43e5-a562-7004b00b1dd0",
+            "5A": "d3862482-7ca1-4283-94fe-43ee68b76d8f",
+            "6A": "13a84429-6ef7-4def-aac3-c8ac405eabd8",
+        }
+    elif SEASON == "2022-23":
+        CLASSES = {
+            "1A": "87d0fdca-5798-495f-b124-118f83b00c2d",
+            "2A": "c1fa2be3-e2ea-40bc-a6ab-8f3dcd9dc856",
+            "3A": "32a564e6-0a9c-4c5c-a0e7-16ac5a7844f5",
+            "4A": "3a807505-2f7e-44a5-bdf9-2ae0fe2f438d",
+            "5A": "9bf95b77-0067-4b15-ad3c-dbf74cb0ad23",
+            "6A": "bc4b764c-e11f-4f2a-a3cd-12ac0e3cd6a4",
+        }
+    elif SEASON == "2021-22":
+        CLASSES = {
+            "1A": "dd40637b-149c-49d4-9a42-cbc530a58635",
+            "2A": "5f088420-8bac-4294-b5a0-f30cdf36f377",
+            "3A": "ab98dea5-5335-48e3-b61f-09cfdaa99a7c",
+            "4A": "2cff85eb-bd0f-4924-a0ad-18c0406a8edd",
+            "5A": "88a9fe73-5eda-434d-8aec-7d69554d70ff",
+        }
 elif BASEBALL:
     DATA = os.path.join(ROOT, "data", "baseball")
     OUT = os.path.join(ROOT, "site", "data", "baseball")
@@ -56,6 +85,7 @@ elif BASEBALL:
         "2026-27": dict(ssid="0e872276-ae3c-4868-8b66-cb53e9727cfb", start=dt.date(2027, 3, 1), end=dt.date(2027, 6, 5)),
         "2025-26": dict(ssid="1278779e-84df-4e60-8d03-db0024535aa6", start=dt.date(2026, 3, 1), end=dt.date(2026, 5, 31)),
         "2024-25": dict(ssid="", start=dt.date(2025, 3, 1), end=dt.date(2025, 6, 7)),
+        "2023-24": dict(ssid="", start=dt.date(2024, 3, 1), end=dt.date(2024, 6, 8)),
         "2022-23": dict(ssid="", start=dt.date(2023, 3, 1), end=dt.date(2023, 6, 10)),
         "2021-22": dict(ssid="", start=dt.date(2022, 3, 1), end=dt.date(2022, 6, 11)),
     }
@@ -82,6 +112,13 @@ elif BASEBALL:
             "4A": "dcbee617-e3a7-4e34-a090-5b1d847b0bce",
             "5A": "600b74d4-ac8d-48ad-a801-85d1a0beacf1",
         },
+        "2023-24": {
+            "1A": "cf0d8aff-bb97-4796-abb6-a2caadce02d5",
+            "2A": "b303b7b0-f17e-408e-a481-f73730b4c191",
+            "3A": "349a755c-5890-45f8-b2e9-14f2cd8aebc4",
+            "4A": "89cb901b-dd22-46ad-b409-0f2bf316b7a1",
+            "5A": "2f80f9aa-ce38-40b3-89f5-5b6dc686d392",
+        },
         "2022-23": {
             "1A": "38db4c83-256a-4174-a99f-4d945f239710",
             "2A": "7d3fdcff-de84-4fa0-a71c-4c9233f21745",
@@ -105,6 +142,9 @@ else:
         "2026-27": dict(ssid="e3e91f97-0b3e-4627-9b25-52d957e3aad5", start=dt.date(2026, 11, 20), end=dt.date(2027, 3, 15)),
         "2025-26": dict(ssid="", start=dt.date(2025, 11, 20), end=dt.date(2026, 3, 21)),
         "2024-25": dict(ssid="", start=dt.date(2024, 11, 20), end=dt.date(2025, 3, 22)),
+        "2023-24": dict(ssid="", start=dt.date(2023, 11, 20), end=dt.date(2024, 3, 20)),
+        "2022-23": dict(ssid="", start=dt.date(2022, 11, 20), end=dt.date(2023, 3, 20)),
+        "2021-22": dict(ssid="", start=dt.date(2021, 11, 20), end=dt.date(2022, 3, 20)),
     }
     CLASSES = {
         "1A": "5fd14ebf-ede0-434c-a94b-0733e9b1724d",
@@ -131,6 +171,32 @@ else:
             "4A": "438a19a5-466d-40f6-bd3d-2e6cf0ca7328",
             "5A": "a145f8e5-6859-4fdb-9ecb-c6ecf3e6eff5",
             "6A": "34ad5deb-c435-4400-9ac1-83de02bea1d9",
+        }
+    elif SEASON == "2023-24":
+        CLASSES = {
+            "1A": "135f8357-fa33-43dc-b910-d2398ac7416f",
+            "2A": "89c8e7c2-16ee-4b15-b766-24770f375ff9",
+            "3A": "5f2ae366-2055-460e-9593-46a4364967f1",
+            "4A": "a006956d-024f-407f-9633-3607da0fc158",
+            "5A": "187ac865-aa59-40ac-8192-0b50973b4f09",
+            "6A": "791f99bd-5f67-42c2-be43-9c42da326ac3",
+        }
+    elif SEASON == "2021-22":
+        CLASSES = {
+            "1A": "b85b97a7-db81-4a59-bafe-7d4722295af3",
+            "2A": "a0f0ec5d-db5a-4acf-bd7d-d38314f8882d",
+            "3A": "6ec4710a-979f-450c-9aeb-e643039f77b2",
+            "4A": "a82e14d0-679b-408f-a1b2-5a821c610310",
+            "5A": "fca46b9d-4126-45f7-9bd7-7e53bf9eec39",
+        }
+    elif SEASON == "2022-23":
+        CLASSES = {
+            "1A": "064356ca-98ec-4b4c-8198-d668af805070",
+            "2A": "95e0ad43-077d-4e76-bd38-db11f356daca",
+            "3A": "4a0da296-b281-4540-a2d4-81b49f84d4df",
+            "4A": "9da5e150-3e8d-4010-bb55-6e0578f00b96",
+            "5A": "2b3daa8a-d33a-49ed-a4fd-9684985d65c2",
+            "6A": "f11ca2e9-7e67-4f23-801e-03fc02f0beac",
         }
 
 if PAST:

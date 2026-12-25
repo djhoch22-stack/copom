@@ -1,0 +1,46 @@
+{
+ "tuned": "2026-12-25",
+ "accepted": true,
+ "params": {
+  "half_life": 45.0,
+  "blowout": 19.8,
+  "prior_games": 0.5,
+  "prior_fade": 4.0,
+  "ridge": 0.1,
+  "oos_weight": 1.0,
+  "mode": "pts",
+  "total_shrink": 0.796
+ },
+ "sigma": 12.0,
+ "metrics": {
+  "games": 3223,
+  "logloss": 0.325,
+  "brier": 0.1026,
+  "accuracy": 0.8529,
+  "mae": 10.27
+ },
+ "metrics4": {
+  "games": 2690,
+  "logloss": 0.3014,
+  "brier": 0.0951,
+  "accuracy": 0.8636,
+  "mae": 9.54
+ },
+ "default": {
+  "games": 3223,
+  "logloss": 0.3417,
+  "brier": 0.1085,
+  "accuracy": 0.8449,
+  "mae": 11.19,
+  "sigma": 10.5
+ },
+ "tried": 107,
+ "history": [
+  {
+   "date": "2026-12-25",
+   "games": 3223,
+   "logloss": 0.325,
+   "accepted": true
+  }
+ ]
+}

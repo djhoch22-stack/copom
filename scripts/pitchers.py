@@ -37,7 +37,8 @@ STORE = os.path.join(DATA, f"pitching_{SEASON}.json")
 BATS = os.path.join(DATA, f"batting_{SEASON}.json")
 DECODE = json.JSONDecoder()
 FIELDS = {"BattersFaced": "bf", "InningsPitchedDecimal": "ip", "NumberOfPitches": "p", "BattersStruckOut": "k",
-          "BaseOnBallsAgainst": "bb", "HitBatter": "hb", "HitsAgainst": "h", "Start": "gs"}
+          "BaseOnBallsAgainst": "bb", "HitBatter": "hb", "HitsAgainst": "h", "Start": "gs",
+          "HomeRunsAgainst": "hr", "RunsAgainst": "r", "EarnedRuns": "er"}
 
 
 def tables(page):
@@ -86,10 +87,11 @@ def lines(tabs, path):
 
 
 def bats(tabs, path):
-    """{school id: {athlete id: [name, plate appearances, run value, at-bats, hits, walks + hit by pitch, sac flies]}}"""
+    """{school id: {athlete id: [name, plate appearances, run value, at-bats, hits, walks + hit by pitch, sac flies,
+    doubles, triples, home runs, hit by pitch, strikeouts, reached on error, steals, caught stealing]}} (the second row is for players.py)"""
     raw = {}
     for cols, rows in tabs:
-        if "PlateAppearances" not in cols and "SacrificeFly" not in cols:
+        if not {"PlateAppearances", "SacrificeFly", "StolenBase"} & set(cols):
             continue
         for vals, href in rows:
             m = re.search(r"maxpreps\.com/(.*?)/athletes/.*careerid=(\w+)", href or "")
@@ -107,7 +109,9 @@ def bats(tabs, path):
             ab, h, bb, sf = f("AtBats"), f("Hits"), f("BaseOnBalls") + f("HitByPitch"), f("SacrificeFly")
             pa = f("PlateAppearances") or ab + bb + sf + f("SacrificeBunt")
             if pa:
-                res.setdefault(sid, {})[a] = [r.get("Name", ""), int(pa), round(sum(w * f(c) for c, w in WEIGHTS.items()), 2), int(ab), int(h), int(bb), int(sf)]
+                res.setdefault(sid, {})[a] = [r.get("Name", ""), int(pa), round(sum(w * f(c) for c, w in WEIGHTS.items()), 2), int(ab), int(h), int(bb), int(sf),
+                                              *(int(f(c)) for c in ("Doubles", "Triples", "HomeRuns", "HitByPitch", "StruckOut", "ReachedOnError", "StolenBase")),
+                                              max(0, int(f("StolenBaseAttempts") - f("StolenBase")))]
     return res
 
 
