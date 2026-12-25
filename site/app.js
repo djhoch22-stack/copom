@@ -10,7 +10,7 @@
   // newest first; the first one is the section's home. Add a season here once its data folder exists.
   var SEASONS = { boys: ["2026-27", "2025-26", "2024-25", "2023-24", "2022-23", "2021-22"], girls: ["2026-27", "2025-26", "2024-25", "2023-24", "2022-23", "2021-22"],
     baseball: ["2025-26", "2024-25", "2023-24", "2022-23", "2021-22"] };
-  var LIVE = "2026-27", BASEBALL_OPENS = "2026-12-25";  // the live season's data sits in the section's main folder; finished ones in <season>/
+  var LIVE = "2026-27", BASEBALL_OPENS = "2026-12-25", FIRST_GAMES = "2027-03-06";  // the live season's data sits in the section's main folder; finished ones in <season>/. FIRST_GAMES: CHSAA's first baseball contest date
   if (iso(new Date()) >= BASEBALL_OPENS) SEASONS.baseball.unshift(LIVE);          // until then /baseball/ shows the last finished season
   var asked = (location.pathname.match(/\/(\d{4}-\d{2})(\/|$)/) || [])[1];
   var PAST = SEASONS[SECT].indexOf(asked) > 0 ? asked : "";      // an archived season is showing
@@ -363,6 +363,12 @@
   document.addEventListener("focusout", hideTip);
   window.addEventListener("scroll", hideTip, { passive: true });
 
+  // Projected final record as whole games: wins rounded, losses = the rest, so the two always add up to the games counted.
+  function projWL(t) { var w = Math.round(t.xw); return w + "–" + (Math.round(t.xw + t.xl) - w); }
+  // Baseball: until CHSAA's first contest date every team shows its projected record; from that day, its real one.
+  function unplayed(t) { return BB && SHOWN === LIVE && iso(new Date()) < FIRST_GAMES && t.xw + t.xl > 0; }
+  function recCell(t) { return unplayed(t) ? '<span class="pwl" title="Projected record from the games posted so far">' + projWL(t) + "</span>" : wl(t); }
+
   // ---------- views ----------
   var R = { cls: "", league: "", qs: "", sort: "rank", dir: 1, page: 0, rankMode: "state" };
   var PAGE = 50;
@@ -382,6 +388,7 @@
       (m.graded ? "<span>Favorites won <b>" + pct(m.correct / m.graded) + "</b> of " + m.graded + " projected games</span>" : "") +
       "<span>" + (done() ? "Final " + season() + " ratings" : fmtDate(m.asof, true) + " snapshot") + "</span></div>" +
       (early ? '<div class="note"><b>Early-season ratings.</b> Treat a team’s rank as provisional until it has played ' + m.minGames + " rated games. Last season’s rating sets each team’s starting point and fades out completely by " + fade() + " rated games.</div>" : "") +
+      (D.teams.some(unplayed) ? '<div class="note"><b>Preseason.</b> Records are projected from the games posted on MaxPreps so far, and update daily as schools add more. Real records start March 6, CHSAA’s first day of games.</div>' : "") +
       '<div class="card"><div class="controls">' +
       '<div class="seg" id="clsSeg"><button data-c="">All</button>' + CLASSES.map(function (c) { return '<button data-c="' + c + '">' + c + "</button>"; }).join("") + "</div>" +
       '<div class="seg" id="rkSeg" title="Which ranking to show"></div>' +
@@ -414,10 +421,11 @@
       var rkSeg = document.getElementById("rkSeg");
       rkSeg.style.display = R.cls ? "" : "none";
       rkSeg.innerHTML = R.cls ? '<button data-m="state" class="' + (byClass ? "" : "on") + '">State rank</button><button data-m="class" class="' + (byClass ? "on" : "") + '">' + R.cls + " rank</button>" : "";
+      var preseason = D.teams.some(unplayed);
       var hasT = D.teams.some(function (t) { return t.t != null; });      // no tempo in baseball or archived seasons
       var cols = [
         byClass ? ["crank", R.cls, 1] : ["rank", "Rk", 1], ["name", "Team", 1, "l"], ["cls", "Class", 1, "hide-sm"],
-        ["w", "W–L", -1],
+        ["w", "W–L", -1, "", preseason ? "Proj" : ""],
         // same order and vertical rules as KenPom's main table; c[4] = group header above the column
         ["em", "NetRtg", -1], ["o", "ORtg", -1, "sep"], ["d", "DRtg", 1], ["t", "AdjT", -1, "hide-sm sep"], ["luck", "Luck", -1, "hide-sm sep"],
         ["sos", "NetRtg", -1, "hide-sm sep", "Strength of Schedule"], ["soso", "ORtg", -1, "hide-sm", "Strength of Schedule"], ["sosd", "DRtg", 1, "hide-sm", "Strength of Schedule"],
@@ -437,13 +445,14 @@
       function rk(t, k) { return (CR[t.id] || {})[k]; }
       function rv(v, r, fmt) { return v == null ? "–" : fmt(v) + (r ? '<span class="srk">' + r + "</span>" : ""); }
       function lk(v) { return (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(3).replace(/^0/, ""); }
+      function winPct(t) { return unplayed(t) ? t.xw / (t.xw + t.xl) : t.w / Math.max(1, t.w + t.l); }
       var needle = R.qs.trim().toLowerCase();
       var rows = D.teams.filter(function (t) {
         return (!R.cls || t.cls === R.cls) && (!R.league || t.league === R.league) && (!needle || t.name.toLowerCase().indexOf(needle) >= 0);
       });
       rows.sort(function (a, b) {
         var k = R.sort, x = a[k], y = b[k];
-        if (k === "w") { x = a.w / Math.max(1, a.w + a.l); y = b.w / Math.max(1, b.w + b.l); }
+        if (k === "w") { x = winPct(a); y = winPct(b); }
         if (x == null) return 1; if (y == null) return -1;
         if (typeof x === "string") return R.dir * x.localeCompare(y);
         return R.dir * (x - y) || a.rank - b.rank;
@@ -465,7 +474,7 @@
       document.querySelector("#rk tbody").innerHTML = slice.map(function (t) {
         var pv = prov(t);
         return "<tr" + (pv ? ' class="prov"' : "") + "><td>" + (byClass ? t.crank : t.rank) + '</td><td class="l"><span class="team-cell">' + logo(t) + teamLink(t.id) + (pv ? '<span class="prov-tag" title="Fewer than ' + D.meta.minGames + ' rated games">P</span>' : "") + "</span></td>" +
-          '<td class="hide-sm"><span class="cls">' + t.cls + (byClass ? "" : '<span class="srk">' + t.crank + "</span>") + "</span></td><td>" + wl(t) + "</td>" +
+          '<td class="hide-sm"><span class="cls">' + t.cls + (byClass ? "" : '<span class="srk">' + t.crank + "</span>") + "</span></td><td>" + recCell(t) + "</td>" +
           '<td class="em ' + emCls(t.em) + '">' + sgn(t.em) + '</td><td class="sep">' + rv(t.o, rk(t, "o"), f1) + "</td><td>" + rv(t.d, rk(t, "d"), f1) + "</td>" +
           (!hasT ? "" : '<td class="hide-sm sep">' + rv(t.t, rk(t, "t"), f1) + "</td>") + '<td class="hide-sm sep">' + rv(t.luck, rk(t, "luck"), lk) + "</td>" +
           '<td class="hide-sm sep">' + rv(t.sos, rk(t, "sos"), sgn) + '</td><td class="hide-sm">' + rv(t.soso, rk(t, "soso"), f1) + '</td><td class="hide-sm">' + rv(t.sosd, rk(t, "sosd"), f1) + "</td>" +
@@ -500,7 +509,7 @@
       (t.link ? ' · <a href="' + esc(t.link) + '" target="_blank" rel="noopener">MaxPreps</a>' : "") + "</div></div></div>" +
       (prov(t) ? '<div class="note"><b>Provisional.</b> ' + esc(t.name) + " has " + t.n + " rated game" + (t.n === 1 ? "" : "s") + "; its rating still leans on last season (prior " + sgn(t.prior) + ").</div>" : "") +
       '<div class="tiles">' +
-      tile("Record", wl(t), done() ? "" : "Projected " + Math.round(t.xw) + "–" + Math.round(t.xl)) +
+      tile("Record", wl(t), done() ? "" : "Projected " + projWL(t)) +
       tile("NetRtg", '<span class="' + emCls(t.em) + '">' + sgn(t.em) + "</span>", "#" + t.rank + " statewide") +
       tile("ORtg", f1(t.o), "#" + (t.or || rankOf("o", -1)) + " statewide") +
       tile("DRtg", f1(t.d), "#" + (t.dr || rankOf("d", 1)) + " statewide") +
@@ -715,7 +724,7 @@
         '<div class="mu-score"><div>' + logo(A) + '<div class="nm">' + teamLink(A.id) + '</div><div class="big">' + sa + '</div><div class="meta">' + pct(pa) + '</div></div><div class="meta">' + (s === "n" ? "neutral" : "") + '</div><div>' + logo(H) + '<div class="nm">' + teamLink(H.id) + '</div><div class="big">' + sh + '</div><div class="meta">' + pct(1 - pa) + "</div></div></div>" +
         '<div class="wpbar"><i style="width:' + (pa * 100).toFixed(1) + '%;background:var(--accent)"></i><i style="width:' + ((1 - pa) * 100).toFixed(1) + '%;background:#9db6d6"></i></div>' +
         '<table class="cmp"><tbody>' + cmp.map(function (c) {
-          if (!c[1]) return '<tr><td>' + wl(A) + '</td><td class="k">Record</td><td>' + wl(H) + "</td></tr>";
+          if (!c[1]) return '<tr><td>' + recCell(A) + '</td><td class="k">' + (unplayed(A) && unplayed(H) ? "Proj record" : "Record") + "</td><td>" + recCell(H) + "</td></tr>";
           var x = A[c[1]], y = H[c[1]], bx = x != null && y != null && c[2] * (x - y) < 0, by = x != null && y != null && c[2] * (y - x) < 0;
           return '<tr><td class="' + (bx ? "better" : "") + '">' + c[3](x) + '</td><td class="k">' + c[0] + '</td><td class="' + (by ? "better" : "") + '">' + c[3](y) + "</td></tr>";
         }).join("") + "</tbody></table>" +
