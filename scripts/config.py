@@ -7,9 +7,8 @@ GENDER = os.environ.get("COPOM_GENDER", "boys")
 assert GENDER in ("boys", "girls", "baseball"), GENDER
 BASEBALL = GENDER == "baseball"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-# The season each section of the site opens on. Baseball shows the finished 2026 season until 2027 games
-# start (first ones March 5, 2027); then change it to "2026-27".
-CURRENT = "2025-26" if BASEBALL else "2026-27"
+# The live season in every sport. Until its data exists, the site opens baseball on the newest finished season.
+CURRENT = "2026-27"
 SEASON = os.environ.get("COPOM_SEASON", CURRENT)                       # season being worked on
 PRIOR_SEASON = f"{int(SEASON[:4]) - 1}-{SEASON[2:4]}"                    # season its starting ratings come from
 PAST = SEASON != CURRENT and SEASON < CURRENT     # an archived season: kept in its own <season>/ folder
@@ -56,6 +55,9 @@ elif BASEBALL:
     SEASONS = {
         "2026-27": dict(ssid="0e872276-ae3c-4868-8b66-cb53e9727cfb", start=dt.date(2027, 3, 1), end=dt.date(2027, 6, 5)),
         "2025-26": dict(ssid="1278779e-84df-4e60-8d03-db0024535aa6", start=dt.date(2026, 3, 1), end=dt.date(2026, 5, 31)),
+        "2024-25": dict(ssid="", start=dt.date(2025, 3, 1), end=dt.date(2025, 6, 7)),
+        "2022-23": dict(ssid="", start=dt.date(2023, 3, 1), end=dt.date(2023, 6, 10)),
+        "2021-22": dict(ssid="", start=dt.date(2022, 3, 1), end=dt.date(2022, 6, 11)),
     }
     # class ids change every season
     CLASSES = {
@@ -72,6 +74,27 @@ elif BASEBALL:
             "3A": "d8b9b460-f266-4933-88c8-f4c721d051af",
             "4A": "bc52ff32-8b3d-40c8-ad59-4117d7db57db",
             "5A": "0fef1d75-f709-496a-987c-51afae314dd4",
+        },
+        "2024-25": {
+            "1A": "9789b6d8-1c31-4335-a3fa-3bde2a1c8ed2",
+            "2A": "e6a51ddf-3ebd-4c35-9af5-b9822635ad35",
+            "3A": "1b6936fa-c040-49a1-9968-1e5862ff8868",
+            "4A": "dcbee617-e3a7-4e34-a090-5b1d847b0bce",
+            "5A": "600b74d4-ac8d-48ad-a801-85d1a0beacf1",
+        },
+        "2022-23": {
+            "1A": "38db4c83-256a-4174-a99f-4d945f239710",
+            "2A": "7d3fdcff-de84-4fa0-a71c-4c9233f21745",
+            "3A": "35b9de5c-a403-4c8c-96b3-3b2ab0780818",
+            "4A": "ab361c36-dd46-4f48-9451-fef138e128ec",
+            "5A": "8f8fe7c5-3a7a-4e58-9c73-cc756ecde061",
+        },
+        "2021-22": {
+            "1A": "99755908-acff-4469-b522-bd6246f40393",
+            "2A": "aa0abe51-f885-4957-8714-14df21720008",
+            "3A": "9e416977-04ca-436c-a727-e97c04440263",
+            "4A": "0a09e4cd-56b6-47f5-abf2-a6c30b93aa2d",
+            "5A": "c8eb8d86-6ee3-4897-9805-f6e7657890ed",
         },
     }[SEASON]
 else:

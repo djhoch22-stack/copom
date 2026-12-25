@@ -228,6 +228,11 @@ def run_rule_fit(gs):
 
 
 run_rule = run_rule_fit(graded_all) if BASEBALL and len(graded_all) >= 200 else None
+if BASEBALL and not PAST and len(graded_all) < 200:       # early season: last season's run-rule curve and typical miss
+    last = os.path.join(OUT, core.PRIOR_SEASON, "data.json")
+    if os.path.exists(last):
+        lm = json.load(open(last))["meta"]
+        run_rule, sd_runs = (lm["rr"], lm["rrShare"]) if lm.get("rr") else None, lm.get("sdRuns")
 
 meta = {
     "season": SEASON, "gender": GENDER, "version": MODEL_VERSION, "asof": today.isoformat(),
