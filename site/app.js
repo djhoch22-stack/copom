@@ -1,26 +1,28 @@
-/* COPom — Colorado boys and girls basketball and baseball ratings. No build step; plain JS.
-   Girls pages live under /girls and baseball under /baseball (same app, data from /data/<name>/).
+/* COPom — Colorado boys and girls basketball, baseball and softball ratings. No build step; plain JS.
+   Girls pages live under /girls, baseball under /baseball and softball under /softball (same app, data from /data/<name>/).
+   BB is true for both baseball and softball, which share their pages; SB marks what only softball does differently.
    Past seasons add the season to the address: /2025-26/, /girls/2025-26/ (data from /data/<name>/<season>/). */
 (function () {
   "use strict";
   var D, T = {}, byRank = [], main = document.getElementById("main");
-  var GIRLS = /^\/girls(\/|$)/.test(location.pathname), BB = /^\/baseball(\/|$)/.test(location.pathname);
-  var SITE = BB ? "COPom Baseball" : GIRLS ? "COPom Girls" : "COPom";
-  var SECT = BB ? "baseball" : GIRLS ? "girls" : "boys";
+  var GIRLS = /^\/girls(\/|$)/.test(location.pathname), SB = /^\/softball(\/|$)/.test(location.pathname), BB = SB || /^\/baseball(\/|$)/.test(location.pathname);
+  var SITE = SB ? "COPom Softball" : BB ? "COPom Baseball" : GIRLS ? "COPom Girls" : "COPom";
+  var SECT = SB ? "softball" : BB ? "baseball" : GIRLS ? "girls" : "boys";
   // newest first; the first one is the section's home. Add a season here once its data folder exists.
   var SEASONS = { boys: ["2026-27", "2025-26", "2024-25", "2023-24", "2022-23", "2021-22"], girls: ["2026-27", "2025-26", "2024-25", "2023-24", "2022-23", "2021-22"],
-    baseball: ["2025-26", "2024-25", "2023-24", "2022-23", "2021-22"] };
-  var LIVE = "2026-27", BASEBALL_OPENS = "2026-12-25", FIRST_GAMES = "2027-03-06";  // the live season's data sits in the section's main folder; finished ones in <season>/. FIRST_GAMES: CHSAA's first baseball contest date
+    baseball: ["2025-26", "2024-25", "2023-24", "2022-23", "2021-22"], softball: ["2026-27", "2025-26", "2024-25", "2023-24", "2022-23", "2021-22"] };
+  var LIVE = SB ? "2027-28" : "2026-27", BASEBALL_OPENS = "2026-12-25", FIRST_GAMES = "2027-03-06";  // the live season's data sits in the section's main folder; finished ones in <season>/. Softball is a fall sport: 2026-27 is fall 2026, already finished. FIRST_GAMES: CHSAA's first baseball contest date
   if (iso(new Date()) >= BASEBALL_OPENS) SEASONS.baseball.unshift(LIVE);          // until then /baseball/ shows the last finished season
   var asked = (location.pathname.match(/\/(\d{4}-\d{2})(\/|$)/) || [])[1];
   var PAST = SEASONS[SECT].indexOf(asked) > 0 ? asked : "";      // an archived season is showing
-  var CLASSES = ["6A", "5A", "4A", "3A", "2A", "1A"].slice(BB || PAST === "2021-22" ? 1 : 0);   // basketball added 6A in 2022-23
+  var CLASSES = SB ? ["5A", "4A", "3A"] : ["6A", "5A", "4A", "3A", "2A", "1A"].slice(BB || PAST === "2021-22" ? 1 : 0);   // basketball added 6A in 2022-23
   function base(sect, season) { return (sect === "boys" ? "" : "/" + sect) + (SEASONS[sect].indexOf(season) > 0 ? "/" + season : ""); }
-  function seasonLabel(sect, s) { return sect === "baseball" ? "20" + s.slice(5) : s.replace("-", "–"); }   // baseball is a spring sport: 2025-26 = 2026
+  function seasonLabel(sect, s) { return sect === "softball" ? s.slice(0, 4) : sect === "baseball" ? "20" + s.slice(5) : s.replace("-", "–"); }   // baseball is a spring sport (2025-26 = 2026), softball a fall one (2025-26 = 2025)
   var P = base(SECT, PAST);                            // URL prefix for this section's pages
   var SHOWN = PAST || SEASONS[SECT][0], DATA = "/data" + base(SECT, "") + (SHOWN === LIVE ? "" : "/" + SHOWN) + "/";
-  var SPORT = BB ? "baseball" : "basketball", LABEL = BB ? "Varsity baseball" : (GIRLS ? "Girls" : "Boys") + " varsity basketball";
+  var SPORT = SB ? "softball" : BB ? "baseball" : "basketball", LABEL = BB ? "Varsity " + SPORT : (GIRLS ? "Girls" : "Boys") + " varsity basketball";
   var UNITS = BB ? "runs" : "points", SITEWORD = BB ? "field" : "floor";
+  var RUNRULE = SB ? "15 runs after 3 innings, 12 after 4 or 10 after 5" : "20 runs after 3 innings, 15 after 4 or 10 after 5";
   function season() { return seasonLabel(SECT, D.meta.season); }
   function done() { return (BB || PAST) && !D.games.some(function (g) { return g.st === "S"; }); }              // season finished
   function wl(t) { return t.w + "–" + t.l + (t.tie ? "–" + t.tie : ""); }
@@ -43,6 +45,36 @@
   }
   // State champions by section and season (from CHSAA's championship recaps). Add each new season's winners here.
   var CHAMPS = {
+    "softball/2026-27": [
+      "e7b8ecd0-c030-4884-a63a-4fe4ff55b783",  // 5A Broomfield
+      "abc06c1a-757c-4e63-8271-7f6698536ebd",  // 4A Windsor
+      "fe288624-de4e-4378-96d2-7dec49472efa"  // 3A Lyons
+    ],
+    "softball/2025-26": [
+      "e7b8ecd0-c030-4884-a63a-4fe4ff55b783",  // 5A Broomfield
+      "fbf54026-b6cc-41c1-ab0d-fb58d237846a",  // 4A Holy Family
+      "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b"  // 3A University
+    ],
+    "softball/2024-25": [
+      "beda9b76-2528-4fe5-9232-71f6fbc07cdb",  // 5A Riverdale Ridge
+      "240db584-e76c-4398-85bd-6b3301ce194e",  // 4A Lutheran
+      "a7dc1163-695f-4a68-8049-ef8bd630c21b"  // 3A Eaton
+    ],
+    "softball/2023-24": [
+      "2827c0df-5e4f-477c-89d1-aa83ebae3fb1",  // 5A Chatfield
+      "240db584-e76c-4398-85bd-6b3301ce194e",  // 4A Lutheran
+      "a7dc1163-695f-4a68-8049-ef8bd630c21b"  // 3A Eaton
+    ],
+    "softball/2022-23": [
+      "88c3c3b5-826c-4d83-9ea7-7e41d69dd2f1",  // 5A Columbine
+      "240db584-e76c-4398-85bd-6b3301ce194e",  // 4A Lutheran
+      "a7dc1163-695f-4a68-8049-ef8bd630c21b"  // 3A Eaton
+    ],
+    "softball/2021-22": [
+      "2c26ccdf-2d85-4f23-bab9-990a68677be8",  // 5A Legend
+      "fbf54026-b6cc-41c1-ab0d-fb58d237846a",  // 4A Holy Family
+      "240db584-e76c-4398-85bd-6b3301ce194e"  // 3A Lutheran
+    ],
     "boys/2023-24": [
       "84cca0c4-525c-4db8-bf1f-e1647ab540c2",  // 6A Valor Christian
       "aa443f5a-ca25-46c2-add4-3cb6c6401da1",  // 5A Mesa Ridge
@@ -159,6 +191,36 @@
   };
   // State runners-up (silver trophy), same layout.
   var RUNNERS = {
+    "softball/2026-27": [
+      "240db584-e76c-4398-85bd-6b3301ce194e",  // 5A Lutheran
+      "fbf54026-b6cc-41c1-ab0d-fb58d237846a",  // 4A Holy Family
+      "0efc3aac-4b5a-49c4-a219-c7aa78250d14"  // 3A D'Evelyn
+    ],
+    "softball/2025-26": [
+      "2c26ccdf-2d85-4f23-bab9-990a68677be8",  // 5A Legend
+      "abc06c1a-757c-4e63-8271-7f6698536ebd",  // 4A Windsor
+      "a7dc1163-695f-4a68-8049-ef8bd630c21b"  // 3A Eaton
+    ],
+    "softball/2024-25": [
+      "9f3f1334-5695-4e1c-af1e-03126b42803f",  // 5A Cherokee Trail
+      "abc06c1a-757c-4e63-8271-7f6698536ebd",  // 4A Windsor
+      "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b"  // 3A University
+    ],
+    "softball/2023-24": [
+      "5d00dc90-6f67-49ba-8387-18796f500fa8",  // 5A Erie
+      "beda9b76-2528-4fe5-9232-71f6fbc07cdb",  // 4A Riverdale Ridge
+      "c5e7c30d-ed08-4786-91b7-86fbf05ff98c"  // 3A Thomas Jefferson
+    ],
+    "softball/2022-23": [
+      "b6de05c7-7213-4ae0-85c8-a021192bd3c0",  // 5A Douglas County
+      "fbf54026-b6cc-41c1-ab0d-fb58d237846a",  // 4A Holy Family
+      "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b"  // 3A University
+    ],
+    "softball/2021-22": [
+      "88c3c3b5-826c-4d83-9ea7-7e41d69dd2f1",  // 5A Columbine
+      "0efc3aac-4b5a-49c4-a219-c7aa78250d14",  // 4A D'Evelyn
+      "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b"  // 3A University
+    ],
     "boys/2023-24": [
       "19352a72-40e8-4e3a-af09-28808cee6f3f",  // 6A ThunderRidge
       "abc06c1a-757c-4e63-8271-7f6698536ebd",  // 5A Windsor
@@ -618,6 +680,7 @@
   function odds(p) { return p < .005 ? "less than 1%" : p > .995 ? "over 99%" : pct(p); }
   function innings(ip) { var t = Math.round(ip * 3); return Math.floor(t / 3) + (t % 3 ? "." + t % 3 : ""); }
   function pitcherRest(p, date) {
+    if (SB) { var o = p.o[p.o.length - 1]; return { txt: o ? "Last pitched " + mdy(o[0]) + (o[1] ? ": " + o[1] + " pitches." : ".") : "" }; }   // no pitch limits in softball
     var by = {}, last = "", missing = false;
     p.o.forEach(function (o) { if (o[0] < date) { by[o[0]] = (by[o[0]] || 0) + (o[1] || 0); if (o[0] >= last) { missing = (o[0] === last && missing) || o[1] == null; last = o[0]; } } });
     if (!last) return { txt: "No earlier outings this season." };
@@ -638,8 +701,8 @@
       '<div class="card"><div class="mu-pick"><div><label for="ta">Away / team 1</label><select id="ta"><option value="">Select a team…</option>' + opts + '</select></div>' +
       '<div><label for="site">Site</label><select id="site"><option value="h">Team 2 home</option><option value="n">Neutral</option><option value="a">Team 1 home</option></select></div>' +
       '<div><label for="th">Home / team 2</label><select id="th"><option value="">Select a team…</option>' + opts + '</select></div></div>' +
-      (BB ? '<div class="mu-pick mu-sp" id="sp" hidden><div><label for="pa">Starting pitcher, team 1</label><select id="pa"></select><p class="meta" id="pai"></p></div>' +
-        '<div><label for="pd">Game date</label><input type="date" id="pd"></div>' +
+      (BB ? '<div class="mu-pick mu-sp' + (SB ? " two" : "") + '" id="sp" hidden><div><label for="pa">Starting pitcher, team 1</label><select id="pa"></select><p class="meta" id="pai"></p></div>' +
+        '<div' + (SB ? " hidden" : "") + '><label for="pd">Game date</label><input type="date" id="pd"></div>' +
         '<div><label for="ph">Starting pitcher, team 2</label><select id="ph"></select><p class="meta" id="phi"></p></div></div>' +
         '<div class="mu-lu" id="lu" hidden><details id="la"><summary></summary><div class="lu-list"></div></details><details id="lh"><summary></summary><div class="lu-list"></div></details></div>' : "") +
       '<div class="mu-out" id="mo"></div></div>';
@@ -708,7 +771,7 @@
       var A = T[ta.value], H = T[th.value], s = site.value;
       history.replaceState(null, "", P + "/?view=matchups" + (A ? "&a=" + A.id : "") + (H ? "&h=" + H.id : "") + (A || H ? "&site=" + s : ""));
       var pk = sp ? pickers(A, H) : {};
-      if (pk.a || pk.h) history.replaceState(null, "", location.pathname + location.search + (pk.a ? "&pa=" + pk.a.id : "") + (pk.h ? "&ph=" + pk.h.id : "") + "&d=" + sp.d.value);
+      if (pk.a || pk.h) history.replaceState(null, "", location.pathname + location.search + (pk.a ? "&pa=" + pk.a.id : "") + (pk.h ? "&ph=" + pk.h.id : "") + (SB ? "" : "&d=" + sp.d.value));
       var lk = sp ? lineups(A, H) : {};
       if (sp && !BATS) lk = { a: { flip: lu.a.flip }, h: { flip: lu.h.flip } };       // still loading: keep the link's changes
       ["a", "h"].forEach(function (k) { if (lk[k] && lk[k].flip.length) history.replaceState(null, "", location.pathname + location.search + "&l" + k + "=" + lk[k].flip.join(".")); });
@@ -730,7 +793,7 @@
         }).join("") + "</tbody></table>" +
         (r0 ? '<p class="meta">With ' + (swapped ? (pk.a || pk.h ? "these starters and lineups" : "these lineups") : "these starters") + ", <b>" + esc(A.name) + "</b> has a <b>" + odds(pa) + "</b> chance, compared with " + odds(s === "a" ? r0.hp : 1 - r0.hp) + " using team ratings alone.</p>" : "") +
         '<p class="meta">Projected margin ' + Math.abs(r.m).toFixed(1) + " " + UNITS + ". About two-thirds of games finish within " + Math.round(BB ? D.meta.sdRuns || 7 : D.meta.sigma) + " " + UNITS + " of the projected margin.</p>" +
-        (r.rr != null ? '<p class="meta">Chance the game ends by run rule: <b>' + pct(r.rr) + "</b> (20 runs after 3 innings, 15 after 4, 10 after 5).</p>" : "");
+        (r.rr != null ? '<p class="meta">Chance the game ends by run rule: <b>' + pct(r.rr) + "</b> (" + RUNRULE + ").</p>" : "");
     }
     (sp ? [ta, th, site, sp.a, sp.h, sp.d] : [ta, th, site]).forEach(function (el) { el.onchange = draw; });
     draw();
@@ -843,28 +906,30 @@
   function viewMethodBaseball() {
     setTitle("Methodology");
     var m = D.meta, t = m.tune;
-    main.innerHTML = '<div class="prose"><p class="kicker">Methodology</p><h1>How the baseball ratings work</h1><p class="meta">Baseball model v' + esc(m.version) + " · " + esc(season()) + " season</p>" +
+    main.innerHTML = '<div class="prose"><p class="kicker">Methodology</p><h1>How the ' + SPORT + ' ratings work</h1><p class="meta">' + (SB ? "Softball" : "Baseball") + ' model v' + esc(m.version) + " · " + esc(season()) + " season</p>" +
       "<h2>Run ratings</h2>" +
       "<p><b>ORtg</b> and <b>DRtg</b> estimate the runs a team would score and allow per game against an average Colorado team on a neutral field. <b>NetRtg</b> is the difference. DRtg covers pitching and fielding together.</p>" +
       "<p>The model uses final scores from " + m.ratedGames + " games" + (m.outsideGames ? ", including " + m.outsideGames + " against " + m.outsideTeams + " out-of-state or unclassified opponents, which are anchored to their own MaxPreps ratings" : "") + ". It solves for every team at once, so beating a strong opponent counts for more than beating a weak one.</p>" +
       "<h2>Blowouts, forfeits and ties</h2>" +
-      "<p>High school baseball has a lot of lopsided scores, so scores are rated on a square-root scale: the 12th run counts for much less than the 2nd. That predicted games better than using raw runs. Forfeits count in a team’s record but not in its rating. Ties are rated like any other score.</p>" +
+      "<p>High school " + SPORT + " has a lot of lopsided scores, so scores are rated on a square-root scale: the 12th run counts for much less than the 2nd. That predicted games better than using raw runs. Forfeits count in a team’s record but not in its rating. Ties are rated like any other score.</p>" +
       "<h2>Start of the season</h2>" +
       "<p>Each team starts from last season’s final MaxPreps rating, rescaled to runs. That starting point fades out by " + fade() + " rated games. Teams with no rating last season start at the median of their class. Ranks are provisional (<span class=\"prov-tag\">P</span>) until a team has " + m.minGames + " rated games.</p>" +
       "<h2>Projections</h2>" +
       "<p>A projected score combines both teams’ ratings with home-field advantage, which is small: about a <b>" + Math.round(100 * ncdf(m.hca / m.sigma)) + "%</b> win chance between equal teams. Win chances use the projected margin and how far real results land from it (two-thirds of games finish within about " + Math.round(m.sdRuns || 7) + " runs).</p>" +
-      (m.rr ? "<p><b>Run rule.</b> Colorado games end early at 20 runs after 3 innings, 15 after 4 or 10 after 5, and " + pct(m.rrShare) + " of projected games finished 10 or more runs apart. The matchup page shows that chance for any two teams, based on the projected margin and total runs. Final scores already include shortened games, so projected scores do too.</p>" : "") +
+      (m.rr ? "<p><b>Run rule.</b> Colorado games end early at " + RUNRULE + ", and " + pct(m.rrShare) + " of projected games finished 10 or more runs apart. The matchup page shows that chance for any two teams, based on the projected margin and total runs. Final scores already include shortened games, so projected scores do too.</p>" : "") +
       "<h2>Starting pitchers</h2>" +
-      "<p>Saved projections and the scoreboard use team ratings alone, because starters and lineups aren’t announced ahead of time. On the matchup page you can pick each team’s starter. A pitcher is rated on strikeouts, walks and hit batters per batter faced, adjusted for the lineups he faced and compared with the rest of his own staff. Pitchers with few innings are pulled close to their team’s average. A better starter lowers the other team’s projected runs.</p>" +
+      "<p>Saved projections and the scoreboard use team ratings alone, because starters and lineups aren’t announced ahead of time. On the matchup page you can pick each team’s starter. A pitcher is rated on strikeouts, walks and hit batters per batter faced, adjusted for the lineups faced and compared with the rest of the same staff. Pitchers with few innings are pulled close to their team’s average. A better starter lowers the other team’s projected runs.</p>" +
+      (SB ? "<p>In softball this matters less than in baseball, because the top pitcher throws about two-thirds of a team’s innings and is already built into its rating. Across 7,760 games from 2021 to 2026, knowing the starters raised correct picks from 82.8% to 83.3%. It usually moves a win chance by about 2 points, more when an ace sits out. MaxPreps rarely marks who started, so the number of starts is an estimate: the pitcher who threw the most pitches gets the start. CHSAA has no softball pitch counts or rest days, so the site doesn’t track them.</p>" :
       "<p>When this was tested on 1,221 games from April 15, 2026 on, knowing the starters raised correct picks from 77.5% to 78.5%. It usually moves a win chance by about 2 points, more when one team has a clear ace. MaxPreps rarely marks who started, so the number of starts is an estimate: the pitcher who threw the most pitches gets the start.</p>" +
-      "<p>Rest follows the CHSAA varsity table (2023–24 bulletin): 86–110 pitches need 3 days, 61–85 need 2, 36–60 need 1, and 35 or fewer need none, with a day off after pitching two days in a row. Pitch counts are what schools entered on MaxPreps, so check with the team before relying on them.</p>" +
+      "<p>Rest follows the CHSAA varsity table (2023–24 bulletin): 86–110 pitches need 3 days, 61–85 need 2, 36–60 need 1, and 35 or fewer need none, with a day off after pitching two days in a row. Pitch counts are what schools entered on MaxPreps, so check with the team before relying on them.</p>") +
       "<h2>Lineups</h2>" +
       "<p>The matchup page also starts each team with its usual nine: the hitters with the most plate appearances over its last 10 games. Switch hitters in and out to see the effect. Each hitter is rated on hits, extra bases, walks and hit by pitches per plate appearance. Hitters with few plate appearances are pulled toward what players with that much playing time usually do, which for subs is well below the team’s average.</p>" +
-      "<p>Expect small changes. Across 7,489 games from 2022, 2023, 2025 and 2026, teams missing regulars did score less, but losing the best hitter to a sub costs only about 0.4 runs a game, and knowing the lineups barely changed how often the favorite was right (77.6% to 77.7%). Batting order and fielding aren’t included.</p>" +
+      (SB ? "<p>Expect small changes. Across 7,462 games from 2021 to 2026, teams missing regulars did score less. Losing the best hitter to a sub costs about 0.8 runs a game, but knowing the lineups barely changed how often the favorite was right (82.7% to 82.8%). Batting order and fielding aren’t included.</p>" :
+      "<p>Expect small changes. Across 7,489 games from 2022, 2023, 2025 and 2026, teams missing regulars did score less, but losing the best hitter to a sub costs only about 0.4 runs a game, and knowing the lineups barely changed how often the favorite was right (77.6% to 77.7%). Batting order and fielding aren’t included.</p>") +
       '<h2 id="players">Player stats</h2>' +
-      "<p>The Players page uses the box scores schools enter on MaxPreps. The value of each play was measured from Colorado games, not borrowed from the major leagues. Compared with an out, a walk is worth about 0.8 runs, a single 0.9, a double 1.2, a triple 1.5 and a home run 1.6.</p>" +
+      "<p>The Players page uses the box scores schools enter on MaxPreps. The value of each play was measured from Colorado games, not borrowed from the major leagues. Compared with an out, a walk is worth about " + (SB ? "0.85" : "0.8") + " runs, a single 0.9, a double 1.2, a triple 1.5 and a home run 1.6.</p>" +
       "<p><b>wOBA</b> adds up those values per plate appearance on the scale of on-base percentage. <b>wRC+</b> puts it on a scale where 100 is the Colorado average, and adjusts for the teams a hitter faced.</p>" +
-      "<p><b>FIP</b> looks only at strikeouts, walks, hit batters and home runs, scaled to look like an ERA. <b>FIP−</b> also adjusts for opponents, and lower is better. FIP is used because runs allowed depend heavily on the defense. Among pitchers on the same staff, first-half FIP said more about second-half runs allowed than first-half runs allowed did.</p>" +
+      "<p><b>FIP</b> looks only at strikeouts, walks, hit batters and home runs, scaled to look like an ERA. <b>FIP−</b> also adjusts for opponents, and lower is better. FIP is used because runs allowed depend heavily on the defense." + (SB ? "" : " Among pitchers on the same staff, first-half FIP said more about second-half runs allowed than first-half runs allowed did.") + "</p>" +
       "<p><b>WAR</b> is an estimate of the wins a player added over a typical sub. It counts hitting and stolen bases for hitters, and FIP for pitchers. A pitcher who also hits is listed in both tables, so add the two. It leaves out fielding, position and other baserunning, because schools rarely enter enough to measure them. A gap of a few tenths between two players doesn’t mean much. If a team skipped some box scores, its players’ WAR is too low.</p>" +
       "<h2>How accurate it is</h2>" +
       "<p>Each " + esc(season()) + " projection was made using only games played before that day." + (m.gradedAll ? " Across all " + m.gradedAll + " projected games the favorite won <b>" + pct(m.correctAll / m.gradedAll) + "</b>. When both teams had " + m.minGames + "+ rated games, it won " + pct(m.correct / m.graded) + " of " + m.graded + "." : "") + "</p>" +
@@ -1020,13 +1085,13 @@
     draw();
   }
 
-  // Boys/Girls/Baseball switch + nav links point at this section; the switch keeps the current view
+  // Sport tabs + nav links point at this section; the switch keeps the current view
   (function () {
     Array.prototype.forEach.call(document.querySelectorAll(".nav a, .brand, .foot a"), function (a) {
       a.setAttribute("href", P + a.getAttribute("href"));
     });
     var fg = document.getElementById("footGender"); if (fg) fg.textContent = LABEL.toLowerCase();
-    var tl = document.querySelector('.nav a[data-view="tournament"]'); if ((BB || PAST) && tl) tl.remove();   // no bracket odds for baseball or past seasons
+    var tl = document.querySelector('.nav a[data-view="tournament"]'); if ((BB || PAST) && tl) tl.remove();   // no bracket odds for baseball, softball or past seasons
     var pn = document.querySelector('.nav a[data-view="players"]'); if (!BB && pn) pn.remove();
     var sel = document.getElementById("season");
     if (sel && SEASONS[SECT].length > 1) {
@@ -1038,24 +1103,24 @@
         location.href = base(SECT, sel.value) + "/" + (keep.toString() ? "?" + keep.toString() : "");
       };
     }
-    var cur = document.querySelector('.gsw a[data-g="' + (BB ? "baseball" : GIRLS ? "girls" : "boys") + '"]');
+    var cur = document.querySelector('.gsw a[data-g="' + SECT + '"]');
     if (cur) { cur.classList.add("on"); cur.setAttribute("aria-current", "page"); }
   })();
   function genderLinks() {
     var p = q();
-    function qs(toBB) {                     // dates only carry between boys and girls (same season); baseball has no 6A or bracket page
-      var keep = new URLSearchParams();
+    function qs(g) {                        // dates only carry between boys and girls (same season); classes only where that sport has them
+      var keep = new URLSearchParams(), hoops = g === "boys" || g === "girls", cl = g === "softball" ? ["5A", "4A", "3A"] : g === "baseball" ? ["5A", "4A", "3A", "2A", "1A"] : null;
       ["view", "class", "rank", "date"].forEach(function (k) {
         var v = p.get(k); if (!v) return;
-        if (toBB !== BB && k === "date") return;
-        if (toBB && (v === "6A" || v === "tournament")) return;
-        if (!toBB && v === "players") return;
+        if (k === "date" && (BB || !hoops)) return;
+        if (k === "class" && cl && cl.indexOf(v) < 0) return;
+        if (k === "view" && v === (hoops ? "players" : "tournament")) return;
         keep.set(k, v);
       });
       return keep.toString() ? "?" + keep.toString() : "";
     }
     Array.prototype.forEach.call(document.querySelectorAll(".gsw a"), function (a) {
-      var g = a.dataset.g; a.setAttribute("href", base(g, g === "baseball" || BB ? "" : PAST) + "/" + qs(g === "baseball"));
+      var g = a.dataset.g; a.setAttribute("href", base(g, BB || g === "baseball" || g === "softball" ? "" : PAST) + "/" + qs(g));
     });
   }
 
