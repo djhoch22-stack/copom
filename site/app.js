@@ -1,14 +1,18 @@
-/* COPom — Colorado boys and girls basketball ratings. No build step; plain JS.
-   Girls pages live under /girls (same app, data from /data/girls/). */
+/* COPom — Colorado boys and girls basketball and baseball ratings. No build step; plain JS.
+   Girls pages live under /girls and baseball under /baseball (same app, data from /data/<name>/). */
 (function () {
   "use strict";
-  var SITE = /^\/girls(\/|$)/.test(location.pathname) ? "COPom Girls" : "COPom";
   var D, T = {}, byRank = [], main = document.getElementById("main");
-  var CLASSES = ["6A", "5A", "4A", "3A", "2A", "1A"];
-  var GIRLS = /^\/girls(\/|$)/.test(location.pathname);
-  var P = GIRLS ? "/girls" : "";                       // URL prefix for this gender's pages
-  var DATA = GIRLS ? "/data/girls/" : "/data/";
-  var GLABEL = GIRLS ? "Girls" : "Boys";
+  var GIRLS = /^\/girls(\/|$)/.test(location.pathname), BB = /^\/baseball(\/|$)/.test(location.pathname);
+  var SITE = BB ? "COPom Baseball" : GIRLS ? "COPom Girls" : "COPom";
+  var CLASSES = BB ? ["5A", "4A", "3A", "2A", "1A"] : ["6A", "5A", "4A", "3A", "2A", "1A"];
+  var P = BB ? "/baseball" : GIRLS ? "/girls" : "";    // URL prefix for this section's pages
+  var DATA = "/data" + P + "/";
+  var SPORT = BB ? "baseball" : "basketball", LABEL = BB ? "Varsity baseball" : (GIRLS ? "Girls" : "Boys") + " varsity basketball";
+  var UNITS = BB ? "runs" : "points", SITEWORD = BB ? "field" : "floor";
+  function season() { var s = D.meta.season; return BB ? "20" + s.slice(5) : s.replace("-", "–"); }   // baseball is a spring sport: 2025-26 = 2026
+  function done() { return BB && !D.games.some(function (g) { return g.st === "S"; }); }              // season finished
+  function wl(t) { return t.w + "–" + t.l + (t.tie ? "–" + t.tie : ""); }
 
   // ---------- helpers ----------
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -32,7 +36,7 @@
   function fade() { var pr = D.meta.params; return pr ? Math.round(pr.prior_fade) : 8; }
   function prov(t) { return t.n < D.meta.minGames; }
   function go(url) { history.pushState(null, "", url); route(); window.scrollTo(0, 0); }
-  function setTitle(s) { document.title = s ? s + " · " + SITE : SITE + " · Colorado basketball ratings"; }
+  function setTitle(s) { document.title = s ? s + " · " + SITE : SITE + " · Colorado " + SPORT + " ratings"; }
 
   document.addEventListener("click", function (e) {
     var a = e.target.closest("a");
@@ -48,12 +52,15 @@
     var y = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-z * z / 2);
     return 0.5 * (1 + (z >= 0 ? y : -y));
   }
+  function toRuns(x) { var m = D.meta; x = Math.max(x, 0); return (x * x + m.runV) / (m.runK * m.runK) - m.runC; }   // mirrors core.to_runs
   function project(hid, aid, neutral) {
     var m = D.meta, hc = neutral ? 0 : m.hca;
     var hp = m.mu + m.O[hid] - m.D[aid] + hc / 2, ap = m.mu + m.O[aid] - m.D[hid] - hc / 2;
     if (m.eff) { var poss = m.t0 + m.T[hid] + m.T[aid]; hp *= poss / 100; ap *= poss / 100; }
     if (m.totalShrink != null) { var tot = m.avgTotal + m.totalShrink * (hp + ap - m.avgTotal), mar = hp - ap; hp = (tot + mar) / 2; ap = (tot - mar) / 2; }
-    var margin = hp - ap, p = ncdf(margin / m.sigma), hs = Math.round(hp), as = Math.round(ap);
+    var margin = hp - ap, p = ncdf(margin / m.sigma);
+    if (BB) { hp = toRuns(hp); ap = toRuns(ap); margin = hp - ap; }
+    var hs = Math.round(hp), as = Math.round(ap);
     if (hs === as) { if (margin >= 0) hs++; else as++; }
     return { hs: hs, as: as, hp: p, m: margin };
   }
@@ -72,6 +79,12 @@
     xw: "Projected final record: wins so far plus the summed win chances of every remaining game against a rated opponent.",
     n: "Rated games played (finals against Colorado or rated out-of-state opponents). Ranks are provisional (P) until a team has 4."
   };
+  if (BB) {
+    TIPS.em = "Net Rating: how many runs this team would beat an average Colorado team by on a neutral field, after adjusting for opponent strength. 0 = average.";
+    TIPS.o = "Offensive Rating (adjusted): runs per game this team would score against an average Colorado team on a neutral field. Higher is better.";
+    TIPS.d = "Defensive Rating (adjusted): runs per game this team would allow to an average Colorado team on a neutral field. It covers pitching and fielding together. Lower is better.";
+    TIPS.luck = "Luck: actual win rate minus the win rate this team's ratings expect from the same games. Positive = won more than its scores suggest (usually close games going its way).";
+  }
   var tipBox = document.createElement("div");
   tipBox.className = "tipbox"; tipBox.setAttribute("role", "tooltip"); tipBox.hidden = true;
   document.body.appendChild(tipBox);
@@ -101,17 +114,17 @@
   function viewRankings() {
     setTitle("");
     var m = D.meta, p = q();
-    R.cls = p.get("class") || R.cls;
+    R.cls = CLASSES.indexOf(p.get("class")) >= 0 ? p.get("class") : R.cls;
     if (p.get("rank") === "class") { R.rankMode = "class"; if (R.sort === "rank") R.sort = "crank"; }
     var leagues = Array.from(new Set(D.teams.map(function (t) { return t.league; }).filter(Boolean))).sort();
     var early = m.teams4 < m.teamsRated * 0.9;
     main.innerHTML =
-      '<p class="kicker">' + GLABEL + ' varsity basketball · ' + esc(m.season.replace("-", "–")) + "</p>" +
-      "<h1>Colorado basketball ratings</h1>" +
+      '<p class="kicker">' + LABEL + ' · ' + esc(season()) + "</p>" +
+      "<h1>Colorado " + SPORT + " ratings</h1>" +
       '<p class="sub">Opponent-adjusted team ratings, projections and schedules for every CHSAA school.</p>' +
       '<div class="stat-line"><span><b>' + m.teamsRated + "</b> of " + m.teamsTotal + " teams rated</span><span><b>" + m.ratedGames + "</b> rated games</span><span><b>" + m.teams4 + "</b> teams with " + m.minGames + "+ games</span>" +
       (m.graded ? "<span>Favorites won <b>" + pct(m.correct / m.graded) + "</b> of " + m.graded + " projected games</span>" : "") +
-      "<span>" + fmtDate(m.asof, true) + " snapshot</span></div>" +
+      "<span>" + (done() ? "Final " + season() + " ratings" : fmtDate(m.asof, true) + " snapshot") + "</span></div>" +
       (early ? '<div class="note"><b>Early-season ratings.</b> Treat a team’s rank as provisional until it has played ' + m.minGames + " rated games. Last season’s rating sets each team’s starting point and fades out completely by " + fade() + " rated games.</div>" : "") +
       '<div class="card"><div class="controls">' +
       '<div class="seg" id="clsSeg"><button data-c="">All</button>' + CLASSES.map(function (c) { return '<button data-c="' + c + '">' + c + "</button>"; }).join("") + "</div>" +
@@ -120,7 +133,7 @@
       '<input type="search" id="qs" placeholder="Search schools" aria-label="Search schools">' +
       '<span class="spacer"></span><span class="count" id="cnt"></span></div>' +
       '<div class="tbl-wrap"><table id="rk"><thead></thead><tbody></tbody></table></div><div class="pager" id="pg"></div></div>' +
-      '<p class="meta" style="margin-top:10px">ORtg/DRtg: points scored/allowed per game against an average Colorado team on a neutral floor. NetRtg = ORtg − DRtg. AdjT: possessions per game. Luck: wins above what the ratings expect. Strength of schedule: average NetRtg, ORtg and DRtg of opponents played; NCSOS counts only opponents outside the team’s league. Projected records are on each team’s page. Small numbers are statewide ranks (next to the class, the class rank); in a class’s own ranking they rank within that class. Click a team for its schedule.</p>';
+      '<p class="meta" style="margin-top:10px">ORtg/DRtg: ' + UNITS + ' scored/allowed per game against an average Colorado team on a neutral ' + SITEWORD + '. NetRtg = ORtg − DRtg. ' + (BB ? "" : "AdjT: possessions per game. ") + 'Luck: wins above what the ratings expect. Strength of schedule: average NetRtg, ORtg and DRtg of opponents played; NCSOS counts only opponents outside the team’s league. Projected records are on each team’s page. Small numbers are statewide ranks (next to the class, the class rank); in a class’s own ranking they rank within that class. Click a team for its schedule.</p>';
     document.getElementById("lg").value = R.league;
     document.getElementById("qs").value = R.qs;
     document.getElementById("clsSeg").addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; R.cls = b.dataset.c; R.page = 0;
@@ -152,7 +165,7 @@
         ["em", "NetRtg", -1], ["o", "ORtg", -1, "sep"], ["d", "DRtg", 1], ["t", "AdjT", -1, "hide-sm sep"], ["luck", "Luck", -1, "hide-sm sep"],
         ["sos", "NetRtg", -1, "hide-sm sep", "Strength of Schedule"], ["soso", "ORtg", -1, "hide-sm", "Strength of Schedule"], ["sosd", "DRtg", 1, "hide-sm", "Strength of Schedule"],
         ["ncsos", "NetRtg", -1, "hide-sm sep", "NCSOS"]
-      ];
+      ].filter(function (c) { return !(BB && c[0] === "t"); });
       // value with its statewide rank in small type, as on KenPom
       // small ranks: statewide, or within the class in a class's own ranking (computed here so they never depend on the data file)
       var CR = {};
@@ -195,9 +208,9 @@
       document.querySelector("#rk tbody").innerHTML = slice.map(function (t) {
         var pv = prov(t);
         return "<tr" + (pv ? ' class="prov"' : "") + "><td>" + (byClass ? t.crank : t.rank) + '</td><td class="l"><span class="team-cell">' + logo(t) + teamLink(t.id) + (pv ? '<span class="prov-tag" title="Fewer than ' + D.meta.minGames + ' rated games">P</span>' : "") + "</span></td>" +
-          '<td class="hide-sm"><span class="cls">' + t.cls + (byClass ? "" : '<span class="srk">' + t.crank + "</span>") + "</span></td><td>" + t.w + "–" + t.l + "</td>" +
+          '<td class="hide-sm"><span class="cls">' + t.cls + (byClass ? "" : '<span class="srk">' + t.crank + "</span>") + "</span></td><td>" + wl(t) + "</td>" +
           '<td class="em ' + emCls(t.em) + '">' + sgn(t.em) + '</td><td class="sep">' + rv(t.o, rk(t, "o"), f1) + "</td><td>" + rv(t.d, rk(t, "d"), f1) + "</td>" +
-          '<td class="hide-sm sep">' + rv(t.t, rk(t, "t"), f1) + '</td><td class="hide-sm sep">' + rv(t.luck, rk(t, "luck"), lk) + "</td>" +
+          (BB ? "" : '<td class="hide-sm sep">' + rv(t.t, rk(t, "t"), f1) + "</td>") + '<td class="hide-sm sep">' + rv(t.luck, rk(t, "luck"), lk) + "</td>" +
           '<td class="hide-sm sep">' + rv(t.sos, rk(t, "sos"), sgn) + '</td><td class="hide-sm">' + rv(t.soso, rk(t, "soso"), f1) + '</td><td class="hide-sm">' + rv(t.sosd, rk(t, "sosd"), f1) + "</td>" +
           '<td class="hide-sm sep">' + rv(t.ncsos, rk(t, "ncsos"), sgn) + "</td></tr>";
       }).join("") || '<tr><td colspan="13" class="l dim">No teams match.</td></tr>';
@@ -230,13 +243,13 @@
       (t.link ? ' · <a href="' + esc(t.link) + '" target="_blank" rel="noopener">MaxPreps</a>' : "") + "</div></div></div>" +
       (prov(t) ? '<div class="note"><b>Provisional.</b> ' + esc(t.name) + " has " + t.n + " rated game" + (t.n === 1 ? "" : "s") + "; its rating still leans on last season (prior " + sgn(t.prior) + ").</div>" : "") +
       '<div class="tiles">' +
-      tile("Record", t.w + "–" + t.l, "Projected " + Math.round(t.xw) + "–" + Math.round(t.xl)) +
+      tile("Record", wl(t), done() ? "" : "Projected " + Math.round(t.xw) + "–" + Math.round(t.xl)) +
       tile("NetRtg", '<span class="' + emCls(t.em) + '">' + sgn(t.em) + "</span>", "#" + t.rank + " statewide") +
       tile("ORtg", f1(t.o), "#" + (t.or || rankOf("o", -1)) + " statewide") +
       tile("DRtg", f1(t.d), "#" + (t.dr || rankOf("d", 1)) + " statewide") +
       (t.t != null ? tile("AdjT", f1(t.t), "#" + t.tr + " fastest") : "") +
       (t.luck != null ? tile("Luck", (t.luck > 0 ? "+" : t.luck < 0 ? "−" : "") + Math.abs(t.luck).toFixed(3).replace(/^0/, ""), "#" + t.luckr + " luckiest") : "") +
-      tile("PPG", f1(t.ppg), "Allowed " + f1(t.papg)) +
+      tile(BB ? "Runs / game" : "PPG", f1(t.ppg), "Allowed " + f1(t.papg)) +
       tile("SOS", sgn(t.sos), t.sosr ? "#" + t.sosr + " toughest" : "") +
       (t.ncsos != null ? tile("NCSOS", sgn(t.ncsos), "#" + t.ncsosr + " toughest") : "") +
       "</div>" +
@@ -248,9 +261,10 @@
         var res = "", wp = "";
         if (g.st === "F") {
           var w = ms > os;
-          res = '<span class="' + (w ? "res-w" : "res-l") + '">' + (w ? "W" : "L") + "</span> " + ms + "–" + os;
+          res = ms === os ? "T " + ms + "–" + os : '<span class="' + (w ? "res-w" : "res-l") + '">' + (w ? "W" : "L") + "</span> " + ms + "–" + os;
           if (g.pj) { var pp = home ? g.pj.hp : 1 - g.pj.hp; wp = '<span class="dim">' + pct(pp) + "</span>"; res += ' <span class="dim">(proj ' + (home ? g.pj.hs + "–" + g.pj.as : g.pj.as + "–" + g.pj.hs) + ")</span>"; }
-          if (g.rated === false || !o) res += ' <span class="dim">· unrated</span>';
+          if (g.ff) res += ' <span class="dim">· forfeit</span>';
+          else if (g.rated === false || (BB ? !g.rated : !o)) res += ' <span class="dim">· unrated</span>';
         } else if (g.st === "S") {
           if (g.pj) {
             var p = home ? g.pj.hp : 1 - g.pj.hp;
@@ -260,7 +274,7 @@
         } else res = '<span class="dim">No score reported</span>';
         return '<tr><td class="l">' + fmtDate(g.date) + '</td><td class="l"><span class="team-cell">' + (g.n ? '<span title="Neutral site' + (g.tn ? ": " + esc(g.tn) : "") + '">n</span>' : home ? "vs" : "@") + " " + logo(o) + teamLink(oid, on) + '</span></td><td class="hide-sm">' + (o ? o.rank : "—") + '</td><td class="l">' + res + "</td><td>" + wp + "</td></tr>";
       }).join("") + "</tbody></table></div></div>" +
-      '<p class="meta" style="margin-top:10px">“n” marks a neutral site (no home-court edge); a tournament host keeps home court. Finals show the last projection made before game day. Games against out-of-state or unclassified opponents are unrated.</p>';
+      '<p class="meta" style="margin-top:10px">“n” marks a neutral site (no home-' + (BB ? "field" : "court") + ' edge); a tournament host keeps ' + (BB ? "it" : "home court") + '. Finals show the last projection made before game day. ' + (BB ? "Forfeits count in the record but not the ratings." : "Games against out-of-state or unclassified opponents are unrated.") + '</p>';
   }
 
   // rkCls: when set (e.g. "4A"), show each team's class rank instead of its state rank; teams from
@@ -270,10 +284,10 @@
     var aw = fin && g.as > g.hs, hw = fin && g.hs > g.as;
     function row(t, id, nm, sc, win, p) {
       var rk = t ? (rkCls ? t.crank : t.rank) : "", tag = t && rkCls && t.cls !== rkCls ? '<span class="cls" title="' + t.cls + ' rank">' + t.cls + "</span>" : "";
-      return '<div class="row ' + (fin ? (win ? "win" : "lose") : "") + '"><span class="rk"' + (t ? ' title="' + (rkCls ? t.cls + " rank" : "State rank") + '"' : "") + ">" + rk + "</span>" + logo(t) + '<span class="nm">' + teamLink(id, nm) + "</span>" + tag +
+      return '<div class="row ' + (fin && g.as !== g.hs ? (win ? "win" : "lose") : "") + '"><span class="rk"' + (t ? ' title="' + (rkCls ? t.cls + " rank" : "State rank") + '"' : "") + ">" + rk + "</span>" + logo(t) + '<span class="nm">' + teamLink(id, nm) + "</span>" + tag +
         (pj ? '<span class="wp">' + pct(p) + "</span>" : "") + '<span class="sc">' + (fin ? sc : pj ? (id === g.h ? pj.hs : pj.as) : "") + "</span></div>";
     }
-    var foot = fin ? "Final" : g.st === "S" ? esc(g.t || "Scheduled") : "No score reported";
+    var foot = fin ? (g.ff ? "Forfeit" : "Final") : g.st === "S" ? esc(g.t || "Scheduled") : "No score reported";
     if (g.n || g.tn) foot += ' <span class="site" title="' + esc(g.tn || "") + '">· ' + (g.n ? "Neutral" : "") + (g.n && g.tn ? " · " : "") + esc(g.tn || "") + "</span>";
     var right = "";
     if (pj) {
@@ -307,7 +321,7 @@
     var i = dates.indexOf(date);
     var prev = i > 0 ? dates[i - 1] : null, next = i >= 0 && i < dates.length - 1 ? dates[i + 1] : null;
     if (i < 0) { prev = dates.filter(function (d) { return d < date; }).pop(); next = dates.filter(function (d) { return d > date; })[0]; }
-    var fins = gs.filter(function (g) { return g.st === "F" && g.pj; }), right = fins.filter(function (g) { return (g.pj.hp >= 0.5) === (g.hs > g.as); }).length;
+    var fins = gs.filter(function (g) { return g.st === "F" && g.pj && !g.ff && g.as !== g.hs; }), right = fins.filter(function (g) { return (g.pj.hp >= 0.5) === (g.hs > g.as); }).length;
     main.innerHTML = '<p class="kicker">Scoreboard</p><h1>' + fmtDate(date, true) + "</h1>" +
       '<div class="date-nav"><button id="pv"' + (prev ? "" : " disabled") + '>‹ Prev</button><input type="date" id="dp" value="' + date + '"><button id="nx"' + (next ? "" : " disabled") + '>Next ›</button>' +
       '<div class="seg" id="sbCls"><button data-c=""' + (cls ? "" : ' class="on"') + '>All</button>' + CLASSES.map(function (c) { return '<button data-c="' + c + '"' + (c === cls ? ' class="on"' : "") + ">" + c + "</button>"; }).join("") + "</div>" +
@@ -352,17 +366,39 @@
         '<div class="mu-score"><div>' + logo(A) + '<div class="nm">' + teamLink(A.id) + '</div><div class="big">' + sa + '</div><div class="meta">' + pct(pa) + '</div></div><div class="meta">' + (s === "n" ? "neutral" : "") + '</div><div>' + logo(H) + '<div class="nm">' + teamLink(H.id) + '</div><div class="big">' + sh + '</div><div class="meta">' + pct(1 - pa) + "</div></div></div>" +
         '<div class="wpbar"><i style="width:' + (pa * 100).toFixed(1) + '%;background:var(--accent)"></i><i style="width:' + ((1 - pa) * 100).toFixed(1) + '%;background:#9db6d6"></i></div>' +
         '<table class="cmp"><tbody>' + cmp.map(function (c) {
-          if (!c[1]) return '<tr><td>' + A.w + "–" + A.l + '</td><td class="k">Record</td><td>' + H.w + "–" + H.l + "</td></tr>";
+          if (!c[1]) return '<tr><td>' + wl(A) + '</td><td class="k">Record</td><td>' + wl(H) + "</td></tr>";
           var x = A[c[1]], y = H[c[1]], bx = x != null && y != null && c[2] * (x - y) < 0, by = x != null && y != null && c[2] * (y - x) < 0;
           return '<tr><td class="' + (bx ? "better" : "") + '">' + c[3](x) + '</td><td class="k">' + c[0] + '</td><td class="' + (by ? "better" : "") + '">' + c[3](y) + "</td></tr>";
         }).join("") + "</tbody></table>" +
-        '<p class="meta">Projected margin ' + Math.abs(r.m).toFixed(1) + " points. About two-thirds of games finish within " + Math.round(D.meta.sigma) + " points of the projected margin.</p>";
+        '<p class="meta">Projected margin ' + Math.abs(r.m).toFixed(1) + " " + UNITS + ". About two-thirds of games finish within " + Math.round(BB ? D.meta.sdRuns || 7 : D.meta.sigma) + " " + UNITS + " of the projected margin.</p>";
     }
     [ta, th, site].forEach(function (el) { el.onchange = draw; });
     draw();
   }
 
+  function viewMethodBaseball() {
+    setTitle("Methodology");
+    var m = D.meta, t = m.tune;
+    main.innerHTML = '<div class="prose"><p class="kicker">Methodology</p><h1>How the baseball ratings work</h1><p class="meta">Baseball model v' + esc(m.version) + " · " + esc(season()) + " season</p>" +
+      "<h2>Run ratings</h2>" +
+      "<p><b>ORtg</b> and <b>DRtg</b> estimate the runs a team would score and allow per game against an average Colorado team on a neutral field. <b>NetRtg</b> is the difference. DRtg covers pitching and fielding together.</p>" +
+      "<p>The model uses final scores from " + m.ratedGames + " games" + (m.outsideGames ? ", including " + m.outsideGames + " against " + m.outsideTeams + " out-of-state or unclassified opponents, which are anchored to their own MaxPreps ratings" : "") + ". It solves for every team at once, so beating a strong opponent counts for more than beating a weak one.</p>" +
+      "<h2>Blowouts, forfeits and ties</h2>" +
+      "<p>High school baseball has a lot of lopsided scores, so scores are rated on a square-root scale: the 12th run counts for much less than the 2nd. That predicted games better than using raw runs. Forfeits count in a team’s record but not in its rating. Ties are rated like any other score.</p>" +
+      "<h2>Start of the season</h2>" +
+      "<p>Each team starts from last season’s final MaxPreps rating, rescaled to runs. That starting point fades out by " + fade() + " rated games. Teams with no rating last season start at the median of their class. Ranks are provisional (<span class=\"prov-tag\">P</span>) until a team has " + m.minGames + " rated games.</p>" +
+      "<h2>Projections</h2>" +
+      "<p>A projected score combines both teams’ ratings with home-field advantage, which is small: about a <b>" + Math.round(100 * ncdf(m.hca / m.sigma)) + "%</b> win chance between equal teams. Win chances use the projected margin and how far real results land from it (two-thirds of games finish within about " + Math.round(m.sdRuns || 7) + " runs).</p>" +
+      "<p>Starting pitchers are <b>not</b> included yet. One ace can swing a high school game, so treat a close projection as a toss-up.</p>" +
+      "<h2>How accurate it is</h2>" +
+      "<p>Each " + esc(season()) + " projection was made using only games played before that day." + (m.gradedAll ? " Across all " + m.gradedAll + " projected games the favorite won <b>" + pct(m.correctAll / m.gradedAll) + "</b>. When both teams had " + m.minGames + "+ rated games, it won " + pct(m.correct / m.graded) + " of " + m.graded + "." : "") + "</p>" +
+      (t ? "<p>The model’s settings were chosen by replaying the season day by day and keeping what predicted best. Because they were picked on this same season, expect next season’s accuracy to be a little lower.</p>" : "") +
+      "<h2>Data</h2>" +
+      "<p>Schedules, scores, classes and leagues come from public MaxPreps pages. Missing or wrong scores should be fixed on MaxPreps by the school.</p></div>";
+  }
+
   function viewMethod() {
+    if (BB) return viewMethodBaseball();
     setTitle("Methodology");
     var m = D.meta;
     main.innerHTML = '<div class="prose"><p class="kicker">Methodology</p><h1>How the ratings work</h1><p class="meta">Model v' + esc(m.version) + " · " + fmtDate(m.asof, true) + " snapshot</p>" +
@@ -441,7 +477,7 @@
     var p = q();
     if (p.get("class") && TN.classes[p.get("class")]) TS.cls = p.get("class");
     main.innerHTML =
-      '<p class="kicker">' + GLABEL + ' varsity basketball · ' + esc(D.meta.season.replace("-", "–")) + "</p>" +
+      '<p class="kicker">' + LABEL + ' · ' + esc(season()) + "</p>" +
       "<h1>State Tournament</h1>" +
       '<p class="sub">Each team’s path to a state title before the brackets are drawn.</p>' +
       '<div class="note"><b>Pre-draw outlook.</b> Ratings through ' + fmtDate(TN.asof, true) + ". " + TN.sims.toLocaleString() +
@@ -501,21 +537,30 @@
     draw();
   }
 
-  // Boys/Girls switch + nav links point at this gender; the switch keeps the current view
+  // Boys/Girls/Baseball switch + nav links point at this section; the switch keeps the current view
   (function () {
     Array.prototype.forEach.call(document.querySelectorAll(".nav a, .brand, .foot a"), function (a) {
       a.setAttribute("href", P + a.getAttribute("href"));
     });
-    var fg = document.getElementById("footGender"); if (fg) fg.textContent = GLABEL.toLowerCase();
-    var cur = document.querySelector('.gsw a[data-g="' + (GIRLS ? "girls" : "boys") + '"]');
+    var fg = document.getElementById("footGender"); if (fg) fg.textContent = LABEL.toLowerCase();
+    var tl = document.querySelector('.nav a[data-view="tournament"]'); if (BB && tl) tl.remove();   // no baseball bracket odds yet
+    var cur = document.querySelector('.gsw a[data-g="' + (BB ? "baseball" : GIRLS ? "girls" : "boys") + '"]');
     if (cur) { cur.classList.add("on"); cur.setAttribute("aria-current", "page"); }
   })();
   function genderLinks() {
-    var p = q(), keep = new URLSearchParams();
-    ["view", "class", "rank", "date"].forEach(function (k) { if (p.get(k)) keep.set(k, p.get(k)); });
-    var qs = keep.toString() ? "?" + keep.toString() : "";
+    var p = q();
+    function qs(toBB) {                     // dates only carry between boys and girls (same season); baseball has no 6A or bracket page
+      var keep = new URLSearchParams();
+      ["view", "class", "rank", "date"].forEach(function (k) {
+        var v = p.get(k); if (!v) return;
+        if (toBB !== BB && k === "date") return;
+        if (toBB && (v === "6A" || v === "tournament")) return;
+        keep.set(k, v);
+      });
+      return keep.toString() ? "?" + keep.toString() : "";
+    }
     Array.prototype.forEach.call(document.querySelectorAll(".gsw a"), function (a) {
-      a.setAttribute("href", (a.dataset.g === "girls" ? "/girls/" : "/") + qs);
+      var g = a.dataset.g; a.setAttribute("href", (g === "boys" ? "/" : "/" + g + "/") + qs(g === "baseball"));
     });
   }
 
@@ -527,7 +572,7 @@
     else if (v === "scoreboard") viewScoreboard();
     else if (v === "matchups") viewMatchups();
     else if (v === "method") viewMethod();
-    else if (v === "tournament") viewTournament();
+    else if (v === "tournament" && !BB) viewTournament();
     else viewRankings();
     if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
   }
