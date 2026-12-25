@@ -17,3 +17,15 @@ Update: `./update.sh` (`./update.sh --tune` to re-tune too; GitHub Actions tunes
 
 - Finished season (2026, shown until 2027 games start): `past_season.py` → `prior.py` → `outside.py` → `tune.py` → `backfill.py` → `model.py`
 - Live season (from March 2027): set `SEASON` for baseball to `"2026-27"` in `config.py`, run `prior.py` once and delete `data/baseball/proj_history.json`, then `scrape.py` → `sites.py` → `outside.py` → `tune.py` → `model.py` on each update. **Not in the GitHub Actions workflow yet.**
+
+## Past seasons
+
+Finished seasons are kept at `/2025-26/` and `/girls/2025-26/` (the season menu in the page bar). They use final scores only, no box scores, so ratings are per game. To add one (example: 2024-25), add its MaxPreps class ids to `scripts/config.py`, then for each of `COPOM_GENDER=boys` and `girls`:
+
+```
+export COPOM_SEASON=2024-25
+python3 scripts/past_season.py && python3 scripts/prior.py && python3 scripts/outside.py
+python3 scripts/tune.py && python3 scripts/backfill.py && python3 scripts/model.py
+```
+
+and add the season to `SEASONS` in `site/app.js`. The scheduled refresh never touches past seasons.
