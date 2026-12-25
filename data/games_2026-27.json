@@ -18729,7 +18729,7 @@
   "away": {
    "sid": "d7836466-a642-4937-9037-fd29d524b2c0",
    "name": "Coronado",
-   "score": 44
+   "score": 46
   },
   "home": {
    "sid": "336a6bcb-8a66-4538-8198-339dfe999261",
@@ -24014,8 +24014,8 @@
  {
   "id": "7cc65650-861c-40e4-8193-d5065ee314dc",
   "date": "2026-12-24",
-  "state": "pregame",
-  "details": "2:55p",
+  "state": "score-not-reported",
+  "details": "Missing score",
   "url": "https://www.maxpreps.com/inter-state/basketball/game/colorado-christian-denver-co-vs-victory-prep-houston-tx/12-24-2026/?c=7cc65650-861c-40e4-8193-d5065ee314dc",
   "interstate": true,
   "away": {
@@ -24267,7 +24267,7 @@
   "id": "0bf3d3ea-47b7-4c39-9915-83cf13265fa6",
   "date": "2027-01-05",
   "state": "pregame",
-  "details": "7:30p",
+  "details": "7p",
   "url": "https://www.maxpreps.com/co/basketball/game/northridge-greeley-vs-windsor/1-5-2027/?c=0bf3d3ea-47b7-4c39-9915-83cf13265fa6",
   "interstate": false,
   "away": {

@@ -30600,6 +30600,24 @@
   }
  },
  {
+  "id": "e7443dd7-2fb6-4ec7-96f5-0a674abd524e",
+  "date": "2027-01-13",
+  "state": "pregame",
+  "details": "5p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/denver-academy-of-torah-vs-dsst-college-view-college-view-denver/1-13-2027/?c=e7443dd7-2fb6-4ec7-96f5-0a674abd524e",
+  "interstate": false,
+  "away": {
+   "sid": "f58b6a34-9b40-4cb3-bcee-9bf5ddfc96ad",
+   "name": "Denver Academy of Torah",
+   "score": null
+  },
+  "home": {
+   "sid": "c011b60f-c696-4c79-ab40-0398291d8e7b",
+   "name": "DSST: College View",
+   "score": null
+  }
+ },
+ {
   "id": "e82bd275-787c-46b0-bc63-e5531f90ec80",
   "date": "2027-01-13",
   "state": "pregame",
