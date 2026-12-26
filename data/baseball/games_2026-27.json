@@ -54,6 +54,24 @@
   }
  },
  {
+  "id": "d6759d7b-f331-4e47-bc18-fe78fabb5726",
+  "date": "2027-03-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/jefferson-academy-broomfield-vs-kennedy-denver/3-8-2027/?c=d6759d7b-f331-4e47-bc18-fe78fabb5726",
+  "interstate": false,
+  "away": {
+   "sid": "b8645bc1-d4d9-46d3-bffc-83efa91ecbd4",
+   "name": "Kennedy",
+   "score": null
+  },
+  "home": {
+   "sid": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",
+   "name": "Jefferson Academy",
+   "score": null
+  }
+ },
+ {
   "id": "130f67ec-8437-4662-a306-07d243af2b95",
   "date": "2027-03-09",
   "state": "pregame",
@@ -104,6 +122,24 @@
   "home": {
    "sid": "70639266-8986-4730-9981-f4d9fcf54fa0",
    "name": "La Veta",
+   "score": null
+  }
+ },
+ {
+  "id": "2f268b7a-713d-4b4f-b2ac-06f9930a99f3",
+  "date": "2027-03-09",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/grand-valley-parachute-vs-rifle/3-9-2027/?c=2f268b7a-713d-4b4f-b2ac-06f9930a99f3",
+  "interstate": false,
+  "away": {
+   "sid": "3c9f3dc3-cfb1-45b3-8b58-62d710a8e52b",
+   "name": "Rifle",
+   "score": null
+  },
+  "home": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
    "score": null
   }
  },
@@ -410,6 +446,24 @@
   "home": {
    "sid": "5692308f-6390-46e8-aea4-7ed60acd84b1",
    "name": "Northfield",
+   "score": null
+  }
+ },
+ {
+  "id": "dd27773b-3ea2-422b-9539-4758c14ce8af",
+  "date": "2027-03-09",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/harrison-colorado-springs-vs-pueblo-east/3-9-2027/?c=dd27773b-3ea2-422b-9539-4758c14ce8af",
+  "interstate": false,
+  "away": {
+   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+   "name": "Pueblo East",
+   "score": null
+  },
+  "home": {
+   "sid": "41e13505-bf11-49af-8819-ae2754b20ffc",
+   "name": "Harrison",
    "score": null
   }
  },
@@ -1404,6 +1458,24 @@
   }
  },
  {
+  "id": "1fc86906-4bec-4515-99e3-98bf1aeec4d6",
+  "date": "2027-03-13",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/grand-valley-parachute-vs-moffat-county-craig/3-13-2027/?c=1fc86906-4bec-4515-99e3-98bf1aeec4d6",
+  "interstate": false,
+  "away": {
+   "sid": "ba66e15f-d7cc-41ed-863b-ac23a7db55f0",
+   "name": "Moffat County",
+   "score": null
+  },
+  "home": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
+   "score": null
+  }
+ },
+ {
   "id": "245a1e92-2846-4b8c-85d9-c4b3de452976",
   "date": "2027-03-13",
   "state": "pregame",
@@ -1620,6 +1692,24 @@
   }
  },
  {
+  "id": "9e492e5f-abed-4ef8-bdbd-c99556c614d1",
+  "date": "2027-03-13",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/aspen-vs-falcon/3-13-2027/?c=9e492e5f-abed-4ef8-bdbd-c99556c614d1",
+  "interstate": false,
+  "away": {
+   "sid": "c74faed9-428d-42ef-ba10-5b1586e37620",
+   "name": "Falcon",
+   "score": null
+  },
+  "home": {
+   "sid": "50ae4f98-6f32-4a0c-984c-9048782fd06a",
+   "name": "Aspen",
+   "score": null
+  }
+ },
+ {
   "id": "a59c6328-810c-4783-b60c-e2809964ed80",
   "date": "2027-03-13",
   "state": "pregame",
@@ -1778,6 +1868,24 @@
   "home": {
    "sid": "02c69be8-79f3-4104-9e4a-cfb255ede34f",
    "name": "Niwot",
+   "score": null
+  }
+ },
+ {
+  "id": "ecf33a23-95d1-4d42-bc38-0d6a60e6a34d",
+  "date": "2027-03-13",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/grand-valley-parachute-vs-moffat-county-craig/3-13-2027/?c=ecf33a23-95d1-4d42-bc38-0d6a60e6a34d",
+  "interstate": false,
+  "away": {
+   "sid": "ba66e15f-d7cc-41ed-863b-ac23a7db55f0",
+   "name": "Moffat County",
+   "score": null
+  },
+  "home": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
    "score": null
   }
  },
@@ -2030,6 +2138,24 @@
   "home": {
    "sid": "f593737a-134a-4c94-8360-78b59e9915e4",
    "name": "Mountain Vista",
+   "score": null
+  }
+ },
+ {
+  "id": "13879729-a980-4c96-981b-d701c9223145",
+  "date": "2027-03-16",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-east-vs-widefield-colorado-springs/3-16-2027/?c=13879729-a980-4c96-981b-d701c9223145",
+  "interstate": false,
+  "away": {
+   "sid": "3f60fea5-5fc2-4de7-bd2f-6c1132e1518d",
+   "name": "Widefield",
+   "score": null
+  },
+  "home": {
+   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+   "name": "Pueblo East",
    "score": null
   }
  },
@@ -2408,6 +2534,24 @@
   "home": {
    "sid": "da845d5b-320e-4978-8b3c-328564747420",
    "name": "Lewis-Palmer",
+   "score": null
+  }
+ },
+ {
+  "id": "c013bad0-cc71-4e6c-84c5-5b39f5469aba",
+  "date": "2027-03-16",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/la-junta-vs-pueblo-centennial/3-16-2027/?c=c013bad0-cc71-4e6c-84c5-5b39f5469aba",
+  "interstate": false,
+  "away": {
+   "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
+   "name": "La Junta",
+   "score": null
+  },
+  "home": {
+   "sid": "9cbf4e97-16ec-4381-a0a9-e78cb8bb8b53",
+   "name": "Pueblo Centennial",
    "score": null
   }
  },
@@ -2916,6 +3060,24 @@
   }
  },
  {
+  "id": "3953e9e5-479f-497a-9f00-e31ae5e1c639",
+  "date": "2027-03-18",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/rangeview-aurora-vs-st-marys-colorado-springs/3-18-2027/?c=3953e9e5-479f-497a-9f00-e31ae5e1c639",
+  "interstate": false,
+  "away": {
+   "sid": "79d34174-313c-4a67-9f9a-0169e998c448",
+   "name": "Rangeview",
+   "score": null
+  },
+  "home": {
+   "sid": "2032d409-e130-4e24-9c6a-0119c963273c",
+   "name": "St. Mary's",
+   "score": null
+  }
+ },
+ {
   "id": "415d3956-c776-4ae8-a738-80f2a8803d0b",
   "date": "2027-03-18",
   "state": "pregame",
@@ -3348,6 +3510,24 @@
   }
  },
  {
+  "id": "0bba3fbf-cc09-49ca-a438-9793b2a9dda6",
+  "date": "2027-03-19",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/grand-valley-parachute-vs-rifle/3-19-2027/?c=0bba3fbf-cc09-49ca-a438-9793b2a9dda6",
+  "interstate": false,
+  "away": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
+   "score": null
+  },
+  "home": {
+   "sid": "3c9f3dc3-cfb1-45b3-8b58-62d710a8e52b",
+   "name": "Rifle",
+   "score": null
+  }
+ },
+ {
   "id": "0c7de5da-ca30-4001-8b21-fa6dd58b0012",
   "date": "2027-03-19",
   "state": "pregame",
@@ -3546,6 +3726,24 @@
   }
  },
  {
+  "id": "e632f1b3-82ef-4e91-9e2e-6c6e153c82d9",
+  "date": "2027-03-19",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/eaton-fightin-reds-vs-falcon/3-19-2027/?c=e632f1b3-82ef-4e91-9e2e-6c6e153c82d9",
+  "interstate": false,
+  "away": {
+   "sid": "a7dc1163-695f-4a68-8049-ef8bd630c21b",
+   "name": "Eaton",
+   "score": null
+  },
+  "home": {
+   "sid": "c74faed9-428d-42ef-ba10-5b1586e37620",
+   "name": "Falcon",
+   "score": null
+  }
+ },
+ {
   "id": "f7f88d71-758e-48ff-b103-ac088684a859",
   "date": "2027-03-19",
   "state": "pregame",
@@ -3560,6 +3758,42 @@
   "home": {
    "sid": "9de9e915-42f9-47f7-a4a9-4a0cab5adafe",
    "name": "Las Animas",
+   "score": null
+  }
+ },
+ {
+  "id": "fca202ee-03d2-432d-b707-ff9b3a696d0d",
+  "date": "2027-03-19",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/falcon-vs-montezuma-cortez/3-19-2027/?c=fca202ee-03d2-432d-b707-ff9b3a696d0d",
+  "interstate": false,
+  "away": {
+   "sid": "8a4fe083-6c84-4f51-b382-1162867f2ce8",
+   "name": "Montezuma-Cortez",
+   "score": null
+  },
+  "home": {
+   "sid": "c74faed9-428d-42ef-ba10-5b1586e37620",
+   "name": "Falcon",
+   "score": null
+  }
+ },
+ {
+  "id": "046b425b-72a0-4689-9a74-1151cedeb758",
+  "date": "2027-03-20",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/alamosa-vs-lamar/3-20-2027/?c=046b425b-72a0-4689-9a74-1151cedeb758",
+  "interstate": false,
+  "away": {
+   "sid": "01162227-0e33-4963-83d9-5aa35b83e37e",
+   "name": "Alamosa",
+   "score": null
+  },
+  "home": {
+   "sid": "b7eca574-0466-4db9-9ecd-424a2ce9fa6a",
+   "name": "Lamar",
    "score": null
   }
  },
@@ -3596,6 +3830,24 @@
   "home": {
    "sid": "821b5e42-b848-4d97-a193-ca8eea4873c0",
    "name": "Delta",
+   "score": null
+  }
+ },
+ {
+  "id": "21052282-cb18-406d-bd03-b8031cec261b",
+  "date": "2027-03-20",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/brush-vs-la-junta/3-20-2027/?c=21052282-cb18-406d-bd03-b8031cec261b",
+  "interstate": false,
+  "away": {
+   "sid": "ff305552-aa76-46d0-b745-77bd214d5326",
+   "name": "Brush",
+   "score": null
+  },
+  "home": {
+   "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
+   "name": "La Junta",
    "score": null
   }
  },
@@ -3708,6 +3960,24 @@
   }
  },
  {
+  "id": "7af2869b-7eda-44f6-90bf-b9134aea93ea",
+  "date": "2027-03-20",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/alamosa-vs-brush/3-20-2027/?c=7af2869b-7eda-44f6-90bf-b9134aea93ea",
+  "interstate": false,
+  "away": {
+   "sid": "ff305552-aa76-46d0-b745-77bd214d5326",
+   "name": "Brush",
+   "score": null
+  },
+  "home": {
+   "sid": "01162227-0e33-4963-83d9-5aa35b83e37e",
+   "name": "Alamosa",
+   "score": null
+  }
+ },
+ {
   "id": "90cb43af-48d5-4ecc-a126-08a888b3d4d7",
   "date": "2027-03-20",
   "state": "pregame",
@@ -3816,6 +4086,42 @@
   }
  },
  {
+  "id": "c3058694-fb06-4d85-8308-c032a563cac8",
+  "date": "2027-03-20",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/brush-vs-lamar/3-20-2027/?c=c3058694-fb06-4d85-8308-c032a563cac8",
+  "interstate": false,
+  "away": {
+   "sid": "ff305552-aa76-46d0-b745-77bd214d5326",
+   "name": "Brush",
+   "score": null
+  },
+  "home": {
+   "sid": "b7eca574-0466-4db9-9ecd-424a2ce9fa6a",
+   "name": "Lamar",
+   "score": null
+  }
+ },
+ {
+  "id": "ccda5c21-1ea0-4a31-8e4c-befb611f2736",
+  "date": "2027-03-20",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/alamosa-vs-la-junta/3-20-2027/?c=ccda5c21-1ea0-4a31-8e4c-befb611f2736",
+  "interstate": false,
+  "away": {
+   "sid": "01162227-0e33-4963-83d9-5aa35b83e37e",
+   "name": "Alamosa",
+   "score": null
+  },
+  "home": {
+   "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
+   "name": "La Junta",
+   "score": null
+  }
+ },
+ {
   "id": "d07cbfae-633e-433a-97e9-83423b92c1ec",
   "date": "2027-03-20",
   "state": "pregame",
@@ -3902,6 +4208,24 @@
   "home": {
    "sid": "082a8433-9bb4-44f0-aebc-2405d777946b",
    "name": "Kiowa",
+   "score": null
+  }
+ },
+ {
+  "id": "f0064466-e2db-4b22-8313-7b190e10ad16",
+  "date": "2027-03-20",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/evergreen-vs-summit-frisco/3-20-2027/?c=f0064466-e2db-4b22-8313-7b190e10ad16",
+  "interstate": false,
+  "away": {
+   "sid": "c4edbc57-72b5-4266-9bd2-2ddacadaab2a",
+   "name": "Summit",
+   "score": null
+  },
+  "home": {
+   "sid": "fe7111c3-ab5c-4268-bfc1-954645f6979a",
+   "name": "Evergreen",
    "score": null
   }
  },
@@ -4046,6 +4370,42 @@
   "home": {
    "sid": "e9a1a770-a960-4dc8-a602-30a6844b9e19",
    "name": "Arvada West",
+   "score": null
+  }
+ },
+ {
+  "id": "1c901cf4-3a3c-43af-90c6-33daeebab251",
+  "date": "2027-03-23",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/summit-frisco-vs-westminster/3-23-2027/?c=1c901cf4-3a3c-43af-90c6-33daeebab251",
+  "interstate": false,
+  "away": {
+   "sid": "c4edbc57-72b5-4266-9bd2-2ddacadaab2a",
+   "name": "Summit",
+   "score": null
+  },
+  "home": {
+   "sid": "65e08729-f100-4847-9ac1-57bef8eaea0a",
+   "name": "Westminster",
+   "score": null
+  }
+ },
+ {
+  "id": "1d674e6c-2129-4feb-87ba-3a3ad8d7d339",
+  "date": "2027-03-23",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/central-warriors-grand-junction-vs-summit-frisco/3-23-2027/?c=1d674e6c-2129-4feb-87ba-3a3ad8d7d339",
+  "interstate": false,
+  "away": {
+   "sid": "c4edbc57-72b5-4266-9bd2-2ddacadaab2a",
+   "name": "Summit",
+   "score": null
+  },
+  "home": {
+   "sid": "43f3ab55-3671-4600-a263-d4a7a399837e",
+   "name": "Grand Junction Central",
    "score": null
   }
  },
@@ -4248,6 +4608,24 @@
   }
  },
  {
+  "id": "92aca596-96e2-4627-a4ae-aea90d043b9d",
+  "date": "2027-03-23",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/central-warriors-grand-junction-vs-westminster/3-23-2027/?c=92aca596-96e2-4627-a4ae-aea90d043b9d",
+  "interstate": false,
+  "away": {
+   "sid": "65e08729-f100-4847-9ac1-57bef8eaea0a",
+   "name": "Westminster",
+   "score": null
+  },
+  "home": {
+   "sid": "43f3ab55-3671-4600-a263-d4a7a399837e",
+   "name": "Grand Junction Central",
+   "score": null
+  }
+ },
+ {
   "id": "a288b936-dfb1-4e8c-a90c-b4bede442e53",
   "date": "2027-03-23",
   "state": "pregame",
@@ -4266,6 +4644,24 @@
   }
  },
  {
+  "id": "a85da11b-efe8-4003-8b03-abb74053d8ce",
+  "date": "2027-03-23",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/gateway-aurora-vs-regis-groff-denver/3-23-2027/?c=a85da11b-efe8-4003-8b03-abb74053d8ce",
+  "interstate": false,
+  "away": {
+   "sid": "8e944855-07c8-41bf-96b0-e836232e3f21",
+   "name": "Regis Groff",
+   "score": null
+  },
+  "home": {
+   "sid": "a3b2f8b9-72f5-4ec1-a036-ca1d00f4f71f",
+   "name": "Gateway",
+   "score": null
+  }
+ },
+ {
   "id": "b0be56c9-fc9b-4e11-a6c3-06ddcd4df0c6",
   "date": "2027-03-23",
   "state": "pregame",
@@ -4280,6 +4676,24 @@
   "home": {
    "sid": "a7da089f-993f-4fe0-876a-1d2e4d4d139b",
    "name": "Highlands Ranch",
+   "score": null
+  }
+ },
+ {
+  "id": "b8b056cf-601d-41fc-9134-0834f1f06b5c",
+  "date": "2027-03-23",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/grand-valley-parachute-vs-north-fork-hotchkiss/3-23-2027/?c=b8b056cf-601d-41fc-9134-0834f1f06b5c",
+  "interstate": false,
+  "away": {
+   "sid": "dad61692-28b6-4d09-b34b-47b658d7befb",
+   "name": "North Fork",
+   "score": null
+  },
+  "home": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
    "score": null
   }
  },
@@ -4914,6 +5328,24 @@
   }
  },
  {
+  "id": "c6bdb90a-b347-4dec-9b53-50b2436ac16a",
+  "date": "2027-03-25",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/kennedy-denver-vs-lincoln-denver/3-25-2027/?c=c6bdb90a-b347-4dec-9b53-50b2436ac16a",
+  "interstate": false,
+  "away": {
+   "sid": "b8645bc1-d4d9-46d3-bffc-83efa91ecbd4",
+   "name": "Kennedy",
+   "score": null
+  },
+  "home": {
+   "sid": "b5745ee8-624e-4b58-b3b2-364457663e1e",
+   "name": "Lincoln",
+   "score": null
+  }
+ },
+ {
   "id": "f46e484a-3b7c-4ff3-bfb8-69b14cf9fa71",
   "date": "2027-03-25",
   "state": "pregame",
@@ -5130,6 +5562,24 @@
   }
  },
  {
+  "id": "d13ab36f-e54d-4acc-b133-43cb8e3cdb03",
+  "date": "2027-03-26",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/calhan-vs-ellicott-calhan/3-26-2027/?c=d13ab36f-e54d-4acc-b133-43cb8e3cdb03",
+  "interstate": false,
+  "away": {
+   "sid": "29a6c238-5d46-43fa-9041-4077aa73af4a",
+   "name": "Ellicott",
+   "score": null
+  },
+  "home": {
+   "sid": "a9fc7c55-1200-4b8d-a37f-d3f79533e7b6",
+   "name": "Calhan",
+   "score": null
+  }
+ },
+ {
   "id": "016f6bdd-5811-4a93-a436-166dca95a102",
   "date": "2027-03-27",
   "state": "pregame",
@@ -5180,6 +5630,24 @@
   "home": {
    "sid": "2032d409-e130-4e24-9c6a-0119c963273c",
    "name": "St. Mary's",
+   "score": null
+  }
+ },
+ {
+  "id": "15252886-aa14-4510-8157-711699247e57",
+  "date": "2027-03-27",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/calhan-vs-ellicott-calhan/3-27-2027/?c=15252886-aa14-4510-8157-711699247e57",
+  "interstate": false,
+  "away": {
+   "sid": "29a6c238-5d46-43fa-9041-4077aa73af4a",
+   "name": "Ellicott",
+   "score": null
+  },
+  "home": {
+   "sid": "a9fc7c55-1200-4b8d-a37f-d3f79533e7b6",
+   "name": "Calhan",
    "score": null
   }
  },
@@ -5418,6 +5886,24 @@
   }
  },
  {
+  "id": "9750d867-fc0a-4956-812f-db93c495bab1",
+  "date": "2027-03-27",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/fossil-ridge-fort-collins-vs-grand-junction/3-27-2027/?c=9750d867-fc0a-4956-812f-db93c495bab1",
+  "interstate": false,
+  "away": {
+   "sid": "336a6bcb-8a66-4538-8198-339dfe999261",
+   "name": "Grand Junction",
+   "score": null
+  },
+  "home": {
+   "sid": "e2419c43-4738-442a-8ce7-faaa242be730",
+   "name": "Fossil Ridge",
+   "score": null
+  }
+ },
+ {
   "id": "9f821440-5131-4395-944b-c1886122751b",
   "date": "2027-03-27",
   "state": "pregame",
@@ -5450,6 +5936,24 @@
   "home": {
    "sid": "0cd0a830-fa27-4319-a234-f044e298526e",
    "name": "Akron",
+   "score": null
+  }
+ },
+ {
+  "id": "b26bba77-3564-4730-9d79-6c2440aee263",
+  "date": "2027-03-27",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/grand-valley-parachute-vs-olathe/3-27-2027/?c=b26bba77-3564-4730-9d79-6c2440aee263",
+  "interstate": false,
+  "away": {
+   "sid": "3344a816-da96-4b3e-bbe4-19eb4f0a0477",
+   "name": "Olathe",
+   "score": null
+  },
+  "home": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
    "score": null
   }
  },
@@ -5670,6 +6174,24 @@
   }
  },
  {
+  "id": "106e5fda-5333-4f4e-a0bd-364b8be8264b",
+  "date": "2027-03-30",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/holly-vs-mcclave/3-30-2027/?c=106e5fda-5333-4f4e-a0bd-364b8be8264b",
+  "interstate": false,
+  "away": {
+   "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
+   "name": "McClave",
+   "score": null
+  },
+  "home": {
+   "sid": "402e30c8-eb1c-483f-a852-e87a55d4175f",
+   "name": "Holly",
+   "score": null
+  }
+ },
+ {
   "id": "1230ce41-f624-4b98-89f8-26f9e74c90f0",
   "date": "2027-03-30",
   "state": "pregame",
@@ -5850,6 +6372,24 @@
   }
  },
  {
+  "id": "5e1f1ef5-50a5-453f-8e2c-5ff2793847c1",
+  "date": "2027-03-30",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/kent-denver-englewood-vs-peak-to-peak-lafayette/3-30-2027/?c=5e1f1ef5-50a5-453f-8e2c-5ff2793847c1",
+  "interstate": false,
+  "away": {
+   "sid": "dc75169e-8bdf-440f-9401-b16f51719e21",
+   "name": "Peak to Peak",
+   "score": null
+  },
+  "home": {
+   "sid": "aaa035d1-2aca-477c-8b67-2bf63aa1307c",
+   "name": "Kent Denver",
+   "score": null
+  }
+ },
+ {
   "id": "60d2e874-d4c9-4b2d-ab63-4b1a9727f3b8",
   "date": "2027-03-30",
   "state": "pregame",
@@ -5891,6 +6431,24 @@
   "state": "pregame",
   "details": "3:30p",
   "url": "https://www.maxpreps.com/co/baseball/game/northridge-greeley-vs-standley-lake-westminster/3-30-2027/?c=6b1249cd-6eb8-4e41-a7fb-2d2a5d655b39",
+  "interstate": false,
+  "away": {
+   "sid": "d5c99992-c3b6-4e47-bf39-5d671f822a8f",
+   "name": "Standley Lake",
+   "score": null
+  },
+  "home": {
+   "sid": "121b539c-2bfb-4f56-8037-a9676862edf6",
+   "name": "Northridge",
+   "score": null
+  }
+ },
+ {
+  "id": "6b657e2d-ce2b-457e-9302-0666d2428036",
+  "date": "2027-03-30",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/northridge-greeley-vs-standley-lake-westminster/3-30-2027/?c=6b657e2d-ce2b-457e-9302-0666d2428036",
   "interstate": false,
   "away": {
    "sid": "d5c99992-c3b6-4e47-bf39-5d671f822a8f",
@@ -6660,6 +7218,24 @@
   }
  },
  {
+  "id": "549821d2-679b-4dac-a7f0-8d31842ca506",
+  "date": "2027-04-01",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/conifer-vs-evergreen/4-1-2027/?c=549821d2-679b-4dac-a7f0-8d31842ca506",
+  "interstate": false,
+  "away": {
+   "sid": "fe7111c3-ab5c-4268-bfc1-954645f6979a",
+   "name": "Evergreen",
+   "score": null
+  },
+  "home": {
+   "sid": "96068b35-992b-45d1-920e-7d8ae6136466",
+   "name": "Conifer",
+   "score": null
+  }
+ },
+ {
   "id": "5666c2ce-d609-4873-9986-84cb7d51007b",
   "date": "2027-04-01",
   "state": "pregame",
@@ -7002,6 +7578,24 @@
   }
  },
  {
+  "id": "12982a63-0996-435a-a208-fb78c6fc4834",
+  "date": "2027-04-02",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/mcclave-vs-wiley/4-2-2027/?c=12982a63-0996-435a-a208-fb78c6fc4834",
+  "interstate": false,
+  "away": {
+   "sid": "687c9cec-c338-448c-8f07-96901152d592",
+   "name": "Wiley",
+   "score": null
+  },
+  "home": {
+   "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
+   "name": "McClave",
+   "score": null
+  }
+ },
+ {
   "id": "21352cd4-25b3-4087-a438-a5725e7864c5",
   "date": "2027-04-02",
   "state": "pregame",
@@ -7052,6 +7646,24 @@
   "home": {
    "sid": "39d045c4-e9d3-4481-9dcb-de5bf3e30eb1",
    "name": "Colorado Academy",
+   "score": null
+  }
+ },
+ {
+  "id": "40c7891b-f6ef-4c3b-aa2c-e42ff323144d",
+  "date": "2027-04-02",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/heritage-littleton-vs-lakewood/4-2-2027/?c=40c7891b-f6ef-4c3b-aa2c-e42ff323144d",
+  "interstate": false,
+  "away": {
+   "sid": "16b78082-e049-4de1-a3dd-1c7ccf08f683",
+   "name": "Heritage",
+   "score": null
+  },
+  "home": {
+   "sid": "2a6a942e-1eb4-438a-89f7-959f555cca5c",
+   "name": "Lakewood",
    "score": null
   }
  },
@@ -7214,6 +7826,24 @@
   "home": {
    "sid": "6282d43d-978c-46ba-b608-3336f65e9c2f",
    "name": "Loveland",
+   "score": null
+  }
+ },
+ {
+  "id": "2f12f1b6-24d2-4d23-b5ea-ae4ff8de49ea",
+  "date": "2027-04-03",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/golden-vs-pueblo-county/4-3-2027/?c=2f12f1b6-24d2-4d23-b5ea-ae4ff8de49ea",
+  "interstate": false,
+  "away": {
+   "sid": "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b",
+   "name": "Golden",
+   "score": null
+  },
+  "home": {
+   "sid": "4a52a63c-4370-4a3f-9d6b-d366133e1856",
+   "name": "Pueblo County",
    "score": null
   }
  },
@@ -7434,6 +8064,24 @@
   }
  },
  {
+  "id": "6938965d-8837-4b8d-961b-8d4a48a40509",
+  "date": "2027-04-03",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/fossil-ridge-fort-collins-vs-roosevelt-johnstown/4-3-2027/?c=6938965d-8837-4b8d-961b-8d4a48a40509",
+  "interstate": false,
+  "away": {
+   "sid": "71023e82-34bd-4184-b587-fbebfe64ed2f",
+   "name": "Roosevelt",
+   "score": null
+  },
+  "home": {
+   "sid": "e2419c43-4738-442a-8ce7-faaa242be730",
+   "name": "Fossil Ridge",
+   "score": null
+  }
+ },
+ {
   "id": "6b5214fb-6e38-476e-a56d-0a6b47fd0aa6",
   "date": "2027-04-03",
   "state": "pregame",
@@ -7596,6 +8244,24 @@
   }
  },
  {
+  "id": "958ad727-397b-432b-a8b2-22ab0dabadfe",
+  "date": "2027-04-03",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/air-academy-us-air-force-academy-vs-doherty-colorado-springs/4-3-2027/?c=958ad727-397b-432b-a8b2-22ab0dabadfe",
+  "interstate": false,
+  "away": {
+   "sid": "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d",
+   "name": "Air Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "467c56fe-e9ac-4214-90c1-ac4d55460cd0",
+   "name": "Doherty",
+   "score": null
+  }
+ },
+ {
   "id": "9817e514-f7b6-46c3-aceb-5ab762e14170",
   "date": "2027-04-03",
   "state": "pregame",
@@ -7650,6 +8316,24 @@
   }
  },
  {
+  "id": "be7d3670-5ba4-48ad-8c05-5dfa74a1f8a6",
+  "date": "2027-04-03",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/golden-vs-pueblo-east/4-3-2027/?c=be7d3670-5ba4-48ad-8c05-5dfa74a1f8a6",
+  "interstate": false,
+  "away": {
+   "sid": "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b",
+   "name": "Golden",
+   "score": null
+  },
+  "home": {
+   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+   "name": "Pueblo East",
+   "score": null
+  }
+ },
+ {
   "id": "c47653f9-0b68-4649-a505-a6815124dc86",
   "date": "2027-04-03",
   "state": "pregame",
@@ -7664,6 +8348,24 @@
   "home": {
    "sid": "64e2299c-9afb-442d-a9b6-89c968861d16",
    "name": "Horizon",
+   "score": null
+  }
+ },
+ {
+  "id": "c5a15a7b-f353-48fe-9605-c62f29057246",
+  "date": "2027-04-03",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/poudre-fort-collins-vs-standley-lake-westminster/4-3-2027/?c=c5a15a7b-f353-48fe-9605-c62f29057246",
+  "interstate": false,
+  "away": {
+   "sid": "d5c99992-c3b6-4e47-bf39-5d671f822a8f",
+   "name": "Standley Lake",
+   "score": null
+  },
+  "home": {
+   "sid": "2d4e9019-1354-41c6-a2d9-8d7915d296fd",
+   "name": "Poudre",
    "score": null
   }
  },
@@ -7700,6 +8402,24 @@
   "home": {
    "sid": "129ee3dd-eb92-4ccc-9090-935f79349349",
    "name": "Colorado Springs Christian",
+   "score": null
+  }
+ },
+ {
+  "id": "de0f5642-87fb-4bf3-aff9-52aececcffd0",
+  "date": "2027-04-03",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-central-vs-widefield-colorado-springs/4-3-2027/?c=de0f5642-87fb-4bf3-aff9-52aececcffd0",
+  "interstate": false,
+  "away": {
+   "sid": "245d027e-07fe-4178-833f-3ab565503d12",
+   "name": "Pueblo Central",
+   "score": null
+  },
+  "home": {
+   "sid": "3f60fea5-5fc2-4de7-bd2f-6c1132e1518d",
+   "name": "Widefield",
    "score": null
   }
  },
@@ -8118,6 +8838,24 @@
   }
  },
  {
+  "id": "3079f5e6-0a88-40b2-8223-27e98c874c9b",
+  "date": "2027-04-06",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-central-vs-pueblo-east/4-6-2027/?c=3079f5e6-0a88-40b2-8223-27e98c874c9b",
+  "interstate": false,
+  "away": {
+   "sid": "245d027e-07fe-4178-833f-3ab565503d12",
+   "name": "Pueblo Central",
+   "score": null
+  },
+  "home": {
+   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+   "name": "Pueblo East",
+   "score": null
+  }
+ },
+ {
   "id": "3114b727-5aeb-4a40-8824-78b2db66191e",
   "date": "2027-04-06",
   "state": "pregame",
@@ -8334,6 +9072,24 @@
   }
  },
  {
+  "id": "4dd4147d-6abb-43c8-9d02-7fa11e69e4af",
+  "date": "2027-04-06",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/cedaredge-vs-grand-valley-parachute/4-6-2027/?c=4dd4147d-6abb-43c8-9d02-7fa11e69e4af",
+  "interstate": false,
+  "away": {
+   "sid": "1c92b4b4-e4f6-4eb4-94f6-f81008af4f9e",
+   "name": "Cedaredge",
+   "score": null
+  },
+  "home": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
+   "score": null
+  }
+ },
+ {
   "id": "572e5686-ea41-4484-9a99-03c6f379586a",
   "date": "2027-04-06",
   "state": "pregame",
@@ -8384,6 +9140,24 @@
   "home": {
    "sid": "c5e7c30d-ed08-4786-91b7-86fbf05ff98c",
    "name": "Thomas Jefferson",
+   "score": null
+  }
+ },
+ {
+  "id": "6a688d2a-79a5-4a7b-b7f2-516637ef332d",
+  "date": "2027-04-06",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/resurrection-christian-loveland-vs-university-greeley/4-6-2027/?c=6a688d2a-79a5-4a7b-b7f2-516637ef332d",
+  "interstate": false,
+  "away": {
+   "sid": "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",
+   "name": "University",
+   "score": null
+  },
+  "home": {
+   "sid": "b3232d85-f465-460f-b28e-ebfd555a013b",
+   "name": "Resurrection Christian",
    "score": null
   }
  },
@@ -8856,6 +9630,24 @@
   }
  },
  {
+  "id": "f91380d4-b745-47b9-a631-4576a98f95cf",
+  "date": "2027-04-06",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/fossil-ridge-fort-collins-vs-horizon-thornton/4-6-2027/?c=f91380d4-b745-47b9-a631-4576a98f95cf",
+  "interstate": false,
+  "away": {
+   "sid": "64e2299c-9afb-442d-a9b6-89c968861d16",
+   "name": "Horizon",
+   "score": null
+  },
+  "home": {
+   "sid": "e2419c43-4738-442a-8ce7-faaa242be730",
+   "name": "Fossil Ridge",
+   "score": null
+  }
+ },
+ {
   "id": "f9984ea3-8527-47ac-9675-31d5f3d14100",
   "date": "2027-04-06",
   "state": "pregame",
@@ -9032,6 +9824,24 @@
   "home": {
    "sid": "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed",
    "name": "Denver West",
+   "score": null
+  }
+ },
+ {
+  "id": "1c3278f7-0ca2-4a26-a028-60a424609b1a",
+  "date": "2027-04-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/de-beque-vs-grand-valley-parachute/4-8-2027/?c=1c3278f7-0ca2-4a26-a028-60a424609b1a",
+  "interstate": false,
+  "away": {
+   "sid": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
+   "name": "De Beque",
+   "score": null
+  },
+  "home": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
    "score": null
   }
  },
@@ -9266,6 +10076,24 @@
   "home": {
    "sid": "68c1b979-4b85-4953-80e8-6fdfa82d7908",
    "name": "Centaurus",
+   "score": null
+  }
+ },
+ {
+  "id": "828c141b-5713-4b9a-b868-a97d14402517",
+  "date": "2027-04-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/peak-to-peak-lafayette-vs-the-academy-westminster/4-8-2027/?c=828c141b-5713-4b9a-b868-a97d14402517",
+  "interstate": false,
+  "away": {
+   "sid": "dc75169e-8bdf-440f-9401-b16f51719e21",
+   "name": "Peak to Peak",
+   "score": null
+  },
+  "home": {
+   "sid": "ab7b3032-0711-446b-9e98-61879e397f86",
+   "name": "The Academy",
    "score": null
   }
  },
@@ -9572,6 +10400,24 @@
   "home": {
    "sid": "fd710ff8-2aa5-458a-bddd-26d93a12fcd6",
    "name": "Byers",
+   "score": null
+  }
+ },
+ {
+  "id": "fded40ae-f8cc-42f4-aec0-09e4b3145295",
+  "date": "2027-04-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/canon-city-vs-pueblo-east/4-8-2027/?c=fded40ae-f8cc-42f4-aec0-09e4b3145295",
+  "interstate": false,
+  "away": {
+   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+   "name": "Pueblo East",
+   "score": null
+  },
+  "home": {
+   "sid": "0426e15b-6cbb-4fdd-a847-2ce6d75e232a",
+   "name": "Canon City",
    "score": null
   }
  },
@@ -10260,6 +11106,24 @@
   }
  },
  {
+  "id": "5c293880-e4e0-4155-ae05-34dcadc0efd6",
+  "date": "2027-04-10",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-central-vs-pueblo-county/4-10-2027/?c=5c293880-e4e0-4155-ae05-34dcadc0efd6",
+  "interstate": false,
+  "away": {
+   "sid": "4a52a63c-4370-4a3f-9d6b-d366133e1856",
+   "name": "Pueblo County",
+   "score": null
+  },
+  "home": {
+   "sid": "245d027e-07fe-4178-833f-3ab565503d12",
+   "name": "Pueblo Central",
+   "score": null
+  }
+ },
+ {
   "id": "5e1df85e-c191-41a2-bd80-ebc49d21929a",
   "date": "2027-04-10",
   "state": "pregame",
@@ -10364,6 +11228,24 @@
   "home": {
    "sid": "01162227-0e33-4963-83d9-5aa35b83e37e",
    "name": "Alamosa",
+   "score": null
+  }
+ },
+ {
+  "id": "785a6a0a-8ac3-4855-abd8-4cd2fcccc7c3",
+  "date": "2027-04-10",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/evergreen-vs-highlands-ranch/4-10-2027/?c=785a6a0a-8ac3-4855-abd8-4cd2fcccc7c3",
+  "interstate": false,
+  "away": {
+   "sid": "fe7111c3-ab5c-4268-bfc1-954645f6979a",
+   "name": "Evergreen",
+   "score": null
+  },
+  "home": {
+   "sid": "a7da089f-993f-4fe0-876a-1d2e4d4d139b",
+   "name": "Highlands Ranch",
    "score": null
   }
  },
@@ -10854,6 +11736,24 @@
   }
  },
  {
+  "id": "8cadcdfc-d4e6-4c62-8b90-c21125019276",
+  "date": "2027-04-12",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/fort-morgan-vs-resurrection-christian-loveland/4-12-2027/?c=8cadcdfc-d4e6-4c62-8b90-c21125019276",
+  "interstate": false,
+  "away": {
+   "sid": "9edce627-8361-4768-9a95-62a04a6aa819",
+   "name": "Fort Morgan",
+   "score": null
+  },
+  "home": {
+   "sid": "b3232d85-f465-460f-b28e-ebfd555a013b",
+   "name": "Resurrection Christian",
+   "score": null
+  }
+ },
+ {
   "id": "94da0297-ee8a-4877-8cb5-3ed3345d5f61",
   "date": "2027-04-12",
   "state": "pregame",
@@ -11142,6 +12042,24 @@
   }
  },
  {
+  "id": "5345e97f-1f7a-4d51-b664-e3cc0fcf6d9b",
+  "date": "2027-04-13",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-centennial-vs-pueblo-east/4-13-2027/?c=5345e97f-1f7a-4d51-b664-e3cc0fcf6d9b",
+  "interstate": false,
+  "away": {
+   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+   "name": "Pueblo East",
+   "score": null
+  },
+  "home": {
+   "sid": "9cbf4e97-16ec-4381-a0a9-e78cb8bb8b53",
+   "name": "Pueblo Centennial",
+   "score": null
+  }
+ },
+ {
   "id": "574efc5d-7a42-4ced-9c22-94c7ec36275a",
   "date": "2027-04-13",
   "state": "pregame",
@@ -11228,6 +12146,24 @@
   "home": {
    "sid": "cb82cd23-cad0-4354-889a-300a7f07d0ec",
    "name": "Fowler",
+   "score": null
+  }
+ },
+ {
+  "id": "683478aa-e2d4-478e-bb68-fd0651f2faeb",
+  "date": "2027-04-13",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/grand-valley-parachute-vs-meeker/4-13-2027/?c=683478aa-e2d4-478e-bb68-fd0651f2faeb",
+  "interstate": false,
+  "away": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
+   "score": null
+  },
+  "home": {
+   "sid": "83767669-6918-4f7a-ab97-5b33f8fa30bd",
+   "name": "Meeker",
    "score": null
   }
  },
@@ -11358,6 +12294,24 @@
   }
  },
  {
+  "id": "87f4f1ff-e730-4288-8998-be5cd8f34992",
+  "date": "2027-04-13",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-central-vs-sierra-colorado-springs/4-13-2027/?c=87f4f1ff-e730-4288-8998-be5cd8f34992",
+  "interstate": false,
+  "away": {
+   "sid": "245d027e-07fe-4178-833f-3ab565503d12",
+   "name": "Pueblo Central",
+   "score": null
+  },
+  "home": {
+   "sid": "bf13b20b-c4ce-44e0-b0e9-3167c62fe62f",
+   "name": "Sierra",
+   "score": null
+  }
+ },
+ {
   "id": "89e518c2-8302-4bb3-beca-8767c7bec600",
   "date": "2027-04-13",
   "state": "pregame",
@@ -11372,6 +12326,24 @@
   "home": {
    "sid": "37703556-8ce1-4ad9-838c-30227d9bb15c",
    "name": "Skyline",
+   "score": null
+  }
+ },
+ {
+  "id": "9269a369-28de-449a-aaed-11bd9ebfd336",
+  "date": "2027-04-13",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/northridge-greeley-vs-poudre-fort-collins/4-13-2027/?c=9269a369-28de-449a-aaed-11bd9ebfd336",
+  "interstate": false,
+  "away": {
+   "sid": "121b539c-2bfb-4f56-8037-a9676862edf6",
+   "name": "Northridge",
+   "score": null
+  },
+  "home": {
+   "sid": "2d4e9019-1354-41c6-a2d9-8d7915d296fd",
+   "name": "Poudre",
    "score": null
   }
  },
@@ -11696,6 +12668,24 @@
   "home": {
    "sid": "5fce7c6a-0528-4e37-a8d8-f94b4e2ec5ff",
    "name": "Boulder",
+   "score": null
+  }
+ },
+ {
+  "id": "f19e1169-ff87-43fe-b542-b15b7ab88fa2",
+  "date": "2027-04-13",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/lutheran-parker-vs-palmer-ridge-monument/4-13-2027/?c=f19e1169-ff87-43fe-b542-b15b7ab88fa2",
+  "interstate": false,
+  "away": {
+   "sid": "240db584-e76c-4398-85bd-6b3301ce194e",
+   "name": "Lutheran",
+   "score": null
+  },
+  "home": {
+   "sid": "8f8afde7-94d8-44ce-a881-323561a5fd32",
+   "name": "Palmer Ridge",
    "score": null
   }
  },
@@ -12636,6 +13626,24 @@
   }
  },
  {
+  "id": "d5222d4b-d20f-47ac-9ea7-95c638b47a19",
+  "date": "2027-04-15",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/grand-valley-parachute-vs-olathe/4-15-2027/?c=d5222d4b-d20f-47ac-9ea7-95c638b47a19",
+  "interstate": false,
+  "away": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
+   "score": null
+  },
+  "home": {
+   "sid": "3344a816-da96-4b3e-bbe4-19eb4f0a0477",
+   "name": "Olathe",
+   "score": null
+  }
+ },
+ {
   "id": "d55f445b-edab-43a7-8e1f-7c145920ff75",
   "date": "2027-04-15",
   "state": "pregame",
@@ -12686,6 +13694,42 @@
   "home": {
    "sid": "1cb1e706-200c-4948-a602-63167254ebe4",
    "name": "Hoehne",
+   "score": null
+  }
+ },
+ {
+  "id": "f27c3b45-16f5-49f0-9470-8076686d5e48",
+  "date": "2027-04-15",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/erie-vs-fossil-ridge-fort-collins/4-15-2027/?c=f27c3b45-16f5-49f0-9470-8076686d5e48",
+  "interstate": false,
+  "away": {
+   "sid": "5d00dc90-6f67-49ba-8387-18796f500fa8",
+   "name": "Erie",
+   "score": null
+  },
+  "home": {
+   "sid": "e2419c43-4738-442a-8ce7-faaa242be730",
+   "name": "Fossil Ridge",
+   "score": null
+  }
+ },
+ {
+  "id": "f4c6afa8-729f-4302-b0ef-11a1b1668e39",
+  "date": "2027-04-15",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/denver-christian-vs-forge-christian-eagles-arvada/4-15-2027/?c=f4c6afa8-729f-4302-b0ef-11a1b1668e39",
+  "interstate": false,
+  "away": {
+   "sid": "e3e39402-889b-48ae-8d52-8dfe48d07e7c",
+   "name": "Denver Christian",
+   "score": null
+  },
+  "home": {
+   "sid": "d2f9099d-71dc-4d11-a6f9-51ae89924180",
+   "name": "Forge Christian",
    "score": null
   }
  },
@@ -13032,6 +14076,24 @@
   }
  },
  {
+  "id": "c6b925c8-e6c3-45e3-bd09-bcdda6fbc36f",
+  "date": "2027-04-16",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/berthoud-vs-resurrection-christian-loveland/4-16-2027/?c=c6b925c8-e6c3-45e3-bd09-bcdda6fbc36f",
+  "interstate": false,
+  "away": {
+   "sid": "120cb071-7331-47df-bd7f-5b01705dff32",
+   "name": "Berthoud",
+   "score": null
+  },
+  "home": {
+   "sid": "b3232d85-f465-460f-b28e-ebfd555a013b",
+   "name": "Resurrection Christian",
+   "score": null
+  }
+ },
+ {
   "id": "d6545e84-b5a3-476a-90b0-8febfde47464",
   "date": "2027-04-16",
   "state": "pregame",
@@ -13208,6 +14270,24 @@
   "home": {
    "sid": "e698c6fa-4ba4-4dba-840d-fb424be64465",
    "name": "Trinidad",
+   "score": null
+  }
+ },
+ {
+  "id": "1149ce9f-dbaf-483f-bc85-594443cafa09",
+  "date": "2027-04-17",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/grand-junction-vs-roosevelt-johnstown/4-17-2027/?c=1149ce9f-dbaf-483f-bc85-594443cafa09",
+  "interstate": false,
+  "away": {
+   "sid": "336a6bcb-8a66-4538-8198-339dfe999261",
+   "name": "Grand Junction",
+   "score": null
+  },
+  "home": {
+   "sid": "71023e82-34bd-4184-b587-fbebfe64ed2f",
+   "name": "Roosevelt",
    "score": null
   }
  },
@@ -13428,6 +14508,24 @@
   }
  },
  {
+  "id": "5fb09d86-42fb-4002-8749-3e2ebffa23b0",
+  "date": "2027-04-17",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-east-vs-sierra-colorado-springs/4-17-2027/?c=5fb09d86-42fb-4002-8749-3e2ebffa23b0",
+  "interstate": false,
+  "away": {
+   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+   "name": "Pueblo East",
+   "score": null
+  },
+  "home": {
+   "sid": "bf13b20b-c4ce-44e0-b0e9-3167c62fe62f",
+   "name": "Sierra",
+   "score": null
+  }
+ },
+ {
   "id": "61548221-6d9b-4c6a-a06a-a3e4874e3f1b",
   "date": "2027-04-17",
   "state": "pregame",
@@ -13572,6 +14670,24 @@
   }
  },
  {
+  "id": "8c1764bf-30d8-48ed-8ed3-0cce6a676bd7",
+  "date": "2027-04-17",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/custer-county-westcliffe-vs-grand-valley-parachute/4-17-2027/?c=8c1764bf-30d8-48ed-8ed3-0cce6a676bd7",
+  "interstate": false,
+  "away": {
+   "sid": "7ba35fec-9e5b-4e8e-839f-015b1028322b",
+   "name": "Custer County",
+   "score": null
+  },
+  "home": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
+   "score": null
+  }
+ },
+ {
   "id": "91673d9e-bec5-446d-ad4e-6610379cf8a2",
   "date": "2027-04-17",
   "state": "pregame",
@@ -13604,6 +14720,24 @@
   "home": {
    "sid": "e4554552-3a57-43cd-ba07-809c58d05e3f",
    "name": "Crowley County",
+   "score": null
+  }
+ },
+ {
+  "id": "a05a8571-81c4-4802-a26f-d27642aa4746",
+  "date": "2027-04-17",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-central-vs-pueblo-south/4-17-2027/?c=a05a8571-81c4-4802-a26f-d27642aa4746",
+  "interstate": false,
+  "away": {
+   "sid": "245d027e-07fe-4178-833f-3ab565503d12",
+   "name": "Pueblo Central",
+   "score": null
+  },
+  "home": {
+   "sid": "2db357ed-5384-4f2c-8cdc-0c45323859a7",
+   "name": "Pueblo South",
    "score": null
   }
  },
@@ -13770,6 +14904,24 @@
   }
  },
  {
+  "id": "ddf2974f-2afb-4644-936d-afa04005bbde",
+  "date": "2027-04-17",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/resurrection-christian-loveland-vs-timnath/4-17-2027/?c=ddf2974f-2afb-4644-936d-afa04005bbde",
+  "interstate": false,
+  "away": {
+   "sid": "b3232d85-f465-460f-b28e-ebfd555a013b",
+   "name": "Resurrection Christian",
+   "score": null
+  },
+  "home": {
+   "sid": "07cf77d1-0a30-44f3-b2f2-d6b5f13c5055",
+   "name": "Timnath",
+   "score": null
+  }
+ },
+ {
   "id": "e17f1aed-f50a-4292-8eba-76f7ef608bad",
   "date": "2027-04-17",
   "state": "pregame",
@@ -13784,6 +14936,24 @@
   "home": {
    "sid": "263edc98-8d16-4552-b610-75c42db00285",
    "name": "Valley",
+   "score": null
+  }
+ },
+ {
+  "id": "e459766f-775e-4088-a3ca-d5dc7ea1adc1",
+  "date": "2027-04-17",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/custer-county-westcliffe-vs-grand-valley-parachute/4-17-2027/?c=e459766f-775e-4088-a3ca-d5dc7ea1adc1",
+  "interstate": false,
+  "away": {
+   "sid": "7ba35fec-9e5b-4e8e-839f-015b1028322b",
+   "name": "Custer County",
+   "score": null
+  },
+  "home": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
    "score": null
   }
  },
@@ -13838,6 +15008,24 @@
   "home": {
    "sid": "e4554552-3a57-43cd-ba07-809c58d05e3f",
    "name": "Crowley County",
+   "score": null
+  }
+ },
+ {
+  "id": "fdc4d45d-d8bc-454c-8d84-01e7deb54ebe",
+  "date": "2027-04-17",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/discovery-canyon-colorado-springs-vs-doherty-colorado-springs/4-17-2027/?c=fdc4d45d-d8bc-454c-8d84-01e7deb54ebe",
+  "interstate": false,
+  "away": {
+   "sid": "4a9d2b92-2083-424b-8d70-5cc61809f4a6",
+   "name": "Discovery Canyon",
+   "score": null
+  },
+  "home": {
+   "sid": "467c56fe-e9ac-4214-90c1-ac4d55460cd0",
+   "name": "Doherty",
    "score": null
   }
  },
@@ -14094,6 +15282,24 @@
   }
  },
  {
+  "id": "050a4bbb-b213-48f6-8ebd-282df7167fac",
+  "date": "2027-04-20",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/resurrection-christian-loveland-vs-wellington/4-20-2027/?c=050a4bbb-b213-48f6-8ebd-282df7167fac",
+  "interstate": false,
+  "away": {
+   "sid": "b5ad38cf-8474-4595-b301-2e0121ca8cdf",
+   "name": "Wellington",
+   "score": null
+  },
+  "home": {
+   "sid": "b3232d85-f465-460f-b28e-ebfd555a013b",
+   "name": "Resurrection Christian",
+   "score": null
+  }
+ },
+ {
   "id": "0540187c-415e-4818-9165-14535ead8330",
   "date": "2027-04-20",
   "state": "pregame",
@@ -14108,6 +15314,42 @@
   "home": {
    "sid": "43f3ab55-3671-4600-a263-d4a7a399837e",
    "name": "Grand Junction Central",
+   "score": null
+  }
+ },
+ {
+  "id": "146d9200-d627-4d28-a520-fd3688b8e0c3",
+  "date": "2027-04-20",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-county-vs-pueblo-east/4-20-2027/?c=146d9200-d627-4d28-a520-fd3688b8e0c3",
+  "interstate": false,
+  "away": {
+   "sid": "4a52a63c-4370-4a3f-9d6b-d366133e1856",
+   "name": "Pueblo County",
+   "score": null
+  },
+  "home": {
+   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+   "name": "Pueblo East",
+   "score": null
+  }
+ },
+ {
+  "id": "18039f8c-d709-4b44-87f0-7a7dd3b91c92",
+  "date": "2027-04-20",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/mcclave-vs-walsh/4-20-2027/?c=18039f8c-d709-4b44-87f0-7a7dd3b91c92",
+  "interstate": false,
+  "away": {
+   "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
+   "name": "McClave",
+   "score": null
+  },
+  "home": {
+   "sid": "9af00783-fde1-433e-9262-edc853c820f5",
+   "name": "Walsh",
    "score": null
   }
  },
@@ -14400,6 +15642,24 @@
   }
  },
  {
+  "id": "8021ac5f-e16a-4ec1-9634-35ae03993c9f",
+  "date": "2027-04-20",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/mcclave-vs-walsh/4-20-2027/?c=8021ac5f-e16a-4ec1-9634-35ae03993c9f",
+  "interstate": false,
+  "away": {
+   "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
+   "name": "McClave",
+   "score": null
+  },
+  "home": {
+   "sid": "9af00783-fde1-433e-9262-edc853c820f5",
+   "name": "Walsh",
+   "score": null
+  }
+ },
+ {
   "id": "86477469-8835-448d-93ed-2f547826e099",
   "date": "2027-04-20",
   "state": "pregame",
@@ -14432,6 +15692,24 @@
   "home": {
    "sid": "d7836466-a642-4937-9037-fd29d524b2c0",
    "name": "Coronado",
+   "score": null
+  }
+ },
+ {
+  "id": "8fd2a68f-d98a-41db-b8f6-4119998ad7ec",
+  "date": "2027-04-20",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/fairview-boulder-vs-fossil-ridge-fort-collins/4-20-2027/?c=8fd2a68f-d98a-41db-b8f6-4119998ad7ec",
+  "interstate": false,
+  "away": {
+   "sid": "73109268-cd89-43e3-afa9-c0c70d2595ca",
+   "name": "Fairview",
+   "score": null
+  },
+  "home": {
+   "sid": "e2419c43-4738-442a-8ce7-faaa242be730",
+   "name": "Fossil Ridge",
    "score": null
   }
  },
@@ -14486,6 +15764,24 @@
   "home": {
    "sid": "70639266-8986-4730-9981-f4d9fcf54fa0",
    "name": "La Veta",
+   "score": null
+  }
+ },
+ {
+  "id": "a0f13323-0f40-45fe-bac1-7318fa132ade",
+  "date": "2027-04-20",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-centennial-vs-pueblo-central/4-20-2027/?c=a0f13323-0f40-45fe-bac1-7318fa132ade",
+  "interstate": false,
+  "away": {
+   "sid": "9cbf4e97-16ec-4381-a0a9-e78cb8bb8b53",
+   "name": "Pueblo Centennial",
+   "score": null
+  },
+  "home": {
+   "sid": "245d027e-07fe-4178-833f-3ab565503d12",
+   "name": "Pueblo Central",
    "score": null
   }
  },
@@ -14774,6 +16070,24 @@
   "home": {
    "sid": "2ffb2809-94ad-4f52-9425-b918046fbeaf",
    "name": "Skyview",
+   "score": null
+  }
+ },
+ {
+  "id": "f2559242-2483-4bfc-8623-0d233ca57ac8",
+  "date": "2027-04-20",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/grand-valley-parachute-vs-north-fork-hotchkiss/4-20-2027/?c=f2559242-2483-4bfc-8623-0d233ca57ac8",
+  "interstate": false,
+  "away": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
+   "score": null
+  },
+  "home": {
+   "sid": "dad61692-28b6-4d09-b34b-47b658d7befb",
+   "name": "North Fork",
    "score": null
   }
  },
@@ -15480,6 +16794,24 @@
   }
  },
  {
+  "id": "7317db18-a1a1-447a-b577-40b0f216b750",
+  "date": "2027-04-22",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/de-beque-vs-grand-valley-parachute/4-22-2027/?c=7317db18-a1a1-447a-b577-40b0f216b750",
+  "interstate": false,
+  "away": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
+   "score": null
+  },
+  "home": {
+   "sid": "f3b1ae9e-b185-4b4e-8dc0-02143acaab61",
+   "name": "De Beque",
+   "score": null
+  }
+ },
+ {
   "id": "76bd8e48-5430-4246-91bc-dcbffe6a525b",
   "date": "2027-04-22",
   "state": "pregame",
@@ -15732,6 +17064,24 @@
   }
  },
  {
+  "id": "ab4294d4-dd37-4e0b-9ecc-6edfae262efa",
+  "date": "2027-04-22",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/air-academy-us-air-force-academy-vs-lutheran-parker/4-22-2027/?c=ab4294d4-dd37-4e0b-9ecc-6edfae262efa",
+  "interstate": false,
+  "away": {
+   "sid": "240db584-e76c-4398-85bd-6b3301ce194e",
+   "name": "Lutheran",
+   "score": null
+  },
+  "home": {
+   "sid": "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d",
+   "name": "Air Academy",
+   "score": null
+  }
+ },
+ {
   "id": "b4e28caa-1bfe-4f23-8603-9d38fed604fe",
   "date": "2027-04-22",
   "state": "pregame",
@@ -15764,6 +17114,24 @@
   "home": {
    "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
    "name": "Mountain View",
+   "score": null
+  }
+ },
+ {
+  "id": "c1c35639-0dbd-4368-ba3c-b3be5310027e",
+  "date": "2027-04-22",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/manitou-springs-vs-pueblo-east/4-22-2027/?c=c1c35639-0dbd-4368-ba3c-b3be5310027e",
+  "interstate": false,
+  "away": {
+   "sid": "7aa5e0a8-e293-4d9a-b2a6-d1fcf1aac07f",
+   "name": "Manitou Springs",
+   "score": null
+  },
+  "home": {
+   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+   "name": "Pueblo East",
    "score": null
   }
  },
@@ -16430,6 +17798,24 @@
   "home": {
    "sid": "5fce7c6a-0528-4e37-a8d8-f94b4e2ec5ff",
    "name": "Boulder",
+   "score": null
+  }
+ },
+ {
+  "id": "5df36c2b-dde3-4506-8ba4-af5ca1a4b54e",
+  "date": "2027-04-24",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-central-vs-pueblo-east/4-24-2027/?c=5df36c2b-dde3-4506-8ba4-af5ca1a4b54e",
+  "interstate": false,
+  "away": {
+   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+   "name": "Pueblo East",
+   "score": null
+  },
+  "home": {
+   "sid": "245d027e-07fe-4178-833f-3ab565503d12",
+   "name": "Pueblo Central",
    "score": null
   }
  },
@@ -17460,6 +18846,24 @@
   }
  },
  {
+  "id": "75f35dd2-5218-4de4-b13f-53d3bb798816",
+  "date": "2027-04-27",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-central-vs-pueblo-county/4-27-2027/?c=75f35dd2-5218-4de4-b13f-53d3bb798816",
+  "interstate": false,
+  "away": {
+   "sid": "245d027e-07fe-4178-833f-3ab565503d12",
+   "name": "Pueblo Central",
+   "score": null
+  },
+  "home": {
+   "sid": "4a52a63c-4370-4a3f-9d6b-d366133e1856",
+   "name": "Pueblo County",
+   "score": null
+  }
+ },
+ {
   "id": "76092ba6-a0cd-47e5-bb17-de43264f9e26",
   "date": "2027-04-27",
   "state": "pregame",
@@ -17960,6 +19364,24 @@
   "home": {
    "sid": "6282d43d-978c-46ba-b608-3336f65e9c2f",
    "name": "Loveland",
+   "score": null
+  }
+ },
+ {
+  "id": "de2f0c59-ec3e-4fb3-900c-57f2b911ae44",
+  "date": "2027-04-27",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/jefferson-academy-broomfield-vs-peak-to-peak-lafayette/4-27-2027/?c=de2f0c59-ec3e-4fb3-900c-57f2b911ae44",
+  "interstate": false,
+  "away": {
+   "sid": "dc75169e-8bdf-440f-9401-b16f51719e21",
+   "name": "Peak to Peak",
+   "score": null
+  },
+  "home": {
+   "sid": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",
+   "name": "Jefferson Academy",
    "score": null
   }
  },
@@ -18846,6 +20268,24 @@
   }
  },
  {
+  "id": "bfe874d6-b786-4086-899c-766fbae62965",
+  "date": "2027-04-29",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/manual-denver-vs-platte-canyon-bailey/4-29-2027/?c=bfe874d6-b786-4086-899c-766fbae62965",
+  "interstate": false,
+  "away": {
+   "sid": "2b6eca49-8ad2-4455-b995-cd1e6e3a3626",
+   "name": "Platte Canyon",
+   "score": null
+  },
+  "home": {
+   "sid": "4b2d450f-5481-4ec7-9b07-50137f36aa89",
+   "name": "Manual",
+   "score": null
+  }
+ },
+ {
   "id": "c71fcdcf-adc6-4a2a-830b-9d5b92ce08de",
   "date": "2027-04-29",
   "state": "pregame",
@@ -19076,6 +20516,24 @@
   "home": {
    "sid": "db002565-071a-4747-a995-648fb965b837",
    "name": "Palisade",
+   "score": null
+  }
+ },
+ {
+  "id": "5209ad28-b902-45c9-8209-736f69b6b58b",
+  "date": "2027-04-30",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/eaton-fightin-reds-vs-resurrection-christian-loveland/4-30-2027/?c=5209ad28-b902-45c9-8209-736f69b6b58b",
+  "interstate": false,
+  "away": {
+   "sid": "a7dc1163-695f-4a68-8049-ef8bd630c21b",
+   "name": "Eaton",
+   "score": null
+  },
+  "home": {
+   "sid": "b3232d85-f465-460f-b28e-ebfd555a013b",
+   "name": "Resurrection Christian",
    "score": null
   }
  },
@@ -19566,6 +21024,24 @@
   }
  },
  {
+  "id": "4e11e964-0518-41b4-ba2d-f5d8472b0dae",
+  "date": "2027-05-01",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-centennial-vs-pueblo-east/5-1-2027/?c=4e11e964-0518-41b4-ba2d-f5d8472b0dae",
+  "interstate": false,
+  "away": {
+   "sid": "9cbf4e97-16ec-4381-a0a9-e78cb8bb8b53",
+   "name": "Pueblo Centennial",
+   "score": null
+  },
+  "home": {
+   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+   "name": "Pueblo East",
+   "score": null
+  }
+ },
+ {
   "id": "536b3453-5218-47ae-928f-3b0cf0edea6b",
   "date": "2027-05-01",
   "state": "pregame",
@@ -19778,6 +21254,24 @@
   "home": {
    "sid": "abc06c1a-757c-4e63-8271-7f6698536ebd",
    "name": "Windsor",
+   "score": null
+  }
+ },
+ {
+  "id": "969ea2b4-affd-4576-ab49-00334bd09bf9",
+  "date": "2027-05-01",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-central-vs-sierra-colorado-springs/5-1-2027/?c=969ea2b4-affd-4576-ab49-00334bd09bf9",
+  "interstate": false,
+  "away": {
+   "sid": "bf13b20b-c4ce-44e0-b0e9-3167c62fe62f",
+   "name": "Sierra",
+   "score": null
+  },
+  "home": {
+   "sid": "245d027e-07fe-4178-833f-3ab565503d12",
+   "name": "Pueblo Central",
    "score": null
   }
  },
@@ -20322,6 +21816,24 @@
   }
  },
  {
+  "id": "16a1d849-42a8-4bea-8de7-f7120a30bc1d",
+  "date": "2027-05-04",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/fossil-ridge-fort-collins-vs-legacy-broomfield/5-4-2027/?c=16a1d849-42a8-4bea-8de7-f7120a30bc1d",
+  "interstate": false,
+  "away": {
+   "sid": "49540692-4da9-4a2e-8d54-d80628ac50c5",
+   "name": "Legacy",
+   "score": null
+  },
+  "home": {
+   "sid": "e2419c43-4738-442a-8ce7-faaa242be730",
+   "name": "Fossil Ridge",
+   "score": null
+  }
+ },
+ {
   "id": "17a371eb-fff8-4ffa-9af8-d7731cc35742",
   "date": "2027-05-04",
   "state": "pregame",
@@ -20426,6 +21938,24 @@
   "home": {
    "sid": "e9f52206-8619-4d0d-b3a0-fae002eb05a6",
    "name": "George Washington",
+   "score": null
+  }
+ },
+ {
+  "id": "2bdf4380-4c86-43a9-9295-b103739e4c3e",
+  "date": "2027-05-04",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-east-vs-sierra-colorado-springs/5-4-2027/?c=2bdf4380-4c86-43a9-9295-b103739e4c3e",
+  "interstate": false,
+  "away": {
+   "sid": "bf13b20b-c4ce-44e0-b0e9-3167c62fe62f",
+   "name": "Sierra",
+   "score": null
+  },
+  "home": {
+   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+   "name": "Pueblo East",
    "score": null
   }
  },
@@ -20592,6 +22122,24 @@
   }
  },
  {
+  "id": "6016d006-e923-44c9-8d79-dc6ac032735d",
+  "date": "2027-05-04",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-central-vs-pueblo-south/5-4-2027/?c=6016d006-e923-44c9-8d79-dc6ac032735d",
+  "interstate": false,
+  "away": {
+   "sid": "2db357ed-5384-4f2c-8cdc-0c45323859a7",
+   "name": "Pueblo South",
+   "score": null
+  },
+  "home": {
+   "sid": "245d027e-07fe-4178-833f-3ab565503d12",
+   "name": "Pueblo Central",
+   "score": null
+  }
+ },
+ {
   "id": "6364291a-a56a-42a8-abe5-88bb5641e696",
   "date": "2027-05-04",
   "state": "pregame",
@@ -20732,6 +22280,24 @@
   "home": {
    "sid": "84cca0c4-525c-4db8-bf1f-e1647ab540c2",
    "name": "Valor Christian",
+   "score": null
+  }
+ },
+ {
+  "id": "70d2db71-1f84-434c-9032-696807320d82",
+  "date": "2027-05-04",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/colorado-academy-denver-vs-peak-to-peak-lafayette/5-4-2027/?c=70d2db71-1f84-434c-9032-696807320d82",
+  "interstate": false,
+  "away": {
+   "sid": "dc75169e-8bdf-440f-9401-b16f51719e21",
+   "name": "Peak to Peak",
+   "score": null
+  },
+  "home": {
+   "sid": "39d045c4-e9d3-4481-9dcb-de5bf3e30eb1",
+   "name": "Colorado Academy",
    "score": null
   }
  },
@@ -20894,6 +22460,24 @@
   "home": {
    "sid": "abc06c1a-757c-4e63-8271-7f6698536ebd",
    "name": "Windsor",
+   "score": null
+  }
+ },
+ {
+  "id": "a0f44128-bdf8-4c71-bc73-e8691e2b8ebc",
+  "date": "2027-05-04",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/liberty-common-fort-collins-vs-resurrection-christian-loveland/5-4-2027/?c=a0f44128-bdf8-4c71-bc73-e8691e2b8ebc",
+  "interstate": false,
+  "away": {
+   "sid": "88bd94be-9944-4d01-b5d5-494208d85d7d",
+   "name": "Liberty Common",
+   "score": null
+  },
+  "home": {
+   "sid": "b3232d85-f465-460f-b28e-ebfd555a013b",
+   "name": "Resurrection Christian",
    "score": null
   }
  },
@@ -21132,6 +22716,24 @@
   }
  },
  {
+  "id": "da3c5f9b-bbcf-426c-af97-6c33bb048d14",
+  "date": "2027-05-04",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/grand-valley-parachute-vs-meeker/5-4-2027/?c=da3c5f9b-bbcf-426c-af97-6c33bb048d14",
+  "interstate": false,
+  "away": {
+   "sid": "83767669-6918-4f7a-ab97-5b33f8fa30bd",
+   "name": "Meeker",
+   "score": null
+  },
+  "home": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
+   "score": null
+  }
+ },
+ {
   "id": "e3a9c66e-c037-4138-b136-7553e60a729a",
   "date": "2027-05-04",
   "state": "pregame",
@@ -21146,6 +22748,24 @@
   "home": {
    "sid": "121b539c-2bfb-4f56-8037-a9676862edf6",
    "name": "Northridge",
+   "score": null
+  }
+ },
+ {
+  "id": "e5820408-da62-4ed3-a779-5e2d56642a9e",
+  "date": "2027-05-04",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/lamar-vs-st-marys-colorado-springs/5-4-2027/?c=e5820408-da62-4ed3-a779-5e2d56642a9e",
+  "interstate": false,
+  "away": {
+   "sid": "b7eca574-0466-4db9-9ecd-424a2ce9fa6a",
+   "name": "Lamar",
+   "score": null
+  },
+  "home": {
+   "sid": "2032d409-e130-4e24-9c6a-0119c963273c",
+   "name": "St. Mary's",
    "score": null
   }
  },
@@ -21596,6 +23216,24 @@
   "home": {
    "sid": "fd710ff8-2aa5-458a-bddd-26d93a12fcd6",
    "name": "Byers",
+   "score": null
+  }
+ },
+ {
+  "id": "47e52811-4598-4553-851a-cc7a8a130805",
+  "date": "2027-05-06",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/discovery-canyon-colorado-springs-vs-lutheran-parker/5-6-2027/?c=47e52811-4598-4553-851a-cc7a8a130805",
+  "interstate": false,
+  "away": {
+   "sid": "240db584-e76c-4398-85bd-6b3301ce194e",
+   "name": "Lutheran",
+   "score": null
+  },
+  "home": {
+   "sid": "4a9d2b92-2083-424b-8d70-5cc61809f4a6",
+   "name": "Discovery Canyon",
    "score": null
   }
  },
@@ -22446,6 +24084,24 @@
   }
  },
  {
+  "id": "07025dbe-ede7-4fb9-b8d5-39e987ffa41c",
+  "date": "2027-05-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-county-vs-pueblo-east/5-8-2027/?c=07025dbe-ede7-4fb9-b8d5-39e987ffa41c",
+  "interstate": false,
+  "away": {
+   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+   "name": "Pueblo East",
+   "score": null
+  },
+  "home": {
+   "sid": "4a52a63c-4370-4a3f-9d6b-d366133e1856",
+   "name": "Pueblo County",
+   "score": null
+  }
+ },
+ {
   "id": "0e174f20-3e37-4283-9783-b2038de2f3c7",
   "date": "2027-05-08",
   "state": "pregame",
@@ -22554,6 +24210,24 @@
   }
  },
  {
+  "id": "2dd158b6-cdee-434d-b9e6-4bf30557afd0",
+  "date": "2027-05-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/cedaredge-vs-grand-valley-parachute/5-8-2027/?c=2dd158b6-cdee-434d-b9e6-4bf30557afd0",
+  "interstate": false,
+  "away": {
+   "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
+   "name": "Grand Valley",
+   "score": null
+  },
+  "home": {
+   "sid": "1c92b4b4-e4f6-4eb4-94f6-f81008af4f9e",
+   "name": "Cedaredge",
+   "score": null
+  }
+ },
+ {
   "id": "2e21dcab-1b9a-4618-b2c3-b5ff62648626",
   "date": "2027-05-08",
   "state": "pregame",
@@ -22608,6 +24282,24 @@
   }
  },
  {
+  "id": "4ed616d7-adf5-479d-b2eb-3fa99dc07c5d",
+  "date": "2027-05-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/eagle-valley-gypsum-vs-glenwood-springs/5-8-2027/?c=4ed616d7-adf5-479d-b2eb-3fa99dc07c5d",
+  "interstate": false,
+  "away": {
+   "sid": "7dc3bb19-ddc9-427d-ace5-252b59985941",
+   "name": "Eagle Valley",
+   "score": null
+  },
+  "home": {
+   "sid": "13aa0c40-fd3a-45fa-a360-151ed862a848",
+   "name": "Glenwood Springs",
+   "score": null
+  }
+ },
+ {
   "id": "500c1b23-0b88-411b-a820-402d9f4ab311",
   "date": "2027-05-08",
   "state": "pregame",
@@ -22626,6 +24318,24 @@
   }
  },
  {
+  "id": "5387551b-3304-4dd1-94c9-42609486020d",
+  "date": "2027-05-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/colorado-springs-christian-vs-florence/5-8-2027/?c=5387551b-3304-4dd1-94c9-42609486020d",
+  "interstate": false,
+  "away": {
+   "sid": "129ee3dd-eb92-4ccc-9090-935f79349349",
+   "name": "Colorado Springs Christian",
+   "score": null
+  },
+  "home": {
+   "sid": "9ef4b280-6838-43fa-81ce-ba7a716ed44c",
+   "name": "Florence",
+   "score": null
+  }
+ },
+ {
   "id": "5abd8afa-fc67-4a3c-9603-9dc73b9b07ef",
   "date": "2027-05-08",
   "state": "pregame",
@@ -22640,6 +24350,24 @@
   "home": {
    "sid": "b319bf22-54d9-464c-b756-f622e68000e9",
    "name": "Yuma",
+   "score": null
+  }
+ },
+ {
+  "id": "5ba3a315-dc99-4529-a037-2658576bf8ac",
+  "date": "2027-05-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/la-junta-vs-woodland-park/5-8-2027/?c=5ba3a315-dc99-4529-a037-2658576bf8ac",
+  "interstate": false,
+  "away": {
+   "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
+   "name": "La Junta",
+   "score": null
+  },
+  "home": {
+   "sid": "84b7ac80-c0d0-46e8-85a3-8e8b12fcf13f",
+   "name": "Woodland Park",
    "score": null
   }
  },
@@ -22914,6 +24642,42 @@
   }
  },
  {
+  "id": "cd09ada1-f876-45f6-8ddf-6f5452f7e035",
+  "date": "2027-05-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/eagle-valley-gypsum-vs-glenwood-springs/5-8-2027/?c=cd09ada1-f876-45f6-8ddf-6f5452f7e035",
+  "interstate": false,
+  "away": {
+   "sid": "7dc3bb19-ddc9-427d-ace5-252b59985941",
+   "name": "Eagle Valley",
+   "score": null
+  },
+  "home": {
+   "sid": "13aa0c40-fd3a-45fa-a360-151ed862a848",
+   "name": "Glenwood Springs",
+   "score": null
+  }
+ },
+ {
+  "id": "d80b42e8-10ce-4dd2-8fd0-ddb5b28e4fda",
+  "date": "2027-05-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/mcclave-vs-stratton/5-8-2027/?c=d80b42e8-10ce-4dd2-8fd0-ddb5b28e4fda",
+  "interstate": false,
+  "away": {
+   "sid": "8c11b87c-d7e2-41da-9d18-dda7d955874b",
+   "name": "Stratton",
+   "score": null
+  },
+  "home": {
+   "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
+   "name": "McClave",
+   "score": null
+  }
+ },
+ {
   "id": "da5fff97-7c13-4bf4-849f-ba7255191e68",
   "date": "2027-05-08",
   "state": "pregame",
@@ -22986,6 +24750,42 @@
   }
  },
  {
+  "id": "eb3b67d7-1ca6-4b09-9778-0ef97ca69007",
+  "date": "2027-05-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/la-junta-vs-woodland-park/5-8-2027/?c=eb3b67d7-1ca6-4b09-9778-0ef97ca69007",
+  "interstate": false,
+  "away": {
+   "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
+   "name": "La Junta",
+   "score": null
+  },
+  "home": {
+   "sid": "84b7ac80-c0d0-46e8-85a3-8e8b12fcf13f",
+   "name": "Woodland Park",
+   "score": null
+  }
+ },
+ {
+  "id": "ec6bd4bf-1774-423d-abc2-e06a821073db",
+  "date": "2027-05-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-centennial-vs-pueblo-central/5-8-2027/?c=ec6bd4bf-1774-423d-abc2-e06a821073db",
+  "interstate": false,
+  "away": {
+   "sid": "245d027e-07fe-4178-833f-3ab565503d12",
+   "name": "Pueblo Central",
+   "score": null
+  },
+  "home": {
+   "sid": "9cbf4e97-16ec-4381-a0a9-e78cb8bb8b53",
+   "name": "Pueblo Centennial",
+   "score": null
+  }
+ },
+ {
   "id": "f269727e-016a-4d4e-8a19-cb1ce4a8c62c",
   "date": "2027-05-08",
   "state": "pregame",
@@ -23018,6 +24818,24 @@
   "home": {
    "sid": "0cd0a830-fa27-4319-a234-f044e298526e",
    "name": "Akron",
+   "score": null
+  }
+ },
+ {
+  "id": "fb5468fb-9d5b-41c2-a6ac-efe05bf4204a",
+  "date": "2027-05-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/mcclave-vs-stratton/5-8-2027/?c=fb5468fb-9d5b-41c2-a6ac-efe05bf4204a",
+  "interstate": false,
+  "away": {
+   "sid": "8c11b87c-d7e2-41da-9d18-dda7d955874b",
+   "name": "Stratton",
+   "score": null
+  },
+  "home": {
+   "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
+   "name": "McClave",
    "score": null
   }
  },
@@ -23814,6 +25632,24 @@
   }
  },
  {
+  "id": "d95e2ef9-ebdb-4b1f-8d7b-dcaecef38404",
+  "date": "2027-05-11",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/forge-christian-eagles-arvada-vs-peak-to-peak-lafayette/5-11-2027/?c=d95e2ef9-ebdb-4b1f-8d7b-dcaecef38404",
+  "interstate": false,
+  "away": {
+   "sid": "dc75169e-8bdf-440f-9401-b16f51719e21",
+   "name": "Peak to Peak",
+   "score": null
+  },
+  "home": {
+   "sid": "d2f9099d-71dc-4d11-a6f9-51ae89924180",
+   "name": "Forge Christian",
+   "score": null
+  }
+ },
+ {
   "id": "dac29e29-df38-4f87-ae6a-600eec4ed0f6",
   "date": "2027-05-11",
   "state": "pregame",
@@ -24080,6 +25916,24 @@
   "home": {
    "sid": "e7b8ecd0-c030-4884-a63a-4fe4ff55b783",
    "name": "Broomfield",
+   "score": null
+  }
+ },
+ {
+  "id": "3488573b-8895-4e8d-b56e-704b7f4b4fe2",
+  "date": "2027-05-13",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/fossil-ridge-fort-collins-vs-rocky-mountain-fort-collins/5-13-2027/?c=3488573b-8895-4e8d-b56e-704b7f4b4fe2",
+  "interstate": false,
+  "away": {
+   "sid": "1f979532-8a7a-4067-ad3b-1470f47eb80f",
+   "name": "Rocky Mountain",
+   "score": null
+  },
+  "home": {
+   "sid": "e2419c43-4738-442a-8ce7-faaa242be730",
+   "name": "Fossil Ridge",
    "score": null
   }
  },
@@ -24768,6 +26622,24 @@
   }
  },
  {
+  "id": "1cc1ee72-fe97-44b1-87c3-a789fe0ad2de",
+  "date": "2027-05-15",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/bennett-vs-lamar/5-15-2027/?c=1cc1ee72-fe97-44b1-87c3-a789fe0ad2de",
+  "interstate": false,
+  "away": {
+   "sid": "b7eca574-0466-4db9-9ecd-424a2ce9fa6a",
+   "name": "Lamar",
+   "score": null
+  },
+  "home": {
+   "sid": "0fbcf7fe-0f63-4a16-adf4-7a31ca35d1da",
+   "name": "Bennett",
+   "score": null
+  }
+ },
+ {
   "id": "27018db8-3e2a-49f7-b205-4ac945a44dea",
   "date": "2027-05-15",
   "state": "pregame",
@@ -24782,6 +26654,24 @@
   "home": {
    "sid": "6282d43d-978c-46ba-b608-3336f65e9c2f",
    "name": "Loveland",
+   "score": null
+  }
+ },
+ {
+  "id": "2bc1bf05-9c8a-4645-addd-93befbcb7be7",
+  "date": "2027-05-15",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/holy-family-broomfield-vs-poudre-fort-collins/5-15-2027/?c=2bc1bf05-9c8a-4645-addd-93befbcb7be7",
+  "interstate": false,
+  "away": {
+   "sid": "fbf54026-b6cc-41c1-ab0d-fb58d237846a",
+   "name": "Holy Family",
+   "score": null
+  },
+  "home": {
+   "sid": "2d4e9019-1354-41c6-a2d9-8d7915d296fd",
+   "name": "Poudre",
    "score": null
   }
  },
@@ -24912,6 +26802,24 @@
   }
  },
  {
+  "id": "9e0aad72-4065-42d1-901e-fee175401250",
+  "date": "2027-05-15",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/la-junta-vs-salida/5-15-2027/?c=9e0aad72-4065-42d1-901e-fee175401250",
+  "interstate": false,
+  "away": {
+   "sid": "df36804f-8506-4b62-92cc-9a758f3359f6",
+   "name": "Salida",
+   "score": null
+  },
+  "home": {
+   "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
+   "name": "La Junta",
+   "score": null
+  }
+ },
+ {
   "id": "a6cd34da-1594-40ce-8498-f5d68e18c2c1",
   "date": "2027-05-15",
   "state": "pregame",
@@ -24962,6 +26870,24 @@
   "home": {
    "sid": "336a6bcb-8a66-4538-8198-339dfe999261",
    "name": "Grand Junction",
+   "score": null
+  }
+ },
+ {
+  "id": "cf1ca112-97a1-4679-954b-e6a6472066a2",
+  "date": "2027-05-15",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/la-junta-vs-salida/5-15-2027/?c=cf1ca112-97a1-4679-954b-e6a6472066a2",
+  "interstate": false,
+  "away": {
+   "sid": "df36804f-8506-4b62-92cc-9a758f3359f6",
+   "name": "Salida",
+   "score": null
+  },
+  "home": {
+   "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
+   "name": "La Junta",
    "score": null
   }
  },
@@ -25268,6 +27194,24 @@
   "home": {
    "sid": "336a6bcb-8a66-4538-8198-339dfe999261",
    "name": "Grand Junction",
+   "score": null
+  }
+ },
+ {
+  "id": "671ce391-bcf8-4c6c-9963-6bd8b00600d7",
+  "date": "2027-06-05",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-east-vs-rye/3-6-2027/?c=671ce391-bcf8-4c6c-9963-6bd8b00600d7",
+  "interstate": false,
+  "away": {
+   "sid": "18edffff-550c-4764-b1fa-7d36cca9bfaf",
+   "name": "Rye",
+   "score": null
+  },
+  "home": {
+   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+   "name": "Pueblo East",
    "score": null
   }
  },

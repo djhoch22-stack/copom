@@ -7,6 +7,13 @@
 "st": "al",
 "season": "last"
 },
+"7425f644-63c3-4f07-9766-b2a1b26fc12a": {
+"rating": 30.61,
+"name": "Spain Park",
+"record": "35-10-0",
+"st": "al",
+"season": "last"
+},
 "493a7c03-17c9-48f1-a8bb-fbb0b9364256": {
 "rating": 25.52,
 "name": "Vestavia Hills",
@@ -14,11 +21,25 @@
 "st": "al",
 "season": "last"
 },
-"7425f644-63c3-4f07-9766-b2a1b26fc12a": {
-"rating": 30.61,
-"name": "Spain Park",
-"record": "35-10-0",
-"st": "al",
+"dcee3e98-3af7-4a1a-8f61-8c5ba7982f1b": {
+"rating": 13.64,
+"name": "Tolleson",
+"record": "14-12-0",
+"st": "az",
+"season": "last"
+},
+"e6db1bc3-d49a-4c73-9bf8-67ad4dcbb916": {
+"rating": 15.72,
+"name": "Sunnyslope",
+"record": "13-14-0",
+"st": "az",
+"season": "last"
+},
+"2ae4a059-2929-4914-96c8-e4bba82e2098": {
+"rating": 15.98,
+"name": "Cactus Shadows",
+"record": "20-7-0",
+"st": "az",
 "season": "last"
 },
 "bf733f50-1346-49aa-989f-0ab2fa06694c": {
@@ -35,31 +56,10 @@
 "st": "az",
 "season": "last"
 },
-"eff821c5-0620-429e-906b-fe640f719294": {
-"rating": 18.77,
-"name": "Chaparral",
-"record": "14-14-0",
-"st": "az",
-"season": "last"
-},
 "c4454f7f-ff83-484b-b4d9-e1067914cb96": {
 "rating": 5.32,
 "name": "Willow Canyon",
 "record": "11-16-0",
-"st": "az",
-"season": "last"
-},
-"736c08de-8f87-4a10-a526-04899584b0f0": {
-"rating": 12.55,
-"name": "Lake Havasu",
-"record": "19-9-0",
-"st": "az",
-"season": "last"
-},
-"2ae4a059-2929-4914-96c8-e4bba82e2098": {
-"rating": 15.98,
-"name": "Cactus Shadows",
-"record": "20-7-0",
 "st": "az",
 "season": "last"
 },
@@ -70,24 +70,24 @@
 "st": "az",
 "season": "last"
 },
+"eff821c5-0620-429e-906b-fe640f719294": {
+"rating": 18.77,
+"name": "Chaparral",
+"record": "14-14-0",
+"st": "az",
+"season": "last"
+},
+"736c08de-8f87-4a10-a526-04899584b0f0": {
+"rating": 12.55,
+"name": "Lake Havasu",
+"record": "19-9-0",
+"st": "az",
+"season": "last"
+},
 "adeb03a3-95a9-4c42-8dfb-d4acbed42a74": {
 "rating": 31.79,
 "name": "Queen Creek",
 "record": "28-5-0",
-"st": "az",
-"season": "last"
-},
-"e6db1bc3-d49a-4c73-9bf8-67ad4dcbb916": {
-"rating": 15.72,
-"name": "Sunnyslope",
-"record": "13-14-0",
-"st": "az",
-"season": "last"
-},
-"dcee3e98-3af7-4a1a-8f61-8c5ba7982f1b": {
-"rating": 13.64,
-"name": "Tolleson",
-"record": "14-12-0",
 "st": "az",
 "season": "last"
 },
@@ -112,13 +112,6 @@
 "st": "co",
 "season": "last"
 },
-"00cd7f8d-e88e-4864-b5b8-59b63eee293e": {
-"rating": -16.37,
-"name": "Goodland",
-"record": "4-15-0",
-"st": "ks",
-"season": "last"
-},
 "dd4d9238-7f7f-46ac-906d-a06b39f0c43e": {
 "rating": 1.24,
 "name": "Colby",
@@ -130,6 +123,13 @@
 "rating": -24.9,
 "name": "Decatur Community",
 "record": "0-15-0",
+"st": "ks",
+"season": "last"
+},
+"00cd7f8d-e88e-4864-b5b8-59b63eee293e": {
+"rating": -16.37,
+"name": "Goodland",
+"record": "4-15-0",
 "st": "ks",
 "season": "last"
 },
@@ -154,13 +154,6 @@
 "st": "ne",
 "season": "last"
 },
-"6f92c2a5-54ed-420c-8985-e50bcc730a0c": {
-"rating": 15.51,
-"name": "Silo",
-"record": "27-7-0",
-"st": "ok",
-"season": "last"
-},
 "2c7608b4-5f7c-4cc4-be16-3e8ccf554363": {
 "rating": 10.45,
 "name": "McAlester",
@@ -168,17 +161,24 @@
 "st": "ok",
 "season": "last"
 },
-"dd50ca47-c82a-4add-9b92-58c95edf91cb": {
-"rating": 14.96,
-"name": "Lausanne Collegiate",
-"record": "21-12-0",
-"st": "tn",
+"6f92c2a5-54ed-420c-8985-e50bcc730a0c": {
+"rating": 15.51,
+"name": "Silo",
+"record": "27-7-0",
+"st": "ok",
 "season": "last"
 },
 "a53671fe-8767-43dd-b866-dbf987c14095": {
 "rating": 3.85,
 "name": "Central Magnet",
 "record": "17-24-3",
+"st": "tn",
+"season": "last"
+},
+"dd50ca47-c82a-4add-9b92-58c95edf91cb": {
+"rating": 14.96,
+"name": "Lausanne Collegiate",
+"record": "21-12-0",
 "st": "tn",
 "season": "last"
 },

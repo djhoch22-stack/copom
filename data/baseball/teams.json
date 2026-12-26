@@ -63,6 +63,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/1/4/0/140b4d76-5705-4404-874b-285e01cda680.gif",
   "link": "https://www.maxpreps.com/co/haxtun/haxtun-ftng-bulldogs/baseball/"
  },
+ "402e30c8-eb1c-483f-a852-e87a55d4175f": {
+  "id": "402e30c8-eb1c-483f-a852-e87a55d4175f",
+  "name": "Holly",
+  "cls": "1A",
+  "league": "1A District 4",
+  "mascot": "https://image.maxpreps.io/school-mascot/4/0/2/402e30c8-eb1c-483f-a852-e87a55d4175f.gif",
+  "link": "https://www.maxpreps.com/co/holly/holly-wildcats/baseball/"
+ },
  "082a8433-9bb4-44f0-aebc-2405d777946b": {
   "id": "082a8433-9bb4-44f0-aebc-2405d777946b",
   "name": "Kiowa",
@@ -158,6 +166,14 @@
   "league": null,
   "mascot": "https://image.maxpreps.io/school-mascot/c/7/2/c7254ab3-51ba-4caf-aeab-ae703b8e0da0.gif",
   "link": "https://www.maxpreps.com/co/swink/swink-lions/baseball/"
+ },
+ "9af00783-fde1-433e-9262-edc853c820f5": {
+  "id": "9af00783-fde1-433e-9262-edc853c820f5",
+  "name": "Walsh",
+  "cls": "1A",
+  "league": null,
+  "mascot": "https://image.maxpreps.io/school-mascot/9/a/f/9af00783-fde1-433e-9262-edc853c820f5.gif",
+  "link": "https://www.maxpreps.com/co/walsh/walsh-eagles/baseball/"
  },
  "c31fd22c-3b94-466b-8fbf-b30b6c3bfb14": {
   "id": "c31fd22c-3b94-466b-8fbf-b30b6c3bfb14",
