@@ -35,52 +35,10 @@
 "st": "az",
 "season": "last"
 },
-"2ae4a059-2929-4914-96c8-e4bba82e2098": {
-"rating": 15.98,
-"name": "Cactus Shadows",
-"record": "20-7-0",
-"st": "az",
-"season": "last"
-},
 "eff821c5-0620-429e-906b-fe640f719294": {
 "rating": 18.77,
 "name": "Chaparral",
 "record": "14-14-0",
-"st": "az",
-"season": "last"
-},
-"adeb03a3-95a9-4c42-8dfb-d4acbed42a74": {
-"rating": 31.79,
-"name": "Queen Creek",
-"record": "28-5-0",
-"st": "az",
-"season": "last"
-},
-"736c08de-8f87-4a10-a526-04899584b0f0": {
-"rating": 12.55,
-"name": "Lake Havasu",
-"record": "19-9-0",
-"st": "az",
-"season": "last"
-},
-"e6db1bc3-d49a-4c73-9bf8-67ad4dcbb916": {
-"rating": 15.72,
-"name": "Sunnyslope",
-"record": "13-14-0",
-"st": "az",
-"season": "last"
-},
-"b4e3bb27-2f5d-4b28-9640-65fee3e69d8f": {
-"rating": 17.07,
-"name": "Sunrise Mountain",
-"record": "20-10-0",
-"st": "az",
-"season": "last"
-},
-"dcee3e98-3af7-4a1a-8f61-8c5ba7982f1b": {
-"rating": 13.64,
-"name": "Tolleson",
-"record": "14-12-0",
 "st": "az",
 "season": "last"
 },
@@ -91,11 +49,46 @@
 "st": "az",
 "season": "last"
 },
-"7f4d50f0-8690-493c-b4bc-262b512e8851": {
-"rating": 19.73,
-"name": "Bonita Vista",
-"record": "22-10-0",
-"st": "ca",
+"736c08de-8f87-4a10-a526-04899584b0f0": {
+"rating": 12.55,
+"name": "Lake Havasu",
+"record": "19-9-0",
+"st": "az",
+"season": "last"
+},
+"2ae4a059-2929-4914-96c8-e4bba82e2098": {
+"rating": 15.98,
+"name": "Cactus Shadows",
+"record": "20-7-0",
+"st": "az",
+"season": "last"
+},
+"b4e3bb27-2f5d-4b28-9640-65fee3e69d8f": {
+"rating": 17.07,
+"name": "Sunrise Mountain",
+"record": "20-10-0",
+"st": "az",
+"season": "last"
+},
+"adeb03a3-95a9-4c42-8dfb-d4acbed42a74": {
+"rating": 31.79,
+"name": "Queen Creek",
+"record": "28-5-0",
+"st": "az",
+"season": "last"
+},
+"e6db1bc3-d49a-4c73-9bf8-67ad4dcbb916": {
+"rating": 15.72,
+"name": "Sunnyslope",
+"record": "13-14-0",
+"st": "az",
+"season": "last"
+},
+"dcee3e98-3af7-4a1a-8f61-8c5ba7982f1b": {
+"rating": 13.64,
+"name": "Tolleson",
+"record": "14-12-0",
+"st": "az",
 "season": "last"
 },
 "c6d9611d-a1aa-4653-9c3b-2d7e704626e8": {
@@ -119,17 +112,17 @@
 "st": "co",
 "season": "last"
 },
+"00cd7f8d-e88e-4864-b5b8-59b63eee293e": {
+"rating": -16.37,
+"name": "Goodland",
+"record": "4-15-0",
+"st": "ks",
+"season": "last"
+},
 "dd4d9238-7f7f-46ac-906d-a06b39f0c43e": {
 "rating": 1.24,
 "name": "Colby",
 "record": "19-6-0",
-"st": "ks",
-"season": "last"
-},
-"f5fb2ece-d3c5-4c1e-973c-eedf38519cd7": {
-"rating": -10.84,
-"name": "Stanton County",
-"record": "13-8-0",
 "st": "ks",
 "season": "last"
 },
@@ -144,13 +137,6 @@
 "rating": -10.84,
 "name": "Stanton County",
 "record": "13-8-0",
-"st": "ks",
-"season": "last"
-},
-"00cd7f8d-e88e-4864-b5b8-59b63eee293e": {
-"rating": -16.37,
-"name": "Goodland",
-"record": "4-15-0",
 "st": "ks",
 "season": "last"
 },
