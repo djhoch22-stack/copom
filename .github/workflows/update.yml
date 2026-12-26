@@ -24,6 +24,10 @@ on:
         description: "Also refresh neutral sites + out-of-state opponents (slow, adds ~20 min; the 6am run always does this)"
         type: boolean
         default: false
+      baseball:
+        description: "Baseball only (skips basketball; does the full baseball refresh)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -43,29 +47,32 @@ jobs:
           python-version: "3.12"
       - run: pip install numpy
       - name: Scrape MaxPreps
+        if: ${{ !inputs.baseball }}
         env:
           TZ: America/Denver
         run: for g in boys girls; do COPOM_GENDER=$g python3 scripts/scrape.py 2026-27; done
       - name: Game sites + outside opponents (6am run, or when checked on a manual run)
         env:
           TZ: America/Denver
-        if: ${{ inputs.full || github.event.schedule == '7 13 * * *' }}
+        if: ${{ !inputs.baseball && (inputs.full || github.event.schedule == '7 13 * * *') }}
         run: |
           for g in boys girls; do
             COPOM_GENDER=$g python3 scripts/sites.py
             COPOM_GENDER=$g python3 scripts/outside.py
           done
       - name: Box scores (every run; only games still missing one)
+        if: ${{ !inputs.baseball }}
         env:
           TZ: America/Denver
         run: for g in boys girls; do COPOM_GENDER=$g python3 scripts/boxscores.py; done
       - name: Weekly self-tuning (Monday 6am run, or on request)
         env:
           TZ: America/Denver
-        if: ${{ inputs.tune || github.event.schedule == '7 13 * * *' }}
+        if: ${{ !inputs.baseball && (inputs.tune || github.event.schedule == '7 13 * * *') }}
         run: |
           if [ "${{ inputs.tune }}" = "true" ] || [ "$(date +%u)" = "1" ]; then for g in boys girls; do COPOM_GENDER=$g python3 scripts/tune.py; done; else echo "not Monday; skip"; fi
       - name: Rebuild ratings
+        if: ${{ !inputs.baseball }}
         env:
           TZ: America/Denver
         run: |
@@ -74,6 +81,7 @@ jobs:
             COPOM_GENDER=$g python3 scripts/tourney.py
           done
       - name: Head-to-head vs Packard (never fails the run)
+        if: ${{ !inputs.baseball }}
         env:
           TZ: America/Denver
         run: |
@@ -86,7 +94,7 @@ jobs:
           COPOM_GENDER: baseball
         run: |
           today=$(date +%F)
-          daily="${{ inputs.full || github.event.schedule == '7 13 * * *' }}"
+          daily="${{ inputs.full || inputs.baseball || github.event.schedule == '7 13 * * *' }}"
           if [[ "$today" < "2026-12-25" || "$today" > "2027-06-06" ]]; then echo "out of season; skip"; exit 0; fi
           # Before March: no games yet, so the 6am run (or a manual "full" run) is enough to pick up new schedules
           if [[ "$today" < "2027-03-01" && "$daily" != "true" ]]; then echo "preseason; the 6am run does this"; exit 0; fi
