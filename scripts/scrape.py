@@ -77,7 +77,8 @@ def scrape_teams():
 GAME_RE = re.compile(
     r'<li class="c" data-teams="([^"]*)"[^>]*data-contest-id="([^"]+)"\s*>'
     r'<div class="contest-box-item" data-contest-state="([^"]*)"[^>]*>'
-    r'<(?:a href="([^"]*)"|span)[^>]*>\s*<ul class="teams" >(.*?)</ul>\s*<div class="details" >(.*?)</div>', re.S)
+    r'<(?:a href="([^"]*)"|span)[^>]*>\s*<ul class="teams" >((?:(?!</ul>).)*)</ul>'
+    r'(?:\s*<div class="details" >(.*?)</div>)?', re.S)     # no details box = no start time yet
 TEAM_RE = re.compile(
     r'<li data-result="(\d)"[^>]*>(?:<div class="score" >(\d+)</div>)?(?:<div class="record" >[^<]*</div>)?'
     r'(?:<span class="(?:image|letter)"[^>]*>[^<]*</span>)?'
@@ -106,7 +107,7 @@ def scrape_day(d, use_cache):
         for (res, score, name), sid in zip(ts, sids):
             side.append({"sid": sid, "name": html.unescape(name.strip()),
                          "score": int(score) if score else None})
-        details = re.sub(r"<[^>]+>", " ", details)
+        details = re.sub(r"<[^>]+>", " ", details or "")
         details = re.sub(r"\s+", " ", html.unescape(details)).strip()
         # MaxPreps serves TODAY's scoreboard for dates it has no page for, so trust the
         # date in the game's own URL (/MM-DD-YYYY/) and drop games from other dates.
