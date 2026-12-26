@@ -136,6 +136,15 @@ def main():
         d += dt.timedelta(days=1)
         if d.day == 1:
             print(f"  through {d}", file=sys.stderr)
+    # Games just entered on MaxPreps: a team's page shows them hours before the daily scoreboards do.
+    # Used only through "until", and only while the scoreboards don't have the game yet.
+    path = os.path.join(ROOT, "scripts", "added_games.json")
+    added = json.load(open(path)).get(GENDER, {}) if os.path.exists(path) else {}
+    if today.isoformat() <= added.get("until", ""):
+        for g in added["games"]:
+            if g["date"].startswith(SEASON_PREFIX) and g["id"] not in games:
+                games[g["id"]] = g
+                print(f"  added from team page: {g['away']['name']} at {g['home']['name']} {g['date']}", file=sys.stderr)
     print(f"{len(games)} games", file=sys.stderr)
     json.dump(sorted(games.values(), key=lambda g: (g["date"], g["id"])),
               open(os.path.join(DATA, f"games_{SEASON}.json"), "w"), indent=1)

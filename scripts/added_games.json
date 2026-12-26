@@ -1,0 +1,61 @@
+{
+ "baseball": {
+  "until": "2026-12-29",
+  "games": [
+   {
+    "id": "69d6e91b-fd17-4cda-88f2-f09c3003ef14",
+    "date": "2027-04-16",
+    "state": "pregame",
+    "details": "",
+    "url": "https://www.maxpreps.com/co/baseball/game/bayfield-vs-denver-christian/4-16-2027/?c=69d6e91b-fd17-4cda-88f2-f09c3003ef14",
+    "interstate": false,
+    "away": {
+     "sid": "8aaed8e0-22d8-40b4-8982-93c7ca91f5b0",
+     "name": "Bayfield",
+     "score": null
+    },
+    "home": {
+     "sid": "e3e39402-889b-48ae-8d52-8dfe48d07e7c",
+     "name": "Denver Christian",
+     "score": null
+    }
+   },
+   {
+    "id": "3cae02b2-0a74-4f38-a5d5-9569164b944e",
+    "date": "2027-04-17",
+    "state": "pregame",
+    "details": "",
+    "url": "https://www.maxpreps.com/co/baseball/game/denver-christian-vs-roaring-fork-carbondale/4-17-2027/?c=3cae02b2-0a74-4f38-a5d5-9569164b944e",
+    "interstate": false,
+    "away": {
+     "sid": "b97e0246-ee3b-4ca1-9ed8-7a9c9f16627d",
+     "name": "Roaring Fork",
+     "score": null
+    },
+    "home": {
+     "sid": "e3e39402-889b-48ae-8d52-8dfe48d07e7c",
+     "name": "Denver Christian",
+     "score": null
+    }
+   },
+   {
+    "id": "1c721600-c0fa-4e58-b1cd-c2067aa51e17",
+    "date": "2027-04-17",
+    "state": "pregame",
+    "details": "7p",
+    "url": "https://www.maxpreps.com/co/baseball/game/aspen-vs-denver-christian/4-17-2027/?c=1c721600-c0fa-4e58-b1cd-c2067aa51e17",
+    "interstate": false,
+    "away": {
+     "sid": "50ae4f98-6f32-4a0c-984c-9048782fd06a",
+     "name": "Aspen",
+     "score": null
+    },
+    "home": {
+     "sid": "e3e39402-889b-48ae-8d52-8dfe48d07e7c",
+     "name": "Denver Christian",
+     "score": null
+    }
+   }
+  ]
+ }
+}
