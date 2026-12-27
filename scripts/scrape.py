@@ -109,9 +109,9 @@ def scrape_day(d, use_cache):
                          "score": int(score) if score else None})
         details = re.sub(r"<[^>]+>", " ", details or "")
         details = re.sub(r"\s+", " ", html.unescape(details)).strip()
-        # MaxPreps serves TODAY's scoreboard for dates it has no page for, so trust the
-        # date in the game's own URL (/MM-DD-YYYY/) and drop games from other dates.
-        um = re.search(r"/(\d{2})-(\d{2})-(\d{4})/", href or "")
+        # MaxPreps serves another day's scoreboard for dates with no games, so trust the date in
+        # the game's own URL (/12-27-2026/ or /1-2-2027/) and drop games from other dates.
+        um = re.search(r"/(\d{1,2})-(\d{1,2})-(\d{4})/", href or "")
         if um:
             gdate = dt.date(int(um.group(3)), int(um.group(1)), int(um.group(2)))
             if gdate != d:
