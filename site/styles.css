@@ -229,3 +229,30 @@ tbody tr:last-child td { border-bottom: 0; }
   .tpl tr > :nth-child(1) { position: sticky; left: 0; z-index: 2; background: var(--card); box-shadow: 1px 0 0 var(--line); }
 }
 .pwl { color: var(--ink3); font-style: italic; }
+
+/* finished game: projection vs. result */
+.recap { max-width: 620px; margin-top: 14px; }
+.games.one { display: block; margin-bottom: 14px; }
+.pvr { overflow: hidden; margin-bottom: 10px; }
+.pvr .hd { padding: 14px 16px 12px; }
+.pvr .hd h2 { margin: 0 0 2px; }
+.pvr .hd p, .pvr .nt { margin: 0; color: var(--ink2); font-size: 14px; }
+.pvr table { width: 100%; }
+.pvr th, .pvr td { padding: 10px 12px; }
+.pvr th:first-child, .pvr td:first-child { padding-left: 16px; white-space: normal; }
+.pvr th:last-child, .pvr td:last-child { padding-right: 16px; }
+.pvr td:first-child { font-weight: 700; }
+.pvr td.hm { color: var(--accent); }
+.pvr td.aw { color: var(--bad); }
+.pvr .pace { background: var(--tint); border-top: 1px solid var(--line); padding: 12px 16px; }
+.pvr .pace b, .pvr .pace span { display: block; }
+.pvr .pace b { font-size: 16px; }
+.pvr .pace span { color: var(--ink2); font-size: 14px; margin-top: 2px; }
+.pvr .nt { border-top: 1px solid var(--line); padding: 12px 16px; font-size: 13px; }
+a.rl { color: inherit; border-bottom: 1px dotted var(--ink3); }
+.pvr th { text-transform: none; letter-spacing: 0; font-size: 13px; }
+.game .ft a { white-space: nowrap; }
+@media (max-width: 560px) {
+  .pvr th, .pvr td { padding: 9px 6px; font-size: 14px; }
+  .pvr th { font-size: 12.5px; }
+}

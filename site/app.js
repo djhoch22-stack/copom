@@ -590,6 +590,7 @@
         if (g.st === "F") {
           var w = ms > os;
           res = ms === os ? "T " + ms + "–" + os : '<span class="' + (w ? "res-w" : "res-l") + '">' + (w ? "W" : "L") + "</span> " + ms + "–" + os;
+          if (hasRecap(g)) res = '<a class="rl" href="' + gameUrl(g) + '" data-nav title="Projection vs. result">' + res + "</a>";
           if (g.pj) { var pp = home ? g.pj.hp : 1 - g.pj.hp; wp = '<span class="dim">' + pct(pp) + "</span>"; res += ' <span class="dim">(proj ' + (home ? g.pj.hs + "–" + g.pj.as : g.pj.as + "–" + g.pj.hs) + ")</span>"; }
           if (g.ff) res += ' <span class="dim">· forfeit</span>';
           else if (!g.rated) res += ' <span class="dim">· unrated</span>';
@@ -606,9 +607,45 @@
     if (BB) teamPlayers(id);
   }
 
+  /* ---- finished game: projection vs. result ---- */
+  function gameUrl(g) { return P + "/?game=" + g.id; }
+  function hasRecap(g) { return g.st === "F" && g.pj && !g.ff; }
+  function viewGame(id) {
+    var g = D.games.filter(function (x) { return x.id === id; })[0];
+    if (!g) { main.innerHTML = '<p class="empty">Game not found. <a href="' + P + '/?view=scoreboard">Back to the scoreboard</a></p>'; return; }
+    var an = T[g.a] ? T[g.a].name : g.an, hn = T[g.h] ? T[g.h].name : g.hn, unit = BB ? "run" : "point";
+    setTitle(an + (g.n ? " vs. " : " at ") + hn);
+    var head = '<p class="kicker"><a href="' + P + "/?view=scoreboard&date=" + g.date + '" data-nav>Scoreboard</a> · ' + fmtDate(g.date, true) + "</p>" +
+      "<h1>" + esc(an) + (g.n ? " vs. " : " at ") + esc(hn) + '</h1><div class="recap"><div class="games one">' + gameCard(g, "", true) + "</div>";
+    if (!hasRecap(g)) {
+      main.innerHTML = head + '<p class="empty">' + (g.st === "S" ? "This page fills in after the game is final." : g.ff ? "Forfeits aren’t compared with the projection." : "No projection was saved before this game, so there’s nothing to compare.") + "</p></div>";
+      return;
+    }
+    var pj = g.pj, off = Math.round((g.hs - g.as - pj.m) * 10) / 10, better = off > 0 ? hn : an, n = Math.abs(off).toFixed(1);
+    var line = n === "0.0" ? "The margin landed right on the projection." : esc(better) + " finished " + n + " " + unit + (n === "1.0" ? "" : "s") + " better on the margin than projected.";
+    // the difference is taken from the numbers as shown, so each row adds up
+    function row(nm, c, a, b, d) {
+      a = a.toFixed(d); b = b.toFixed(d); var x = (b - a).toFixed(d);
+      return '<tr><td class="l ' + c + '">' + nm + "</td><td>" + a + "</td><td>" + b + "</td><td>" + (+x > 0 ? "+" + x : +x < 0 ? "−" + x.slice(1) : (0).toFixed(d)) + "</td></tr>";
+    }
+    var tp = pj.hs + pj.as, tf = g.hs + g.as, both = pj.ps && g.po, pts = " " + unit + "s", pace = "", notes = [];
+    var rows = row(esc(an) + pts, "aw", pj.as, g.as, 0) + row(esc(hn) + pts, "hm", pj.hs, g.hs, 0) + row("Combined" + pts, "", tp, tf, 0);
+    if (both) {
+      rows += row("Possessions", "", pj.ps, g.po, 1) + row(esc(an) + " PPP", "aw", pj.as / pj.ps, g.as / g.po, 2) + row(esc(hn) + " PPP", "hm", pj.hs / pj.ps, g.hs / g.po, 2);
+      var adj = Math.round(tp / pj.ps * g.po), dv = tf - adj;
+      pace = '<div class="pace"><b>' + adj + " projected combined points at " + g.po.toFixed(1) + " possessions</b><span>" + tf + " actually scored · " + (dv ? (dv > 0 ? "+" : "−") + Math.abs(dv) + " vs. the pace-adjusted projection." : "right on the pace-adjusted projection.") + "</span></div>";
+      notes.push("PPP = points per possession. Final possessions are estimated from the posted box score" + (pj.pr ? "; projected possessions were rebuilt later using only games through the projection date" : "") + ".");
+    } else if (!BB && !PAST) notes.push("Possessions and points per possession show up when MaxPreps has a usable box score for the game.");
+    if (pj.asof) notes.push("Projection made " + fmtDate(pj.asof) + ".");
+    notes.push("The margin comparison uses the projection before rounding.");
+    main.innerHTML = head + '<div class="card pvr"><div class="hd"><h2>Projection vs. result</h2><p>' + line + "</p></div>" +
+      '<table><thead><tr><th class="l nosort">Metric</th><th class="nosort">Projected</th><th class="nosort">Final</th><th class="nosort">Difference</th></tr></thead><tbody>' + rows + "</tbody></table>" + pace +
+      '<p class="nt">' + notes.join(" ") + "</p></div>" + (g.url ? '<p class="meta"><a href="' + esc(g.url) + '" target="_blank" rel="noopener">Game on MaxPreps</a></p>' : "") + "</div>";
+  }
+
   // rkCls: when set (e.g. "4A"), show each team's class rank instead of its state rank; teams from
   // another class get a small class tag so their number reads as that class's rank
-  function gameCard(g, rkCls) {
+  function gameCard(g, rkCls, solo) {
     var a = T[g.a], h = T[g.h], fin = g.st === "F", pj = g.pj;
     var aw = fin && g.as > g.hs, hw = fin && g.hs > g.as;
     function row(t, id, nm, sc, win, p) {
@@ -623,7 +660,7 @@
       var favHome = pj.hp >= 0.5;
       if (fin) {
         var upset = (favHome && aw) || (!favHome && hw);
-        right = (upset ? '<span class="upset">Upset · </span>' : "") + "Proj " + pj.as + "–" + pj.hs;
+        right = (upset ? '<span class="upset">Upset · </span>' : "") + "Proj " + pj.as + "–" + pj.hs + (hasRecap(g) && !solo ? ' · <a href="' + gameUrl(g) + '" data-nav>vs. result ›</a>' : "");
       } else right = "Projected";
     }
     return '<div class="game">' + row(a, g.a, g.an, g.as, aw, pj ? 1 - pj.hp : 0) + row(h, g.h, g.hn, g.hs, hw, pj ? pj.hp : 0) + '<div class="ft"><span>' + foot + "</span><span>" + right + "</span></div></div>";
@@ -1128,10 +1165,11 @@
   }
 
   function route() {
-    var p = q(), v = p.get("view") || (p.get("team") ? "team" : "rankings");
+    var p = q(), v = p.get("view") || (p.get("team") ? "team" : p.get("game") ? "game" : "rankings");
     genderLinks();
     Array.prototype.forEach.call(document.querySelectorAll(".nav a"), function (a) { a.classList.toggle("on", a.dataset.view === v); });
     if (v === "team") viewTeam(p.get("team"));
+    else if (v === "game") viewGame(p.get("game"));
     else if (v === "scoreboard") viewScoreboard();
     else if (v === "matchups") viewMatchups();
     else if (v === "method") viewMethod();
