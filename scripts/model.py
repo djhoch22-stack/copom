@@ -93,7 +93,14 @@ def project(hid, aid, neutral=False):
     if hs == as_:
         if margin >= 0: hs += 1
         else: as_ += 1
-    return {"hs": hs, "as": as_, "hp": round(p, 3), "m": round(margin, 1)}
+    out = {"hs": hs, "as": as_, "hp": round(p, 3), "m": round(margin, 1)}
+    if EFF:                     # projected possessions, for the projection vs. result page
+        out["ps"] = proj_poss(fit, idx[hid], idx[aid])
+    return out
+
+
+def proj_poss(f, h, a):
+    return round(float(f["t0"] + f["T"][h] + f["T"][a]), 1)
 
 
 # --- projection history (keep the latest pregame projection made before game day)
@@ -105,6 +112,17 @@ for g in games:
             q = bool(min(n_rated[idx[g["home"]["sid"]]], n_rated[idx[g["away"]["sid"]]]) >= MIN_GAMES_RANKED)
             if q or not hist.get(g["id"], {}).get("q"):
                 hist[g["id"]] = dict(project(g["home"]["sid"], g["away"]["sid"], R.neutral(g)), asof=today.isoformat(), q=q)
+# Projections saved before Dec 27, 2026 have no possessions: rebuild them once, from only the games
+# played through the day each projection was made ("pr" marks them as rebuilt). Scores are untouched.
+if EFF:
+    fits = {}
+    for g in rated_games:
+        pj = hist.get(g["id"])
+        if pj and "ps" not in pj and pj.get("asof", "") < g["date"]:
+            if pj["asof"] not in fits:
+                fits[pj["asof"]] = R.fit(dt.date.fromisoformat(pj["asof"]), PARAMS)
+            pj["ps"] = proj_poss(fits[pj["asof"]], idx[g["home"]["sid"]], idx[g["away"]["sid"]])
+            pj["pr"] = 1
 json.dump(hist, open(hist_path, "w"), indent=0)
 
 # --- per-team aggregates
@@ -179,6 +197,7 @@ for k, sign in (("o", -1), ("d", 1), ("t", -1), ("luck", -1), ("sos", -1), ("sos
     for r, t in enumerate(sorted([t for t in out_teams if t[k] is not None], key=lambda t: sign * t[k])):
         t[k + "r"] = r + 1
 
+box = core.load_json("boxscores.json", {})
 out_games = []
 for g in games:
     a, h = g["away"]["sid"], g["home"]["sid"]
@@ -199,6 +218,10 @@ for g in games:
             rec_g["rated"] = rated(g)
             if g["id"] in hist and hist[g["id"]].get("asof", "") < g["date"]:
                 rec_g["pj"] = hist[g["id"]]
+                # possessions from the posted box score; 20+ away from projected means the box score is wrong
+                po = (box.get(g["id"]) or {}).get("poss")
+                if po and "ps" in rec_g["pj"] and abs(po - rec_g["pj"]["ps"]) < 20:
+                    rec_g["po"] = po
         elif g["state"] == "pregame":
             # baseball opens two months before its first game, so it projects from the preseason ratings right away
             if BASEBALL or (n_rated[idx[h]] >= 1 and n_rated[idx[a]] >= 1):
