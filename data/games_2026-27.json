@@ -17757,7 +17757,7 @@
   "away": {
    "sid": "9ef4b280-6838-43fa-81ce-ba7a716ed44c",
    "name": "Florence",
-   "score": 42
+   "score": 40
   },
   "home": {
    "sid": "d2d05fda-8739-4ef7-a735-797b91450c95",
@@ -23391,7 +23391,7 @@
   "away": {
    "sid": "231f38a5-899d-4ec8-9b56-0c3f138e3f19",
    "name": "Durango",
-   "score": 53
+   "score": 54
   },
   "home": {
    "sid": "7ba1a0c7-54b9-4217-bc9d-f6cef21035cd",
@@ -24822,6 +24822,24 @@
   }
  },
  {
+  "id": "9e827fe4-e477-4915-98f9-43b682b9775c",
+  "date": "2027-01-05",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/sidney-ne-vs-sterling-co/1-5-2027/?c=9e827fe4-e477-4915-98f9-43b682b9775c",
+  "interstate": true,
+  "away": {
+   "sid": "ee59587f-0ebd-4643-8f82-c06e46025e14",
+   "name": "Sidney",
+   "score": null
+  },
+  "home": {
+   "sid": "2efe1823-fcb8-4445-a7af-bda14223bb97",
+   "name": "Sterling",
+   "score": null
+  }
+ },
+ {
   "id": "9e9b7071-bb80-4e60-be44-ce830ae2b322",
   "date": "2027-01-05",
   "state": "pregame",
@@ -25794,6 +25812,24 @@
   }
  },
  {
+  "id": "0fb0a32f-c75e-4542-bca1-d25bbf111e2b",
+  "date": "2027-01-07",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/lake-city-community-vs-sargent-monte-vista/1-7-2027/?c=0fb0a32f-c75e-4542-bca1-d25bbf111e2b",
+  "interstate": false,
+  "away": {
+   "sid": "301d0984-c8bd-4040-834a-970a8978651f",
+   "name": "Sargent",
+   "score": null
+  },
+  "home": {
+   "sid": "9d389359-f5d7-4c45-a2e5-e95174779ecf",
+   "name": "Lake City Community",
+   "score": null
+  }
+ },
+ {
   "id": "1150acb4-7ba5-4f5e-a691-9bc6027d931d",
   "date": "2027-01-07",
   "state": "pregame",
@@ -26388,6 +26424,24 @@
   }
  },
  {
+  "id": "7d5fec7e-f5c9-4543-a803-9f2b1054d0ab",
+  "date": "2027-01-07",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/hozho-academy-gallup-nm-vs-ignacio-co/1-7-2027/?c=7d5fec7e-f5c9-4543-a803-9f2b1054d0ab",
+  "interstate": true,
+  "away": {
+   "sid": "78f00587-0eff-45b9-89f7-12500e81ebeb",
+   "name": "Hozho Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "44e8069c-0172-443c-ad3c-5fd94371116f",
+   "name": "Ignacio",
+   "score": null
+  }
+ },
+ {
   "id": "81cf9977-a9f0-4caf-8e45-30ce3ba19f60",
   "date": "2027-01-07",
   "state": "pregame",
@@ -26546,6 +26600,24 @@
   "home": {
    "sid": "d140cb1e-e89a-4b60-a916-1b131fb5465c",
    "name": "Vista PEAK Prep",
+   "score": null
+  }
+ },
+ {
+  "id": "ae63ae94-4717-4dcb-bd0d-fc5bf1a0e3c6",
+  "date": "2027-01-07",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/brush-vs-skyview-academy-highlands-ranch/1-7-2027/?c=ae63ae94-4717-4dcb-bd0d-fc5bf1a0e3c6",
+  "interstate": false,
+  "away": {
+   "sid": "6959ae45-8c1b-4019-bf62-27e827ee2223",
+   "name": "SkyView Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "ff305552-aa76-46d0-b745-77bd214d5326",
+   "name": "Brush",
    "score": null
   }
  },
@@ -27266,6 +27338,24 @@
   "home": {
    "sid": "101b361e-3ca6-4c72-85d4-2315c58e9271",
    "name": "Hi-Plains",
+   "score": null
+  }
+ },
+ {
+  "id": "50b750c3-041f-42de-8ec1-853e51870ba2",
+  "date": "2027-01-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/pueblo-central-vs-pueblo-county/1-8-2027/?c=50b750c3-041f-42de-8ec1-853e51870ba2",
+  "interstate": false,
+  "away": {
+   "sid": "245d027e-07fe-4178-833f-3ab565503d12",
+   "name": "Pueblo Central",
+   "score": null
+  },
+  "home": {
+   "sid": "4a52a63c-4370-4a3f-9d6b-d366133e1856",
+   "name": "Pueblo County",
    "score": null
   }
  },
@@ -29534,6 +29624,24 @@
   "home": {
    "sid": "b4dfd3de-45e6-4074-97fd-d65bfff1e6e5",
    "name": "Prairie View",
+   "score": null
+  }
+ },
+ {
+  "id": "c30ecebd-3639-45a1-90e3-cf85011bb275",
+  "date": "2027-01-09",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/brush-vs-frontier-academy-greeley/1-9-2027/?c=c30ecebd-3639-45a1-90e3-cf85011bb275",
+  "interstate": false,
+  "away": {
+   "sid": "b8047003-bcb9-4966-b8f0-b3ce4e57e0cb",
+   "name": "Frontier Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "ff305552-aa76-46d0-b745-77bd214d5326",
+   "name": "Brush",
    "score": null
   }
  },
@@ -34452,6 +34560,24 @@
   }
  },
  {
+  "id": "4ce06b4f-a6e3-42c4-aebb-8dff785fc61a",
+  "date": "2027-01-15",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/bruce-randolph-denver-vs-jefferson-academy-broomfield/1-15-2027/?c=4ce06b4f-a6e3-42c4-aebb-8dff785fc61a",
+  "interstate": false,
+  "away": {
+   "sid": "e7f1f792-3649-489e-9f81-62000a6a4d64",
+   "name": "Bruce Randolph",
+   "score": null
+  },
+  "home": {
+   "sid": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",
+   "name": "Jefferson Academy",
+   "score": null
+  }
+ },
+ {
   "id": "505739a1-e49f-43a5-beb2-e3c24831fdae",
   "date": "2027-01-15",
   "state": "pregame",
@@ -34862,6 +34988,24 @@
   "home": {
    "sid": "c3d0b30b-6473-4b23-a241-055ab523ede8",
    "name": "Arapahoe",
+   "score": null
+  }
+ },
+ {
+  "id": "94f239a0-6a10-4cfb-bc58-7b6ad3804fe9",
+  "date": "2027-01-15",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/bruce-randolph-denver-vs-the-academy-westminster/1-15-2027/?c=94f239a0-6a10-4cfb-bc58-7b6ad3804fe9",
+  "interstate": false,
+  "away": {
+   "sid": "ab7b3032-0711-446b-9e98-61879e397f86",
+   "name": "The Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "e7f1f792-3649-489e-9f81-62000a6a4d64",
+   "name": "Bruce Randolph",
    "score": null
   }
  },
@@ -35478,6 +35622,24 @@
   }
  },
  {
+  "id": "f4763e3b-c527-47ce-a1ce-b393393ac1d8",
+  "date": "2027-01-15",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/crested-butte-vs-del-norte/1-15-2027/?c=f4763e3b-c527-47ce-a1ce-b393393ac1d8",
+  "interstate": false,
+  "away": {
+   "sid": "d26d79bd-6c4d-4711-99f3-459a45518e7f",
+   "name": "Crested Butte",
+   "score": null
+  },
+  "home": {
+   "sid": "385c621e-cdd8-4a34-99fa-c6554b376899",
+   "name": "Del Norte",
+   "score": null
+  }
+ },
+ {
   "id": "f77e4667-4d85-4639-a62e-11bdb7b4af85",
   "date": "2027-01-15",
   "state": "pregame",
@@ -35708,6 +35870,24 @@
   "home": {
    "sid": "1c92b4b4-e4f6-4eb4-94f6-f81008af4f9e",
    "name": "Cedaredge",
+   "score": null
+  }
+ },
+ {
+  "id": "2640ea90-2383-47fd-9fa8-3b1e43ef7467",
+  "date": "2027-01-16",
+  "state": "pregame",
+  "details": "3p",
+  "url": "https://www.maxpreps.com/co/basketball/game/middle-park-granby-vs-olathe/1-16-2027/?c=2640ea90-2383-47fd-9fa8-3b1e43ef7467",
+  "interstate": false,
+  "away": {
+   "sid": "6ab502cf-e820-4953-9570-d3ae10ed7930",
+   "name": "Middle Park",
+   "score": null
+  },
+  "home": {
+   "sid": "3344a816-da96-4b3e-bbe4-19eb4f0a0477",
+   "name": "Olathe",
    "score": null
   }
  },
@@ -36720,6 +36900,24 @@
   }
  },
  {
+  "id": "1cdf7692-3e56-4445-b473-e597aa256ddb",
+  "date": "2027-01-18",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/campion-academy-loveland-vs-crescent-view-academy-aurora/1-18-2027/?c=1cdf7692-3e56-4445-b473-e597aa256ddb",
+  "interstate": false,
+  "away": {
+   "sid": "14f5e3fc-9db0-4db0-8250-78912451562f",
+   "name": "Campion Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "26a50abe-bde2-45a0-a4c8-682bb27d3fb8",
+   "name": "Crescent View Academy",
+   "score": null
+  }
+ },
+ {
   "id": "323c712f-4162-47c9-a679-584674482ca5",
   "date": "2027-01-18",
   "state": "pregame",
@@ -37008,6 +37206,24 @@
   }
  },
  {
+  "id": "11089ee4-a4ee-4b38-99ce-285bce449d26",
+  "date": "2027-01-19",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/denver-south-vs-vista-peak-prep-aurora/1-19-2027/?c=11089ee4-a4ee-4b38-99ce-285bce449d26",
+  "interstate": false,
+  "away": {
+   "sid": "d140cb1e-e89a-4b60-a916-1b131fb5465c",
+   "name": "Vista PEAK Prep",
+   "score": null
+  },
+  "home": {
+   "sid": "8652eb31-dee7-499a-b972-bc26602ee015",
+   "name": "Denver South",
+   "score": null
+  }
+ },
+ {
   "id": "163bced8-53b9-4eab-a689-1d7ea9a939d6",
   "date": "2027-01-19",
   "state": "pregame",
@@ -37094,6 +37310,24 @@
   "home": {
    "sid": "e7b8ecd0-c030-4884-a63a-4fe4ff55b783",
    "name": "Broomfield",
+   "score": null
+  }
+ },
+ {
+  "id": "26af28c9-d1aa-4471-9212-715afec105c0",
+  "date": "2027-01-19",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/belleview-christian-westminster-vs-denver-academy-of-torah/1-19-2027/?c=26af28c9-d1aa-4471-9212-715afec105c0",
+  "interstate": false,
+  "away": {
+   "sid": "f58b6a34-9b40-4cb3-bcee-9bf5ddfc96ad",
+   "name": "Denver Academy of Torah",
+   "score": null
+  },
+  "home": {
+   "sid": "db4e8a5e-955a-460e-b27f-dbdc2ec70716",
+   "name": "Belleview Christian",
    "score": null
   }
  },
@@ -38304,6 +38538,24 @@
   }
  },
  {
+  "id": "cc258987-29b0-46a7-adbf-7cd11472b865",
+  "date": "2027-01-19",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/miami-yoder-rush-vs-peyton/1-19-2027/?c=cc258987-29b0-46a7-adbf-7cd11472b865",
+  "interstate": false,
+  "away": {
+   "sid": "661376da-185b-4f38-91c0-e159277b146d",
+   "name": "Peyton",
+   "score": null
+  },
+  "home": {
+   "sid": "3e90f7f4-1c88-433c-b728-7ac73a6370bd",
+   "name": "Miami-Yoder",
+   "score": null
+  }
+ },
+ {
   "id": "d1b6c06d-c33d-480a-8d2c-b8268eac69bd",
   "date": "2027-01-19",
   "state": "pregame",
@@ -38534,6 +38786,24 @@
   "home": {
    "sid": "f0a7d8d9-ed57-4fb9-8225-d75a7c25768f",
    "name": "Smoky Hill",
+   "score": null
+  }
+ },
+ {
+  "id": "071548c3-512b-4397-9b2b-ef5375e1d499",
+  "date": "2027-01-20",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/ambleside-centennial-vs-crescent-view-academy-aurora/1-20-2027/?c=071548c3-512b-4397-9b2b-ef5375e1d499",
+  "interstate": false,
+  "away": {
+   "sid": "0452ead6-aec8-41a6-a45d-0e5ad2b0a982",
+   "name": "Ambleside",
+   "score": null
+  },
+  "home": {
+   "sid": "26a50abe-bde2-45a0-a4c8-682bb27d3fb8",
+   "name": "Crescent View Academy",
    "score": null
   }
  },
@@ -45558,6 +45828,24 @@
   }
  },
  {
+  "id": "48e14554-1d7a-461f-80f3-7f56271364c6",
+  "date": "2027-01-27",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/ascent-classical-academy-lone-tree-vs-two-roads-charter-school-arvada/1-27-2027/?c=48e14554-1d7a-461f-80f3-7f56271364c6",
+  "interstate": false,
+  "away": {
+   "sid": "68f0bdd3-4343-41f1-8cde-aeb8b0d390ec",
+   "name": "Ascent Classical Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "975d4a84-4b26-4138-a974-5a12f99b939a",
+   "name": "Two Roads Charter School",
+   "score": null
+  }
+ },
+ {
   "id": "4920bef8-7729-4aa8-9349-0df9b0a69879",
   "date": "2027-01-27",
   "state": "pregame",
@@ -46728,6 +47016,24 @@
   }
  },
  {
+  "id": "c4d172a5-d225-424b-82ad-a59e84f241b8",
+  "date": "2027-01-28",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/colorado-school-for-the-deaf-blind-colorado-springs-co-vs-phoenix-day-school-for-the-deaf-az/1-28-2027/?c=c4d172a5-d225-424b-82ad-a59e84f241b8",
+  "interstate": true,
+  "away": {
+   "sid": "8dd1c372-b05b-4553-a6e5-576cb4867f58",
+   "name": "CSDB",
+   "score": null
+  },
+  "home": {
+   "sid": "ff8bfa18-e04b-4740-b5a1-04669ee59454",
+   "name": "PDSD",
+   "score": null
+  }
+ },
+ {
   "id": "c66c5b23-7442-4999-9a84-d6124e010096",
   "date": "2027-01-28",
   "state": "pregame",
@@ -47142,6 +47448,24 @@
   }
  },
  {
+  "id": "0b155392-a2a3-4941-89aa-1a7e6ba35173",
+  "date": "2027-01-29",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/cheraw-vs-mcclave/1-29-2027/?c=0b155392-a2a3-4941-89aa-1a7e6ba35173",
+  "interstate": false,
+  "away": {
+   "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
+   "name": "McClave",
+   "score": null
+  },
+  "home": {
+   "sid": "3a1fea54-4bca-4e89-adae-4193b6958941",
+   "name": "Cheraw",
+   "score": null
+  }
+ },
+ {
   "id": "0c8371d8-0fcd-4417-af97-c7acb7bca106",
   "date": "2027-01-29",
   "state": "pregame",
@@ -47300,6 +47624,24 @@
   "home": {
    "sid": "9901e767-135a-41b3-adb6-ccd35f9d1805",
    "name": "LPRC",
+   "score": null
+  }
+ },
+ {
+  "id": "1aa505da-034c-4906-9f98-8f46b6670056",
+  "date": "2027-01-29",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/denver-east-vs-vista-peak-prep-aurora/1-29-2027/?c=1aa505da-034c-4906-9f98-8f46b6670056",
+  "interstate": false,
+  "away": {
+   "sid": "878bc1cc-004f-4ed9-9567-5bb085757c5a",
+   "name": "Denver East",
+   "score": null
+  },
+  "home": {
+   "sid": "d140cb1e-e89a-4b60-a916-1b131fb5465c",
+   "name": "Vista PEAK Prep",
    "score": null
   }
  },
@@ -49176,6 +49518,24 @@
   }
  },
  {
+  "id": "5ea4c4c0-d8c5-4d99-8e29-d746fddccb06",
+  "date": "2027-01-30",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/pagosa-springs-vs-salida/1-30-2027/?c=5ea4c4c0-d8c5-4d99-8e29-d746fddccb06",
+  "interstate": false,
+  "away": {
+   "sid": "1b21f2d3-5afb-48c7-9ee1-ce6ab02b3d6e",
+   "name": "Pagosa Springs",
+   "score": null
+  },
+  "home": {
+   "sid": "df36804f-8506-4b62-92cc-9a758f3359f6",
+   "name": "Salida",
+   "score": null
+  }
+ },
+ {
   "id": "60e3cd5b-6a8b-4322-94fa-6f11ff2a15c5",
   "date": "2027-01-30",
   "state": "pregame",
@@ -50018,6 +50378,24 @@
   "home": {
    "sid": "185a9fef-024c-49ca-8a50-aecf832c4bd4",
    "name": "Sierra Grande",
+   "score": null
+  }
+ },
+ {
+  "id": "3a4778ec-faee-4f32-b45b-fc2621b0a490",
+  "date": "2027-02-01",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/ascent-classical-academy-lone-tree-vs-william-smith-aurora/2-1-2027/?c=3a4778ec-faee-4f32-b45b-fc2621b0a490",
+  "interstate": false,
+  "away": {
+   "sid": "68f0bdd3-4343-41f1-8cde-aeb8b0d390ec",
+   "name": "Ascent Classical Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "522e30f5-81f3-4536-9108-79d2b0fcadab",
+   "name": "William Smith",
    "score": null
   }
  },
@@ -52182,6 +52560,24 @@
   }
  },
  {
+  "id": "410deffb-33e6-4ca7-852c-7780d3be9e3f",
+  "date": "2027-02-03",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/ascent-classical-academy-lone-tree-vs-aurora-west-college-prep-academy/2-3-2027/?c=410deffb-33e6-4ca7-852c-7780d3be9e3f",
+  "interstate": false,
+  "away": {
+   "sid": "68f0bdd3-4343-41f1-8cde-aeb8b0d390ec",
+   "name": "Ascent Classical Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "e165a8d3-8dc1-458e-b048-ec31bc286813",
+   "name": "AWCPA",
+   "score": null
+  }
+ },
+ {
   "id": "5428a67b-2aab-42cc-9bd7-e6a11bc9096a",
   "date": "2027-02-03",
   "state": "pregame",
@@ -52646,6 +53042,24 @@
   "home": {
    "sid": "402e30c8-eb1c-483f-a852-e87a55d4175f",
    "name": "Holly",
+   "score": null
+  }
+ },
+ {
+  "id": "1766f3d3-47f7-423d-8aa7-a9ffd5123123",
+  "date": "2027-02-04",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/centennial-san-luis-vs-south-baca-campo-vilas-pritchett/2-4-2027/?c=1766f3d3-47f7-423d-8aa7-a9ffd5123123",
+  "interstate": false,
+  "away": {
+   "sid": "fc87fc0c-d32a-4747-9e81-6f3a2cda10ab",
+   "name": "SB (CO-OP)",
+   "score": null
+  },
+  "home": {
+   "sid": "da3a3935-f5c8-4a21-b746-52705707a946",
+   "name": "Centennial",
    "score": null
   }
  },
@@ -53348,6 +53762,24 @@
   "home": {
    "sid": "b37259e1-6857-4566-a3d4-887bd2ef28b6",
    "name": "Antonito",
+   "score": null
+  }
+ },
+ {
+  "id": "b368df07-d9e5-40b7-b76f-6261b3fb497f",
+  "date": "2027-02-04",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/eagle-ridge-academy-brighton-vs-jefferson-academy-broomfield/2-4-2027/?c=b368df07-d9e5-40b7-b76f-6261b3fb497f",
+  "interstate": false,
+  "away": {
+   "sid": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",
+   "name": "Jefferson Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "a0db72cd-e84f-44b5-be8a-d6d2db433760",
+   "name": "Eagle Ridge Academy",
    "score": null
   }
  },
@@ -54738,6 +55170,24 @@
   }
  },
  {
+  "id": "9b0b0326-f076-46e9-976b-5d71c2029cb8",
+  "date": "2027-02-05",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/jefferson-academy-broomfield-vs-manual-denver/2-5-2027/?c=9b0b0326-f076-46e9-976b-5d71c2029cb8",
+  "interstate": false,
+  "away": {
+   "sid": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",
+   "name": "Jefferson Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "4b2d450f-5481-4ec7-9b07-50137f36aa89",
+   "name": "Manual",
+   "score": null
+  }
+ },
+ {
   "id": "9cf6b906-b993-48b4-bba8-caf1d00e3ce6",
   "date": "2027-02-05",
   "state": "pregame",
@@ -55710,6 +56160,24 @@
   }
  },
  {
+  "id": "2c994075-e025-4c75-96f7-b843c8302944",
+  "date": "2027-02-06",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/caprock-academy-grand-junction-vs-crested-butte/2-6-2027/?c=2c994075-e025-4c75-96f7-b843c8302944",
+  "interstate": false,
+  "away": {
+   "sid": "d26d79bd-6c4d-4711-99f3-459a45518e7f",
+   "name": "Crested Butte",
+   "score": null
+  },
+  "home": {
+   "sid": "4a71c94e-a863-4b9e-bfbb-d066d5831e9c",
+   "name": "Caprock Academy",
+   "score": null
+  }
+ },
+ {
   "id": "2e3cf909-ca62-44ee-98f4-9d812271c878",
   "date": "2027-02-06",
   "state": "pregame",
@@ -56304,6 +56772,24 @@
   }
  },
  {
+  "id": "c56afb8c-4af0-4f9d-9031-2988000d394a",
+  "date": "2027-02-06",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/del-norte-vs-trinidad/2-6-2027/?c=c56afb8c-4af0-4f9d-9031-2988000d394a",
+  "interstate": false,
+  "away": {
+   "sid": "385c621e-cdd8-4a34-99fa-c6554b376899",
+   "name": "Del Norte",
+   "score": null
+  },
+  "home": {
+   "sid": "e698c6fa-4ba4-4dba-840d-fb424be64465",
+   "name": "Trinidad",
+   "score": null
+  }
+ },
+ {
   "id": "c968b154-65d6-4439-a968-af3e9e15d9d6",
   "date": "2027-02-06",
   "state": "pregame",
@@ -56660,6 +57146,24 @@
   "home": {
    "sid": "fea807bd-fdb5-483d-bb95-22cc4cd55d4e",
    "name": "Poudre Community Academy",
+   "score": null
+  }
+ },
+ {
+  "id": "57142ef3-9395-41e9-8057-40f9c8ce5285",
+  "date": "2027-02-08",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/ambleside-centennial-vs-denver-academy-of-torah/2-8-2027/?c=57142ef3-9395-41e9-8057-40f9c8ce5285",
+  "interstate": false,
+  "away": {
+   "sid": "0452ead6-aec8-41a6-a45d-0e5ad2b0a982",
+   "name": "Ambleside",
+   "score": null
+  },
+  "home": {
+   "sid": "f58b6a34-9b40-4cb3-bcee-9bf5ddfc96ad",
+   "name": "Denver Academy of Torah",
    "score": null
   }
  },
@@ -58118,6 +58622,24 @@
   "home": {
    "sid": "b37259e1-6857-4566-a3d4-887bd2ef28b6",
    "name": "Antonito",
+   "score": null
+  }
+ },
+ {
+  "id": "b60cd16d-fb1d-4931-b043-e3fa53184ffc",
+  "date": "2027-02-09",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/monument-academy-vs-thomas-maclaren-school-colorado-springs/2-9-2027/?c=b60cd16d-fb1d-4931-b043-e3fa53184ffc",
+  "interstate": false,
+  "away": {
+   "sid": "b5735eab-c12c-4f90-a34f-48a3692e1b12",
+   "name": "Thomas MacLaren School",
+   "score": null
+  },
+  "home": {
+   "sid": "7c213ff7-121f-40e1-a676-5699162520de",
+   "name": "Monument Academy",
    "score": null
   }
  },
@@ -61470,6 +61992,24 @@
   }
  },
  {
+  "id": "968c964d-9b5b-4b96-a576-e3b1fd35ee3a",
+  "date": "2027-02-12",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/sangre-de-cristo-mosca-vs-sierra-grande-blanca/2-12-2027/?c=968c964d-9b5b-4b96-a576-e3b1fd35ee3a",
+  "interstate": false,
+  "away": {
+   "sid": "185a9fef-024c-49ca-8a50-aecf832c4bd4",
+   "name": "Sierra Grande",
+   "score": null
+  },
+  "home": {
+   "sid": "43296db3-4ae8-4d2d-aed9-1ac694eb61e0",
+   "name": "Sangre de Cristo",
+   "score": null
+  }
+ },
+ {
   "id": "96ea426a-7319-456d-b4a6-9130522543d6",
   "date": "2027-02-12",
   "state": "pregame",
@@ -62676,6 +63216,24 @@
   }
  },
  {
+  "id": "b4b96168-8151-42d5-a042-0ec62bdefb98",
+  "date": "2027-02-13",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/ignacio-vs-sanford/2-13-2027/?c=b4b96168-8151-42d5-a042-0ec62bdefb98",
+  "interstate": false,
+  "away": {
+   "sid": "3bfdca67-f23c-44c3-96f6-5726e6aef8bd",
+   "name": "Sanford",
+   "score": null
+  },
+  "home": {
+   "sid": "44e8069c-0172-443c-ad3c-5fd94371116f",
+   "name": "Ignacio",
+   "score": null
+  }
+ },
+ {
   "id": "c562dae8-3b4b-44df-a1d1-9a30b60bcf58",
   "date": "2027-02-13",
   "state": "pregame",
@@ -63252,6 +63810,24 @@
   }
  },
  {
+  "id": "2dbf384b-f452-48d1-aa73-d23c87215a73",
+  "date": "2027-02-16",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/alamosa-vs-sierra-colorado-springs/2-16-2027/?c=2dbf384b-f452-48d1-aa73-d23c87215a73",
+  "interstate": false,
+  "away": {
+   "sid": "01162227-0e33-4963-83d9-5aa35b83e37e",
+   "name": "Alamosa",
+   "score": null
+  },
+  "home": {
+   "sid": "bf13b20b-c4ce-44e0-b0e9-3167c62fe62f",
+   "name": "Sierra",
+   "score": null
+  }
+ },
+ {
   "id": "2dc104d4-5911-4a1a-91dd-086001e1647c",
   "date": "2027-02-16",
   "state": "pregame",
@@ -63594,6 +64170,24 @@
   }
  },
  {
+  "id": "7b6db7f4-e8d7-4870-8590-ce43e67a9ecb",
+  "date": "2027-02-16",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/basketball/game/denver-west-co-vs-non-varsity-opponent-intl/2-16-2027/?c=7b6db7f4-e8d7-4870-8590-ce43e67a9ecb",
+  "interstate": false,
+  "away": {
+   "sid": "4fc9dcd1-3d2c-4d0a-998e-4340bac0ac02",
+   "name": "Non Varsity Opponent",
+   "score": null
+  },
+  "home": {
+   "sid": "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed",
+   "name": "Denver West",
+   "score": null
+  }
+ },
+ {
   "id": "80a575d2-3b67-4aad-9eaf-ab3585a7a0b8",
   "date": "2027-02-16",
   "state": "pregame",
@@ -63878,6 +64472,24 @@
   "home": {
    "sid": "81c99f04-fdb3-4cba-b311-de9a0a30c1a7",
    "name": "Fruita Monument",
+   "score": null
+  }
+ },
+ {
+  "id": "a8e85b50-23de-4caa-9a79-5058a114b41a",
+  "date": "2027-02-16",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/crested-butte-vs-moffat/2-16-2027/?c=a8e85b50-23de-4caa-9a79-5058a114b41a",
+  "interstate": false,
+  "away": {
+   "sid": "d26d79bd-6c4d-4711-99f3-459a45518e7f",
+   "name": "Crested Butte",
+   "score": null
+  },
+  "home": {
+   "sid": "14c158ec-abfe-4bf5-bf47-f0a575f562bb",
+   "name": "Moffat",
    "score": null
   }
  },
@@ -64346,6 +64958,24 @@
   "home": {
    "sid": "9b9cb33a-422b-4ad5-ab60-c66466884453",
    "name": "Jefferson",
+   "score": null
+  }
+ },
+ {
+  "id": "f9007b83-1077-432b-90d1-2521fbbaf43c",
+  "date": "2027-02-16",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/denver-east-vs-vista-peak-prep-aurora/2-16-2027/?c=f9007b83-1077-432b-90d1-2521fbbaf43c",
+  "interstate": false,
+  "away": {
+   "sid": "d140cb1e-e89a-4b60-a916-1b131fb5465c",
+   "name": "Vista PEAK Prep",
+   "score": null
+  },
+  "home": {
+   "sid": "878bc1cc-004f-4ed9-9567-5bb085757c5a",
+   "name": "Denver East",
    "score": null
   }
  },
@@ -68022,6 +68652,24 @@
   }
  },
  {
+  "id": "2695a5cc-887a-4e99-9e15-49053a9ed24a",
+  "date": "2027-02-23",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/liberty-tree-academy-war-eagles-peyton-vs-miami-yoder-rush/2-23-2027/?c=2695a5cc-887a-4e99-9e15-49053a9ed24a",
+  "interstate": false,
+  "away": {
+   "sid": "721624e9-8fac-401e-88db-eaad309b6de1",
+   "name": "Liberty Tree Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "3e90f7f4-1c88-433c-b728-7ac73a6370bd",
+   "name": "Miami-Yoder",
+   "score": null
+  }
+ },
+ {
   "id": "2cffbe43-bdc6-41e9-925d-95b8d73a9fd0",
   "date": "2027-02-23",
   "state": "pregame",
@@ -68346,6 +68994,24 @@
   }
  },
  {
+  "id": "aad7aa82-bf6b-4273-82d2-4b14f71e8898",
+  "date": "2027-02-23",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/campion-academy-loveland-vs-lyons/2-23-2027/?c=aad7aa82-bf6b-4273-82d2-4b14f71e8898",
+  "interstate": false,
+  "away": {
+   "sid": "fe288624-de4e-4378-96d2-7dec49472efa",
+   "name": "Lyons",
+   "score": null
+  },
+  "home": {
+   "sid": "14f5e3fc-9db0-4db0-8250-78912451562f",
+   "name": "Campion Academy",
+   "score": null
+  }
+ },
+ {
   "id": "ac92e147-9eed-4818-b151-360da36fe515",
   "date": "2027-02-23",
   "state": "pregame",
@@ -68360,6 +69026,24 @@
   "home": {
    "sid": "ff460529-7a6f-407c-a50c-f113563a2420",
    "name": "Adams City",
+   "score": null
+  }
+ },
+ {
+  "id": "ade1dd47-dd88-473a-bd32-bb3066e69b1e",
+  "date": "2027-02-23",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/tournament-opponent-intl-vs-vanguard-classical-east-aurora-co/2-23-2027/?c=ade1dd47-dd88-473a-bd32-bb3066e69b1e",
+  "interstate": false,
+  "away": {
+   "sid": "b6e1f3f8-f345-4829-80a4-0653a9a36a1d",
+   "name": "Tournament Opponent",
+   "score": null
+  },
+  "home": {
+   "sid": "7daaf163-a196-4d0a-8b4f-070942619832",
+   "name": "Vanguard Classical East",
    "score": null
   }
  },
@@ -68486,6 +69170,24 @@
   "home": {
    "sid": "dc75169e-8bdf-440f-9401-b16f51719e21",
    "name": "Peak to Peak",
+   "score": null
+  }
+ },
+ {
+  "id": "08ec1f8a-662e-42e4-b9b0-abd15a0b9623",
+  "date": "2027-02-24",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/tournament-opponent-intl-vs-vanguard-classical-east-aurora-co/2-24-2027/?c=08ec1f8a-662e-42e4-b9b0-abd15a0b9623",
+  "interstate": false,
+  "away": {
+   "sid": "7daaf163-a196-4d0a-8b4f-070942619832",
+   "name": "Vanguard Classical East",
+   "score": null
+  },
+  "home": {
+   "sid": "b6e1f3f8-f345-4829-80a4-0653a9a36a1d",
+   "name": "Tournament Opponent",
    "score": null
   }
  },
@@ -68810,6 +69512,24 @@
   "home": {
    "sid": "07cf77d1-0a30-44f3-b2f2-d6b5f13c5055",
    "name": "Timnath",
+   "score": null
+  }
+ },
+ {
+  "id": "a6f06faf-3f69-4731-acbf-e997e0a70805",
+  "date": "2027-02-25",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/basketball/game/tournament-opponent-intl-vs-vanguard-classical-east-aurora-co/2-25-2027/?c=a6f06faf-3f69-4731-acbf-e997e0a70805",
+  "interstate": false,
+  "away": {
+   "sid": "7daaf163-a196-4d0a-8b4f-070942619832",
+   "name": "Vanguard Classical East",
+   "score": null
+  },
+  "home": {
+   "sid": "b6e1f3f8-f345-4829-80a4-0653a9a36a1d",
+   "name": "Tournament Opponent",
    "score": null
   }
  },
