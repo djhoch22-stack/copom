@@ -14349,7 +14349,7 @@
   "id": "1c721600-c0fa-4e58-b1cd-c2067aa51e17",
   "date": "2027-04-17",
   "state": "pregame",
-  "details": "7p",
+  "details": "",
   "url": "https://www.maxpreps.com/co/baseball/game/aspen-vs-denver-christian/4-17-2027/?c=1c721600-c0fa-4e58-b1cd-c2067aa51e17",
   "interstate": false,
   "away": {
@@ -17046,24 +17046,6 @@
   }
  },
  {
-  "id": "a009890b-1402-4bee-80ad-7b3c97cf17c5",
-  "date": "2027-04-22",
-  "state": "pregame",
-  "details": "4p",
-  "url": "https://www.maxpreps.com/co/baseball/game/fort-morgan-vs-resurrection-christian-loveland/4-22-2027/?c=a009890b-1402-4bee-80ad-7b3c97cf17c5",
-  "interstate": false,
-  "away": {
-   "sid": "b3232d85-f465-460f-b28e-ebfd555a013b",
-   "name": "Resurrection Christian",
-   "score": null
-  },
-  "home": {
-   "sid": "9edce627-8361-4768-9a95-62a04a6aa819",
-   "name": "Fort Morgan",
-   "score": null
-  }
- },
- {
   "id": "a2fbbfcb-88b8-4ed8-91eb-5a17e28f8d87",
   "date": "2027-04-22",
   "state": "pregame",
@@ -18464,6 +18446,24 @@
   "home": {
    "sid": "0fbcf7fe-0f63-4a16-adf4-7a31ca35d1da",
    "name": "Bennett",
+   "score": null
+  }
+ },
+ {
+  "id": "a009890b-1402-4bee-80ad-7b3c97cf17c5",
+  "date": "2027-04-26",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/fort-morgan-vs-resurrection-christian-loveland/4-26-2027/?c=a009890b-1402-4bee-80ad-7b3c97cf17c5",
+  "interstate": false,
+  "away": {
+   "sid": "b3232d85-f465-460f-b28e-ebfd555a013b",
+   "name": "Resurrection Christian",
+   "score": null
+  },
+  "home": {
+   "sid": "9edce627-8361-4768-9a95-62a04a6aa819",
+   "name": "Fort Morgan",
    "score": null
   }
  },
@@ -25988,24 +25988,6 @@
   "home": {
    "sid": "e2419c43-4738-442a-8ce7-faaa242be730",
    "name": "Fossil Ridge",
-   "score": null
-  }
- },
- {
-  "id": "37949f0a-afe7-4c7c-a98a-2fac45cc57c5",
-  "date": "2027-05-13",
-  "state": "pregame",
-  "details": "4p",
-  "url": "https://www.maxpreps.com/co/baseball/game/arvada-west-vs-valor-christian-highlands-ranch/5-13-2027/?c=37949f0a-afe7-4c7c-a98a-2fac45cc57c5",
-  "interstate": false,
-  "away": {
-   "sid": "84cca0c4-525c-4db8-bf1f-e1647ab540c2",
-   "name": "Valor Christian",
-   "score": null
-  },
-  "home": {
-   "sid": "e9a1a770-a960-4dc8-a602-30a6844b9e19",
-   "name": "Arvada West",
    "score": null
   }
  },

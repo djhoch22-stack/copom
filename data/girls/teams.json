@@ -2127,14 +2127,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/c/5/e/c5e7c30d-ed08-4786-91b7-86fbf05ff98c.gif",
   "link": "https://www.maxpreps.com/co/denver/thomas-jefferson-spartans/basketball/girls/"
  },
- "d5c99992-c3b6-4e47-bf39-5d671f822a8f": {
-  "id": "d5c99992-c3b6-4e47-bf39-5d671f822a8f",
-  "name": "Standley Lake",
-  "cls": "5A",
-  "league": "Jeffco Platinum",
-  "mascot": "https://image.maxpreps.io/school-mascot/d/5/c/d5c99992-c3b6-4e47-bf39-5d671f822a8f.gif",
-  "link": "https://www.maxpreps.com/co/westminster/standley-lake-gators/basketball/girls/"
- },
  "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d": {
   "id": "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d",
   "name": "Air Academy",
@@ -2174,6 +2166,14 @@
   "league": "6A/5A/4A Northern",
   "mascot": "https://image.maxpreps.io/school-mascot/2/d/4/2d4e9019-1354-41c6-a2d9-8d7915d296fd.gif",
   "link": "https://www.maxpreps.com/co/fort-collins/poudre-impalas/basketball/girls/"
+ },
+ "d5c99992-c3b6-4e47-bf39-5d671f822a8f": {
+  "id": "d5c99992-c3b6-4e47-bf39-5d671f822a8f",
+  "name": "Standley Lake",
+  "cls": "5A",
+  "league": "Jeffco Platinum",
+  "mascot": "https://image.maxpreps.io/school-mascot/d/5/c/d5c99992-c3b6-4e47-bf39-5d671f822a8f.gif",
+  "link": "https://www.maxpreps.com/co/westminster/standley-lake-gators/basketball/girls/"
  },
  "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b": {
   "id": "e6c8617b-2d7b-49ea-8083-5f7c92f27c8b",

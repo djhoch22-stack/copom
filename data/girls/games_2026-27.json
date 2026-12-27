@@ -22214,19 +22214,19 @@
  {
   "id": "d58c32e6-cd06-4c13-97ff-9217cbb1f1f4",
   "date": "2026-12-22",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/standley-lake-westminster-co-vs-xavier-college-prep-phoenix-az/12-22-2026/?c=d58c32e6-cd06-4c13-97ff-9217cbb1f1f4",
   "interstate": true,
   "away": {
    "sid": "d5c99992-c3b6-4e47-bf39-5d671f822a8f",
    "name": "Standley Lake",
-   "score": null
+   "score": 62
   },
   "home": {
    "sid": "b7b42c63-fdf7-4b2f-a35d-58102374f555",
    "name": "Xavier College Prep",
-   "score": null
+   "score": 74
   }
  },
  {
@@ -48330,24 +48330,6 @@
   }
  },
  {
-  "id": "7a89df4c-3102-4334-8fca-9d31166f0264",
-  "date": "2027-02-02",
-  "state": "pregame",
-  "details": "4:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/ellicott-calhan-vs-liberty-colorado-springs/2-2-2027/?c=7a89df4c-3102-4334-8fca-9d31166f0264",
-  "interstate": false,
-  "away": {
-   "sid": "6566b8e2-b6b3-40fe-a846-dfc683df16c5",
-   "name": "Liberty",
-   "score": null
-  },
-  "home": {
-   "sid": "29a6c238-5d46-43fa-9041-4077aa73af4a",
-   "name": "Ellicott",
-   "score": null
-  }
- },
- {
   "id": "7e9eb4f9-0bfa-4548-afd3-7520a2483dc1",
   "date": "2027-02-02",
   "state": "pregame",
@@ -66830,6 +66812,24 @@
   "home": {
    "sid": "25bae5ad-9d5c-4263-b771-3159c5eb79c3",
    "name": "Mullen",
+   "score": null
+  }
+ },
+ {
+  "id": "aa7195bb-6379-4616-8afe-e087139678da",
+  "date": "2027-03-15",
+  "state": "pregame",
+  "details": "12:30p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/mater-academy-east-las-vegas-nv-vs-regis-jesuit-aurora-co/1-2-2027/?c=aa7195bb-6379-4616-8afe-e087139678da",
+  "interstate": true,
+  "away": {
+   "sid": "5d883354-6219-450a-a017-2a9e0cec14ae",
+   "name": "Mater Academy East Las Vegas",
+   "score": null
+  },
+  "home": {
+   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
+   "name": "Regis Jesuit",
    "score": null
   }
  },
