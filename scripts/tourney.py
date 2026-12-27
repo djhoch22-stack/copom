@@ -42,6 +42,7 @@ def bracket_order(n):
 def main():
     today = dt.date.fromisoformat(os.environ.get("COPOM_TODAY", dt.date.today().isoformat()))
     teams, games, prior = core.load()
+    shown = core.on_site(teams, games, today)       # schools with no games can't make a bracket
     R = core.Rater(teams, games, prior)
     params, tune = core.load_params()
     f = R.fit(today, params)
@@ -119,7 +120,7 @@ def main():
     out = {"asof": today.isoformat(), "sims": SIMS, "classes": {}, "field": FIELD,
            "teamSd": TEAM_SD, "gameSd": round(game_sd, 1), "movCap": MOV_CAP}
     for c, F in FIELD.items():
-        ci = np.array([i for i in range(nc) if R.cls[i] == c])
+        ci = np.array([i for i in range(nc) if R.cls[i] == c and R.co_ids[i] in shown])
         n = len(ci)
         # neutral-floor margin matrix within class
         Hh, Aa = np.meshgrid(ci, ci, indexing="ij")

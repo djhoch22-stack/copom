@@ -33,6 +33,9 @@ if BASEBALL or PAST:        # a finished season stays rated as of its last day
     today = min(today, SEASONS[SEASON]["end"])
 
 teams, games, prior_raw = core.load()
+shown = core.on_site(teams, games, today)      # who gets ranked and listed; the ratings themselves use everyone
+if len(shown) < len(teams):
+    print(f"{len(teams) - len(shown)} schools with no games left off the site")
 R = core.Rater(teams, games, prior_raw)
 ids, idx = R.co_ids, R.idx            # ids = classified CO teams (ranked); idx also covers outside opponents
 N = len(ids)
@@ -126,7 +129,7 @@ if EFF:
 json.dump(hist, open(hist_path, "w"), indent=0)
 
 # --- per-team aggregates
-order = np.argsort(-em[:N])
+order = [i for i in np.argsort(-em[:N]) if ids[i] in shown]
 state_rank = {ids[i]: r + 1 for r, i in enumerate(order)}
 cls_rank = {}
 for c in cls_med:
@@ -170,6 +173,8 @@ LOGOS = {os.path.splitext(f)[0]: "/logos/" + f for f in (os.listdir(LOGO_DIR) if
 
 out_teams = []
 for t in ids:
+    if t not in shown:
+        continue
     i = idx[t]; r = rec[t]; tm = teams[t]
     pl = [idx[o] for o in r["played"]]
     sos = float(np.mean(em[pl])) if pl else None
@@ -266,14 +271,14 @@ meta = {
     "outsideTeams": int(R.N - R.n_co), "outsideGames": int(sum(1 for g in rated_games if not (g["away"]["sid"] in teams and g["home"]["sid"] in teams))),
     "eff": EFF, "possGames": int(R.g_obs.sum()), "pace": round(float(tt0 + 2 * np.mean(Tt[:N])), 1),
     "avgTotal": round(fit["avg_total"], 2), "totalShrink": round(fit["total_shrink"], 3),
-    "teamsTotal": N, "minGames": MIN_GAMES_RANKED,
+    "teamsTotal": len(shown), "minGames": MIN_GAMES_RANKED,
     "params": PARAMS, "tune": ({k: TUNE.get(k) for k in ("tuned", "accepted", "metrics", "metrics4", "default", "tried")} if TUNE else None),
     "graded": len(graded), "correct": correct, "gradedAll": len(graded_all), "correctAll": correct_all,
     # model params the browser needs for the matchup tool
     **({"runK": core.RUN_K, "runC": core.RUN_C, "runV": round(fit["resid_var"], 3), "sdRuns": sd_runs,
         **({"rr": run_rule[0], "rrShare": run_rule[1]} if run_rule else {})} if BASEBALL else {}),
-    "O": {t: round(float(O[idx[t]]), 3) for t in ids}, "D": {t: round(float(D[idx[t]]), 3) for t in ids},
-    **({"T": {t: round(float(T[idx[t]]), 2) for t in ids}, "t0": round(t0, 2)} if EFF else {}),
+    "O": {t: round(float(O[idx[t]]), 3) for t in shown}, "D": {t: round(float(D[idx[t]]), 3) for t in shown},
+    **({"T": {t: round(float(T[idx[t]]), 2) for t in shown}, "t0": round(t0, 2)} if EFF else {}),
 }
 json.dump({"meta": meta, "teams": out_teams, "games": out_games},
           open(os.path.join(OUT, "data.json"), "w"), separators=(",", ":"))

@@ -20,6 +20,7 @@ DEFAULT_PARAMS = {
     "mode": "pts",          # "pts" = points per game; "eff" = per 100 possessions + tempo
 }
 DEFAULT_SIGMA = 12.5
+GRACE_DAYS = 14         # schools with no games come off the site this long after the first game
 # Baseball is rated on a square-root scale: x = RUN_K * sqrt(runs + RUN_C). The 12th run says less
 # than the 2nd, and expected runs can't go negative. It beat plain runs (and logs) out of sample.
 RUN_K, RUN_C = 4.0, 0.375
@@ -55,6 +56,16 @@ def load():
     start = os.path.join(DATA, f"start_{SEASON}.json")
     prior_raw = json.load(open(start if os.path.exists(start) else os.path.join(DATA, f"prior_{PRIOR_SEASON}.json")))
     return teams, games, prior_raw
+
+
+def on_site(teams, games, today):
+    """Teams to rank and show. Every school counts until GRACE_DAYS after the season's first game;
+    from then on, only schools with a game (played or scheduled). Hidden schools stay in teams.json
+    and every run checks again, so one that adds a game comes back by itself."""
+    if not games or (today - dt.date.fromisoformat(min(g["date"] for g in games))).days < GRACE_DAYS:
+        return teams
+    busy = {g[s]["sid"] for g in games for s in ("away", "home")}
+    return {i: t for i, t in teams.items() if i in busy}
 
 
 def load_sites():
