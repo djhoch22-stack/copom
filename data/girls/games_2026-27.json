@@ -22266,6 +22266,96 @@
   }
  },
  {
+  "id": "3a628512-0910-41b3-908f-c174474ce4da",
+  "date": "2027-01-02",
+  "state": "pregame",
+  "details": "2p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/legend-parker-vs-pine-creek-colorado-springs/1-2-2027/?c=3a628512-0910-41b3-908f-c174474ce4da",
+  "interstate": false,
+  "away": {
+   "sid": "2c26ccdf-2d85-4f23-bab9-990a68677be8",
+   "name": "Legend",
+   "score": null
+  },
+  "home": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
+   "score": null
+  }
+ },
+ {
+  "id": "541e8bc2-62c6-4bdd-a395-f5a79da8a7dc",
+  "date": "2027-01-02",
+  "state": "pregame",
+  "details": "11:30a",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/meeker-vs-roaring-fork-carbondale/1-2-2027/?c=541e8bc2-62c6-4bdd-a395-f5a79da8a7dc",
+  "interstate": false,
+  "away": {
+   "sid": "83767669-6918-4f7a-ab97-5b33f8fa30bd",
+   "name": "Meeker",
+   "score": null
+  },
+  "home": {
+   "sid": "b97e0246-ee3b-4ca1-9ed8-7a9c9f16627d",
+   "name": "Roaring Fork",
+   "score": null
+  }
+ },
+ {
+  "id": "62d6fb4a-56e2-42b9-9eff-cf857898360e",
+  "date": "2027-01-02",
+  "state": "pregame",
+  "details": "4:30p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/mullen-denver-vs-smoky-hill-aurora/1-2-2027/?c=62d6fb4a-56e2-42b9-9eff-cf857898360e",
+  "interstate": false,
+  "away": {
+   "sid": "f0a7d8d9-ed57-4fb9-8225-d75a7c25768f",
+   "name": "Smoky Hill",
+   "score": null
+  },
+  "home": {
+   "sid": "25bae5ad-9d5c-4263-b771-3159c5eb79c3",
+   "name": "Mullen",
+   "score": null
+  }
+ },
+ {
+  "id": "aa7195bb-6379-4616-8afe-e087139678da",
+  "date": "2027-01-02",
+  "state": "pregame",
+  "details": "12:30p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/mater-academy-east-las-vegas-nv-vs-regis-jesuit-aurora-co/1-2-2027/?c=aa7195bb-6379-4616-8afe-e087139678da",
+  "interstate": true,
+  "away": {
+   "sid": "5d883354-6219-450a-a017-2a9e0cec14ae",
+   "name": "Mater Academy East Las Vegas",
+   "score": null
+  },
+  "home": {
+   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
+   "name": "Regis Jesuit",
+   "score": null
+  }
+ },
+ {
+  "id": "fda3a173-1e9d-4ea5-93bc-4ecb3e9896ec",
+  "date": "2027-01-02",
+  "state": "pregame",
+  "details": "5p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/foothill-henderson-nv-vs-regis-jesuit-aurora-co/1-2-2027/?c=fda3a173-1e9d-4ea5-93bc-4ecb3e9896ec",
+  "interstate": true,
+  "away": {
+   "sid": "b65a7629-a801-4d0a-b5ae-0e55fe21327f",
+   "name": "Foothill",
+   "score": null
+  },
+  "home": {
+   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
+   "name": "Regis Jesuit",
+   "score": null
+  }
+ },
+ {
   "id": "51cb8429-cd23-4a56-89ba-f3e334dcbc69",
   "date": "2027-01-04",
   "state": "pregame",
@@ -66758,96 +66848,6 @@
   "home": {
    "sid": "70639266-8986-4730-9981-f4d9fcf54fa0",
    "name": "La Veta",
-   "score": null
-  }
- },
- {
-  "id": "3a628512-0910-41b3-908f-c174474ce4da",
-  "date": "2027-03-15",
-  "state": "pregame",
-  "details": "2p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/legend-parker-vs-pine-creek-colorado-springs/1-2-2027/?c=3a628512-0910-41b3-908f-c174474ce4da",
-  "interstate": false,
-  "away": {
-   "sid": "2c26ccdf-2d85-4f23-bab9-990a68677be8",
-   "name": "Legend",
-   "score": null
-  },
-  "home": {
-   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
-   "name": "Pine Creek",
-   "score": null
-  }
- },
- {
-  "id": "541e8bc2-62c6-4bdd-a395-f5a79da8a7dc",
-  "date": "2027-03-15",
-  "state": "pregame",
-  "details": "11:30a",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/meeker-vs-roaring-fork-carbondale/1-2-2027/?c=541e8bc2-62c6-4bdd-a395-f5a79da8a7dc",
-  "interstate": false,
-  "away": {
-   "sid": "83767669-6918-4f7a-ab97-5b33f8fa30bd",
-   "name": "Meeker",
-   "score": null
-  },
-  "home": {
-   "sid": "b97e0246-ee3b-4ca1-9ed8-7a9c9f16627d",
-   "name": "Roaring Fork",
-   "score": null
-  }
- },
- {
-  "id": "62d6fb4a-56e2-42b9-9eff-cf857898360e",
-  "date": "2027-03-15",
-  "state": "pregame",
-  "details": "4:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/mullen-denver-vs-smoky-hill-aurora/1-2-2027/?c=62d6fb4a-56e2-42b9-9eff-cf857898360e",
-  "interstate": false,
-  "away": {
-   "sid": "f0a7d8d9-ed57-4fb9-8225-d75a7c25768f",
-   "name": "Smoky Hill",
-   "score": null
-  },
-  "home": {
-   "sid": "25bae5ad-9d5c-4263-b771-3159c5eb79c3",
-   "name": "Mullen",
-   "score": null
-  }
- },
- {
-  "id": "aa7195bb-6379-4616-8afe-e087139678da",
-  "date": "2027-03-15",
-  "state": "pregame",
-  "details": "12:30p",
-  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/mater-academy-east-las-vegas-nv-vs-regis-jesuit-aurora-co/1-2-2027/?c=aa7195bb-6379-4616-8afe-e087139678da",
-  "interstate": true,
-  "away": {
-   "sid": "5d883354-6219-450a-a017-2a9e0cec14ae",
-   "name": "Mater Academy East Las Vegas",
-   "score": null
-  },
-  "home": {
-   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
-   "name": "Regis Jesuit",
-   "score": null
-  }
- },
- {
-  "id": "fda3a173-1e9d-4ea5-93bc-4ecb3e9896ec",
-  "date": "2027-03-15",
-  "state": "pregame",
-  "details": "5p",
-  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/foothill-henderson-nv-vs-regis-jesuit-aurora-co/1-2-2027/?c=fda3a173-1e9d-4ea5-93bc-4ecb3e9896ec",
-  "interstate": true,
-  "away": {
-   "sid": "b65a7629-a801-4d0a-b5ae-0e55fe21327f",
-   "name": "Foothill",
-   "score": null
-  },
-  "home": {
-   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
-   "name": "Regis Jesuit",
    "score": null
   }
  }
