@@ -23929,14 +23929,14 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/game/grandview-aurora-co-vs-skyline-salt-lake-city-ut/12-22-2026/?c=8e1e1d93-8827-4e22-a8d8-46862b0fa7a5",
   "interstate": true,
   "away": {
-   "sid": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
-   "name": "Grandview",
-   "score": 63
-  },
-  "home": {
    "sid": "22e57174-2c86-496c-99c9-b024b857cbe0",
    "name": "Skyline",
    "score": 45
+  },
+  "home": {
+   "sid": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
+   "name": "Grandview",
+   "score": 63
   }
  },
  {
@@ -29887,13 +29887,13 @@
   "url": "https://www.maxpreps.com/co/basketball/game/air-academy-us-air-force-academy-vs-pueblo-west/1-9-2027/?c=ede16706-b264-4599-9cf7-1e821bb2d368",
   "interstate": false,
   "away": {
-   "sid": "4123e113-ddda-4002-ac1f-9d57222ea09e",
-   "name": "Pueblo West",
+   "sid": "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d",
+   "name": "Air Academy",
    "score": null
   },
   "home": {
-   "sid": "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d",
-   "name": "Air Academy",
+   "sid": "4123e113-ddda-4002-ac1f-9d57222ea09e",
+   "name": "Pueblo West",
    "score": null
   }
  },

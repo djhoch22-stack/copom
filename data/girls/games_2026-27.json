@@ -24195,17 +24195,17 @@
   "id": "000ca132-79db-4ef0-8d39-8687f42c2d93",
   "date": "2027-01-07",
   "state": "pregame",
-  "details": "6p",
+  "details": "6:30p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/air-academy-us-air-force-academy-vs-pueblo-west/1-7-2027/?c=000ca132-79db-4ef0-8d39-8687f42c2d93",
   "interstate": false,
   "away": {
-   "sid": "4123e113-ddda-4002-ac1f-9d57222ea09e",
-   "name": "Pueblo West",
+   "sid": "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d",
+   "name": "Air Academy",
    "score": null
   },
   "home": {
-   "sid": "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d",
-   "name": "Air Academy",
+   "sid": "4123e113-ddda-4002-ac1f-9d57222ea09e",
+   "name": "Pueblo West",
    "score": null
   }
  },
@@ -66830,24 +66830,6 @@
   "home": {
    "sid": "25bae5ad-9d5c-4263-b771-3159c5eb79c3",
    "name": "Mullen",
-   "score": null
-  }
- },
- {
-  "id": "e53a0755-c5ff-41fb-b10e-1279d17db835",
-  "date": "2027-03-15",
-  "state": "pregame",
-  "details": "12:30p",
-  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/mater-academy-east-las-vegas-nv-vs-regis-jesuit-aurora-co/1-2-2027/?c=e53a0755-c5ff-41fb-b10e-1279d17db835",
-  "interstate": true,
-  "away": {
-   "sid": "5d883354-6219-450a-a017-2a9e0cec14ae",
-   "name": "Mater Academy East Las Vegas",
-   "score": null
-  },
-  "home": {
-   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
-   "name": "Regis Jesuit",
    "score": null
   }
  },
