@@ -1,5 +1,365 @@
 [
  {
+  "id": "1ac448c9-438d-48f6-a658-40fcff36f542",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "3p",
+  "url": "https://www.maxpreps.com/co/baseball/game/fruita-monument-vs-heritage-littleton/3-6-2027/?c=1ac448c9-438d-48f6-a658-40fcff36f542",
+  "interstate": false,
+  "away": {
+   "sid": "16b78082-e049-4de1-a3dd-1c7ccf08f683",
+   "name": "Heritage",
+   "score": null
+  },
+  "home": {
+   "sid": "81c99f04-fdb3-4cba-b311-de9a0a30c1a7",
+   "name": "Fruita Monument",
+   "score": null
+  }
+ },
+ {
+  "id": "20239e40-1bb3-4813-b2aa-67365e2b7b5c",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "10a",
+  "url": "https://www.maxpreps.com/co/baseball/game/canon-city-vs-lewis-palmer-monument/3-6-2027/?c=20239e40-1bb3-4813-b2aa-67365e2b7b5c",
+  "interstate": false,
+  "away": {
+   "sid": "0426e15b-6cbb-4fdd-a847-2ce6d75e232a",
+   "name": "Canon City",
+   "score": null
+  },
+  "home": {
+   "sid": "da845d5b-320e-4978-8b3c-328564747420",
+   "name": "Lewis-Palmer",
+   "score": null
+  }
+ },
+ {
+  "id": "21e72777-00e4-4832-96f7-b9fcec782bed",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "10a",
+  "url": "https://www.maxpreps.com/co/baseball/game/cheyenne-mountain-colorado-springs-vs-pueblo-south/3-6-2027/?c=21e72777-00e4-4832-96f7-b9fcec782bed",
+  "interstate": false,
+  "away": {
+   "sid": "983a699f-d569-4ca2-a82b-26ea72197bb8",
+   "name": "Cheyenne Mountain",
+   "score": null
+  },
+  "home": {
+   "sid": "2db357ed-5384-4f2c-8cdc-0c45323859a7",
+   "name": "Pueblo South",
+   "score": null
+  }
+ },
+ {
+  "id": "391f2444-67e3-40bd-b8f7-de7dfb0aaba7",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "12p",
+  "url": "https://www.maxpreps.com/co/baseball/game/skyline-longmont-vs-thomas-jefferson-denver/3-6-2027/?c=391f2444-67e3-40bd-b8f7-de7dfb0aaba7",
+  "interstate": false,
+  "away": {
+   "sid": "c5e7c30d-ed08-4786-91b7-86fbf05ff98c",
+   "name": "Thomas Jefferson",
+   "score": null
+  },
+  "home": {
+   "sid": "37703556-8ce1-4ad9-838c-30227d9bb15c",
+   "name": "Skyline",
+   "score": null
+  }
+ },
+ {
+  "id": "3e9609cf-fceb-412d-b9ea-8ad144f9b02c",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "11a",
+  "url": "https://www.maxpreps.com/co/baseball/game/bear-creek-lakewood-vs-greeley-west/3-6-2027/?c=3e9609cf-fceb-412d-b9ea-8ad144f9b02c",
+  "interstate": false,
+  "away": {
+   "sid": "7f68b41e-9a7f-41a7-bacf-3986f84af52d",
+   "name": "Greeley West",
+   "score": null
+  },
+  "home": {
+   "sid": "b1243bb8-19b0-44dd-b02b-13dd58eee073",
+   "name": "Bear Creek",
+   "score": null
+  }
+ },
+ {
+  "id": "41572238-2852-4fd3-8088-2b4045d3f128",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "11a",
+  "url": "https://www.maxpreps.com/co/baseball/game/george-washington-denver-vs-kent-denver-englewood/3-6-2027/?c=41572238-2852-4fd3-8088-2b4045d3f128",
+  "interstate": false,
+  "away": {
+   "sid": "aaa035d1-2aca-477c-8b67-2bf63aa1307c",
+   "name": "Kent Denver",
+   "score": null
+  },
+  "home": {
+   "sid": "e9f52206-8619-4d0d-b3a0-fae002eb05a6",
+   "name": "George Washington",
+   "score": null
+  }
+ },
+ {
+  "id": "4e59690d-4700-4c8c-82fe-ded32b06b2b1",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "11a",
+  "url": "https://www.maxpreps.com/co/baseball/game/chatfield-littleton-vs-columbine-littleton/3-6-2027/?c=4e59690d-4700-4c8c-82fe-ded32b06b2b1",
+  "interstate": false,
+  "away": {
+   "sid": "88c3c3b5-826c-4d83-9ea7-7e41d69dd2f1",
+   "name": "Columbine",
+   "score": null
+  },
+  "home": {
+   "sid": "2827c0df-5e4f-477c-89d1-aa83ebae3fb1",
+   "name": "Chatfield",
+   "score": null
+  }
+ },
+ {
+  "id": "520f60ab-2a7c-4543-8a9f-82006785a96a",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "11a",
+  "url": "https://www.maxpreps.com/co/baseball/game/liberty-common-fort-collins-vs-northridge-greeley/3-6-2027/?c=520f60ab-2a7c-4543-8a9f-82006785a96a",
+  "interstate": false,
+  "away": {
+   "sid": "88bd94be-9944-4d01-b5d5-494208d85d7d",
+   "name": "Liberty Common",
+   "score": null
+  },
+  "home": {
+   "sid": "121b539c-2bfb-4f56-8037-a9676862edf6",
+   "name": "Northridge",
+   "score": null
+  }
+ },
+ {
+  "id": "6320d5b5-d4cd-456f-bccd-b78e68c3bd5a",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "5:30p",
+  "url": "https://www.maxpreps.com/co/baseball/game/eagle-valley-gypsum-vs-grand-junction/3-6-2027/?c=6320d5b5-d4cd-456f-bccd-b78e68c3bd5a",
+  "interstate": false,
+  "away": {
+   "sid": "7dc3bb19-ddc9-427d-ace5-252b59985941",
+   "name": "Eagle Valley",
+   "score": null
+  },
+  "home": {
+   "sid": "336a6bcb-8a66-4538-8198-339dfe999261",
+   "name": "Grand Junction",
+   "score": null
+  }
+ },
+ {
+  "id": "671ce391-bcf8-4c6c-9963-6bd8b00600d7",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-east-vs-rye/3-6-2027/?c=671ce391-bcf8-4c6c-9963-6bd8b00600d7",
+  "interstate": false,
+  "away": {
+   "sid": "18edffff-550c-4764-b1fa-7d36cca9bfaf",
+   "name": "Rye",
+   "score": null
+  },
+  "home": {
+   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
+   "name": "Pueblo East",
+   "score": null
+  }
+ },
+ {
+  "id": "68f78c8a-cf79-4d9e-8c06-8867c258d109",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "10a",
+  "url": "https://www.maxpreps.com/co/baseball/game/erie-vs-lutheran-parker/3-6-2027/?c=68f78c8a-cf79-4d9e-8c06-8867c258d109",
+  "interstate": false,
+  "away": {
+   "sid": "5d00dc90-6f67-49ba-8387-18796f500fa8",
+   "name": "Erie",
+   "score": null
+  },
+  "home": {
+   "sid": "240db584-e76c-4398-85bd-6b3301ce194e",
+   "name": "Lutheran",
+   "score": null
+  }
+ },
+ {
+  "id": "6cfa5ff1-5e20-4e93-974b-bb742fd418f0",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "12:30p",
+  "url": "https://www.maxpreps.com/co/baseball/game/eagle-valley-gypsum-vs-fruita-monument/3-6-2027/?c=6cfa5ff1-5e20-4e93-974b-bb742fd418f0",
+  "interstate": false,
+  "away": {
+   "sid": "7dc3bb19-ddc9-427d-ace5-252b59985941",
+   "name": "Eagle Valley",
+   "score": null
+  },
+  "home": {
+   "sid": "81c99f04-fdb3-4cba-b311-de9a0a30c1a7",
+   "name": "Fruita Monument",
+   "score": null
+  }
+ },
+ {
+  "id": "6f158e9e-1d02-4fe0-a723-3eb41ef23553",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "10a",
+  "url": "https://www.maxpreps.com/co/baseball/game/colorado-springs-christian-vs-summit-frisco/3-6-2027/?c=6f158e9e-1d02-4fe0-a723-3eb41ef23553",
+  "interstate": false,
+  "away": {
+   "sid": "c4edbc57-72b5-4266-9bd2-2ddacadaab2a",
+   "name": "Summit",
+   "score": null
+  },
+  "home": {
+   "sid": "129ee3dd-eb92-4ccc-9090-935f79349349",
+   "name": "Colorado Springs Christian",
+   "score": null
+  }
+ },
+ {
+  "id": "797d95f7-899b-423f-9360-bdad832b120e",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "11a",
+  "url": "https://www.maxpreps.com/co/baseball/game/denver-academy-vs-manual-denver/3-6-2027/?c=797d95f7-899b-423f-9360-bdad832b120e",
+  "interstate": false,
+  "away": {
+   "sid": "f9e97af5-5eca-409a-95e4-078dcf85f684",
+   "name": "Denver Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "4b2d450f-5481-4ec7-9b07-50137f36aa89",
+   "name": "Manual",
+   "score": null
+  }
+ },
+ {
+  "id": "8ec1b107-dc61-4f53-9d7b-ee5444124f75",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "1p",
+  "url": "https://www.maxpreps.com/co/baseball/game/liberty-common-fort-collins-vs-northridge-greeley/3-6-2027/?c=8ec1b107-dc61-4f53-9d7b-ee5444124f75",
+  "interstate": false,
+  "away": {
+   "sid": "88bd94be-9944-4d01-b5d5-494208d85d7d",
+   "name": "Liberty Common",
+   "score": null
+  },
+  "home": {
+   "sid": "121b539c-2bfb-4f56-8037-a9676862edf6",
+   "name": "Northridge",
+   "score": null
+  }
+ },
+ {
+  "id": "995a9d66-9131-4edc-83b8-375bd3468013",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "1p",
+  "url": "https://www.maxpreps.com/co/baseball/game/hinkley-aurora-vs-regis-groff-denver/3-6-2027/?c=995a9d66-9131-4edc-83b8-375bd3468013",
+  "interstate": false,
+  "away": {
+   "sid": "9f24de51-b44b-4c94-a932-a672f9cc03a8",
+   "name": "Hinkley",
+   "score": null
+  },
+  "home": {
+   "sid": "8e944855-07c8-41bf-96b0-e836232e3f21",
+   "name": "Regis Groff",
+   "score": null
+  }
+ },
+ {
+  "id": "b3ca029f-d51c-45c5-a1bd-e6a5e6ad893e",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "11a",
+  "url": "https://www.maxpreps.com/co/baseball/game/montbello-denver-vs-niwot/3-6-2027/?c=b3ca029f-d51c-45c5-a1bd-e6a5e6ad893e",
+  "interstate": false,
+  "away": {
+   "sid": "a46b22b3-ce71-4c45-96cd-be965ac402ab",
+   "name": "Montbello",
+   "score": null
+  },
+  "home": {
+   "sid": "02c69be8-79f3-4104-9e4a-cfb255ede34f",
+   "name": "Niwot",
+   "score": null
+  }
+ },
+ {
+  "id": "b551bd92-1f86-4417-9d27-2c109c2c5f2e",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "11a",
+  "url": "https://www.maxpreps.com/co/baseball/game/denver-east-vs-littleton/3-6-2027/?c=b551bd92-1f86-4417-9d27-2c109c2c5f2e",
+  "interstate": false,
+  "away": {
+   "sid": "878bc1cc-004f-4ed9-9567-5bb085757c5a",
+   "name": "Denver East",
+   "score": null
+  },
+  "home": {
+   "sid": "48e2db0c-2e71-478e-b86b-e2afd71d6f7f",
+   "name": "Littleton",
+   "score": null
+  }
+ },
+ {
+  "id": "cb1ab8ae-91be-4c6f-9378-8ab1debbd26c",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "11a",
+  "url": "https://www.maxpreps.com/co/baseball/game/cherry-creek-greenwood-village-vs-rock-canyon-highlands-ranch/3-6-2027/?c=cb1ab8ae-91be-4c6f-9378-8ab1debbd26c",
+  "interstate": false,
+  "away": {
+   "sid": "c5b0553b-97b2-480b-9e86-6c8f591a04f6",
+   "name": "Cherry Creek",
+   "score": null
+  },
+  "home": {
+   "sid": "a7746bd4-9a72-47f0-bd1c-8eaecd0ede9e",
+   "name": "Rock Canyon",
+   "score": null
+  }
+ },
+ {
+  "id": "f532dac3-8fe0-4503-8b65-80b3b99b602a",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "10a",
+  "url": "https://www.maxpreps.com/co/baseball/game/grand-junction-vs-heritage-littleton/3-6-2027/?c=f532dac3-8fe0-4503-8b65-80b3b99b602a",
+  "interstate": false,
+  "away": {
+   "sid": "16b78082-e049-4de1-a3dd-1c7ccf08f683",
+   "name": "Heritage",
+   "score": null
+  },
+  "home": {
+   "sid": "336a6bcb-8a66-4538-8198-339dfe999261",
+   "name": "Grand Junction",
+   "score": null
+  }
+ },
+ {
   "id": "445edcfd-42ac-48a1-8523-8c34573792bc",
   "date": "2027-03-08",
   "state": "pregame",
@@ -27068,366 +27428,6 @@
   "home": {
    "sid": "148d1f6d-2fec-4e76-961c-48894506347b",
    "name": "The Classical Academy",
-   "score": null
-  }
- },
- {
-  "id": "1ac448c9-438d-48f6-a658-40fcff36f542",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "3p",
-  "url": "https://www.maxpreps.com/co/baseball/game/fruita-monument-vs-heritage-littleton/3-6-2027/?c=1ac448c9-438d-48f6-a658-40fcff36f542",
-  "interstate": false,
-  "away": {
-   "sid": "16b78082-e049-4de1-a3dd-1c7ccf08f683",
-   "name": "Heritage",
-   "score": null
-  },
-  "home": {
-   "sid": "81c99f04-fdb3-4cba-b311-de9a0a30c1a7",
-   "name": "Fruita Monument",
-   "score": null
-  }
- },
- {
-  "id": "20239e40-1bb3-4813-b2aa-67365e2b7b5c",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "10a",
-  "url": "https://www.maxpreps.com/co/baseball/game/canon-city-vs-lewis-palmer-monument/3-6-2027/?c=20239e40-1bb3-4813-b2aa-67365e2b7b5c",
-  "interstate": false,
-  "away": {
-   "sid": "0426e15b-6cbb-4fdd-a847-2ce6d75e232a",
-   "name": "Canon City",
-   "score": null
-  },
-  "home": {
-   "sid": "da845d5b-320e-4978-8b3c-328564747420",
-   "name": "Lewis-Palmer",
-   "score": null
-  }
- },
- {
-  "id": "21e72777-00e4-4832-96f7-b9fcec782bed",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "10a",
-  "url": "https://www.maxpreps.com/co/baseball/game/cheyenne-mountain-colorado-springs-vs-pueblo-south/3-6-2027/?c=21e72777-00e4-4832-96f7-b9fcec782bed",
-  "interstate": false,
-  "away": {
-   "sid": "983a699f-d569-4ca2-a82b-26ea72197bb8",
-   "name": "Cheyenne Mountain",
-   "score": null
-  },
-  "home": {
-   "sid": "2db357ed-5384-4f2c-8cdc-0c45323859a7",
-   "name": "Pueblo South",
-   "score": null
-  }
- },
- {
-  "id": "391f2444-67e3-40bd-b8f7-de7dfb0aaba7",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "12p",
-  "url": "https://www.maxpreps.com/co/baseball/game/skyline-longmont-vs-thomas-jefferson-denver/3-6-2027/?c=391f2444-67e3-40bd-b8f7-de7dfb0aaba7",
-  "interstate": false,
-  "away": {
-   "sid": "c5e7c30d-ed08-4786-91b7-86fbf05ff98c",
-   "name": "Thomas Jefferson",
-   "score": null
-  },
-  "home": {
-   "sid": "37703556-8ce1-4ad9-838c-30227d9bb15c",
-   "name": "Skyline",
-   "score": null
-  }
- },
- {
-  "id": "3e9609cf-fceb-412d-b9ea-8ad144f9b02c",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "11a",
-  "url": "https://www.maxpreps.com/co/baseball/game/bear-creek-lakewood-vs-greeley-west/3-6-2027/?c=3e9609cf-fceb-412d-b9ea-8ad144f9b02c",
-  "interstate": false,
-  "away": {
-   "sid": "7f68b41e-9a7f-41a7-bacf-3986f84af52d",
-   "name": "Greeley West",
-   "score": null
-  },
-  "home": {
-   "sid": "b1243bb8-19b0-44dd-b02b-13dd58eee073",
-   "name": "Bear Creek",
-   "score": null
-  }
- },
- {
-  "id": "41572238-2852-4fd3-8088-2b4045d3f128",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "11a",
-  "url": "https://www.maxpreps.com/co/baseball/game/george-washington-denver-vs-kent-denver-englewood/3-6-2027/?c=41572238-2852-4fd3-8088-2b4045d3f128",
-  "interstate": false,
-  "away": {
-   "sid": "aaa035d1-2aca-477c-8b67-2bf63aa1307c",
-   "name": "Kent Denver",
-   "score": null
-  },
-  "home": {
-   "sid": "e9f52206-8619-4d0d-b3a0-fae002eb05a6",
-   "name": "George Washington",
-   "score": null
-  }
- },
- {
-  "id": "4e59690d-4700-4c8c-82fe-ded32b06b2b1",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "11a",
-  "url": "https://www.maxpreps.com/co/baseball/game/chatfield-littleton-vs-columbine-littleton/3-6-2027/?c=4e59690d-4700-4c8c-82fe-ded32b06b2b1",
-  "interstate": false,
-  "away": {
-   "sid": "88c3c3b5-826c-4d83-9ea7-7e41d69dd2f1",
-   "name": "Columbine",
-   "score": null
-  },
-  "home": {
-   "sid": "2827c0df-5e4f-477c-89d1-aa83ebae3fb1",
-   "name": "Chatfield",
-   "score": null
-  }
- },
- {
-  "id": "520f60ab-2a7c-4543-8a9f-82006785a96a",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "11a",
-  "url": "https://www.maxpreps.com/co/baseball/game/liberty-common-fort-collins-vs-northridge-greeley/3-6-2027/?c=520f60ab-2a7c-4543-8a9f-82006785a96a",
-  "interstate": false,
-  "away": {
-   "sid": "88bd94be-9944-4d01-b5d5-494208d85d7d",
-   "name": "Liberty Common",
-   "score": null
-  },
-  "home": {
-   "sid": "121b539c-2bfb-4f56-8037-a9676862edf6",
-   "name": "Northridge",
-   "score": null
-  }
- },
- {
-  "id": "6320d5b5-d4cd-456f-bccd-b78e68c3bd5a",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/baseball/game/eagle-valley-gypsum-vs-grand-junction/3-6-2027/?c=6320d5b5-d4cd-456f-bccd-b78e68c3bd5a",
-  "interstate": false,
-  "away": {
-   "sid": "7dc3bb19-ddc9-427d-ace5-252b59985941",
-   "name": "Eagle Valley",
-   "score": null
-  },
-  "home": {
-   "sid": "336a6bcb-8a66-4538-8198-339dfe999261",
-   "name": "Grand Junction",
-   "score": null
-  }
- },
- {
-  "id": "671ce391-bcf8-4c6c-9963-6bd8b00600d7",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "",
-  "url": "https://www.maxpreps.com/co/baseball/game/pueblo-east-vs-rye/3-6-2027/?c=671ce391-bcf8-4c6c-9963-6bd8b00600d7",
-  "interstate": false,
-  "away": {
-   "sid": "18edffff-550c-4764-b1fa-7d36cca9bfaf",
-   "name": "Rye",
-   "score": null
-  },
-  "home": {
-   "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
-   "name": "Pueblo East",
-   "score": null
-  }
- },
- {
-  "id": "68f78c8a-cf79-4d9e-8c06-8867c258d109",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "10a",
-  "url": "https://www.maxpreps.com/co/baseball/game/erie-vs-lutheran-parker/3-6-2027/?c=68f78c8a-cf79-4d9e-8c06-8867c258d109",
-  "interstate": false,
-  "away": {
-   "sid": "5d00dc90-6f67-49ba-8387-18796f500fa8",
-   "name": "Erie",
-   "score": null
-  },
-  "home": {
-   "sid": "240db584-e76c-4398-85bd-6b3301ce194e",
-   "name": "Lutheran",
-   "score": null
-  }
- },
- {
-  "id": "6cfa5ff1-5e20-4e93-974b-bb742fd418f0",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "12:30p",
-  "url": "https://www.maxpreps.com/co/baseball/game/eagle-valley-gypsum-vs-fruita-monument/3-6-2027/?c=6cfa5ff1-5e20-4e93-974b-bb742fd418f0",
-  "interstate": false,
-  "away": {
-   "sid": "7dc3bb19-ddc9-427d-ace5-252b59985941",
-   "name": "Eagle Valley",
-   "score": null
-  },
-  "home": {
-   "sid": "81c99f04-fdb3-4cba-b311-de9a0a30c1a7",
-   "name": "Fruita Monument",
-   "score": null
-  }
- },
- {
-  "id": "6f158e9e-1d02-4fe0-a723-3eb41ef23553",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "10a",
-  "url": "https://www.maxpreps.com/co/baseball/game/colorado-springs-christian-vs-summit-frisco/3-6-2027/?c=6f158e9e-1d02-4fe0-a723-3eb41ef23553",
-  "interstate": false,
-  "away": {
-   "sid": "c4edbc57-72b5-4266-9bd2-2ddacadaab2a",
-   "name": "Summit",
-   "score": null
-  },
-  "home": {
-   "sid": "129ee3dd-eb92-4ccc-9090-935f79349349",
-   "name": "Colorado Springs Christian",
-   "score": null
-  }
- },
- {
-  "id": "797d95f7-899b-423f-9360-bdad832b120e",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "11a",
-  "url": "https://www.maxpreps.com/co/baseball/game/denver-academy-vs-manual-denver/3-6-2027/?c=797d95f7-899b-423f-9360-bdad832b120e",
-  "interstate": false,
-  "away": {
-   "sid": "f9e97af5-5eca-409a-95e4-078dcf85f684",
-   "name": "Denver Academy",
-   "score": null
-  },
-  "home": {
-   "sid": "4b2d450f-5481-4ec7-9b07-50137f36aa89",
-   "name": "Manual",
-   "score": null
-  }
- },
- {
-  "id": "8ec1b107-dc61-4f53-9d7b-ee5444124f75",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "1p",
-  "url": "https://www.maxpreps.com/co/baseball/game/liberty-common-fort-collins-vs-northridge-greeley/3-6-2027/?c=8ec1b107-dc61-4f53-9d7b-ee5444124f75",
-  "interstate": false,
-  "away": {
-   "sid": "88bd94be-9944-4d01-b5d5-494208d85d7d",
-   "name": "Liberty Common",
-   "score": null
-  },
-  "home": {
-   "sid": "121b539c-2bfb-4f56-8037-a9676862edf6",
-   "name": "Northridge",
-   "score": null
-  }
- },
- {
-  "id": "995a9d66-9131-4edc-83b8-375bd3468013",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "1p",
-  "url": "https://www.maxpreps.com/co/baseball/game/hinkley-aurora-vs-regis-groff-denver/3-6-2027/?c=995a9d66-9131-4edc-83b8-375bd3468013",
-  "interstate": false,
-  "away": {
-   "sid": "9f24de51-b44b-4c94-a932-a672f9cc03a8",
-   "name": "Hinkley",
-   "score": null
-  },
-  "home": {
-   "sid": "8e944855-07c8-41bf-96b0-e836232e3f21",
-   "name": "Regis Groff",
-   "score": null
-  }
- },
- {
-  "id": "b3ca029f-d51c-45c5-a1bd-e6a5e6ad893e",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "11a",
-  "url": "https://www.maxpreps.com/co/baseball/game/montbello-denver-vs-niwot/3-6-2027/?c=b3ca029f-d51c-45c5-a1bd-e6a5e6ad893e",
-  "interstate": false,
-  "away": {
-   "sid": "a46b22b3-ce71-4c45-96cd-be965ac402ab",
-   "name": "Montbello",
-   "score": null
-  },
-  "home": {
-   "sid": "02c69be8-79f3-4104-9e4a-cfb255ede34f",
-   "name": "Niwot",
-   "score": null
-  }
- },
- {
-  "id": "b551bd92-1f86-4417-9d27-2c109c2c5f2e",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "11a",
-  "url": "https://www.maxpreps.com/co/baseball/game/denver-east-vs-littleton/3-6-2027/?c=b551bd92-1f86-4417-9d27-2c109c2c5f2e",
-  "interstate": false,
-  "away": {
-   "sid": "878bc1cc-004f-4ed9-9567-5bb085757c5a",
-   "name": "Denver East",
-   "score": null
-  },
-  "home": {
-   "sid": "48e2db0c-2e71-478e-b86b-e2afd71d6f7f",
-   "name": "Littleton",
-   "score": null
-  }
- },
- {
-  "id": "cb1ab8ae-91be-4c6f-9378-8ab1debbd26c",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "11a",
-  "url": "https://www.maxpreps.com/co/baseball/game/cherry-creek-greenwood-village-vs-rock-canyon-highlands-ranch/3-6-2027/?c=cb1ab8ae-91be-4c6f-9378-8ab1debbd26c",
-  "interstate": false,
-  "away": {
-   "sid": "c5b0553b-97b2-480b-9e86-6c8f591a04f6",
-   "name": "Cherry Creek",
-   "score": null
-  },
-  "home": {
-   "sid": "a7746bd4-9a72-47f0-bd1c-8eaecd0ede9e",
-   "name": "Rock Canyon",
-   "score": null
-  }
- },
- {
-  "id": "f532dac3-8fe0-4503-8b65-80b3b99b602a",
-  "date": "2027-06-05",
-  "state": "pregame",
-  "details": "10a",
-  "url": "https://www.maxpreps.com/co/baseball/game/grand-junction-vs-heritage-littleton/3-6-2027/?c=f532dac3-8fe0-4503-8b65-80b3b99b602a",
-  "interstate": false,
-  "away": {
-   "sid": "16b78082-e049-4de1-a3dd-1c7ccf08f683",
-   "name": "Heritage",
-   "score": null
-  },
-  "home": {
-   "sid": "336a6bcb-8a66-4538-8198-339dfe999261",
-   "name": "Grand Junction",
    "score": null
   }
  }
