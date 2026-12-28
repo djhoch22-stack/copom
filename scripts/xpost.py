@@ -10,7 +10,7 @@ import datetime as dt, json, os, sys
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "copom-teal.vercel.app"
+SITE = "coloradopom.com"
 NAVY, GOLD, RED, WHITE = "#002868", "#ffd100", "#bf0a30", "#ffffff"
 ROW, INK, SOFT = "#eef3fa", "#16202c", "#4b5868"
 CLASSES = ["6A", "5A", "4A", "3A", "2A", "1A"]
