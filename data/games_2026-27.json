@@ -13059,12 +13059,12 @@
   "away": {
    "sid": "9f3f1334-5695-4e1c-af1e-03126b42803f",
    "name": "Cherokee Trail",
-   "score": 62
+   "score": 67
   },
   "home": {
    "sid": "84ef9770-57d5-4019-97b9-093e645511e0",
    "name": "Fort Collins",
-   "score": 47
+   "score": 42
   }
  },
  {
@@ -24606,6 +24606,24 @@
   }
  },
  {
+  "id": "50c747b1-6c2d-4528-8409-c5b6f6855ac6",
+  "date": "2027-01-05",
+  "state": "pregame",
+  "details": "7p",
+  "url": "https://www.maxpreps.com/co/basketball/game/fort-lupton-vs-university-greeley/1-5-2027/?c=50c747b1-6c2d-4528-8409-c5b6f6855ac6",
+  "interstate": false,
+  "away": {
+   "sid": "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",
+   "name": "University",
+   "score": null
+  },
+  "home": {
+   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
+   "name": "Fort Lupton",
+   "score": null
+  }
+ },
+ {
   "id": "5bd4ed7b-f8b4-432b-9362-d866818a06be",
   "date": "2027-01-05",
   "state": "pregame",
@@ -26136,24 +26154,6 @@
   }
  },
  {
-  "id": "50c747b1-6c2d-4528-8409-c5b6f6855ac6",
-  "date": "2027-01-07",
-  "state": "pregame",
-  "details": "7p",
-  "url": "https://www.maxpreps.com/co/basketball/game/fort-lupton-vs-university-greeley/1-7-2027/?c=50c747b1-6c2d-4528-8409-c5b6f6855ac6",
-  "interstate": false,
-  "away": {
-   "sid": "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",
-   "name": "University",
-   "score": null
-  },
-  "home": {
-   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
-   "name": "Fort Lupton",
-   "score": null
-  }
- },
- {
   "id": "55b0cb94-da46-4f02-a2c0-95927633c478",
   "date": "2027-01-07",
   "state": "pregame",
@@ -26960,6 +26960,24 @@
   "home": {
    "sid": "c74faed9-428d-42ef-ba10-5b1586e37620",
    "name": "Falcon",
+   "score": null
+  }
+ },
+ {
+  "id": "06378f94-3a51-479c-bd67-56b3708e0613",
+  "date": "2027-01-08",
+  "state": "pregame",
+  "details": "6:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/antonito-vs-south-park-fairplay/1-8-2027/?c=06378f94-3a51-479c-bd67-56b3708e0613",
+  "interstate": false,
+  "away": {
+   "sid": "01caee00-bc2d-49b4-9dba-0d0346049493",
+   "name": "South Park",
+   "score": null
+  },
+  "home": {
+   "sid": "b37259e1-6857-4566-a3d4-887bd2ef28b6",
+   "name": "Antonito",
    "score": null
   }
  },
@@ -29977,13 +29995,13 @@
   "url": "https://www.maxpreps.com/co/basketball/game/air-academy-us-air-force-academy-vs-pueblo-west/1-9-2027/?c=ede16706-b264-4599-9cf7-1e821bb2d368",
   "interstate": false,
   "away": {
-   "sid": "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d",
-   "name": "Air Academy",
+   "sid": "4123e113-ddda-4002-ac1f-9d57222ea09e",
+   "name": "Pueblo West",
    "score": null
   },
   "home": {
-   "sid": "4123e113-ddda-4002-ac1f-9d57222ea09e",
-   "name": "Pueblo West",
+   "sid": "f22e9ad9-f68e-4aeb-ad0f-d13814cb080d",
+   "name": "Air Academy",
    "score": null
   }
  },
@@ -61448,6 +61466,24 @@
   "home": {
    "sid": "bf13b20b-c4ce-44e0-b0e9-3167c62fe62f",
    "name": "Sierra",
+   "score": null
+  }
+ },
+ {
+  "id": "39f23a79-e3c3-4952-9702-f103ce5e7e78",
+  "date": "2027-02-12",
+  "state": "pregame",
+  "details": "6:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/antonito-vs-south-park-fairplay/2-12-2027/?c=39f23a79-e3c3-4952-9702-f103ce5e7e78",
+  "interstate": false,
+  "away": {
+   "sid": "b37259e1-6857-4566-a3d4-887bd2ef28b6",
+   "name": "Antonito",
+   "score": null
+  },
+  "home": {
+   "sid": "01caee00-bc2d-49b4-9dba-0d0346049493",
+   "name": "South Park",
    "score": null
   }
  },

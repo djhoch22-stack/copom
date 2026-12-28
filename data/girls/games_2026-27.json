@@ -16976,19 +16976,19 @@
  {
   "id": "a20c19de-80d3-4a39-985f-c1b84444601c",
   "date": "2026-12-16",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/denver-north-vs-mead-longmont/12-16-2026/?c=a20c19de-80d3-4a39-985f-c1b84444601c",
   "interstate": false,
   "away": {
    "sid": "0b513515-8577-4c6d-bb8f-1c270417f4bf",
    "name": "Mead",
-   "score": null
+   "score": 50
   },
   "home": {
    "sid": "df7b70c1-0f2f-4bdd-9408-dfe5d2cc7168",
    "name": "Denver North",
-   "score": null
+   "score": 8
   }
  },
  {
@@ -26798,6 +26798,24 @@
   "home": {
    "sid": "01162227-0e33-4963-83d9-5aa35b83e37e",
    "name": "Alamosa",
+   "score": null
+  }
+ },
+ {
+  "id": "dff59a17-bb08-4fd1-a532-40c2a7104207",
+  "date": "2027-01-08",
+  "state": "pregame",
+  "details": "5:50p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/antonito-vs-south-park-fairplay/1-8-2027/?c=dff59a17-bb08-4fd1-a532-40c2a7104207",
+  "interstate": false,
+  "away": {
+   "sid": "01caee00-bc2d-49b4-9dba-0d0346049493",
+   "name": "South Park",
+   "score": null
+  },
+  "home": {
+   "sid": "b37259e1-6857-4566-a3d4-887bd2ef28b6",
+   "name": "Antonito",
    "score": null
   }
  },
@@ -58100,6 +58118,24 @@
   "home": {
    "sid": "9af00783-fde1-433e-9262-edc853c820f5",
    "name": "Walsh",
+   "score": null
+  }
+ },
+ {
+  "id": "591aa2f1-acbd-4906-bd0a-9173de072704",
+  "date": "2027-02-12",
+  "state": "pregame",
+  "details": "5p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/antonito-vs-south-park-fairplay/2-12-2027/?c=591aa2f1-acbd-4906-bd0a-9173de072704",
+  "interstate": false,
+  "away": {
+   "sid": "b37259e1-6857-4566-a3d4-887bd2ef28b6",
+   "name": "Antonito",
+   "score": null
+  },
+  "home": {
+   "sid": "01caee00-bc2d-49b4-9dba-0d0346049493",
+   "name": "South Park",
    "score": null
   }
  },

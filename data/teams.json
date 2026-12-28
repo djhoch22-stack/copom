@@ -2511,14 +2511,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/7/3/1/73109268-cd89-43e3-afa9-c0c70d2595ca.gif",
   "link": "https://www.maxpreps.com/co/boulder/fairview-knights/basketball/"
  },
- "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d": {
-  "id": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
-  "name": "Grandview",
-  "cls": "6A",
-  "league": "6A/5A Centennial",
-  "mascot": "https://image.maxpreps.io/school-mascot/a/3/e/a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d.gif",
-  "link": "https://www.maxpreps.com/co/aurora/grandview-wolves/basketball/"
- },
  "9f3f1334-5695-4e1c-af1e-03126b42803f": {
   "id": "9f3f1334-5695-4e1c-af1e-03126b42803f",
   "name": "Cherokee Trail",
@@ -2526,6 +2518,14 @@
   "league": "6A/5A Centennial",
   "mascot": "https://image.maxpreps.io/school-mascot/9/f/3/9f3f1334-5695-4e1c-af1e-03126b42803f.gif",
   "link": "https://www.maxpreps.com/co/aurora/cherokee-trail-cougar/basketball/"
+ },
+ "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d": {
+  "id": "a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d",
+  "name": "Grandview",
+  "cls": "6A",
+  "league": "6A/5A Centennial",
+  "mascot": "https://image.maxpreps.io/school-mascot/a/3/e/a3eb53d8-f32e-46c9-b0fb-cbc2630bba2d.gif",
+  "link": "https://www.maxpreps.com/co/aurora/grandview-wolves/basketball/"
  },
  "6566b8e2-b6b3-40fe-a846-dfc683df16c5": {
   "id": "6566b8e2-b6b3-40fe-a846-dfc683df16c5",
