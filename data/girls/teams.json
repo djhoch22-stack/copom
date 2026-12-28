@@ -783,6 +783,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/2/a/b/2ab5a4da-ea95-4a3e-9050-3ba6e2e0bb42.gif",
   "link": "https://www.maxpreps.com/co/longmont/twin-peaks-classical-academy-timberwolves/basketball/girls/"
  },
+ "5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d": {
+  "id": "5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d",
+  "name": "Telluride",
+  "cls": "2A",
+  "league": "2A/1A San Juan Basin",
+  "mascot": "https://image.maxpreps.io/school-mascot/5/f/5/5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d.gif",
+  "link": "https://www.maxpreps.com/co/telluride/telluride-miners/basketball/girls/"
+ },
  "7532b740-f194-4bb7-85c3-3ba2f3f54428": {
   "id": "7532b740-f194-4bb7-85c3-3ba2f3f54428",
   "name": "Nederland",
@@ -854,14 +862,6 @@
   "league": "2A/1A Western Slope",
   "mascot": "https://image.maxpreps.io/school-mascot/b/6/d/b6d869c1-d16b-4054-aeab-cd7a30fc0a7d.gif",
   "link": "https://www.maxpreps.com/co/hayden/hayden-tigers/basketball/girls/"
- },
- "5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d": {
-  "id": "5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d",
-  "name": "Telluride",
-  "cls": "2A",
-  "league": "2A/1A San Juan Basin",
-  "mascot": "https://image.maxpreps.io/school-mascot/5/f/5/5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d.gif",
-  "link": "https://www.maxpreps.com/co/telluride/telluride-miners/basketball/girls/"
  },
  "28326ec5-1ee1-4e11-b7af-5f8aa0669ff9": {
   "id": "28326ec5-1ee1-4e11-b7af-5f8aa0669ff9",

@@ -18864,6 +18864,24 @@
   }
  },
  {
+  "id": "1325cc3e-7ce2-4255-ac07-9c882a4eb2e0",
+  "date": "2026-12-18",
+  "state": "boxscore",
+  "details": "Final",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/monticello-ut-vs-telluride-co/12-18-2026/?c=1325cc3e-7ce2-4255-ac07-9c882a4eb2e0",
+  "interstate": true,
+  "away": {
+   "sid": "5f5de409-53d2-44e8-b7c6-e9bf02c0ef9d",
+   "name": "Telluride",
+   "score": 40
+  },
+  "home": {
+   "sid": "62b7e759-fb43-46a7-bcdc-a21294964452",
+   "name": "Monticello",
+   "score": 34
+  }
+ },
+ {
   "id": "18d74ddd-503f-4fac-bbf2-0db02f7cecb1",
   "date": "2026-12-18",
   "state": "boxscore",
