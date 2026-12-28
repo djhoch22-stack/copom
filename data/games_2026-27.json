@@ -22867,14 +22867,14 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/game/doherty-colorado-springs-co-vs-prescott-az/12-19-2026/?c=7c886952-cd9e-491b-9d1f-fa8e2f08f61b",
   "interstate": true,
   "away": {
-   "sid": "edc9e2db-f0c4-4ed7-9462-2321bf71b21e",
-   "name": "Prescott",
-   "score": 59
-  },
-  "home": {
    "sid": "467c56fe-e9ac-4214-90c1-ac4d55460cd0",
    "name": "Doherty",
    "score": 61
+  },
+  "home": {
+   "sid": "edc9e2db-f0c4-4ed7-9462-2321bf71b21e",
+   "name": "Prescott",
+   "score": 59
   }
  },
  {
@@ -24026,6 +24026,24 @@
   "home": {
    "sid": "d3069892-9507-48f1-b052-c16d16e254d0",
    "name": "Victory Prep",
+   "score": null
+  }
+ },
+ {
+  "id": "0d37f45e-ce44-4a3c-962d-0d9609e0dc27",
+  "date": "2027-01-02",
+  "state": "pregame",
+  "details": "3p",
+  "url": "https://www.maxpreps.com/co/basketball/game/berthoud-vs-poudre-fort-collins/1-2-2027/?c=0d37f45e-ce44-4a3c-962d-0d9609e0dc27",
+  "interstate": false,
+  "away": {
+   "sid": "2d4e9019-1354-41c6-a2d9-8d7915d296fd",
+   "name": "Poudre",
+   "score": null
+  },
+  "home": {
+   "sid": "120cb071-7331-47df-bd7f-5b01705dff32",
+   "name": "Berthoud",
    "score": null
   }
  },
@@ -32738,6 +32756,24 @@
   "home": {
    "sid": "148d1f6d-2fec-4e76-961c-48894506347b",
    "name": "The Classical Academy",
+   "score": null
+  }
+ },
+ {
+  "id": "a5d9d971-f115-42d5-bcc9-61a5fe553449",
+  "date": "2027-01-13",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/basketball/game/kent-denver-englewood-vs-roosevelt-johnstown/1-13-2027/?c=a5d9d971-f115-42d5-bcc9-61a5fe553449",
+  "interstate": false,
+  "away": {
+   "sid": "71023e82-34bd-4184-b587-fbebfe64ed2f",
+   "name": "Roosevelt",
+   "score": null
+  },
+  "home": {
+   "sid": "aaa035d1-2aca-477c-8b67-2bf63aa1307c",
+   "name": "Kent Denver",
    "score": null
   }
  },

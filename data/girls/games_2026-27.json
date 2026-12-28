@@ -14666,7 +14666,7 @@
   "home": {
    "sid": "8a4fe083-6c84-4f51-b382-1162867f2ce8",
    "name": "Montezuma-Cortez",
-   "score": 58
+   "score": 64
   }
  },
  {
@@ -21645,12 +21645,12 @@
   "away": {
    "sid": "8a4fe083-6c84-4f51-b382-1162867f2ce8",
    "name": "Montezuma-Cortez",
-   "score": 14
+   "score": 64
   },
   "home": {
    "sid": "43f3ab55-3671-4600-a263-d4a7a399837e",
    "name": "Grand Junction Central",
-   "score": 46
+   "score": 26
   }
  },
  {
@@ -23634,24 +23634,6 @@
   }
  },
  {
-  "id": "e2ece1e2-62f6-420f-a075-57527f3490c6",
-  "date": "2027-01-05",
-  "state": "pregame",
-  "details": "4:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/cripple-creek-victor-co-vs-non-varsity-opponent-intl/1-5-2027/?c=e2ece1e2-62f6-420f-a075-57527f3490c6",
-  "interstate": false,
-  "away": {
-   "sid": "4fc9dcd1-3d2c-4d0a-998e-4340bac0ac02",
-   "name": "Non Varsity Opponent",
-   "score": null
-  },
-  "home": {
-   "sid": "28326ec5-1ee1-4e11-b7af-5f8aa0669ff9",
-   "name": "Cripple Creek-Victor",
-   "score": null
-  }
- },
- {
   "id": "e30ccd57-54ef-41e9-9272-7ebbc593df1f",
   "date": "2027-01-05",
   "state": "pregame",
@@ -23684,6 +23666,24 @@
   "home": {
    "sid": "1ee87b1e-5f95-4c75-93b2-bf2d4da1123b",
    "name": "Strasburg",
+   "score": null
+  }
+ },
+ {
+  "id": "e9b6fbd1-d211-460e-8023-78fd20e4c776",
+  "date": "2027-01-05",
+  "state": "pregame",
+  "details": "4:30p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/cripple-creek-victor-vs-fountain-valley-colorado-springs/1-5-2027/?c=e9b6fbd1-d211-460e-8023-78fd20e4c776",
+  "interstate": false,
+  "away": {
+   "sid": "907cccd0-3503-449c-bce3-a0600c24a14f",
+   "name": "Fountain Valley",
+   "score": null
+  },
+  "home": {
+   "sid": "28326ec5-1ee1-4e11-b7af-5f8aa0669ff9",
+   "name": "Cripple Creek-Victor",
    "score": null
   }
  },
@@ -25671,7 +25671,7 @@
   "id": "2e24bff8-cee8-4030-8069-92a0c62e760e",
   "date": "2027-01-08",
   "state": "pregame",
-  "details": "",
+  "details": "5:30p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/banning-lewis-academy-colorado-springs-vs-florence/1-8-2027/?c=2e24bff8-cee8-4030-8069-92a0c62e760e",
   "interstate": false,
   "away": {
@@ -28569,7 +28569,7 @@
   "id": "dd1fead7-c533-4e30-8b39-b08ea8f71ae4",
   "date": "2027-01-11",
   "state": "pregame",
-  "details": "6p",
+  "details": "8p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/heritage-littleton-vs-hinkley-aurora/1-11-2027/?c=dd1fead7-c533-4e30-8b39-b08ea8f71ae4",
   "interstate": false,
   "away": {
