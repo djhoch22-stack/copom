@@ -28206,6 +28206,24 @@
   }
  },
  {
+  "id": "b8f049d4-2460-4778-a834-eb0621055cf4",
+  "date": "2027-01-08",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/basketball/game/frontier-academy-greeley-vs-skyview-academy-highlands-ranch/1-8-2027/?c=b8f049d4-2460-4778-a834-eb0621055cf4",
+  "interstate": false,
+  "away": {
+   "sid": "b8047003-bcb9-4966-b8f0-b3ce4e57e0cb",
+   "name": "Frontier Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "6959ae45-8c1b-4019-bf62-27e827ee2223",
+   "name": "SkyView Academy",
+   "score": null
+  }
+ },
+ {
   "id": "ba4fb920-131b-4332-b411-2bce41c53d69",
   "date": "2027-01-08",
   "state": "pregame",
@@ -35845,13 +35863,13 @@
   "url": "https://www.maxpreps.com/co/basketball/game/hayden-vs-vail-mountain/1-15-2027/?c=fee3dfe6-8cdc-48aa-b7e7-ddc9559edfff",
   "interstate": false,
   "away": {
-   "sid": "b6d869c1-d16b-4054-aeab-cd7a30fc0a7d",
-   "name": "Hayden",
+   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
+   "name": "Vail Mountain",
    "score": null
   },
   "home": {
-   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
-   "name": "Vail Mountain",
+   "sid": "b6d869c1-d16b-4054-aeab-cd7a30fc0a7d",
+   "name": "Hayden",
    "score": null
   }
  },

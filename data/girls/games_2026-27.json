@@ -14821,14 +14821,14 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/murrieta-mesa-ca-vs-pine-creek-colorado-springs-co/12-12-2026/?c=b062c568-6b74-4c79-a01c-f6338a7d0608",
   "interstate": true,
   "away": {
-   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
-   "name": "Pine Creek",
-   "score": 50
-  },
-  "home": {
    "sid": "b2bf3d36-75c3-454e-8032-ae64e2650135",
    "name": "Murrieta Mesa",
    "score": 24
+  },
+  "home": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
+   "score": 50
   }
  },
  {
@@ -16731,7 +16731,7 @@
   "away": {
    "sid": "df7b70c1-0f2f-4bdd-9408-dfe5d2cc7168",
    "name": "Denver North",
-   "score": 19
+   "score": 21
   },
   "home": {
    "sid": "fe7111c3-ab5c-4268-bfc1-954645f6979a",
@@ -22302,24 +22302,6 @@
   }
  },
  {
-  "id": "541e8bc2-62c6-4bdd-a395-f5a79da8a7dc",
-  "date": "2027-01-02",
-  "state": "pregame",
-  "details": "11:30a",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/meeker-vs-roaring-fork-carbondale/1-2-2027/?c=541e8bc2-62c6-4bdd-a395-f5a79da8a7dc",
-  "interstate": false,
-  "away": {
-   "sid": "83767669-6918-4f7a-ab97-5b33f8fa30bd",
-   "name": "Meeker",
-   "score": null
-  },
-  "home": {
-   "sid": "b97e0246-ee3b-4ca1-9ed8-7a9c9f16627d",
-   "name": "Roaring Fork",
-   "score": null
-  }
- },
- {
   "id": "62d6fb4a-56e2-42b9-9eff-cf857898360e",
   "date": "2027-01-02",
   "state": "pregame",
@@ -22982,6 +22964,24 @@
   "home": {
    "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
    "name": "The Pinnacle",
+   "score": null
+  }
+ },
+ {
+  "id": "6bde9c37-ffd0-4264-b35a-8c5872c41815",
+  "date": "2027-01-05",
+  "state": "pregame",
+  "details": "4:30p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/clear-creek-evergreen-vs-south-park-fairplay/1-5-2027/?c=6bde9c37-ffd0-4264-b35a-8c5872c41815",
+  "interstate": false,
+  "away": {
+   "sid": "01caee00-bc2d-49b4-9dba-0d0346049493",
+   "name": "South Park",
+   "score": null
+  },
+  "home": {
+   "sid": "c748b2c8-0d27-465b-b179-7345bb8f4477",
+   "name": "Clear Creek",
    "score": null
   }
  },

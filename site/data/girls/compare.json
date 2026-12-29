@@ -4,7 +4,7 @@
 "copom": {
 "games": 247,
 "correct": 202,
-"mae": 11.96,
+"mae": 11.95,
 "brier": 0.1222
 },
 "packard": {
