@@ -7020,24 +7020,6 @@
   }
  },
  {
-  "id": "ca3839a3-f253-4b91-85fc-2d69a321efc3",
-  "date": "2027-03-30",
-  "state": "pregame",
-  "details": "3p",
-  "url": "https://www.maxpreps.com/co/baseball/game/aspen-vs-rifle/3-30-2027/?c=ca3839a3-f253-4b91-85fc-2d69a321efc3",
-  "interstate": false,
-  "away": {
-   "sid": "3c9f3dc3-cfb1-45b3-8b58-62d710a8e52b",
-   "name": "Rifle",
-   "score": null
-  },
-  "home": {
-   "sid": "50ae4f98-6f32-4a0c-984c-9048782fd06a",
-   "name": "Aspen",
-   "score": null
-  }
- },
- {
   "id": "cf42ec4e-3b40-4028-8ceb-24babd320142",
   "date": "2027-03-30",
   "state": "pregame",
@@ -27266,6 +27248,24 @@
   "home": {
    "sid": "336a6bcb-8a66-4538-8198-339dfe999261",
    "name": "Grand Junction",
+   "score": null
+  }
+ },
+ {
+  "id": "ca3839a3-f253-4b91-85fc-2d69a321efc3",
+  "date": "2027-05-15",
+  "state": "pregame",
+  "details": "",
+  "url": "https://www.maxpreps.com/co/baseball/game/aspen-vs-rifle/5-15-2027/?c=ca3839a3-f253-4b91-85fc-2d69a321efc3",
+  "interstate": false,
+  "away": {
+   "sid": "3c9f3dc3-cfb1-45b3-8b58-62d710a8e52b",
+   "name": "Rifle",
+   "score": null
+  },
+  "home": {
+   "sid": "50ae4f98-6f32-4a0c-984c-9048782fd06a",
+   "name": "Aspen",
    "score": null
   }
  },

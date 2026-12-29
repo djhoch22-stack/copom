@@ -24624,24 +24624,6 @@
   }
  },
  {
-  "id": "50c747b1-6c2d-4528-8409-c5b6f6855ac6",
-  "date": "2027-01-05",
-  "state": "pregame",
-  "details": "7p",
-  "url": "https://www.maxpreps.com/co/basketball/game/fort-lupton-vs-university-greeley/1-5-2027/?c=50c747b1-6c2d-4528-8409-c5b6f6855ac6",
-  "interstate": false,
-  "away": {
-   "sid": "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",
-   "name": "University",
-   "score": null
-  },
-  "home": {
-   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
-   "name": "Fort Lupton",
-   "score": null
-  }
- },
- {
   "id": "5bd4ed7b-f8b4-432b-9362-d866818a06be",
   "date": "2027-01-05",
   "state": "pregame",
@@ -26168,6 +26150,24 @@
   "home": {
    "sid": "a930e9ea-e68b-4bc7-9349-355dd84fbc2a",
    "name": "Castle View",
+   "score": null
+  }
+ },
+ {
+  "id": "50c747b1-6c2d-4528-8409-c5b6f6855ac6",
+  "date": "2027-01-07",
+  "state": "pregame",
+  "details": "7p",
+  "url": "https://www.maxpreps.com/co/basketball/game/fort-lupton-vs-university-greeley/1-7-2027/?c=50c747b1-6c2d-4528-8409-c5b6f6855ac6",
+  "interstate": false,
+  "away": {
+   "sid": "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",
+   "name": "University",
+   "score": null
+  },
+  "home": {
+   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
+   "name": "Fort Lupton",
    "score": null
   }
  },
@@ -41349,7 +41349,7 @@
   "id": "4d408474-0997-42a2-974e-004d3c60f527",
   "date": "2027-01-22",
   "state": "pregame",
-  "details": "5:30p",
+  "details": "7p",
   "url": "https://www.maxpreps.com/co/basketball/game/denver-academy-vs-estes-park/1-22-2027/?c=4d408474-0997-42a2-974e-004d3c60f527",
   "interstate": false,
   "away": {
@@ -56955,7 +56955,7 @@
   "id": "d14bda92-cb0e-4eb7-99b5-6f72ba76275b",
   "date": "2027-02-06",
   "state": "pregame",
-  "details": "3:30p",
+  "details": "4:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/simla-vs-wray/2-6-2027/?c=d14bda92-cb0e-4eb7-99b5-6f72ba76275b",
   "interstate": false,
   "away": {
@@ -57981,7 +57981,7 @@
   "id": "523ff6ea-b0bb-46c4-b8b2-787b1c86c4cc",
   "date": "2027-02-09",
   "state": "pregame",
-  "details": "6:30p",
+  "details": "6p",
   "url": "https://www.maxpreps.com/co/basketball/game/boulder-vs-mountain-range-westminster/2-9-2027/?c=523ff6ea-b0bb-46c4-b8b2-787b1c86c4cc",
   "interstate": false,
   "away": {
@@ -63309,7 +63309,7 @@
   "id": "9e9be0f4-c75b-4740-8233-1d0e59952ac7",
   "date": "2027-02-13",
   "state": "pregame",
-  "details": "3:30p",
+  "details": "4:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/mcclave-vs-simla/2-13-2027/?c=9e9be0f4-c75b-4740-8233-1d0e59952ac7",
   "interstate": false,
   "away": {
@@ -64263,7 +64263,7 @@
   "id": "59100ec6-9385-4621-bf0d-a453f036bd03",
   "date": "2027-02-16",
   "state": "pregame",
-  "details": "6:30p",
+  "details": "6p",
   "url": "https://www.maxpreps.com/co/basketball/game/boulder-vs-northglenn/2-16-2027/?c=59100ec6-9385-4621-bf0d-a453f036bd03",
   "interstate": false,
   "away": {

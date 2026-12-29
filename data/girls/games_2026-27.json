@@ -99,7 +99,7 @@
   "away": {
    "sid": "c011b60f-c696-4c79-ab40-0398291d8e7b",
    "name": "DSST: College View",
-   "score": 29
+   "score": 27
   },
   "home": {
    "sid": "9226a496-2bd0-40ec-bf36-ce78a7d8401d",
@@ -15867,7 +15867,7 @@
   "away": {
    "sid": "9226a496-2bd0-40ec-bf36-ce78a7d8401d",
    "name": "Arvada",
-   "score": 35
+   "score": 36
   },
   "home": {
    "sid": "0520b647-41a1-40f7-bae1-d294906715ea",
@@ -24048,6 +24048,24 @@
   }
  },
  {
+  "id": "9da1e202-b6eb-43c7-a81f-90700f52d64f",
+  "date": "2027-01-06",
+  "state": "pregame",
+  "details": "5:30p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/arvada-vs-dsst-cedar-denver/1-6-2027/?c=9da1e202-b6eb-43c7-a81f-90700f52d64f",
+  "interstate": false,
+  "away": {
+   "sid": "9226a496-2bd0-40ec-bf36-ce78a7d8401d",
+   "name": "Arvada",
+   "score": null
+  },
+  "home": {
+   "sid": "09e0002c-a37b-44a2-ad59-de82d9c707fe",
+   "name": "DSST: Cedar",
+   "score": null
+  }
+ },
+ {
   "id": "9e1e8b4f-2d94-4144-aca3-df503cfd8446",
   "date": "2027-01-06",
   "state": "pregame",
@@ -27435,7 +27453,7 @@
   "id": "4af201e1-c5ac-4a67-bbbe-1b6958d6b2c4",
   "date": "2027-01-09",
   "state": "pregame",
-  "details": "1p",
+  "details": "2p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/simla-vs-yuma/1-9-2027/?c=4af201e1-c5ac-4a67-bbbe-1b6958d6b2c4",
   "interstate": false,
   "away": {
