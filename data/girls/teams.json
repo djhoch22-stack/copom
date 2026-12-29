@@ -31,6 +31,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/7/d/c/7dc6b963-65d2-44a8-aab7-ae6030bbd594.gif",
   "link": "https://www.maxpreps.com/co/mcclave/mcclave-cardinals/basketball/girls/"
  },
+ "9f15b66c-6dc0-41a0-80e0-be8d346e5e6d": {
+  "id": "9f15b66c-6dc0-41a0-80e0-be8d346e5e6d",
+  "name": "Plateau Valley",
+  "cls": "1A",
+  "league": "2A/1A Western Slope",
+  "mascot": "https://image.maxpreps.io/school-mascot/9/f/1/9f15b66c-6dc0-41a0-80e0-be8d346e5e6d.gif",
+  "link": "https://www.maxpreps.com/co/collbran/plateau-valley-cowboys/basketball/girls/"
+ },
  "b7f5ed8b-6694-4da9-a67c-e284792d865b": {
   "id": "b7f5ed8b-6694-4da9-a67c-e284792d865b",
   "name": "Kit Carson",
@@ -86,14 +94,6 @@
   "league": "1A High Plains",
   "mascot": "https://image.maxpreps.io/school-mascot/a/a/b/aab08346-2648-403c-8a98-4e43fece39a5.gif",
   "link": "https://www.maxpreps.com/co/eads/eads-eagles/basketball/girls/"
- },
- "9f15b66c-6dc0-41a0-80e0-be8d346e5e6d": {
-  "id": "9f15b66c-6dc0-41a0-80e0-be8d346e5e6d",
-  "name": "Plateau Valley",
-  "cls": "1A",
-  "league": "2A/1A Western Slope",
-  "mascot": "https://image.maxpreps.io/school-mascot/9/f/1/9f15b66c-6dc0-41a0-80e0-be8d346e5e6d.gif",
-  "link": "https://www.maxpreps.com/co/collbran/plateau-valley-cowboys/basketball/girls/"
  },
  "f1576c33-7ec2-472c-9f3f-350e260f9a29": {
   "id": "f1576c33-7ec2-472c-9f3f-350e260f9a29",
@@ -279,14 +279,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/f/3/5/f357c5a0-ff74-4e44-b3ab-2beb9df9e2da.gif",
   "link": "https://www.maxpreps.com/co/otis/otis-bulldogs/basketball/girls/"
  },
- "27827a76-199c-4976-b845-62a848635f24": {
-  "id": "27827a76-199c-4976-b845-62a848635f24",
-  "name": "Pikes Peak Christian",
-  "cls": "1A",
-  "league": "1A Black Forest",
-  "mascot": "https://image.maxpreps.io/school-mascot/2/7/8/27827a76-199c-4976-b845-62a848635f24.gif",
-  "link": "https://www.maxpreps.com/co/colorado-springs/pikes-peak-christian-eagles/basketball/girls/"
- },
  "f2561371-e9d6-4ec1-b427-cf94926d7e9c": {
   "id": "f2561371-e9d6-4ec1-b427-cf94926d7e9c",
   "name": "Hanover",
@@ -382,6 +374,14 @@
   "league": "3A/2A/1A West Central",
   "mascot": "https://image.maxpreps.io/school-mascot/7/e/1/7e17e24d-d3c9-428f-9132-edb90b033c9f.gif",
   "link": "https://www.maxpreps.com/co/cotopaxi/cotopaxi-pirates/basketball/girls/"
+ },
+ "27827a76-199c-4976-b845-62a848635f24": {
+  "id": "27827a76-199c-4976-b845-62a848635f24",
+  "name": "Pikes Peak Christian",
+  "cls": "1A",
+  "league": "1A Black Forest",
+  "mascot": "https://image.maxpreps.io/school-mascot/2/7/8/27827a76-199c-4976-b845-62a848635f24.gif",
+  "link": "https://www.maxpreps.com/co/colorado-springs/pikes-peak-christian-eagles/basketball/girls/"
  },
  "70639266-8986-4730-9981-f4d9fcf54fa0": {
   "id": "70639266-8986-4730-9981-f4d9fcf54fa0",
@@ -1199,14 +1199,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/e/3/e/e3e39402-889b-48ae-8d52-8dfe48d07e7c.gif",
   "link": "https://www.maxpreps.com/co/denver/denver-christian-thunder/basketball/girls/"
  },
- "3344a816-da96-4b3e-bbe4-19eb4f0a0477": {
-  "id": "3344a816-da96-4b3e-bbe4-19eb4f0a0477",
-  "name": "Olathe",
-  "cls": "3A",
-  "league": "3A Western Slope",
-  "mascot": "https://image.maxpreps.io/school-mascot/3/3/4/3344a816-da96-4b3e-bbe4-19eb4f0a0477.gif",
-  "link": "https://www.maxpreps.com/co/olathe/olathe-pirates/basketball/girls/"
- },
  "ff305552-aa76-46d0-b745-77bd214d5326": {
   "id": "ff305552-aa76-46d0-b745-77bd214d5326",
   "name": "Brush",
@@ -1318,6 +1310,14 @@
   "league": "4A/3A Intermountain",
   "mascot": "https://image.maxpreps.io/school-mascot/1/b/2/1b21f2d3-5afb-48c7-9ee1-ce6ab02b3d6e.gif",
   "link": "https://www.maxpreps.com/co/pagosa-springs/pagosa-springs-pirates/basketball/girls/"
+ },
+ "3344a816-da96-4b3e-bbe4-19eb4f0a0477": {
+  "id": "3344a816-da96-4b3e-bbe4-19eb4f0a0477",
+  "name": "Olathe",
+  "cls": "3A",
+  "league": "3A Western Slope",
+  "mascot": "https://image.maxpreps.io/school-mascot/3/3/4/3344a816-da96-4b3e-bbe4-19eb4f0a0477.gif",
+  "link": "https://www.maxpreps.com/co/olathe/olathe-pirates/basketball/girls/"
  },
  "e7f1f792-3649-489e-9f81-62000a6a4d64": {
   "id": "e7f1f792-3649-489e-9f81-62000a6a4d64",

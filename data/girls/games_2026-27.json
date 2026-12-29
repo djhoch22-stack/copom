@@ -6507,12 +6507,12 @@
   "away": {
    "sid": "b6e1f3f8-f345-4829-80a4-0653a9a36a1d",
    "name": "Tournament Opponent",
-   "score": 23
+   "score": 58
   },
   "home": {
    "sid": "3344a816-da96-4b3e-bbe4-19eb4f0a0477",
    "name": "Olathe",
-   "score": 48
+   "score": 20
   }
  },
  {
@@ -6813,12 +6813,12 @@
   "away": {
    "sid": "3344a816-da96-4b3e-bbe4-19eb4f0a0477",
    "name": "Olathe",
-   "score": 48
+   "score": 42
   },
   "home": {
    "sid": "62b7e759-fb43-46a7-bcdc-a21294964452",
    "name": "Monticello",
-   "score": 23
+   "score": 18
   }
  },
  {
@@ -19177,14 +19177,14 @@
   "url": "https://www.maxpreps.com/co/basketball/girls/game/central-warriors-grand-junction-vs-chaparral-parker/12-18-2026/?c=64f89260-c8a1-4270-973e-2cfd2b7d8c42",
   "interstate": false,
   "away": {
-   "sid": "43f3ab55-3671-4600-a263-d4a7a399837e",
-   "name": "Grand Junction Central",
-   "score": 14
-  },
-  "home": {
    "sid": "5e89b8d7-695a-48de-9914-1f5de4af3f2f",
    "name": "Chaparral",
    "score": 63
+  },
+  "home": {
+   "sid": "43f3ab55-3671-4600-a263-d4a7a399837e",
+   "name": "Grand Junction Central",
+   "score": 14
   }
  },
  {
@@ -22334,24 +22334,6 @@
   "home": {
    "sid": "25bae5ad-9d5c-4263-b771-3159c5eb79c3",
    "name": "Mullen",
-   "score": null
-  }
- },
- {
-  "id": "aa7195bb-6379-4616-8afe-e087139678da",
-  "date": "2027-01-02",
-  "state": "pregame",
-  "details": "12:30p",
-  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/mater-academy-east-las-vegas-nv-vs-regis-jesuit-aurora-co/1-2-2027/?c=aa7195bb-6379-4616-8afe-e087139678da",
-  "interstate": true,
-  "away": {
-   "sid": "5d883354-6219-450a-a017-2a9e0cec14ae",
-   "name": "Mater Academy East Las Vegas",
-   "score": null
-  },
-  "home": {
-   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
-   "name": "Regis Jesuit",
    "score": null
   }
  },
@@ -26564,6 +26546,24 @@
   "home": {
    "sid": "6959ae45-8c1b-4019-bf62-27e827ee2223",
    "name": "SkyView Academy",
+   "score": null
+  }
+ },
+ {
+  "id": "affcac34-b965-4003-bd3e-0b1108ab993a",
+  "date": "2027-01-08",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/dmlk-denver-vs-monument-academy/1-8-2027/?c=affcac34-b965-4003-bd3e-0b1108ab993a",
+  "interstate": false,
+  "away": {
+   "sid": "7c213ff7-121f-40e1-a676-5699162520de",
+   "name": "Monument Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "0520b647-41a1-40f7-bae1-d294906715ea",
+   "name": "DMLK",
    "score": null
   }
  },
@@ -47682,24 +47682,6 @@
   }
  },
  {
-  "id": "046f3b48-781e-4765-9ea1-ac6636f39eae",
-  "date": "2027-02-02",
-  "state": "pregame",
-  "details": "7p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/chaparral-parker-vs-mountain-vista-highlands-ranch/2-2-2027/?c=046f3b48-781e-4765-9ea1-ac6636f39eae",
-  "interstate": false,
-  "away": {
-   "sid": "5e89b8d7-695a-48de-9914-1f5de4af3f2f",
-   "name": "Chaparral",
-   "score": null
-  },
-  "home": {
-   "sid": "f593737a-134a-4c94-8360-78b59e9915e4",
-   "name": "Mountain Vista",
-   "score": null
-  }
- },
- {
   "id": "093cb4a5-dd4c-46cd-add9-edc89f418052",
   "date": "2027-02-02",
   "state": "pregame",
@@ -49370,6 +49352,24 @@
   "home": {
    "sid": "d9e79a8a-dd81-4702-9546-9fa11f9122ce",
    "name": "ACANC",
+   "score": null
+  }
+ },
+ {
+  "id": "046f3b48-781e-4765-9ea1-ac6636f39eae",
+  "date": "2027-02-03",
+  "state": "pregame",
+  "details": "7:30p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/chaparral-parker-vs-mountain-vista-highlands-ranch/2-3-2027/?c=046f3b48-781e-4765-9ea1-ac6636f39eae",
+  "interstate": false,
+  "away": {
+   "sid": "5e89b8d7-695a-48de-9914-1f5de4af3f2f",
+   "name": "Chaparral",
+   "score": null
+  },
+  "home": {
+   "sid": "f593737a-134a-4c94-8360-78b59e9915e4",
+   "name": "Mountain Vista",
    "score": null
   }
  },
