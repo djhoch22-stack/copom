@@ -103,6 +103,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/9/f/1/9f15b66c-6dc0-41a0-80e0-be8d346e5e6d.gif",
   "link": "https://www.maxpreps.com/co/collbran/plateau-valley-cowboys/basketball/"
  },
+ "da3a3935-f5c8-4a21-b746-52705707a946": {
+  "id": "da3a3935-f5c8-4a21-b746-52705707a946",
+  "name": "Centennial",
+  "cls": "1A",
+  "league": "1A Southern Peaks",
+  "mascot": "https://image.maxpreps.io/school-mascot/d/a/3/da3a3935-f5c8-4a21-b746-52705707a946.gif",
+  "link": "https://www.maxpreps.com/co/san-luis/centennial-rams/basketball/"
+ },
  "f28d1355-ffc2-4574-ad71-0592ea580298": {
   "id": "f28d1355-ffc2-4574-ad71-0592ea580298",
   "name": "Primero",
@@ -175,22 +183,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/1/6/0/160b93d8-0bf3-4cf4-99e2-32454b03eafb.gif",
   "link": "https://www.maxpreps.com/co/denver/denver-jewish-day-tigers/basketball/"
  },
- "da3a3935-f5c8-4a21-b746-52705707a946": {
-  "id": "da3a3935-f5c8-4a21-b746-52705707a946",
-  "name": "Centennial",
-  "cls": "1A",
-  "league": "1A Southern Peaks",
-  "mascot": "https://image.maxpreps.io/school-mascot/d/a/3/da3a3935-f5c8-4a21-b746-52705707a946.gif",
-  "link": "https://www.maxpreps.com/co/san-luis/centennial-rams/basketball/"
- },
- "14c158ec-abfe-4bf5-bf47-f0a575f562bb": {
-  "id": "14c158ec-abfe-4bf5-bf47-f0a575f562bb",
-  "name": "Moffat",
-  "cls": "1A",
-  "league": "1A Southern Peaks",
-  "mascot": "https://image.maxpreps.io/school-mascot/1/4/c/14c158ec-abfe-4bf5-bf47-f0a575f562bb.gif",
-  "link": "https://www.maxpreps.com/co/moffat/moffat-cowboys/basketball/"
- },
  "c31fd22c-3b94-466b-8fbf-b30b6c3bfb14": {
   "id": "c31fd22c-3b94-466b-8fbf-b30b6c3bfb14",
   "name": "Weldon Valley",
@@ -230,6 +222,14 @@
   "league": "1A Southern Peaks",
   "mascot": "https://image.maxpreps.io/school-mascot/1/8/5/185a9fef-024c-49ca-8a50-aecf832c4bd4.gif",
   "link": "https://www.maxpreps.com/co/blanca/sierra-grande-panthers/basketball/"
+ },
+ "14c158ec-abfe-4bf5-bf47-f0a575f562bb": {
+  "id": "14c158ec-abfe-4bf5-bf47-f0a575f562bb",
+  "name": "Moffat",
+  "cls": "1A",
+  "league": "1A Southern Peaks",
+  "mascot": "https://image.maxpreps.io/school-mascot/1/4/c/14c158ec-abfe-4bf5-bf47-f0a575f562bb.gif",
+  "link": "https://www.maxpreps.com/co/moffat/moffat-cowboys/basketball/"
  },
  "3f9ae016-01e0-46ad-9cbc-9fa56908f3b9": {
   "id": "3f9ae016-01e0-46ad-9cbc-9fa56908f3b9",
