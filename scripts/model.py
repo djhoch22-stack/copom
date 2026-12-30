@@ -214,7 +214,7 @@ for g in games:
     if g.get("ff"):
         rec_g["ff"] = 1
     site = R.sites.get(g["id"], {})
-    if site.get("n"):
+    if R.neutral(g):
         rec_g["n"] = 1
     if site.get("t"):
         rec_g["tn"] = site["t"]

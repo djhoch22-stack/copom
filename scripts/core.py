@@ -4,7 +4,7 @@ Model: points scored by team A vs team B
     pts = mu + O_A - D_B + hca * (home_A - home_B) / 2
 fit by weighted ridge regression (normal equations) over rated finals before `asof`.
 """
-import json, math, os, sys, datetime as dt
+import json, math, os, re, sys, datetime as dt
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -66,6 +66,10 @@ def on_site(teams, games, today):
         return teams
     busy = {g[s]["sid"] for g in games for s in ("away", "home")}
     return {i: t for i, t in teams.items() if i in busy}
+
+
+# tournament games MaxPreps shows as home/away with no venue posted, confirmed by hand
+NEUTRAL_FIX = {"ebf949e1-efc4-476c-a5c3-3bec5c0d6f8a"}      # boys, Platte Valley-SkyView, Katte Classic, Dec 18 2026
 
 
 def load_sites():
@@ -150,7 +154,25 @@ class Rater:
         self.g_poss = np.clip(np.where(self.g_obs, obs, est), 35, 100)
 
     def neutral(self, g):
-        return 1 if self.sites.get(g["id"], {}).get("n") else 0
+        s = self.sites.get(g["id"], {})
+        return 1 if s.get("n") or g["id"] in NEUTRAL_FIX or (not BASEBALL and self.third_school(g, s.get("t"))) else 0
+
+    def third_school(self, g, venue):
+        """Basketball: MaxPreps calls a game home/away when one school lists it with "@", even at a tournament somewhere
+        else. If the posted venue ("Wiggins High School", "at Wiggins HS") is a Colorado school that isn't playing, it is neutral."""
+        if not venue:
+            return None
+        if not hasattr(self, "_venue"):
+            self._venue = sorted({t["name"] for t in self.teams.values()}, key=len, reverse=True)
+        for m in (re.search(r"(?:@|\bat)\s+(?:the\s+)?(.+)$", venue, re.I), re.search(r"^(?:the\s+)?(.+?\s+(?:High\s+School|School|HS))\b", venue, re.I)):
+            if not m:
+                continue
+            v = re.sub(r"[^a-z0-9 ]", "", m.group(1).lower()).strip()
+            for n in self._venue:
+                k = re.sub(r"[^a-z0-9 ]", "", n.lower())
+                if re.match(re.escape(k) + r"(?: (?:middle |high |school|hs)|$)", v):
+                    return n if n not in (g["home"]["name"], g["away"]["name"]) else None
+        return None
 
     def rated(self, g):
         return is_final(g) and g["away"]["sid"] in self.idx and g["home"]["sid"] in self.idx \
