@@ -264,7 +264,7 @@ a.rl { color: inherit; border-bottom: 1px dotted var(--ink3); }
 .tn-tabs a.on { background: var(--accent); border-color: var(--accent); color: #fff; }
 .bk-wrap { overflow-x: auto; padding: 12px; -webkit-overflow-scrolling: touch; }
 .bk { display: flex; width: max-content; }
-.bk-c { width: 216px; display: flex; flex-direction: column; flex-shrink: 0; }
+.bk-c { width: 246px; display: flex; flex-direction: column; flex-shrink: 0; }
 .bk-c.ch { width: 170px; }
 .bk-c h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink3); margin: 0 0 8px; }
 .bk-l { flex: 1; display: flex; flex-direction: column; }
@@ -278,9 +278,11 @@ a.rl { color: inherit; border-bottom: 1px dotted var(--ink3); }
 .bk-t .nm a { color: var(--ink2); }
 .bk-t.w .nm a { color: var(--ink); font-weight: 700; font-size: 12.5px; letter-spacing: -.01em; }
 .bk-t .logo { width: 20px; height: 20px; }
-.bk-t .nm.long a { font-size: 10.5px !important; }
+.bk-t .nm.long { font-size: 10px; line-height: 1; max-height: 31px; } .bk-t .nm.long a { font-size: 10px !important; }
 .bk-t .au { color: #a87900; font-size: 11px; }
-.bk-t .pr { font-size: 12px; color: var(--ink3); font-variant-numeric: tabular-nums; }
+.bk-t .pr { font-size: 11.5px; color: var(--ink3); font-variant-numeric: tabular-nums; }
+.bk-t .sc { min-width: 19px; text-align: right; font-size: 13.5px; color: var(--ink2); font-variant-numeric: tabular-nums; flex-shrink: 0; }
+.bk-t.w .sc { color: var(--ink); font-weight: 800; }
 /* connectors: a stub out of each game, and a vertical joining each pair */
 .bk-c:not(.ch):not(.pi):not(.end) .bk-s::after { content: ""; position: absolute; right: 11px; width: 11px; top: 50%; border-top: 1px solid #c3ccd8; }
 .bk-c:not(.ch):not(.pi):not(.last):not(.end) .bk-s::before { content: ""; position: absolute; right: 11px; border-right: 1px solid #c3ccd8; height: 50%; }
@@ -288,8 +290,8 @@ a.rl { color: inherit; border-bottom: 1px dotted var(--ink3); }
 .bk-c:not(.pi) .bk-s:nth-child(even)::before { bottom: 50%; }
 .bk-w { display: flex; align-items: center; gap: 8px; padding: 12px; border: 2px solid var(--accent); border-radius: 10px; background: var(--tint); }
 .bk-n { padding-left: 20px; margin: 6px 0; } .bk-n li { margin: 4px 0; }
-@media (min-width: 1180px) { .bk-card { width: min(100vw - 48px, 1420px); margin-left: 50%; transform: translateX(-50%); } .bk-c { width: 242px; } .big .bk-c { width: 212px; } .big .bk-c.ch, .bk-c.ch { width: 170px; } }
-@media (max-width: 640px) { .bk-c { width: 208px; } .bk-wrap { padding: 10px; } }
+@media (min-width: 1180px) { .bk-card { width: min(100vw - 48px, 1420px); margin-left: 50%; transform: translateX(-50%); } .bk-c { width: 246px; } .big .bk-c { width: 228px; } .big .bk-c.ch, .bk-c.ch { width: 150px; } }
+@media (max-width: 640px) { .bk-c { width: 246px; } .bk-wrap { padding: 10px; } }
 /* baseball and softball: a card per regional, then the state tournament */
 .bk-h { margin: 16px 14px 4px; } .bk-h span { font-size: 13px; font-weight: 500; color: var(--ink3); letter-spacing: 0; }
 .bk-pods { display: grid; grid-template-columns: 1fr; }
@@ -311,4 +313,7 @@ a.rl { color: inherit; border-bottom: 1px dotted var(--ink3); }
 .de-b { position: absolute; transform: translateY(-50%); }
 .de-b p { position: absolute; left: 0; right: 0; top: 100%; margin: 5px 0 0; font-size: 11.5px; line-height: 1.3; color: var(--ink3); }
 .de .bk-w { padding: 10px; font-size: 14px; }
+.de .g3 { position: absolute; right: 5px; bottom: 100%; display: flex; gap: 3px; font-size: 9.5px; font-weight: 600; color: var(--ink3); padding-bottom: 3px; }
+.de .g3 span { width: 25px; text-align: right; white-space: nowrap; }
+.de .g3 ~ .bk-g .sc { width: 23px; }
 .de .long a { letter-spacing: -.02em; }

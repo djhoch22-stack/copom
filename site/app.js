@@ -1057,9 +1057,9 @@
       "<p>Each " + esc(season()) + " projection was made using only games played before that day." + (m.gradedAll ? " Across all " + m.gradedAll + " projected games the favorite won <b>" + pct(m.correctAll / m.gradedAll) + "</b>. When both teams had " + m.minGames + "+ rated games, it won " + pct(m.correct / m.graded) + " of " + m.graded + "." : "") + "</p>" +
       (t && SHOWN === LIVE ? "<p>The settings started from the ones that predicted 2022, 2023, 2025 and 2026 best. Every Monday, once enough games are in, the model replays this season day by day and switches only if other settings would have predicted clearly better.</p>" : t ? "<p>The model’s settings were chosen by replaying the season day by day and keeping what predicted best. Because they were picked on this same season, expect next season’s accuracy to be a little lower.</p>" : "") +
       (PAST ? "" : '<h2 id="bracket">Projected bracket</h2>' +
-      "<p>The projected bracket is one likely version of the state bracket. Seeds come from an estimate of the final CHSAA Rankings: each team’s margins over its full schedule, capped at 10 runs a game and adjusted for opponents, with games still to play filled in from the ratings.</p>" +
+      "<p>The projected bracket is one likely version of the state bracket. Every game shows a projected score for that matchup, figured the same way as the scores on the Scoreboard and Matchups pages. Seeds come from an estimate of the final CHSAA Rankings: each team’s margins over its full schedule, capped at 10 runs a game and adjusted for opponents, with games still to play filled in from the ratings.</p>" +
       "<p>" + (SB ? "All three classes" : "2A–5A") + " take 32 teams. The likeliest champion of each league with five or more teams gets in automatically, and the best seeds fill the rest. Seeds 1–8 host four-team regionals. " +
-      (SB ? "The top two teams from each regional go to a 16-team, single-elimination state bracket, and are seeded again." : "The eight winners are seeded again for a double-elimination state tournament with two sides: seeds 1, 4, 5 and 8, and seeds 2, 3, 6 and 7. In 2A, second-round losers switch sides and the championship is one game. In 3A–5A the sides don’t cross, and the championship is best of three. An unbeaten team has to lose twice in a semifinal, so its chance there is higher than for a single game.") + "</p>" +
+      (SB ? "The top two teams from each regional go to a 16-team, single-elimination state bracket, and are seeded again." : "The eight winners are seeded again for a double-elimination state tournament with two sides: seeds 1, 4, 5 and 8, and seeds 2, 3, 6 and 7. In 2A, second-round losers switch sides and the championship is one game. In 3A–5A the sides don’t cross, and the championship is best of three. Each game of that series shows the same projected score, because the ratings don’t know who will pitch. An unbeaten team has to lose twice in a semifinal, so its chance there is higher than for a single game.") + "</p>" +
       (SB ? "" : "<p>1A takes 16 teams: two from each district, or one if it has fewer than five teams, then the best of the rest. District champions get the top seeds, and the top four host.</p>") +
       "<p>Teams then move the way CHSAA’s committee moves them. " + (SB ? "If two teams are seeded back to back and the lower one won their head-to-head, they trade places. " : "") + "A team facing a league opponent in the first round swaps one spot with its closest-rated neighbor. The bottom eight seeds can also swap one spot to cut travel. CHSAA gives no formula for that, so the site makes the swap when it saves at least 275 miles of driving each way, based on the swaps the committee has made and passed on.</p>" +
       (SB ? "" : "<p>The 2A–5A state tournaments follow the CHSAA baseball committee’s 2027 brackets. The rest of the format is from the 2026 bulletin, and all of it will be checked when CHSAA posts the one for 2027. Tested on the 2026 season with games through May 12, it picked 118 of the 128 teams CHSAA chose in 2A–5A and 25 of the 32 hosts.</p>")) +
@@ -1098,7 +1098,7 @@
       "<p>After each simulated season, outright league champions of leagues with five or more teams get an automatic berth, per the CHSAA basketball bulletin. The rest of each field is filled and seeded by an approximation of the <b>CHSAA Rankings</b>, which CHSAA uses to select and seed brackets starting this season. Those rankings run on the MaxPreps engine with margin of victory capped at 20, so the approximation is a schedule-adjusted margin rating over the full simulated season with margins capped at 20. Against the published CHSAA ratings it correlates at about 0.9.</p>" +
       "<p>Brackets follow CHSAA’s most recent published format. 6A and 5A have 40 teams: seeds 25–40 play in, and the higher seed hosts until the Great 8. 4A–1A have 32 teams in eight four-team regionals hosted by seeds 1–8. The Great 8 and later rounds are on neutral floors. A team with fewer than 15 games on its schedule is left out, since the bulletin requires 18 to qualify. The odds do not include CHSAA’s small seeding moves to avoid first-round league matchups; the projected bracket does. Once the real brackets are released, the odds should be read against them.</p>" +
       '<h2 id="bracket">Projected bracket</h2>' +
-      "<p>The projected bracket is one likely version of each class’s bracket. Automatic berths go to the likeliest outright champion of each league with five or more teams. The remaining spots go to the teams with the best average CHSAA Rankings approximation across the simulated seasons, and the same number sets the seeds.</p>" +
+      "<p>The projected bracket is one likely version of each class’s bracket. Every game shows a projected score for that matchup, figured the same way as the scores on the Scoreboard and Matchups pages. Automatic berths go to the likeliest outright champion of each league with five or more teams. The remaining spots go to the teams with the best average CHSAA Rankings approximation across the simulated seasons, and the same number sets the seeds.</p>" +
       "<p>Teams are then moved by the rules in CHSAA’s 2026–27 bulletin so league opponents don’t meet in the first round. A conflicted team swaps with the seed above or below it that has the closest rating, then the next closest. In 1A–4A, seeds 1–8 stay put, seeds 9–16 can move one spot and seeds 17–32 can move two. In 5A and 6A, only seeds 25–40 can move, by one spot. If no allowed swap works, the matchup stays.</p>" +
       "<p>The committee can also move 1A–4A seeds 17–32 to cut travel. CHSAA gives no formula, so the site copies what the committee has done: it made a swap of neighboring seeds that saved about 340 miles, and passed on ones that saved about 260 or less. The projection makes a one-spot swap when it saves at least 275 miles of driving each way, and a two-spot swap at 500. Distances are estimated from town to town. After the first round, the bracket advances the favorite in every game, which makes it the likeliest path and not a prediction that no upsets happen.</p>" +
       '<h2 id="compare">How COPom compares</h2>' +
@@ -1249,12 +1249,14 @@
     B.auto.forEach(function (id) { autos[id] = 1; });
     function nm(id) { return T[id] ? teamLink(id) : "Unknown"; }
     function main_(seed) { return B.line[seed - 1]; }
-    function side(g, seed, idOf) {                            // one team's line in a game; the favorite is bold with its chance
-      var id = idOf(seed), t = T[id], win = g[2] === seed;
-      return '<div class="bk-t' + (win ? " w" : "") + '"><span class="sd">' + seed + "</span>" + (t ? logo(t) : "") + '<span class="nm' + (t && t.name.length > 24 ? " long" : "") + '">' + nm(id) + "</span>" +
-        (autos[id] ? '<span class="au" title="Projected ' + (one ? "district" : "league") + ' champion">★</span>' : "") + (win ? '<span class="pr">' + Math.min(99, Math.round(100 * g[3])) + "%</span>" : "") + "</div>";
+    function side(g, seed, idOf, n) {                            // one team's line in a game; the favorite is bold with its chance, then the projected score
+      var id = idOf(seed), t = T[id], win = g[2] === seed, pts = g[seed === g[0] ? 4 : 5];
+      return '<div class="bk-t' + (win ? " w" : "") + '"><span class="sd">' + seed + "</span>" + (t ? logo(t) : "") + '<span class="nm' + (t && t.name.length > 21 ? " long" : "") + '">' + nm(id) + "</span>" +
+        (autos[id] ? '<span class="au" title="Projected ' + (one ? "district" : "league") + ' champion">★</span>' : "") + (win ? '<span class="pr">' + Math.min(99, Math.round(100 * g[3])) + "%</span>" : "") + (pts != null ? new Array((n || 1) + 1).join('<span class="sc">' + pts + "</span>") : "") + "</div>";
     }
-    function box(g, idOf, cap) { return '<div class="bk-g">' + (cap ? '<div class="cap">' + cap + "</div>" : "") + side(g, g[0], idOf) + side(g, g[1], idOf) + "</div>"; }
+    function box(g, idOf, cap, n) {            // n = games in a series: the score repeats under Game 1, 2, 3
+       return '<div class="bk-g">' + (cap ? '<div class="cap">' + cap + "</div>" : "") + side(g, g[0], idOf, n) + side(g, g[1], idOf, n) + "</div>";
+    }
     function tree(rounds, names, idOf, cap, champ) {          // columns left to right; champ = heading of a last column with the winner
       return rounds.map(function (gs, k) {
         return '<div class="bk-c' + (k === rounds.length - 1 ? champ ? " last" : " end" : "") + '"><h3>' + names[k] + '</h3><div class="bk-l">' + gs.map(function (g, j) {
@@ -1269,10 +1271,10 @@
     // baseball 2A-5A: double elimination laid out like CHSAA's sheet. Each side's elimination games run underneath and
     // rejoin at the semifinal. Boxes sit at fixed spots so the connecting lines can be drawn straight from their centers.
     function doubleElim(S) {
-      var D2 = S.de, id = function (n) { return S.line[n]; }, W = 200, GAP = 25, TOP = 26, SIDE = 262, inner = "", d = "";
-      function X(c) { return c * (W + GAP); }
+      var D2 = S.de, id = function (n) { return S.line[n]; }, W = 208, GAP = 25, FW = S.de.series ? 270 : 208, TOP = 26, SIDE = 262, inner = "", d = "";
+      function X(c) { return c * (W + GAP) + (c > 4 ? FW - W : 0); }
       function put(c, y, html, w) { inner += '<div class="de-b" style="left:' + X(c) + "px;top:" + y + "px;width:" + (w || W) + 'px">' + html + "</div>"; }
-      function join(c1, y1, c2, y2) { d += "M" + (X(c1) + W) + " " + y1 + "H" + (X(c2) - GAP / 2) + "V" + y2 + "H" + X(c2); }
+      function join(c1, y1, c2, y2) { d += "M" + (X(c1) + (c1 === 4 ? FW : W)) + " " + y1 + "H" + (X(c2) - GAP / 2) + "V" + y2 + "H" + X(c2); }
       ["First round", "Second round", "Elimination", "Semifinals", D2.series ? "Best-of-3 final" : "Championship", "Champion"].forEach(function (h, c) { inner += '<h3 style="left:' + X(c) + 'px">' + h + "</h3>"; });
       D2.halves.forEach(function (h, k) {
         var o = TOP + k * SIDE, y1 = o + 52, y2 = o + 136, yw = o + 94, ye = o + 204, ys = o + 149;
@@ -1280,15 +1282,15 @@
         put(0, y1, box(h.first[0], id, "Side " + (k + 1))); put(0, y2, box(h.first[1], id));
         put(1, yw, box(h.second, id)); put(1, ye, box(h.elim1, id, "First-round losers"));
         put(2, ye, box(h.elim2, id, D2.cross ? "Side " + (2 - k) + " second-round loser joins" : "Second-round loser joins"));
-        put(3, ys, box(h.semi, id) + '<p>' + name(id(h.unbeaten)) + " needs one win, " + name(id(other)) + " needs two</p>");
+        put(3, ys, box(h.semi, id) + '<p>' + name(id(h.unbeaten)) + " needs one win, " + name(id(other)) + " needs two. Score is for one game.</p>");
         join(0, y1, 1, yw); join(0, y2, 1, yw); join(1, ye, 2, ye); join(1, yw, 3, ys); join(2, ye, 3, ys);
         join(3, ys, 4, TOP + 149 + SIDE / 2);
       });
       var yf = TOP + 149 + SIDE / 2, c = id(D2.final[2]), H = TOP + SIDE + 244;
-      put(4, yf, box(D2.final, id)); join(4, yf, 5, yf);
-      put(5, yf, '<div class="bk-w">' + (T[c] ? logo(T[c]) : "") + "<b>" + nm(c) + "</b></div>", 148);
+      put(4, yf, D2.series ? '<div class="g3"><span>Gm 1</span><span>Gm 2</span><span>Gm 3*</span></div>' + box(D2.final, id, "", 3) + "<p>*If needed" + (D2.g3 != null ? " (" + Math.round(100 * D2.g3) + "% chance)" : "") + ". The win % is for the series.</p>" : box(D2.final, id), FW); join(4, yf, 5, yf);
+      put(5, yf, '<div class="bk-w">' + (T[c] ? logo(T[c]) : "") + "<b>" + nm(c) + "</b></div>", 134);
       return '<h2 class="bk-h">State tournament <span>8 teams, double elimination, seeded again. ' + (D2.cross ? "Second-round losers switch sides." : "The two sides don’t cross.") + "</span></h2>" +
-        '<div class="bk-wrap" tabindex="0" role="region" aria-label="Projected state tournament"><div class="de" style="width:' + (X(5) + 148) + "px;height:" + H + 'px"><svg width="' + X(5) + '" height="' + H + '" aria-hidden="true"><path d="' + d + '"/></svg>' + inner + "</div></div>";
+        '<div class="bk-wrap" tabindex="0" role="region" aria-label="Projected state tournament"><div class="de" style="width:' + (X(5) + 134) + "px;height:" + H + 'px"><svg width="' + X(5) + '" height="' + H + '" aria-hidden="true"><path d="' + d + '"/></svg>' + inner + "</div></div>";
     }
     var body = "";
     if (BB) {
@@ -1323,7 +1325,7 @@
         : "<b>Projection, not an official bracket.</b> Ratings through " + fmtDate(TN.asof, true) + ". Updated with every ratings refresh." + (B.posted === false ? " Many schools haven’t posted full schedules yet, so expect this to move a lot." : "")) +
       ' <a href="' + P + '/?view=method#bracket">How it is built</a></div>' +
       (BB ? "" : tnTabs("bracket")) +
-      '<div class="card bk-card"><div class="controls">' + seg + '<span class="spacer"></span><span class="count">★ projected ' + (one ? "district" : "league") + " champion · % = chance the favorite wins</span></div>" + body + "</div>" +
+      '<div class="card bk-card"><div class="controls">' + seg + '<span class="spacer"></span><span class="count">★ projected ' + (one ? "district" : "league") + " champion · % = chance the favorite wins · right = projected score</span></div>" + body + "</div>" +
       (notes.length ? "<h2>Seeding notes</h2><ul class='bk-n'>" + notes.join("") + "</ul>" : "") +
       (B.out.length ? "<h2>First teams out</h2><p>" + B.out.map(nm).join(", ") + "</p>" : "");
     wire();
