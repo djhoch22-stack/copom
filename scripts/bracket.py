@@ -11,8 +11,9 @@ Writes site/data/<sport>/tourney.json.
   3. Placement: softball's head-to-head swaps, then the league and travel swaps in bracket_rules.py. The bulletins only let the bottom eight
      seeds move for travel.
   4. Regionals: four teams at each top seed. Baseball sends 8 winners to a double-elimination state
-     tournament; softball sends both finalists to a 16-team bracket; 1A baseball plays one 16-team bracket.
-Formats: 2026 baseball and softball bulletins. Check them when the 2027 ones come out.
+     tournament (double_elim below); softball sends both finalists to a 16-team bracket; 1A baseball plays one 16-team bracket.
+Formats: 2026 baseball and softball bulletins, except the baseball state tournaments, which follow the
+CHSAA baseball committee's 2027 brackets. Check everything when the 2027 bulletins come out.
 """
 import datetime as dt, json, os, sys
 import numpy as np
@@ -48,6 +49,36 @@ def head_to_head(field, beat):
         else:
             k += 1
     return out
+
+
+def double_elim(s8, game, num, cross, series):
+    """Eight-team double elimination in two halves (seeds 1-8-4-5 and 2-7-3-6), favorites winning.
+    2A (cross): each second-round loser drops into the other half; one championship game.
+    3A-5A (series): the halves never cross; best-of-three championship.
+    The unbeaten team in a semifinal has to lose twice to go out."""
+    def play(a, b, best=lambda p: p):
+        a, b = sorted((a, b), key=lambda t: num[t])
+        w, p = game(a, b)
+        return w, (b if w == a else a), [num[a], num[b], num[w], round(best(p), 3)]
+    halves = []
+    for s in ((1, 8, 4, 5), (2, 7, 3, 6)):
+        t = [s8[k - 1] for k in s]
+        w1, l1, g1 = play(t[0], t[1]); w2, l2, g2 = play(t[2], t[3])
+        w3, l3, g3 = play(w1, w2)
+        w4, _, g4 = play(l1, l2)
+        halves.append({"w": w3, "l": l3, "e": w4, "first": [g1, g2], "second": g3, "elim1": g4})
+    for k, h in enumerate(halves):
+        h["e2"], _, h["elim2"] = play(halves[1 - k]["l"] if cross else h["l"], h["e"])
+        # one win for the unbeaten team, two for the other (in 2A a stronger team can drop in from the other half)
+        x, y = sorted((h["w"], h["e2"]), key=lambda t: num[t])
+        fav, p = game(x, y)
+        adv = 1 - (1 - p) ** 2 if fav == h["w"] else 1 - p * p          # unbeaten team's chance to advance
+        h["win"] = h["w"] if adv >= 0.5 else h["e2"]
+        h["semi"] = [num[x], num[y], num[h["win"]], round(max(adv, 1 - adv), 3)]
+        h["unbeaten"] = num[h["w"]]
+    champ, _, final = play(halves[0]["win"], halves[1]["win"], (lambda p: p * p * (3 - 2 * p)) if series else (lambda p: p))
+    keep = ("first", "second", "elim1", "elim2", "semi", "unbeaten")
+    return champ, {"cross": cross, "series": series, "halves": [{k: h[k] for k in keep} for h in halves], "final": final}
 
 
 def main():
@@ -195,7 +226,11 @@ def main():
         else:
             s8 = sorted(win, key=lambda t: sd[t])
             st, form = [(s8[s - 1], s) for s in (1, 8, 4, 5, 2, 7, 3, 6)], "double"
-        num = dict(st); cur = [t for t, _ in st]; srounds = []
+        num = dict(st); cur = [t for t, _ in st]; srounds = []; de = None
+        if form == "double":
+            champ, de = double_elim(s8, game, num, cross=c == "2A", series=c != "2A")
+            srounds = [[g for h in de["halves"] for g in h["first"]], [h["second"] for h in de["halves"]], [de["final"]]]
+            cur = [champ]
         while len(cur) > 1:
             gs, nxt = [], []
             for x in range(0, len(cur), 2):
@@ -210,7 +245,7 @@ def main():
             "travel": [[tid(a), x, y, tid(b), mi] for a, x, y, b, mi in travel],
             "h2h": [[tid(a), x, y, tid(b)] for a, x, y, b in h2h],
             "left": left, "playin": [], "rounds": rounds,
-            "state": {"form": form, "line": {n: tid(t) for t, n in st}, "rounds": srounds},
+            "state": {"form": form, "line": {n: tid(t) for t, n in st}, "rounds": srounds, **({"de": de} if de else {})},
             "out": [tid(i) for i in rest[F - len(autos):][:4]], "posted": posted, "need": need,
             "short": [[tid(i), int(listed[i])] for i in field if posted and listed[i] < need]}}
         print(f"{c}: {len(ci)} teams, {len(champs)} champions, {len(moves)} league moves, {len(travel)} travel moves, "
