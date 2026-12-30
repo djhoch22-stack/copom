@@ -8,6 +8,9 @@ not yet have usable stats for BOTH teams is re-checked on every run (5 a day) un
 10 days old, then once a week for the rest of the season, since scorekeepers often enter
 stats late (or only one side does).
 Values outside a plausible range or with unrecorded (zero) columns are discarded.
+
+The same pages also give each team's full stat line, kept in data/boxlines.json as
+{game id: {team id: [LINE columns in order]}} for scripts/teamstats.py.
 """
 import json, os, re, sys, time, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -31,7 +34,7 @@ def team_totals(h):
         vals = [re.sub(r"<[^>]+>", "", x).strip() for x in re.findall(r"<td[^>]*>(.*?)</td>", tot.group(1), re.S)]
         cols = heads[heads.index("Name") + 1:]
         for k, v in zip(cols, vals):
-            if k in ("FGA", "FTA", "OReb", "TO", "Pts") and k not in stats:
+            if k in KEYS and k not in stats:
                 try:
                     stats[k] = float(v)
                 except ValueError:
@@ -39,7 +42,8 @@ def team_totals(h):
     return stats
 
 
-KEYS = ("FGA", "FTA", "OReb", "TO", "Pts")
+LINE = ("FGM", "FGA", "3PM", "3PA", "FTM", "FTA", "OReb", "DReb", "Ast", "Stl", "Blk", "TO", "PF", "Pts")
+KEYS = LINE
 
 
 def _walk_totals(o, out):
@@ -60,27 +64,27 @@ def _walk_totals(o, out):
 
 
 def teams_totals(h):
-    """Totals for EVERY team that has stats on the page. The page's table only shows the first
+    """{team id: totals} for EVERY team that has stats on the page. The page's table only shows the first
     team; the second team's box score (e.g. home team blank, visitors entered theirs) lives in
     the embedded statsByTeamId data and is only displayed after clicking that team."""
-    out = []
+    out = {}
     s = h.replace('\\"', '"')
     i = s.find('"statsByTeamId":')
     if i >= 0:
         try:
             d, _ = json.JSONDecoder().raw_decode(s, i + len('"statsByTeamId":'))
-            out = [t for t in (_walk_totals(v, {}) for v in d.values() if v) if t]
+            out = {i: t for i, t in ((i, _walk_totals(v, {})) for i, v in d.items() if v) if t}
         except ValueError:
             pass
     if not out:
         t = team_totals(h)
-        out = [t] if t else []
+        out = {"?": t} if t else {}          # table only: the page doesn't say whose it is
     return out
 
 
-def game_possessions(h):
+def game_possessions(totals):
     """(possessions, number of teams with usable totals); possessions averaged if both do."""
-    ps = [p for p in map(possessions, teams_totals(h)) if p]
+    ps = [p for p in map(possessions, totals.values()) if p]
     return (round(sum(ps) / len(ps), 1) if ps else None), len(ps)
 
 
@@ -98,6 +102,8 @@ def main(limit=None):
     games = json.load(open(os.path.join(DATA, f"games_{SEASON}.json")))
     path = os.path.join(DATA, "boxscores.json")
     box = json.load(open(path)) if os.path.exists(path) else {}
+    lpath = os.path.join(DATA, "boxlines.json")
+    lines = json.load(open(lpath)) if os.path.exists(lpath) else {}
     today = dt.date.today()
     todo = []
     for g in games:
@@ -106,9 +112,9 @@ def main(limit=None):
         if g["away"]["sid"] not in teams and g["home"]["sid"] not in teams:
             continue
         b = box.get(g["id"])
-        if b and b.get("teams", 0) >= 2:
+        if b and b.get("teams", 0) >= 2 and g["id"] in lines:
             continue                                   # both teams' stats in: done
-        if b and b.get("v") == READER_VERSION:
+        if b and g["id"] in lines and b.get("v") == READER_VERSION:
             age = (today - dt.date.fromisoformat(g["date"])).days
             last = dt.date.fromisoformat(b["checked"][:10])
             if age > EVERY_RUN_DAYS and (today - last).days < WEEKLY_DAYS:
@@ -119,12 +125,21 @@ def main(limit=None):
         todo = todo[:limit]
     print(f"{len(todo)} games to fetch", file=sys.stderr)
     got = 0
+
+    def save():
+        json.dump(box, open(path, "w"), indent=0, sort_keys=True)
+        with open(lpath, "w") as f:                    # one game per line keeps the history small
+            f.write("{\n" + ",\n".join(f'{json.dumps(k)}:{json.dumps(lines[k], separators=(",", ":"))}' for k in sorted(lines)) + "\n}\n")
+
     for i, g in enumerate(todo):
         try:
-            p, n = game_possessions(get(g["url"] + "&tab=Stats"))
+            tot = teams_totals(get(g["url"] + "&tab=Stats"))
+            p, n = game_possessions(tot)
         except Exception as e:
             print(f"  {g['id'][:8]}: {e}", file=sys.stderr)
             continue
+        new = {i: [int(t.get(k, 0)) for k in LINE] for i, t in tot.items() if i != "?" and t.get("FGA")}
+        lines[g["id"]] = dict(lines.get(g["id"], {}), **new)
         prev = box.get(g["id"], {})
         if p is None and prev.get("poss"):              # never lose a value we already had
             p, n = prev["poss"], max(prev.get("teams", 1), 1)
@@ -133,9 +148,9 @@ def main(limit=None):
                         "checks": prev.get("checks", 0) + 1, "v": READER_VERSION}
         if i % 100 == 0:
             print(f"  {i}/{len(todo)} ({got} with possessions)", file=sys.stderr)
-            json.dump(box, open(path, "w"), indent=0, sort_keys=True)
+            save()
         time.sleep(1.0)
-    json.dump(box, open(path, "w"), indent=0, sort_keys=True)
+    save()
     have = sum(1 for v in box.values() if v.get("poss"))
     both = sum(1 for v in box.values() if v.get("teams", 0) >= 2)
     print(f"fetched {len(todo)}, {got} new with possessions; {have}/{len(box)} games have possessions"
