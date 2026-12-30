@@ -22950,24 +22950,6 @@
   }
  },
  {
-  "id": "6745467a-4445-4726-ac02-d20fbbfd9f97",
-  "date": "2027-01-05",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/dsst-green-valley-ranch-denver-vs-the-pinnacle-federal-heights/1-5-2027/?c=6745467a-4445-4726-ac02-d20fbbfd9f97",
-  "interstate": false,
-  "away": {
-   "sid": "b303b39e-a21a-4d1b-966b-06ff7ea48318",
-   "name": "DSST: Green Valley Ranch",
-   "score": null
-  },
-  "home": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
-   "score": null
-  }
- },
- {
   "id": "6bde9c37-ffd0-4264-b35a-8c5872c41815",
   "date": "2027-01-05",
   "state": "pregame",
@@ -24336,24 +24318,6 @@
   }
  },
  {
-  "id": "06e640f5-4f3a-4f12-b44d-f0f8ebc30478",
-  "date": "2027-01-07",
-  "state": "pregame",
-  "details": "6p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/pomona-arvada-vs-the-pinnacle-federal-heights/1-7-2027/?c=06e640f5-4f3a-4f12-b44d-f0f8ebc30478",
-  "interstate": false,
-  "away": {
-   "sid": "4005c12f-c995-4b7d-b0e4-8176c750e898",
-   "name": "Pomona",
-   "score": null
-  },
-  "home": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
-   "score": null
-  }
- },
- {
   "id": "0892af7e-b13b-4dde-b5b0-c540895d0609",
   "date": "2027-01-07",
   "state": "pregame",
@@ -25538,24 +25502,6 @@
   "home": {
    "sid": "27827a76-199c-4976-b845-62a848635f24",
    "name": "Pikes Peak Christian",
-   "score": null
-  }
- },
- {
-  "id": "1ce80ac9-5830-4e96-8754-e5c7c7214d66",
-  "date": "2027-01-08",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/the-pinnacle-federal-heights-vs-wellington/1-8-2027/?c=1ce80ac9-5830-4e96-8754-e5c7c7214d66",
-  "interstate": false,
-  "away": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
-   "score": null
-  },
-  "home": {
-   "sid": "b5ad38cf-8474-4595-b301-2e0121ca8cdf",
-   "name": "Wellington",
    "score": null
   }
  },
@@ -31410,24 +31356,6 @@
   }
  },
  {
-  "id": "70881e31-0700-4f99-94d1-0302325c525d",
-  "date": "2027-01-14",
-  "state": "pregame",
-  "details": "6p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/dsst-elevate-northeast-denver-vs-the-pinnacle-federal-heights/1-14-2027/?c=70881e31-0700-4f99-94d1-0302325c525d",
-  "interstate": false,
-  "away": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
-   "score": null
-  },
-  "home": {
-   "sid": "043936f9-8b35-4585-92a0-9096ab595a1a",
-   "name": "DSST: Elevate Northeast",
-   "score": null
-  }
- },
- {
   "id": "76f1d2e7-0305-4537-be8c-6e903c102f69",
   "date": "2027-01-14",
   "state": "pregame",
@@ -36432,24 +36360,6 @@
   }
  },
  {
-  "id": "dbacbaac-814b-45df-a5b8-aebc37d79dcd",
-  "date": "2027-01-19",
-  "state": "pregame",
-  "details": "6p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/bruce-randolph-denver-vs-the-pinnacle-federal-heights/1-19-2027/?c=dbacbaac-814b-45df-a5b8-aebc37d79dcd",
-  "interstate": false,
-  "away": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
-   "score": null
-  },
-  "home": {
-   "sid": "e7f1f792-3649-489e-9f81-62000a6a4d64",
-   "name": "Bruce Randolph",
-   "score": null
-  }
- },
- {
   "id": "dd637002-97f4-4484-99ce-74ae12edc1b9",
   "date": "2027-01-19",
   "state": "pregame",
@@ -37328,24 +37238,6 @@
   "home": {
    "sid": "14f5e3fc-9db0-4db0-8250-78912451562f",
    "name": "Campion Academy",
-   "score": null
-  }
- },
- {
-  "id": "3637befe-8f64-4a97-879a-2115fafab758",
-  "date": "2027-01-21",
-  "state": "pregame",
-  "details": "6p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/denver-west-vs-the-pinnacle-federal-heights/1-21-2027/?c=3637befe-8f64-4a97-879a-2115fafab758",
-  "interstate": false,
-  "away": {
-   "sid": "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed",
-   "name": "Denver West",
-   "score": null
-  },
-  "home": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
    "score": null
   }
  },
@@ -39380,24 +39272,6 @@
   "home": {
    "sid": "d5bba468-dea6-425e-accf-0419e634d356",
    "name": "Front Range Christian",
-   "score": null
-  }
- },
- {
-  "id": "bd96b26b-6ae2-48e4-87f2-3d0c23cf0bb7",
-  "date": "2027-01-22",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/stargate-school-thornton-vs-the-pinnacle-federal-heights/1-22-2027/?c=bd96b26b-6ae2-48e4-87f2-3d0c23cf0bb7",
-  "interstate": false,
-  "away": {
-   "sid": "8acfc8ae-f44a-4243-ba84-af76bd9ce97d",
-   "name": "Stargate School",
-   "score": null
-  },
-  "home": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
    "score": null
   }
  },
@@ -42228,24 +42102,6 @@
   }
  },
  {
-  "id": "93e6ccee-0c4f-424b-b8eb-3afdef8da4c4",
-  "date": "2027-01-26",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/jefferson-edgewater-vs-the-pinnacle-federal-heights/1-26-2027/?c=93e6ccee-0c4f-424b-b8eb-3afdef8da4c4",
-  "interstate": false,
-  "away": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
-   "score": null
-  },
-  "home": {
-   "sid": "9b9cb33a-422b-4ad5-ab60-c66466884453",
-   "name": "Jefferson",
-   "score": null
-  }
- },
- {
   "id": "955b0ff9-0f56-4d13-bd89-61e4c6362170",
   "date": "2027-01-26",
   "state": "pregame",
@@ -44582,24 +44438,6 @@
   "home": {
    "sid": "f4169033-cb3b-4de3-89d6-ccb65f28cbcc",
    "name": "Center",
-   "score": null
-  }
- },
- {
-  "id": "f87cf7cd-4142-4508-889a-4d6c8cc4bf74",
-  "date": "2027-01-28",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/st-john-paul-the-great-denver-vs-the-pinnacle-federal-heights/1-28-2027/?c=f87cf7cd-4142-4508-889a-4d6c8cc4bf74",
-  "interstate": false,
-  "away": {
-   "sid": "348e72c4-07e4-4fa2-98e3-5534077b1538",
-   "name": "St. John Paul the Great",
-   "score": null
-  },
-  "home": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
    "score": null
   }
  },
@@ -47016,24 +46854,6 @@
   }
  },
  {
-  "id": "9541470a-4b0f-40b5-ad72-cbbdd417ce2c",
-  "date": "2027-01-30",
-  "state": "pregame",
-  "details": "12p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/prospect-ridge-academy-broomfield-vs-the-pinnacle-federal-heights/1-30-2027/?c=9541470a-4b0f-40b5-ad72-cbbdd417ce2c",
-  "interstate": false,
-  "away": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
-   "score": null
-  },
-  "home": {
-   "sid": "17f4c2fc-6fc7-42b8-bf85-9c5b00ba732c",
-   "name": "Prospect Ridge Academy",
-   "score": null
-  }
- },
- {
   "id": "95918fe0-93a8-4f09-9a76-224a3987e427",
   "date": "2027-01-30",
   "state": "pregame",
@@ -48452,24 +48272,6 @@
   "home": {
    "sid": "635d8faf-c5f5-4861-a4e0-e6c189142eee",
    "name": "Rocky Mountain Prep SMART",
-   "score": null
-  }
- },
- {
-  "id": "7e9eb4f9-0bfa-4548-afd3-7520a2483dc1",
-  "date": "2027-02-02",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/fort-lupton-vs-the-pinnacle-federal-heights/2-2-2027/?c=7e9eb4f9-0bfa-4548-afd3-7520a2483dc1",
-  "interstate": false,
-  "away": {
-   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
-   "name": "Fort Lupton",
-   "score": null
-  },
-  "home": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
    "score": null
   }
  },
@@ -50342,24 +50144,6 @@
   "home": {
    "sid": "3f60fea5-5fc2-4de7-bd2f-6c1132e1518d",
    "name": "Widefield",
-   "score": null
-  }
- },
- {
-  "id": "5d05189f-b38e-4c88-b6df-8e253599637e",
-  "date": "2027-02-04",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/bennett-vs-the-pinnacle-federal-heights/2-4-2027/?c=5d05189f-b38e-4c88-b6df-8e253599637e",
-  "interstate": false,
-  "away": {
-   "sid": "0fbcf7fe-0f63-4a16-adf4-7a31ca35d1da",
-   "name": "Bennett",
-   "score": null
-  },
-  "home": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
    "score": null
   }
  },
@@ -55836,24 +55620,6 @@
   }
  },
  {
-  "id": "fe94e724-a0bd-45e4-8855-736e2a9446dd",
-  "date": "2027-02-09",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/englewood-vs-the-pinnacle-federal-heights/2-9-2027/?c=fe94e724-a0bd-45e4-8855-736e2a9446dd",
-  "interstate": false,
-  "away": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
-   "score": null
-  },
-  "home": {
-   "sid": "0516fbd0-7738-4c13-8b0c-9a879d14d648",
-   "name": "Englewood",
-   "score": null
-  }
- },
- {
   "id": "ff763f15-0eab-4ada-9168-c25d1df24539",
   "date": "2027-02-09",
   "state": "pregame",
@@ -57344,24 +57110,6 @@
   "home": {
    "sid": "0c3c3132-1df8-47e8-bcc4-809bdbe9e216",
    "name": "Windsor Charter Academy",
-   "score": null
-  }
- },
- {
-  "id": "d0cb0412-8486-46d5-aa89-3b183bfc1a9e",
-  "date": "2027-02-11",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/alameda-lakewood-vs-the-pinnacle-federal-heights/2-11-2027/?c=d0cb0412-8486-46d5-aa89-3b183bfc1a9e",
-  "interstate": false,
-  "away": {
-   "sid": "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d",
-   "name": "Alameda",
-   "score": null
-  },
-  "home": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
    "score": null
   }
  },
@@ -59724,6 +59472,24 @@
   }
  },
  {
+  "id": "69488726-a39a-40fd-a364-d838206a170b",
+  "date": "2027-02-15",
+  "state": "pregame",
+  "details": "6:30p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/greeley-west-vs-prairie-view-henderson/2-15-2027/?c=69488726-a39a-40fd-a364-d838206a170b",
+  "interstate": false,
+  "away": {
+   "sid": "7f68b41e-9a7f-41a7-bacf-3986f84af52d",
+   "name": "Greeley West",
+   "score": null
+  },
+  "home": {
+   "sid": "b4dfd3de-45e6-4074-97fd-d65bfff1e6e5",
+   "name": "Prairie View",
+   "score": null
+  }
+ },
+ {
   "id": "6c9a475f-5a07-4b81-a887-691792402074",
   "date": "2027-02-15",
   "state": "pregame",
@@ -59846,24 +59612,6 @@
   "home": {
    "sid": "b8645bc1-d4d9-46d3-bffc-83efa91ecbd4",
    "name": "Kennedy",
-   "score": null
-  }
- },
- {
-  "id": "1137eb14-0867-4ab0-bf97-5af0494e765c",
-  "date": "2027-02-16",
-  "state": "pregame",
-  "details": "6p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/arrupe-jesuit-denver-vs-the-pinnacle-federal-heights/2-16-2027/?c=1137eb14-0867-4ab0-bf97-5af0494e765c",
-  "interstate": false,
-  "away": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
-   "score": null
-  },
-  "home": {
-   "sid": "9f2ff6e4-d88c-47d3-8a85-c34261c6c967",
-   "name": "Arrupe Jesuit",
    "score": null
   }
  },
@@ -63234,24 +62982,6 @@
   }
  },
  {
-  "id": "69488726-a39a-40fd-a364-d838206a170b",
-  "date": "2027-02-19",
-  "state": "pregame",
-  "details": "6:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/greeley-west-vs-prairie-view-henderson/2-19-2027/?c=69488726-a39a-40fd-a364-d838206a170b",
-  "interstate": false,
-  "away": {
-   "sid": "7f68b41e-9a7f-41a7-bacf-3986f84af52d",
-   "name": "Greeley West",
-   "score": null
-  },
-  "home": {
-   "sid": "b4dfd3de-45e6-4074-97fd-d65bfff1e6e5",
-   "name": "Prairie View",
-   "score": null
-  }
- },
- {
   "id": "69546f54-6802-469d-8a29-d80fbc648518",
   "date": "2027-02-19",
   "state": "pregame",
@@ -64040,24 +63770,6 @@
   "home": {
    "sid": "12ed6d04-8e53-4719-908a-cc84ec29b070",
    "name": "Dawson School",
-   "score": null
-  }
- },
- {
-  "id": "f878191a-d400-4aed-a761-9f7f397a423b",
-  "date": "2027-02-19",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/arvada-vs-the-pinnacle-federal-heights/2-19-2027/?c=f878191a-d400-4aed-a761-9f7f397a423b",
-  "interstate": false,
-  "away": {
-   "sid": "9226a496-2bd0-40ec-bf36-ce78a7d8401d",
-   "name": "Arvada",
-   "score": null
-  },
-  "home": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
    "score": null
   }
  },
