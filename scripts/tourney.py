@@ -143,6 +143,7 @@ def main():
         Hh, Aa = np.meshgrid(ci, ci, indexing="ij")
         nh, na = R.predict(f, Hh.ravel(), Aa.ravel(), np.ones(Hh.size))
         Mn = np.asarray(nh - na).reshape(n, n)
+        Tn = np.asarray(nh + na).reshape(n, n)
         # selection per sim
         seeds = np.zeros((SIMS, F), dtype=int)        # local index (into ci), seed order
         ok = np.array([listed[R.co_ids[i]] >= MIN_GAMES - GAME_SLACK for i in ci])
@@ -237,7 +238,7 @@ def main():
         field = sorted(autos + rest[:F - len(autos)], key=lambda k: -avg[k])
         lgs = [league_of[i] for i in ci]
         where = towns([teams[R.co_ids[i]] for i in ci])
-        B = project_bracket(F, field, avg, lgs, lambda a, b: float(Mn[a, b]), hca_pts, sigma, where)
+        B = project_bracket(F, field, avg, lgs, lambda a, b: float(Mn[a, b]), lambda a, b: float(Tn[a, b]), hca_pts, sigma, where)
         tid = lambda k: R.co_ids[ci[k]]
         out["classes"][c]["bracket"] = {
             "line": [tid(k) for k in B["line"]], "auto": [tid(k) for k in autos],

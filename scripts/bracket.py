@@ -55,11 +55,11 @@ def double_elim(s8, game, num, cross, series):
     """Eight-team double elimination in two halves (seeds 1-8-4-5 and 2-7-3-6), favorites winning.
     2A (cross): each second-round loser drops into the other half; one championship game.
     3A-5A (series): the halves never cross; best-of-three championship.
-    The unbeaten team in a semifinal has to lose twice to go out."""
+    The unbeaten team in a semifinal has to lose twice to go out. Scores are always for one game."""
     def play(a, b, best=lambda p: p):
         a, b = sorted((a, b), key=lambda t: num[t])
-        w, p = game(a, b)
-        return w, (b if w == a else a), [num[a], num[b], num[w], round(best(p), 3)]
+        w, p, s = game(a, b)
+        return w, (b if w == a else a), [num[a], num[b], num[w], round(best(p), 3)] + s
     halves = []
     for s in ((1, 8, 4, 5), (2, 7, 3, 6)):
         t = [s8[k - 1] for k in s]
@@ -71,14 +71,16 @@ def double_elim(s8, game, num, cross, series):
         h["e2"], _, h["elim2"] = play(halves[1 - k]["l"] if cross else h["l"], h["e"])
         # one win for the unbeaten team, two for the other (in 2A a stronger team can drop in from the other half)
         x, y = sorted((h["w"], h["e2"]), key=lambda t: num[t])
-        fav, p = game(x, y)
+        fav, p, s = game(x, y)
         adv = 1 - (1 - p) ** 2 if fav == h["w"] else 1 - p * p          # unbeaten team's chance to advance
         h["win"] = h["w"] if adv >= 0.5 else h["e2"]
-        h["semi"] = [num[x], num[y], num[h["win"]], round(max(adv, 1 - adv), 3)]
+        h["semi"] = [num[x], num[y], num[h["win"]], round(max(adv, 1 - adv), 3)] + s
         h["unbeaten"] = num[h["w"]]
     champ, _, final = play(halves[0]["win"], halves[1]["win"], (lambda p: p * p * (3 - 2 * p)) if series else (lambda p: p))
+    p = game(*sorted((halves[0]["win"], halves[1]["win"]), key=lambda t: num[t]))[1]      # favorite's chance in one game
     keep = ("first", "second", "elim1", "elim2", "semi", "unbeaten")
-    return champ, {"cross": cross, "series": series, "halves": [{k: h[k] for k in keep} for h in halves], "final": final}
+    return champ, {"cross": cross, "series": series, "halves": [{k: h[k] for k in keep} for h in halves], "final": final,
+                   **({"g3": round(2 * p * (1 - p), 3)} if series else {})}      # chance the series needs a third game
 
 
 def main():
@@ -195,7 +197,8 @@ def main():
             """Better seed first; a host keeps home field, everything else is neutral."""
             hp, ap = R.predict(f, i, j, 0 if i in hosts else 1)
             m = float(hp - ap)
-            return (i if m >= 0 else j), round(win_prob(abs(m), sigma), 3)
+            s = core.projection(f, float(hp), float(ap), sigma)
+            return (i if m >= 0 else j), round(win_prob(abs(m), sigma), 3), [s["hs"], s["as"]]
 
         hosts = set(line[:rules.hosts])
         sd = {t: k + 1 for k, t in enumerate(line)}
@@ -205,8 +208,8 @@ def main():
             gs, nxt = [], []
             for x in range(0, len(cur), 2):
                 a, b = sorted(cur[x:x + 2], key=lambda t: sd[t])
-                w, p = game(a, b, hosts)
-                gs.append([sd[a], sd[b], sd[w], p]); nxt.append(w)
+                w, p, s = game(a, b, hosts)
+                gs.append([sd[a], sd[b], sd[w], p] + s); nxt.append(w)
             rounds.append(gs); cur = nxt
         finals = rounds[1]
         # state tournament: st = [(team, seed shown)], in bracket order
@@ -235,8 +238,8 @@ def main():
             gs, nxt = [], []
             for x in range(0, len(cur), 2):
                 a, b = sorted(cur[x:x + 2], key=lambda t: num[t])
-                w, p = game(a, b)
-                gs.append([num[a], num[b], num[w], p]); nxt.append(w)
+                w, p, s = game(a, b)
+                gs.append([num[a], num[b], num[w], p] + s); nxt.append(w)
             srounds.append(gs); cur = nxt
         tid = lambda i: R.co_ids[i]
         out["classes"][c] = {"field": F, "bracket": {

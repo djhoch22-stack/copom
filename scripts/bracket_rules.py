@@ -136,15 +136,24 @@ def win_prob(m, sigma):
     return 0.5 * (1 + math.erf(m / sigma / math.sqrt(2)))
 
 
-def project_bracket(F, field, rating, league, margin, hca, sigma, where):
-    """Basketball: teams on their lines, then the favorite advanced through every round."""
+def score(total, m):
+    """Whole-number projected score for the two sides of a game, from its total and margin; never a tie."""
+    a, b = round((total + m) / 2), round((total - m) / 2)
+    if a == b:
+        a, b = (a + 1, b) if m >= 0 else (a, b + 1)
+    return [a, b]
+
+
+def project_bracket(F, field, rating, league, margin, total, hca, sigma, where):
+    """Basketball: teams on their lines, then the favorite advanced through every round.
+    Each game is [seed, seed, winner, win chance, score, score]."""
     line, moves, travel, left = place(field, rating, league, Rules(F), where)
 
     def game(a, b, rnd):                                 # a, b = seed lines; rnd 0 = play-in
         a, b = min(a, b), max(a, b)
         home = rnd < 3 and (F == 40 or a <= 8)           # Great 8 onward is neutral
         m = margin(line[a - 1], line[b - 1]) + (hca if home else 0)
-        return [a, b, a if m >= 0 else b, round(win_prob(abs(m), sigma), 3)]
+        return [a, b, a if m >= 0 else b, round(win_prob(abs(m), sigma), 3)] + score(total(line[a - 1], line[b - 1]), m)
 
     playin, into = [], {}
     if F == 40:
