@@ -1059,7 +1059,7 @@
       (PAST ? "" : '<h2 id="bracket">Projected bracket</h2>' +
       "<p>The projected bracket is one likely version of the state bracket. Every game shows a projected score for that matchup, figured the same way as the scores on the Scoreboard and Matchups pages. A ★ marks a projected league champion, which earns an automatic spot. Only leagues with five or more teams get one. Seeds come from an estimate of the final CHSAA Rankings: each team’s margins over its full schedule, capped at 10 runs a game and adjusted for opponents, with games still to play filled in from the ratings.</p>" +
       "<p>" + (SB ? "All three classes" : "2A–5A") + " take 32 teams. The likeliest champion of each league with five or more teams gets in automatically, and the best seeds fill the rest. Seeds 1–8 host four-team regionals. " +
-      (SB ? "The top two teams from each regional go to a 16-team, single-elimination state bracket, and are seeded again." : "The eight winners are seeded again for a double-elimination state tournament with two sides: seeds 1, 4, 5 and 8, and seeds 2, 3, 6 and 7. In 2A, second-round losers switch sides and the championship is one game. In 3A–5A the sides don’t cross, and the championship is best of three. Each game of that series shows the same projected score, because the ratings don’t know who will pitch. An unbeaten team has to lose twice in a semifinal, so its chance there is higher than for a single game.") + "</p>" +
+      (SB ? "The top two teams from each regional go to a 16-team, single-elimination state bracket, and are seeded again." : "The eight winners are seeded again for a double-elimination state tournament with two sides: seeds 1, 4, 5 and 8, and seeds 2, 3, 6 and 7. In 2A, second-round losers switch sides and the championship is one game. In 3A–5A the sides don’t cross, and the championship is best of three. Games 1, 2 and 3 of that series assume each team starts its three most-used pitchers, best one first, so the scores differ. Before a team has eight games of pitching stats, those are last season’s pitchers who are not seniors. A team without three gets typical starters. An unbeaten team has to lose twice in a semifinal, so its chance there is higher than for a single game.") + "</p>" +
       (SB ? "" : "<p>1A takes 16 teams: two from each district, or one if it has fewer than five teams, then the best of the rest. District champions get the top seeds, and the top four host. In the 1A bracket, a ★ marks a projected district champion.</p>") +
       "<p>Teams then move the way CHSAA’s committee moves them. " + (SB ? "If two teams are seeded back to back and the lower one won their head-to-head, they trade places. " : "") + "A team facing a league opponent in the first round swaps one spot with its closest-rated neighbor. The bottom eight seeds can also swap one spot to cut travel. CHSAA gives no formula for that, so the site makes the swap when it saves at least 275 miles of driving each way, based on the swaps the committee has made and passed on.</p>" +
       (SB ? "" : "<p>The 2A–5A state tournaments follow the CHSAA baseball committee’s 2027 brackets. The rest of the format is from the 2026 bulletin, and all of it will be checked when CHSAA posts the one for 2027. Tested on the 2026 season with games through May 12, it picked 118 of the 128 teams CHSAA chose in 2A–5A and 25 of the 32 hosts.</p>")) +
@@ -1249,13 +1249,13 @@
     B.auto.forEach(function (id) { autos[id] = 1; });
     function nm(id) { return T[id] ? teamLink(id) : "Unknown"; }
     function main_(seed) { return B.line[seed - 1]; }
-    function side(g, seed, idOf, n) {                            // one team's line in a game; the favorite is bold with its chance, then the projected score
-      var id = idOf(seed), t = T[id], win = g[2] === seed, pts = g[seed === g[0] ? 4 : 5];
+    function side(g, seed, idOf, more) {                            // one team's line in a game; the favorite is bold with its chance, then the projected score
+      var id = idOf(seed), t = T[id], win = g[2] === seed;
       return '<div class="bk-t' + (win ? " w" : "") + '"><span class="sd">' + seed + "</span>" + (t ? logo(t) : "") + '<span class="nm' + (t && t.name.length > 21 ? " long" : "") + '">' + nm(id) + "</span>" +
-        (autos[id] ? '<span class="au" title="Projected ' + (one ? "district" : "league") + ' champion">★</span>' : "") + (win ? '<span class="pr">' + Math.min(99, Math.round(100 * g[3])) + "%</span>" : "") + (pts != null ? new Array((n || 1) + 1).join('<span class="sc">' + pts + "</span>") : "") + "</div>";
+        (autos[id] ? '<span class="au" title="Projected ' + (one ? "district" : "league") + ' champion">★</span>' : "") + (win ? '<span class="pr">' + Math.min(99, Math.round(100 * g[3])) + "%</span>" : "") + (more || [g.slice(4)]).map(function (x) { var v = x[seed === g[0] ? 0 : 1]; return v == null ? "" : '<span class="sc">' + v + "</span>"; }).join("") + "</div>";
     }
-    function box(g, idOf, cap, n) {            // n = games in a series: the score repeats under Game 1, 2, 3
-       return '<div class="bk-g">' + (cap ? '<div class="cap">' + cap + "</div>" : "") + side(g, g[0], idOf, n) + side(g, g[1], idOf, n) + "</div>";
+    function box(g, idOf, cap, more) {         // more = a series: [[score, score]] for each game shown
+       return '<div class="bk-g">' + (cap ? '<div class="cap">' + cap + "</div>" : "") + side(g, g[0], idOf, more) + side(g, g[1], idOf, more) + "</div>";
     }
     function tree(rounds, names, idOf, cap, champ) {          // columns left to right; champ = heading of a last column with the winner
       return rounds.map(function (gs, k) {
@@ -1270,6 +1270,15 @@
     function name(id) { return T[id] ? esc(T[id].name) : ""; }
     // baseball 2A-5A: double elimination laid out like CHSAA's sheet. Each side's elimination games run underneath and
     // rejoin at the semifinal. Boxes sit at fixed spots so the connecting lines can be drawn straight from their centers.
+    // Best-of-3 final: Games 1 and 2, and Game 3 only when the projection splits the first two. Otherwise it goes in the note.
+    function series(F, idOf) {
+      var G = F.games || [F.final.slice(4), F.final.slice(4), F.final.slice(4)], fav = F.final[2] === F.final[0] ? 0 : 1;
+      function won(x) { return x[0] > x[1] ? 0 : 1; }
+      var three = won(G[0]) !== won(G[1]), g3 = won(G[2]);
+      return '<div class="g3">' + (three ? [1, 2, 3] : [1, 2]).map(function (k) { return "<span>Gm " + k + "</span>"; }).join("") + "</div>" + box(F.final, idOf, "", three ? G : G.slice(0, 2)) +
+        "<p>" + name(idOf(F.final[fav])) + " projected to win in " + (three ? 3 : 2) + ". " + (F.g3 != null ? Math.round(100 * F.g3) + "% chance of a Game 3" : "") +
+        (three ? "" : " (projected " + G[2][g3] + "–" + G[2][1 - g3] + " " + name(idOf(F.final[g3])) + ")") + ". The win % is for the series.</p>";
+    }
     function doubleElim(S) {
       var D2 = S.de, id = function (n) { return S.line[n]; }, W = 208, GAP = 25, FW = S.de.series ? 270 : 208, TOP = 26, SIDE = 262, inner = "", d = "";
       function X(c) { return c * (W + GAP) + (c > 4 ? FW - W : 0); }
@@ -1287,7 +1296,7 @@
         join(3, ys, 4, TOP + 149 + SIDE / 2);
       });
       var yf = TOP + 149 + SIDE / 2, c = id(D2.final[2]), H = TOP + SIDE + 244;
-      put(4, yf, D2.series ? '<div class="g3"><span>Gm 1</span><span>Gm 2</span><span>Gm 3*</span></div>' + box(D2.final, id, "", 3) + "<p>*If needed" + (D2.g3 != null ? " (" + Math.round(100 * D2.g3) + "% chance)" : "") + ". The win % is for the series.</p>" : box(D2.final, id), FW); join(4, yf, 5, yf);
+      put(4, yf, D2.series ? series(D2, id) : box(D2.final, id), FW); join(4, yf, 5, yf);
       put(5, yf, '<div class="bk-w">' + (T[c] ? logo(T[c]) : "") + "<b>" + nm(c) + "</b></div>", 134);
       return '<h2 class="bk-h">State tournament <span>8 teams, double elimination, seeded again. ' + (D2.cross ? "Second-round losers switch sides." : "The two sides don’t cross.") + "</span></h2>" +
         '<div class="bk-wrap" tabindex="0" role="region" aria-label="Projected state tournament"><div class="de" style="width:' + (X(5) + 134) + "px;height:" + H + 'px"><svg width="' + X(5) + '" height="' + H + '" aria-hidden="true"><path d="' + d + '"/></svg>' + inner + "</div></div>";
