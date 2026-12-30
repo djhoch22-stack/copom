@@ -47,3 +47,5 @@ and add the season to `SEASONS` in `site/app.js`. The scheduled refresh never to
 
 ## Team stats (basketball)
 `boxscores.py` keeps every team's stat line in `data/boxlines.json` (and `data/girls/`); `teamstats.py` turns them into `site/data[/girls]/teamstats.json` for the scouting report on each team page. Ranks and averages are worked out in the browser so they can switch between state and class.
+
+Baseball state tournaments (2A–5A) use the baseball committee's 2027 brackets (`double_elim` in `bracket.py`): 2A crosses second-round losers and plays one championship game; 3A–5A never cross and end in a best-of-three series.
