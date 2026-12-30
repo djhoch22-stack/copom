@@ -262,6 +262,7 @@ a.rl { color: inherit; border-bottom: 1px dotted var(--ink3); }
 .tn-tabs a { padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px; background: #fff; font-weight: 700; font-size: 14px; color: var(--ink2); }
 .tn-tabs a:hover { text-decoration: none; background: var(--tint); }
 .tn-tabs a.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.bk-key { margin: 0; padding: 10px 14px; font-size: 13.5px; color: var(--ink2); border-bottom: 1px solid var(--line); } .bk-key b { color: #a87900; }
 .bk-wrap { overflow-x: auto; padding: 12px; -webkit-overflow-scrolling: touch; }
 .bk { display: flex; width: max-content; }
 .bk-c { width: 246px; display: flex; flex-direction: column; flex-shrink: 0; }
