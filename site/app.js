@@ -1059,10 +1059,10 @@
       (PAST ? "" : '<h2 id="bracket">Projected bracket</h2>' +
       "<p>The projected bracket is one likely version of the state bracket. Seeds come from an estimate of the final CHSAA Rankings: each team’s margins over its full schedule, capped at 10 runs a game and adjusted for opponents, with games still to play filled in from the ratings.</p>" +
       "<p>" + (SB ? "All three classes" : "2A–5A") + " take 32 teams. The likeliest champion of each league with five or more teams gets in automatically, and the best seeds fill the rest. Seeds 1–8 host four-team regionals. " +
-      (SB ? "The top two teams from each regional go to a 16-team, single-elimination state bracket, and are seeded again." : "The eight winners are seeded again for a double-elimination state tournament.") + "</p>" +
+      (SB ? "The top two teams from each regional go to a 16-team, single-elimination state bracket, and are seeded again." : "The eight winners are seeded again for a double-elimination state tournament with two sides: seeds 1, 4, 5 and 8, and seeds 2, 3, 6 and 7. In 2A, second-round losers switch sides and the championship is one game. In 3A–5A the sides don’t cross, and the championship is best of three. An unbeaten team has to lose twice in a semifinal, so its chance there is higher than for a single game.") + "</p>" +
       (SB ? "" : "<p>1A takes 16 teams: two from each district, or one if it has fewer than five teams, then the best of the rest. District champions get the top seeds, and the top four host.</p>") +
       "<p>Teams then move the way CHSAA’s committee moves them. " + (SB ? "If two teams are seeded back to back and the lower one won their head-to-head, they trade places. " : "") + "A team facing a league opponent in the first round swaps one spot with its closest-rated neighbor. The bottom eight seeds can also swap one spot to cut travel. CHSAA gives no formula for that, so the site makes the swap when it saves at least 275 miles of driving each way, based on the swaps the committee has made and passed on.</p>" +
-      (SB ? "" : "<p>The format is from the 2026 bulletin and will be checked when CHSAA posts the one for 2027. Tested on the 2026 season with games through May 12, it picked 118 of the 128 teams CHSAA chose in 2A–5A and 25 of the 32 hosts.</p>")) +
+      (SB ? "" : "<p>The 2A–5A state tournaments follow the CHSAA baseball committee’s 2027 brackets. The rest of the format is from the 2026 bulletin, and all of it will be checked when CHSAA posts the one for 2027. Tested on the 2026 season with games through May 12, it picked 118 of the 128 teams CHSAA chose in 2A–5A and 25 of the 32 hosts.</p>")) +
       "<h2>Data</h2>" +
       "<p>Schedules, scores, classes and leagues come from public MaxPreps pages. Missing or wrong scores should be fixed on MaxPreps by the school.</p></div>";
   }
@@ -1266,6 +1266,21 @@
     }
     function wrap(inner, label, cls) { return '<div class="bk-wrap" tabindex="0" role="region" aria-label="' + label + '"><div class="bk' + (cls || "") + '">' + inner + "</div></div>"; }
     function name(id) { return T[id] ? esc(T[id].name) : ""; }
+    // baseball 2A-5A: two halves, each with an elimination side, then the championship
+    function doubleElim(S) {
+      var D2 = S.de, id = function (n) { return S.line[n]; };
+      function col(h, gs) { return '<div class="de-c"><h4>' + h + "</h4>" + gs.map(function (g) { return box(g, id); }).join("") + "</div>"; }
+      function row(t, inner) { return '<h3>' + t + "</h3>" + '<div class="bk-wrap" tabindex="0" role="region" aria-label="' + t + '"><div class="de">' + inner + "</div></div>"; }
+      var halves = D2.halves.map(function (h, k) {
+        var other = h.semi[0] === h.unbeaten ? h.semi[1] : h.semi[0];
+        return '<div class="bk-pod de-h">' + row("Side " + (k + 1), col("First round", h.first) + col("Second round", [h.second])) +
+          row("Side " + (k + 1) + " elimination games", col("First-round losers", [h.elim1]) + col(D2.cross ? "vs. Side " + (2 - k) + "’s second-round loser" : "vs. second-round loser", [h.elim2])) +
+          row("Side " + (k + 1) + " semifinal", col("Winner plays for the title", [h.semi]) + '<p class="de-n">' + name(id(h.unbeaten)) + " is unbeaten and needs one win. " + name(id(other)) + " has a loss and needs two.</p>") + "</div>";
+      }).join("");
+      var c = id(D2.final[2]);
+      return '<h2 class="bk-h">State tournament <span>8 teams, double elimination, seeded again. ' + (D2.cross ? "Second-round losers switch sides." : "The two sides don’t cross.") + '</span></h2><div class="bk-pods">' + halves + "</div>" +
+        '<div class="bk-pod de-f"><h3>Championship <span>' + (D2.series ? "best of three" : "one game") + '</span></h3><div class="bk-wrap"><div class="de">' + '<div class="de-c">' + box(D2.final, id) + '</div><div class="de-c"><div class="bk-w">' + (T[c] ? logo(T[c]) : "") + "<b>" + nm(c) + "</b></div></div></div></div></div>";
+    }
     var body = "";
     if (BB) {
       var pods = B.rounds[1].map(function (f, k) { return { f: f, gs: [B.rounds[0][2 * k], B.rounds[0][2 * k + 1]], host: B.rounds[0][2 * k][0] }; });
@@ -1273,7 +1288,8 @@
       body = '<h2 class="bk-h">Regionals</h2><div class="bk-pods">' + pods.map(function (x) {
         return '<div class="bk-pod"><h3>Region ' + x.host + ' <span>at ' + name(main_(x.host)) + "</span></h3>" + wrap(tree([x.gs, [x.f]], ["First round", "Regional final"], main_), "Region " + x.host) + "</div>"; }).join("") + "</div>";
       var S = B.state, dbl = S.form === "double", nR = S.rounds.length;
-      body += '<h2 class="bk-h">State tournament <span>' + (dbl ? "8 teams, double elimination. Only the winners’ side is shown." : one ? "the four regional winners" : "16 teams, two from each regional") + "</span></h2>" +
+      if (S.de) body += doubleElim(S);
+      else body += '<h2 class="bk-h">State tournament <span>' + (dbl ? "8 teams, double elimination. Only the winners’ side is shown." : one ? "the four regional winners, at All Star Park" : "16 teams, two from each regional") + "</span></h2>" +
         wrap(tree(S.rounds, dbl ? ["First round", "Second round", "Winners’ final"] : ["First round", "Quarterfinals", "Semifinals", "Final"].slice(4 - nR), function (n) { return S.line[n]; }, null, "Favorite"), "Projected state tournament");
     } else {
       var names = big ? ["Second round", "Sweet 16", "Great 8", "Final 4", "Final"] : ["Regional first round", "Regional final", "Great 8", "Final 4", "Final"], cols = "";
