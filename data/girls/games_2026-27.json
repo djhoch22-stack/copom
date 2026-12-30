@@ -27666,24 +27666,6 @@
   }
  },
  {
-  "id": "818529d7-714b-4be1-bf38-b849d96458a8",
-  "date": "2027-01-09",
-  "state": "pregame",
-  "details": "1p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/caprock-academy-grand-junction-vs-soroco-oak-creek/1-9-2027/?c=818529d7-714b-4be1-bf38-b849d96458a8",
-  "interstate": false,
-  "away": {
-   "sid": "4a71c94e-a863-4b9e-bfbb-d066d5831e9c",
-   "name": "Caprock Academy",
-   "score": null
-  },
-  "home": {
-   "sid": "50f01791-7b80-4e83-8cd9-203c8f046ac4",
-   "name": "Soroco",
-   "score": null
-  }
- },
- {
   "id": "86bf1b95-178a-4b04-b2f8-a6606edf2494",
   "date": "2027-01-09",
   "state": "pregame",
