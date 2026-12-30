@@ -32943,17 +32943,17 @@
   "id": "f64cd7f7-8f57-45bf-b004-eff23e414fcb",
   "date": "2027-01-13",
   "state": "pregame",
-  "details": "6:30p",
+  "details": "7p",
   "url": "https://www.maxpreps.com/co/basketball/game/hayden-vs-vail-mountain/1-13-2027/?c=f64cd7f7-8f57-45bf-b004-eff23e414fcb",
   "interstate": false,
   "away": {
-   "sid": "b6d869c1-d16b-4054-aeab-cd7a30fc0a7d",
-   "name": "Hayden",
+   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
+   "name": "Vail Mountain",
    "score": null
   },
   "home": {
-   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
-   "name": "Vail Mountain",
+   "sid": "b6d869c1-d16b-4054-aeab-cd7a30fc0a7d",
+   "name": "Hayden",
    "score": null
   }
  },
@@ -35863,13 +35863,13 @@
   "url": "https://www.maxpreps.com/co/basketball/game/hayden-vs-vail-mountain/1-15-2027/?c=fee3dfe6-8cdc-48aa-b7e7-ddc9559edfff",
   "interstate": false,
   "away": {
-   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
-   "name": "Vail Mountain",
+   "sid": "b6d869c1-d16b-4054-aeab-cd7a30fc0a7d",
+   "name": "Hayden",
    "score": null
   },
   "home": {
-   "sid": "b6d869c1-d16b-4054-aeab-cd7a30fc0a7d",
-   "name": "Hayden",
+   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
+   "name": "Vail Mountain",
    "score": null
   }
  },

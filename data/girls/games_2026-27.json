@@ -18324,24 +18324,6 @@
   }
  },
  {
-  "id": "b66d6552-abdd-4364-a0e1-517a565c52f4",
-  "date": "2026-12-17",
-  "state": "score-not-reported",
-  "details": "Missing score",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/denver-west-vs-lincoln-denver/12-17-2026/?c=b66d6552-abdd-4364-a0e1-517a565c52f4",
-  "interstate": false,
-  "away": {
-   "sid": "b5745ee8-624e-4b58-b3b2-364457663e1e",
-   "name": "Lincoln",
-   "score": null
-  },
-  "home": {
-   "sid": "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed",
-   "name": "Denver West",
-   "score": null
-  }
- },
- {
   "id": "be09724b-3689-4660-8462-6586ef7853b4",
   "date": "2026-12-17",
   "state": "boxscore",
@@ -23634,24 +23616,6 @@
   }
  },
  {
-  "id": "e9b6fbd1-d211-460e-8023-78fd20e4c776",
-  "date": "2027-01-05",
-  "state": "pregame",
-  "details": "4:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/cripple-creek-victor-vs-fountain-valley-colorado-springs/1-5-2027/?c=e9b6fbd1-d211-460e-8023-78fd20e4c776",
-  "interstate": false,
-  "away": {
-   "sid": "907cccd0-3503-449c-bce3-a0600c24a14f",
-   "name": "Fountain Valley",
-   "score": null
-  },
-  "home": {
-   "sid": "28326ec5-1ee1-4e11-b7af-5f8aa0669ff9",
-   "name": "Cripple Creek-Victor",
-   "score": null
-  }
- },
- {
   "id": "ec330ff9-ad2b-4f4f-b73c-3f0e8ebba08a",
   "date": "2027-01-05",
   "state": "pregame",
@@ -24314,6 +24278,24 @@
   "home": {
    "sid": "878bc1cc-004f-4ed9-9567-5bb085757c5a",
    "name": "Denver East",
+   "score": null
+  }
+ },
+ {
+  "id": "06e640f5-4f3a-4f12-b44d-f0f8ebc30478",
+  "date": "2027-01-07",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/pomona-arvada-vs-the-pinnacle-federal-heights/1-7-2027/?c=06e640f5-4f3a-4f12-b44d-f0f8ebc30478",
+  "interstate": false,
+  "away": {
+   "sid": "4005c12f-c995-4b7d-b0e4-8176c750e898",
+   "name": "Pomona",
+   "score": null
+  },
+  "home": {
+   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
+   "name": "The Pinnacle",
    "score": null
   }
  },
@@ -30366,24 +30348,6 @@
   }
  },
  {
-  "id": "07cf192d-34e0-40d8-b5db-f7c07c22a06c",
-  "date": "2027-01-13",
-  "state": "pregame",
-  "details": "1:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/vail-christian-edwards-vs-vail-mountain/1-13-2027/?c=07cf192d-34e0-40d8-b5db-f7c07c22a06c",
-  "interstate": false,
-  "away": {
-   "sid": "b81d07ca-6ba0-4645-a88c-c389e6b39dc7",
-   "name": "Vail Christian",
-   "score": null
-  },
-  "home": {
-   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
-   "name": "Vail Mountain",
-   "score": null
-  }
- },
- {
   "id": "0d400b2a-aeb0-4285-817a-e8db481419d7",
   "date": "2027-01-13",
   "state": "pregame",
@@ -30524,6 +30488,24 @@
   "home": {
    "sid": "96068b35-992b-45d1-920e-7d8ae6136466",
    "name": "Conifer",
+   "score": null
+  }
+ },
+ {
+  "id": "6e0653cc-2243-4f03-8ea2-e0b4b6ce4d37",
+  "date": "2027-01-13",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/hayden-vs-vail-mountain/1-13-2027/?c=6e0653cc-2243-4f03-8ea2-e0b4b6ce4d37",
+  "interstate": false,
+  "away": {
+   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
+   "name": "Vail Mountain",
+   "score": null
+  },
+  "home": {
+   "sid": "b6d869c1-d16b-4054-aeab-cd7a30fc0a7d",
+   "name": "Hayden",
    "score": null
   }
  },
@@ -32054,6 +32036,24 @@
   "home": {
    "sid": "1f20d8b0-d95d-4849-a162-486747a00231",
    "name": "Gunnison",
+   "score": null
+  }
+ },
+ {
+  "id": "07cf192d-34e0-40d8-b5db-f7c07c22a06c",
+  "date": "2027-01-15",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/vail-christian-edwards-vs-vail-mountain/1-15-2027/?c=07cf192d-34e0-40d8-b5db-f7c07c22a06c",
+  "interstate": false,
+  "away": {
+   "sid": "b81d07ca-6ba0-4645-a88c-c389e6b39dc7",
+   "name": "Vail Christian",
+   "score": null
+  },
+  "home": {
+   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
+   "name": "Vail Mountain",
    "score": null
   }
  },
@@ -47426,6 +47426,24 @@
   "home": {
    "sid": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",
    "name": "Jefferson Academy",
+   "score": null
+  }
+ },
+ {
+  "id": "c3fd8f28-c744-4f44-9223-539bf2bbe9d3",
+  "date": "2027-02-01",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/denver-west-vs-lincoln-denver/2-1-2027/?c=c3fd8f28-c744-4f44-9223-539bf2bbe9d3",
+  "interstate": false,
+  "away": {
+   "sid": "b5745ee8-624e-4b58-b3b2-364457663e1e",
+   "name": "Lincoln",
+   "score": null
+  },
+  "home": {
+   "sid": "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed",
+   "name": "Denver West",
    "score": null
   }
  },
