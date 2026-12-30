@@ -1266,20 +1266,29 @@
     }
     function wrap(inner, label, cls) { return '<div class="bk-wrap" tabindex="0" role="region" aria-label="' + label + '"><div class="bk' + (cls || "") + '">' + inner + "</div></div>"; }
     function name(id) { return T[id] ? esc(T[id].name) : ""; }
-    // baseball 2A-5A: two halves, each with an elimination side, then the championship
+    // baseball 2A-5A: double elimination laid out like CHSAA's sheet. Each side's elimination games run underneath and
+    // rejoin at the semifinal. Boxes sit at fixed spots so the connecting lines can be drawn straight from their centers.
     function doubleElim(S) {
-      var D2 = S.de, id = function (n) { return S.line[n]; };
-      function col(h, gs) { return '<div class="de-c"><h4>' + h + "</h4>" + gs.map(function (g) { return box(g, id); }).join("") + "</div>"; }
-      function row(t, inner) { return '<h3>' + t + "</h3>" + '<div class="bk-wrap" tabindex="0" role="region" aria-label="' + t + '"><div class="de">' + inner + "</div></div>"; }
-      var halves = D2.halves.map(function (h, k) {
+      var D2 = S.de, id = function (n) { return S.line[n]; }, W = 200, GAP = 25, TOP = 26, SIDE = 262, inner = "", d = "";
+      function X(c) { return c * (W + GAP); }
+      function put(c, y, html, w) { inner += '<div class="de-b" style="left:' + X(c) + "px;top:" + y + "px;width:" + (w || W) + 'px">' + html + "</div>"; }
+      function join(c1, y1, c2, y2) { d += "M" + (X(c1) + W) + " " + y1 + "H" + (X(c2) - GAP / 2) + "V" + y2 + "H" + X(c2); }
+      ["First round", "Second round", "Elimination", "Semifinals", D2.series ? "Best-of-3 final" : "Championship", "Champion"].forEach(function (h, c) { inner += '<h3 style="left:' + X(c) + 'px">' + h + "</h3>"; });
+      D2.halves.forEach(function (h, k) {
+        var o = TOP + k * SIDE, y1 = o + 52, y2 = o + 136, yw = o + 94, ye = o + 204, ys = o + 149;
         var other = h.semi[0] === h.unbeaten ? h.semi[1] : h.semi[0];
-        return '<div class="bk-pod de-h">' + row("Side " + (k + 1), col("First round", h.first) + col("Second round", [h.second])) +
-          row("Side " + (k + 1) + " elimination games", col("First-round losers", [h.elim1]) + col(D2.cross ? "vs. Side " + (2 - k) + "’s second-round loser" : "vs. second-round loser", [h.elim2])) +
-          row("Side " + (k + 1) + " semifinal", col("Winner plays for the title", [h.semi]) + '<p class="de-n">' + name(id(h.unbeaten)) + " is unbeaten and needs one win. " + name(id(other)) + " has a loss and needs two.</p>") + "</div>";
-      }).join("");
-      var c = id(D2.final[2]);
-      return '<h2 class="bk-h">State tournament <span>8 teams, double elimination, seeded again. ' + (D2.cross ? "Second-round losers switch sides." : "The two sides don’t cross.") + '</span></h2><div class="bk-pods">' + halves + "</div>" +
-        '<div class="bk-pod de-f"><h3>Championship <span>' + (D2.series ? "best of three" : "one game") + '</span></h3><div class="bk-wrap"><div class="de">' + '<div class="de-c">' + box(D2.final, id) + '</div><div class="de-c"><div class="bk-w">' + (T[c] ? logo(T[c]) : "") + "<b>" + nm(c) + "</b></div></div></div></div></div>";
+        put(0, y1, box(h.first[0], id, "Side " + (k + 1))); put(0, y2, box(h.first[1], id));
+        put(1, yw, box(h.second, id)); put(1, ye, box(h.elim1, id, "First-round losers"));
+        put(2, ye, box(h.elim2, id, D2.cross ? "Side " + (2 - k) + " second-round loser joins" : "Second-round loser joins"));
+        put(3, ys, box(h.semi, id) + '<p>' + name(id(h.unbeaten)) + " needs one win, " + name(id(other)) + " needs two</p>");
+        join(0, y1, 1, yw); join(0, y2, 1, yw); join(1, ye, 2, ye); join(1, yw, 3, ys); join(2, ye, 3, ys);
+        join(3, ys, 4, TOP + 149 + SIDE / 2);
+      });
+      var yf = TOP + 149 + SIDE / 2, c = id(D2.final[2]), H = TOP + SIDE + 244;
+      put(4, yf, box(D2.final, id)); join(4, yf, 5, yf);
+      put(5, yf, '<div class="bk-w">' + (T[c] ? logo(T[c]) : "") + "<b>" + nm(c) + "</b></div>", 148);
+      return '<h2 class="bk-h">State tournament <span>8 teams, double elimination, seeded again. ' + (D2.cross ? "Second-round losers switch sides." : "The two sides don’t cross.") + "</span></h2>" +
+        '<div class="bk-wrap" tabindex="0" role="region" aria-label="Projected state tournament"><div class="de" style="width:' + (X(5) + 148) + "px;height:" + H + 'px"><svg width="' + X(5) + '" height="' + H + '" aria-hidden="true"><path d="' + d + '"/></svg>' + inner + "</div></div>";
     }
     var body = "";
     if (BB) {
