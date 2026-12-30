@@ -1692,6 +1692,24 @@
   }
  },
  {
+  "id": "a28b6207-8736-449f-88a4-81cf68a4fa44",
+  "date": "2027-03-12",
+  "state": "pregame",
+  "details": "6:30p",
+  "url": "https://www.maxpreps.com/co/baseball/game/jefferson-academy-broomfield-vs-thornton/3-12-2027/?c=a28b6207-8736-449f-88a4-81cf68a4fa44",
+  "interstate": false,
+  "away": {
+   "sid": "de0c0cd6-d503-4120-8840-a79993c4ac89",
+   "name": "Thornton",
+   "score": null
+  },
+  "home": {
+   "sid": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",
+   "name": "Jefferson Academy",
+   "score": null
+  }
+ },
+ {
   "id": "ac5943cc-a5b6-4875-9e4b-1a294b8f9e4b",
   "date": "2027-03-12",
   "state": "pregame",
@@ -3200,6 +3218,24 @@
   "home": {
    "sid": "b9758cb8-26af-464c-a57a-42b874a4ec4f",
    "name": "Northglenn",
+   "score": null
+  }
+ },
+ {
+  "id": "fa2dfb7b-9519-4d68-9ed9-9fa046136ddc",
+  "date": "2027-03-16",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/jefferson-academy-broomfield-vs-weld-central-keenesburg/3-16-2027/?c=fa2dfb7b-9519-4d68-9ed9-9fa046136ddc",
+  "interstate": false,
+  "away": {
+   "sid": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",
+   "name": "Jefferson Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "f05f1b10-f0fd-4470-8dd6-dd8e02438a68",
+   "name": "Weld Central",
    "score": null
   }
  },
@@ -11304,6 +11340,24 @@
   }
  },
  {
+  "id": "bd04a755-e45d-4a85-bb2a-90d5bde681c6",
+  "date": "2027-04-09",
+  "state": "pregame",
+  "details": "6:30p",
+  "url": "https://www.maxpreps.com/co/baseball/game/dawson-school-lafayette-vs-jefferson-academy-broomfield/4-9-2027/?c=bd04a755-e45d-4a85-bb2a-90d5bde681c6",
+  "interstate": false,
+  "away": {
+   "sid": "12ed6d04-8e53-4719-908a-cc84ec29b070",
+   "name": "Dawson School",
+   "score": null
+  },
+  "home": {
+   "sid": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",
+   "name": "Jefferson Academy",
+   "score": null
+  }
+ },
+ {
   "id": "cf9c2a41-2ab1-4e4b-8615-d29579d8a96a",
   "date": "2027-04-09",
   "state": "pregame",
@@ -14342,6 +14396,24 @@
   "home": {
    "sid": "49540692-4da9-4a2e-8d54-d80628ac50c5",
    "name": "Legacy",
+   "score": null
+  }
+ },
+ {
+  "id": "10c100af-4c52-46ad-bd2f-0c1160295dba",
+  "date": "2027-04-16",
+  "state": "pregame",
+  "details": "3:30p",
+  "url": "https://www.maxpreps.com/co/baseball/game/jefferson-academy-broomfield-vs-skyview-academy-highlands-ranch/4-16-2027/?c=10c100af-4c52-46ad-bd2f-0c1160295dba",
+  "interstate": false,
+  "away": {
+   "sid": "60d57ef8-7351-45b2-a7eb-5f5dd31d2f5a",
+   "name": "Jefferson Academy",
+   "score": null
+  },
+  "home": {
+   "sid": "6959ae45-8c1b-4019-bf62-27e827ee2223",
+   "name": "SkyView Academy",
    "score": null
   }
  },
