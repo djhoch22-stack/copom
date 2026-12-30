@@ -554,34 +554,91 @@
     }
   }
 
+  /* ---- team page ---- */
+  var TSC = "state", TST = null;            // which rank the team pages show; teamstats.json once loaded (false = this season has none)
+  // Scouting report rows: [key, label, tip, what's good on offense (1 high, -1 low, 0 style only)]. Defense is the reverse. Keys as in scripts/teamstats.py.
+  var TSTATS = [
+    ["Four Factors"],
+    ["efg", "Effective FG%", "Field-goal percentage with a three counted as 1.5 makes, because it’s worth 1.5 times as much.", 1],
+    ["to", "Turnover %", "Share of possessions that end in a turnover.", -1],
+    ["or", "Off. rebound %", "Share of the available rebounds on a team’s own misses that it gets back. Defense: what opponents get back.", 1],
+    ["ftr", "FTA / FGA", "Free throws attempted for every 100 shots. Shows how often a team gets to the line.", 1],
+    ["Shooting and turnovers"],
+    ["p3", "3P%", "", 1], ["p2", "2P%", "", 1], ["ft", "FT%", "", 1],
+    ["blk", "Block %", "Share of two-point shots that get blocked. Offense: a team’s own shots that opponents block.", -1],
+    ["stl", "Steal %", "Share of possessions that end in a steal. Offense: how often opponents steal the ball from this team.", -1],
+    ["nst", "Non-steal TO %", "Turnovers that aren’t steals, such as travels, charges and passes out of bounds, as a share of possessions.", -1],
+    ["Style"],
+    ["r3", "3PA / FGA", "Share of shots that are threes.", 0],
+    ["ast", "Assists / FGM", "Share of made baskets that came off an assist.", 0],
+    ["Where the points come from"],
+    ["d3", "3-pointers", "Share of points scored on threes.", 0], ["d2", "2-pointers", "Share of points scored on twos.", 0], ["d1", "Free throws", "Share of points scored on free throws.", 0]
+  ];
+  function scope(t) { return D.teams.filter(function (x) { return TSC === "state" || x.cls === t.cls; }); }
+  function rankIn(t, get, dir) {            // {r: rank, n: teams ranked, avg} of t among its state or class; ties share the better rank
+    var v = get(t), xs = scope(t).map(get).filter(function (x) { return x != null; });
+    return { r: v == null ? null : 1 + xs.filter(function (x) { return dir * (x - v) > 0; }).length, n: xs.length, avg: xs.length ? xs.reduce(function (a, b) { return a + b; }, 0) / xs.length : null };
+  }
+  function scoutCard(t) {
+    var S = TST && TST.t[t.id], ix = {};
+    if (TST) TST.stats.forEach(function (k, i) { ix[k] = i; });
+    function of(side, k) { return function (x) { var z = TST && TST.t[x.id]; return z ? z[side][ix[k]] : null; }; }
+    function shade(k, good) {               // green = near the top, red = near the bottom; style stats: orange = high, blue = low
+      if (k.r == null || k.n < 5) return "";
+      var x = 1 - 2 * (k.r - 1) / (k.n - 1), a = Math.abs(x) < 0.15 ? 0 : 0.42 * Math.abs(x);
+      return a ? ' style="background:rgba(' + (good ? x > 0 ? "46,160,67," : "214,69,65," : x > 0 ? "227,130,30," : "66,103,210,") + a.toFixed(2) + ')"' : "";
+    }
+    function cell(get, dir, good, fmt, span) {
+      var k = rankIn(t, get, dir), v = get(t);
+      return "<td" + (span ? ' colspan="2"' : "") + shade(k, good) + ">" + (v == null ? '<span class="dim">—</span>' : fmt(v) + '<span class="srk">' + k.r + "</span>") + "</td>";
+    }
+    function row(label, tip, cells, avg) {
+      return '<tr><td class="l">' + label + (tip ? '<span class="tip" tabindex="0" role="button" aria-label="What is ' + label + '?" data-tip="' + esc(tip) + '">i</span>' : "") + "</td>" + cells + '<td class="dim">' + avg + "</td></tr>";
+    }
+    function sect(x) { return '<tr class="ts-h"><th colspan="4">' + x + "</th></tr>"; }
+    function key(k) { return function (x) { return x[k]; }; }
+    function mean(get, fmt) { var a = rankIn(t, get, 1).avg; return a == null ? "—" : fmt(a); }
+    function two(x) { return (x / 100).toFixed(2); }
+    var out = row("Adj. efficiency", "Points scored and allowed per game against an average Colorado team. Same as ORtg and DRtg on the rankings page.", cell(key("o"), 1, 1, f1) + cell(key("d"), -1, 1, f1), mean(key("o"), f1));
+    if (t.t != null) out += row("Adj. tempo", "Possessions per game against an average opponent. Rank 1 is the fastest.", cell(key("t"), 1, 0, f1, true), mean(key("t"), f1));
+    if (S) {
+      out += row("Points / possession", "Points scored and allowed per possession, not adjusted for opponents.", cell(of("o", "ppp"), 1, 1, two) + cell(of("d", "ppp"), -1, 1, two), mean(of("o", "ppp"), two));
+      TSTATS.forEach(function (x) {
+        if (x.length === 1) { out += sect(x[0]); return; }
+        var g = x[3];
+        out += row(x[1], x[2], cell(of("o", x[0]), g || 1, g, f1) + cell(of("d", x[0]), g ? -g : 1, g, f1), mean(of("o", x[0]), f1));
+      });
+    }
+    out += sect("Strength of schedule") +
+      row("Opponents’ ratings", "Average ORtg and DRtg of the opponents played. Rank 1 is the toughest.", cell(key("soso"), 1, 0, f1) + cell(key("sosd"), -1, 0, f1), mean(key("soso"), f1)) +
+      row("Overall", "Average NetRtg of the opponents played.", cell(key("sos"), 1, 0, sgn, true), mean(key("sos"), sgn)) +
+      (t.ncsos != null ? row("Non-league", "Average NetRtg of non-league opponents.", cell(key("ncsos"), 1, 0, sgn, true), mean(key("ncsos"), sgn)) : "");
+    var note = "";
+    if (S) {
+      var n = S.n;
+      note = "Offense uses " + n[1] + " and defense " + n[2] + " of " + esc(t.name) + "’s " + n[0] + " games, the ones with a complete box score on MaxPreps. " +
+        (n[1] < TST.min ? "Offense stats appear once the team has entered at least " + TST.min + ". " : n[2] < TST.min ? "Defense stats appear once opponents have entered at least " + TST.min + ". " : "") +
+        "Small numbers are ranks among " + (TSC === "state" ? "all Colorado teams" : t.cls + " teams") + " with enough box scores.";
+    }
+    return '<div class="card ts"><div class="tbl-wrap"><table><thead><tr><th class="l nosort">Stat</th><th class="nosort">Offense</th><th class="nosort">Defense</th><th class="nosort">' + (TSC === "state" ? "State" : t.cls) + ' avg</th></tr></thead><tbody>' + out + "</tbody></table></div></div>" +
+      (note ? '<p class="meta" style="margin-top:10px">' + note + "</p>" : "");
+  }
   function viewTeam(id) {
     var t = T[id];
     if (!t) { main.innerHTML = '<p class="empty">Team not found. <a href="' + P + '/">Back to rankings</a></p>'; return; }
     setTitle(t.name);
+    if (q().get("rank") === "class") TSC = "class"; else if (q().get("rank") === "state") TSC = "state";
     var gs = D.games.filter(function (g) { return g.a === id || g.h === id; }).sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
     var clsCount = D.teams.filter(function (x) { return x.cls === t.cls; }).length;
-    function rankOf(key, dir) {
-      var arr = D.teams.slice().sort(function (a, b) { return dir * (a[key] - b[key]); });
-      return arr.indexOf(t) + 1;
-    }
     var tile = function (k, v, r) { return '<div class="tile"><div class="k">' + k + '</div><div class="v">' + v + '</div><div class="r">' + (r || "&nbsp;") + "</div></div>"; };
     main.innerHTML =
       '<p class="kicker"><a href="' + P + '/" data-nav>Rankings</a> · ' + esc(t.league || "Class " + t.cls) + "</p>" +
       '<div class="team-head">' + logo(t) + "<div><h1>" + esc(t.name) + champ(t.id) + '</h1><div class="meta"><span class="cls">' + t.cls + "</span> &nbsp;#" + t.rank + " in Colorado · #" + t.crank + " of " + clsCount + " in " + t.cls + (champ(t.id) ? " · <b>" + finish(t.id) + "</b>" : "") +
       (t.link ? ' · <a href="' + esc(t.link) + '" target="_blank" rel="noopener">MaxPreps</a>' : "") + "</div></div></div>" +
       (prov(t) ? '<div class="note"><b>Provisional.</b> ' + esc(t.name) + " has " + t.n + " rated game" + (t.n === 1 ? "" : "s") + "; its rating still leans on last season (prior " + sgn(t.prior) + ").</div>" : "") +
-      '<div class="tiles">' +
-      tile("Record", wl(t), done() ? "" : "Projected " + projWL(t)) +
-      tile("NetRtg", '<span class="' + emCls(t.em) + '">' + sgn(t.em) + "</span>", "#" + t.rank + " statewide") +
-      tile("ORtg", f1(t.o), "#" + (t.or || rankOf("o", -1)) + " statewide") +
-      tile("DRtg", f1(t.d), "#" + (t.dr || rankOf("d", 1)) + " statewide") +
-      (t.t != null ? tile("AdjT", f1(t.t), "#" + t.tr + " fastest") : "") +
-      (t.luck != null ? tile("Luck", (t.luck > 0 ? "+" : t.luck < 0 ? "−" : "") + Math.abs(t.luck).toFixed(3).replace(/^0/, ""), "#" + t.luckr + " luckiest") : "") +
-      tile(BB ? "Runs / game" : "PPG", f1(t.ppg), "Allowed " + f1(t.papg)) +
-      tile("SOS", sgn(t.sos), t.sosr ? "#" + t.sosr + " toughest" : "") +
-      (t.ncsos != null ? tile("NCSOS", sgn(t.ncsos), "#" + t.ncsosr + " toughest") : "") +
-      "</div>" +
-      "<h2>Schedule</h2>" +
+      '<div class="ts-bar"><div class="seg" id="tsSeg" aria-label="Which ranks to show"><button data-m="state">State rank</button><button data-m="class">' + t.cls + ' rank</button></div><a href="#sched" id="toSched">Schedule ↓</a></div>' +
+      '<div id="tstats"></div>' +
+      '<h2 id="sched">Schedule</h2>' +
       '<div class="card"><div class="tbl-wrap"><table><thead><tr><th class="l nosort">Date</th><th class="l nosort">Opponent</th><th class="nosort hide-sm">Opp rk</th><th class="l nosort">Result / projection</th><th class="nosort">Win %</th></tr></thead><tbody>' +
       gs.map(function (g) {
         var home = g.h === id, oid = home ? g.a : g.h, on = home ? g.an : g.hn, o = T[oid];
@@ -604,6 +661,31 @@
         return '<tr><td class="l">' + fmtDate(g.date) + '</td><td class="l"><span class="team-cell">' + (g.n ? '<span title="Neutral site' + (g.tn ? ": " + esc(g.tn) : "") + '">n</span>' : home ? "vs" : "@") + " " + logo(o) + teamLink(oid, on) + '</span></td><td class="hide-sm">' + (o ? o.rank : "—") + '</td><td class="l">' + res + "</td><td>" + wp + "</td></tr>";
       }).join("") + "</tbody></table></div></div>" +
       '<p class="meta" style="margin-top:10px">“n” marks a neutral site (no home-' + (BB ? "field" : "court") + ' edge); a tournament host keeps ' + (BB ? "it" : "home court") + '. Finals show the last projection made before game day. ' + (BB ? "Forfeits count in the record but not the ratings." : "Games against opponents without a MaxPreps rating are unrated.") + '</p>' + (BB ? '<div id="teamPl"></div>' : "");
+    function stats() {
+      function rk(get, dir, word) { var k = rankIn(t, get, dir); return "#" + k.r + (TSC === "state" ? " " + (word || "statewide") : " " + (word ? word + " in " : "in ") + t.cls); }
+      function key(k) { return function (x) { return x[k]; }; }
+      document.getElementById("tstats").innerHTML = '<div class="tiles">' +
+        tile("Record", wl(t), done() ? "" : "Projected " + projWL(t)) +
+        tile("NetRtg", '<span class="' + emCls(t.em) + '">' + sgn(t.em) + "</span>", "#" + (TSC === "state" ? t.rank + " statewide" : t.crank + " in " + t.cls)) +
+        tile("ORtg", f1(t.o), rk(key("o"), 1)) + tile("DRtg", f1(t.d), rk(key("d"), -1)) +
+        (t.t != null ? tile("AdjT", f1(t.t), rk(key("t"), 1, "fastest")) : "") +
+        (t.luck != null ? tile("Luck", (t.luck > 0 ? "+" : t.luck < 0 ? "−" : "") + Math.abs(t.luck).toFixed(3).replace(/^0/, ""), rk(key("luck"), 1, "luckiest")) : "") +
+        tile(BB ? "Runs / game" : "PPG", f1(t.ppg), "Allowed " + f1(t.papg)) +
+        tile("SOS", sgn(t.sos), t.sos != null ? rk(key("sos"), 1, "toughest") : "") +
+        (t.ncsos != null ? tile("NCSOS", sgn(t.ncsos), rk(key("ncsos"), 1, "toughest")) : "") + "</div>" +
+        (BB || !TST ? "" : "<h2>Scouting report</h2>" + scoutCard(t));
+      Array.prototype.forEach.call(document.querySelectorAll("#tsSeg button"), function (b) { b.classList.toggle("on", b.dataset.m === TSC); });
+    }
+    document.getElementById("tsSeg").addEventListener("click", function (e) {
+      var b = e.target.closest("button"); if (!b) return; TSC = b.dataset.m;
+      history.replaceState(null, "", P + "/?team=" + id + (TSC === "class" ? "&rank=class" : "")); stats();
+    });
+    document.getElementById("toSched").addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); document.getElementById("sched").scrollIntoView({ behavior: "smooth" }); });
+    stats();
+    if (!BB && !PAST && TST == null) {
+      fetch(DATA + "teamstats.json").then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (x) { TST = x; }, function () { TST = false; })
+        .then(function () { if (TST && q().get("team") === id) stats(); });
+    }
     if (BB) teamPlayers(id);
   }
 
@@ -1008,6 +1090,9 @@
       (m.tune ? "<p>Once a week the model replays the season one day at a time, predicting each day’s games using only games played before it, and searches for the settings (how fast old games lose weight, how much blowouts are discounted, how long last season’s rating counts, how much small samples are shrunk, how firmly out-of-state opponents are anchored, and whether to rate per game or per possession) that would have predicted best. Win chances are calibrated on the same replay. Last tuned " + fmtDate(m.tune.tuned, true) + " on " + m.tune.metrics.games + " games (" + m.tune.tried + " settings tried): the tuned settings miss the final margin by " + m.tune.metrics.mae.toFixed(1) + " points on average, versus " + m.tune.default.mae.toFixed(1) + " for the original settings, and favorites won " + pct(m.tune.metrics.accuracy) + ".</p>" +
         "<p class=\"meta\">Current settings: recency half-life " + Math.round(m.params.half_life) + " days · blowout discount above " + Math.round(m.params.blowout) + " points · prior fades out at " + fade() + " games · win-chance spread " + m.sigma.toFixed(1) + " points.</p>"
         : "<p>Once enough games have been played, the model will tune its own settings weekly by replaying the season and keeping whatever would have predicted best.</p>") +
+      '<h2 id="teamstats">Team stats</h2>' +
+      "<p>The scouting report on each team’s page uses the box scores schools enter on MaxPreps. Offense comes from a team’s own box scores and defense from its opponents’. Rebound, block and non-steal turnover rates need both teams’ box scores from the same game. A box score is left out when its points are well off the final score, and a stat shows once a team has at least three games that recorded it.</p>" +
+      "<p>These rates aren’t adjusted for opponents, so a team with an easy schedule can rank higher than it should. Some schools don’t enter box scores, which leaves gaps, and scorekeepers count assists, steals and blocks differently.</p>" +
       '<h2 id="tourney">State tournament outlook</h2>' +
       "<p>The State Tournament tab simulates the rest of the regular season and the CHSAA bracket thousands of times from the current ratings. Each remaining game is played out using its projected margin, plus a random error in each team’s rating for that simulation and game-to-game randomness. Together these match how far real results land from projections.</p>" +
       "<p>After each simulated season, outright league champions of leagues with five or more teams get an automatic berth, per the CHSAA basketball bulletin. The rest of each field is filled and seeded by an approximation of the <b>CHSAA Rankings</b>, which CHSAA uses to select and seed brackets starting this season. Those rankings run on the MaxPreps engine with margin of victory capped at 20, so the approximation is a schedule-adjusted margin rating over the full simulated season with margins capped at 20. Against the published CHSAA ratings it correlates at about 0.9.</p>" +
@@ -1022,7 +1107,7 @@
       "<h2>Data</h2>" +
       "<p>Schedules, scores and CHSAA class and league assignments come from public MaxPreps scoreboards and standings. Games with no reported score are skipped. Missing or wrong scores should be fixed on MaxPreps by the school; corrections flow through on the next update.</p></div>";
     if (PAST) {                              // no bracket odds or Packard tracking for archived seasons
-      ["tourney", "bracket", "compare"].forEach(function (id) {
+      ["teamstats", "tourney", "bracket", "compare"].forEach(function (id) {
         var el = document.getElementById(id);
         while (el) { var nx = el.nextElementSibling; el.remove(); el = nx && nx.tagName !== "H2" ? nx : null; }
       });

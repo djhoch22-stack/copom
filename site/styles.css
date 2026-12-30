@@ -297,3 +297,10 @@ a.rl { color: inherit; border-bottom: 1px dotted var(--ink3); }
 .bk-pod { min-width: 0; padding: 6px 2px 0; }
 .bk-pod > h3 { margin: 6px 12px 0; font-size: 14px; } .bk-pod > h3 span { font-weight: 500; color: var(--ink3); }
 .bk-pod .bk-wrap { padding: 6px 12px; }
+/* team page: rank toggle and scouting report */
+.ts-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 18px; }
+.ts-bar + #tstats .tiles { margin-top: 12px; }
+.ts { max-width: 720px; }
+.ts td, .ts th { text-align: center; } .ts td.l, .ts th.l { text-align: left; }
+.ts .ts-h th { background: var(--line); text-align: center; font-size: 12px; font-weight: 700; padding: 6px 10px; cursor: default; }
+@media (max-width: 600px) { .ts td, .ts th { padding-left: 6px; padding-right: 6px; } .ts td.l { white-space: normal; } }
