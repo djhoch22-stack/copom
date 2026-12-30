@@ -13,21 +13,30 @@ Each simulation:
      (margin capped at 20). We approximate it with a least-squares margin rating over the
      full simulated season, margins capped at 20 (r ~ 0.90 vs. the published CHSAA ratings).
   4. Field: auto-berths, then the best remaining by the proxy, up to the field size;
-     seeded by the proxy (league-avoidance tweaks are ignored).
+     seeded by the proxy (league-avoidance tweaks only happen in the projected bracket below).
   5. Bracket: 5A/6A = 40 teams (seeds 25-40 play in; higher seed hosts until the Great 8);
      4A-1A = 32 teams (four-team regionals hosted by seeds 1-8). Great 8 onward neutral.
+
+It also writes one projected bracket per class (project_bracket): the most likely field, seeded
+by average simulated rating, then moved for league matchups and travel (see bracket_rules.py).
 """
 import json, os, sys, datetime as dt
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import core
+from bracket_rules import project_bracket, towns
 
 SIMS = int(os.environ.get("COPOM_SIMS", 5000))
 FIELD = {"6A": 40, "5A": 40, "4A": 32, "3A": 32, "2A": 32, "1A": 32}
 MOV_CAP = 20
 TEAM_SD = 5.0          # per-sim rating uncertainty (points)
 MIN_LEAGUE = 5
+MIN_GAMES = 18         # 2026-27 bulletin: games needed to qualify for the playoffs
+GAME_SLACK = 3         # schedules on MaxPreps can still be missing a tournament's worth of games
 OUT = os.path.join(core.OUT, "tourney.json")
+# CHSAA seeding meetings: from here the real bracket exists, so the projected one comes off the site
+SELECTION = {"6A": "2027-02-21", "5A": "2027-02-21"}
+SELECTION_REST = "2027-02-28"
 
 
 def bracket_order(n):
@@ -67,6 +76,12 @@ def main():
     hp, ap = R.predict(f, rem_h, rem_a, np.array(rem_neu, dtype=float))
     rem_pred = np.asarray(hp - ap, dtype=float)
     G1, G2 = len(fin_m), len(rem_pred)
+    listed = dict.fromkeys(R.co_ids, 0)              # games on the schedule, for the 18-game rule
+    for g in games:
+        if g["state"] == "pregame" or core.is_final(g):
+            for sd in ("home", "away"):
+                if g[sd]["sid"] in listed:
+                    listed[g[sd]["sid"]] += 1
     print(f"{G1} completed, {G2} remaining games; {SIMS} sims; game sd {game_sd:.1f}", file=sys.stderr)
 
     shift = rng.normal(0, TEAM_SD, size=(N, SIMS))
@@ -105,7 +120,9 @@ def main():
     auto = np.zeros((nc, SIMS), dtype=bool)           # automatic berth (league of 5+)
     for lg, mem in members.items():
         mem = np.array(mem)
-        p = lpct[mem]                                  # members x SIMS
+        # a team with only a few games listed can't win the league on a 1-0 record
+        full = np.array([listed[R.co_ids[i]] >= MIN_GAMES - GAME_SLACK for i in mem]) & (lg_[mem, 0] >= lg_[mem, 0].max() / 2)
+        p = np.where(full[:, None], lpct[mem], -1)     # members x SIMS
         best = p.max(0)
         top = (p == best) & (best >= 0)
         outright = top.sum(0) == 1
@@ -118,7 +135,7 @@ def main():
     pace = (f["t0"] + 2 * float(np.mean(f["T"][:nc]))) if f["eff"] else 100.0
     hca_pts = f["hca"] * pace / 100 if f["eff"] else f["hca"]
     out = {"asof": today.isoformat(), "sims": SIMS, "classes": {}, "field": FIELD,
-           "teamSd": TEAM_SD, "gameSd": round(game_sd, 1), "movCap": MOV_CAP}
+           "teamSd": TEAM_SD, "gameSd": round(game_sd, 1), "movCap": MOV_CAP, "minGames": MIN_GAMES}
     for c, F in FIELD.items():
         ci = np.array([i for i in range(nc) if R.cls[i] == c and R.co_ids[i] in shown])
         n = len(ci)
@@ -128,8 +145,9 @@ def main():
         Mn = np.asarray(nh - na).reshape(n, n)
         # selection per sim
         seeds = np.zeros((SIMS, F), dtype=int)        # local index (into ci), seed order
-        rs = rank_score[ci]                            # n x SIMS
-        au = auto[ci]
+        ok = np.array([listed[R.co_ids[i]] >= MIN_GAMES - GAME_SLACK for i in ci])
+        rs = np.where(ok[:, None], rank_score[ci], -1e6)     # n x SIMS; too few games = last in line
+        au = auto[ci] & ok[:, None]
         for s in range(SIMS):
             order = np.argsort(-rs[:, s])
             a_ = [k for k in order if au[k, s]][:F]
@@ -204,6 +222,33 @@ def main():
         rows.sort(key=lambda r: (-r["champ"], -r["final"], -r["f4"], -r["g8"], -r["field"]))
         out["classes"][c] = {"field": F, "teams": rows,
                              "leagues5": sorted({league_of[i] for i in ci if league_of[i] and len(members[league_of[i]]) >= MIN_LEAGUE})}
+        # ---- one projected bracket: likeliest champion of each 5+ league, then the best average ratings
+        avg = rs.mean(1)
+        apct = au.mean(1)
+        fav = {}
+        for k in range(n):
+            lg = league_of[ci[k]]
+            # the league's likeliest outright champion may play in another class
+            if lg and len(members[lg]) >= MIN_LEAGUE and apct[k] > 0 and apct[k] >= max(auto[i].mean() for i in members[lg]):
+                fav.setdefault(lg, k)
+        order = [int(k) for k in np.argsort(-avg) if ok[k]]
+        autos = [k for k in order if k in fav.values()][:F]
+        rest = [k for k in order if k not in autos]
+        field = sorted(autos + rest[:F - len(autos)], key=lambda k: -avg[k])
+        lgs = [league_of[i] for i in ci]
+        where = towns([teams[R.co_ids[i]] for i in ci])
+        B = project_bracket(F, field, avg, lgs, lambda a, b: float(Mn[a, b]), hca_pts, sigma, where)
+        tid = lambda k: R.co_ids[ci[k]]
+        out["classes"][c]["bracket"] = {
+            "line": [tid(k) for k in B["line"]], "auto": [tid(k) for k in autos],
+            "moves": [[tid(a), frm, to, tid(b), tid(opp)] for a, frm, to, b, opp in B["moves"]],
+            "travel": [[tid(a), frm, to, tid(b), miles] for a, frm, to, b, miles in B["travel"]],
+            "left": B["left"], "playin": B["playin"], "rounds": B["rounds"],
+            "out": [tid(k) for k in rest[F - len(autos):][:4]],
+            "short": [[tid(k), listed[tid(k)]] for k in field if listed[tid(k)] < MIN_GAMES]}
+        if today.isoformat() >= SELECTION.get(c, SELECTION_REST):
+            del out["classes"][c]["bracket"]
+        print(f"   bracket: {len(autos)} auto, {len(B['moves'])} moved, {len(B['left'])} league games left", file=sys.stderr)
         top = rows[0]
         print(f"{c}: {n} teams, field {F}; favorite {teams[top['id']]['name']} {top['champ']:.1%}", file=sys.stderr)
     json.dump(out, open(OUT, "w"), separators=(",", ":"))
