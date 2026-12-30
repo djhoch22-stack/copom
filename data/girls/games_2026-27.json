@@ -29178,24 +29178,6 @@
   }
  },
  {
-  "id": "3ee27292-48d8-4e18-a9dc-94dc808d4417",
-  "date": "2027-01-12",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/the-academy-westminster-vs-the-pinnacle-federal-heights/1-12-2027/?c=3ee27292-48d8-4e18-a9dc-94dc808d4417",
-  "interstate": false,
-  "away": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
-   "score": null
-  },
-  "home": {
-   "sid": "ab7b3032-0711-446b-9e98-61879e397f86",
-   "name": "The Academy",
-   "score": null
-  }
- },
- {
   "id": "463e55f5-67f8-45ff-866d-4f78498d3ffa",
   "date": "2027-01-12",
   "state": "pregame",
@@ -37652,6 +37634,24 @@
   "home": {
    "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
    "name": "Fort Lupton",
+   "score": null
+  }
+ },
+ {
+  "id": "96db9fa2-c9d7-474a-95d5-70ef6cc1ad5b",
+  "date": "2027-01-21",
+  "state": "pregame",
+  "details": "3p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/goodland-ks-vs-standley-lake-westminster-co/1-21-2027/?c=96db9fa2-c9d7-474a-95d5-70ef6cc1ad5b",
+  "interstate": true,
+  "away": {
+   "sid": "00cd7f8d-e88e-4864-b5b8-59b63eee293e",
+   "name": "Goodland",
+   "score": null
+  },
+  "home": {
+   "sid": "d5c99992-c3b6-4e47-bf39-5d671f822a8f",
+   "name": "Standley Lake",
    "score": null
   }
  },
