@@ -79,6 +79,7 @@ jobs:
           for g in boys girls; do
             COPOM_GENDER=$g python3 scripts/model.py
             COPOM_GENDER=$g python3 scripts/tourney.py
+            COPOM_GENDER=$g python3 scripts/teamstats.py || echo "team stats ($g) failed; skipped"
           done
       - name: Head-to-head vs Packard (never fails the run)
         if: ${{ !inputs.baseball }}
