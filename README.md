@@ -25,6 +25,7 @@ Update: `./update.sh` (`./update.sh --tune` to re-tune too; GitHub Actions tunes
 `COPOM_GENDER=softball` runs the baseball code for softball (`data/softball/`, `site/data/softball/`, pages under `/softball`), with its own starting average, play values and pitcher/lineup effects (`SOFTBALL` in `config.py`, `core.py`, `pitchers.py` and `players.py`; `SB` in `site/app.js`). Differences from baseball: three classes (3A–5A), a 15/12/10 run rule after 3/4/5 innings, and no pitch-count or rest rules.
 
 - Softball is a fall sport. Season keys follow MaxPreps' school year, so `2026-27` is fall 2026 and the site labels it 2026. All six seasons (2021–2026) are finished and sit in `<season>/` folders. Build them with the same commands as a finished baseball season.
+- Projected bracket: `scripts/bracket.py` (add it to the softball step in `update.yml`). `site/data/softball/2026-27/tourney.json` is a look back made with `COPOM_TODAY=2026-10-11`; its `replay` counts come from comparing with CHSAA's real brackets. Set `SELECTION` in `bracket.py` for the new season.
 - Next season (fall 2027, planned to open about May 1, 2027 once MaxPreps lists it): add `2027-28` with its season and class ids to `config.py`, run `prior.py` once, copy starting settings into `params.json`, add the season to `SEASONS.softball` and a first-contest date (CHSAA: August 12, 2027) in `site/app.js`, and add a softball step to `update.yml`.
 
 `scripts/winchance_test.py` (basketball) checks whether win chances are too cautious once teams have 8+ games. It changes nothing.
@@ -40,3 +41,9 @@ python3 scripts/tune.py && python3 scripts/backfill.py && python3 scripts/model.
 ```
 
 and add the season to `SEASONS` in `site/app.js`. The scheduled refresh never touches past seasons.
+
+## Projected brackets
+`scripts/bracket_rules.py` holds CHSAA's placement rules (league swaps, travel swaps, who can move). `tourney.py` uses it for basketball and `bracket.py` for baseball and softball; both write `tourney.json`, shown on the State Tournament page. `data/towns.json` has town coordinates (US Census). Each projection stops on the `SELECTION` dates, when CHSAA sets the real bracket. The baseball format is from the 2026 bulletin: check it, the game minimums and the `SELECTION` dates when the 2027 bulletin comes out.
+
+## Team stats (basketball)
+`boxscores.py` keeps every team's stat line in `data/boxlines.json` (and `data/girls/`); `teamstats.py` turns them into `site/data[/girls]/teamstats.json` for the scouting report on each team page. Ranks and averages are worked out in the browser so they can switch between state and class.
