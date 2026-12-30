@@ -12,14 +12,15 @@ Writes site/data/<sport>/tourney.json.
      seeds move for travel.
   4. Regionals: four teams at each top seed. Baseball sends 8 winners to a double-elimination state
      tournament (double_elim below); softball sends both finalists to a 16-team bracket; 1A baseball plays one 16-team bracket.
+  5. Best-of-3 finals (3A-5A baseball): Games 1, 2 and 3 use each team's No. 1, 2 and 3 pitcher (see starters).
 Formats: 2026 baseball and softball bulletins, except the baseball state tournaments, which follow the
 CHSAA baseball committee's 2027 brackets. Check everything when the 2027 bulletins come out.
 """
 import datetime as dt, json, os, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import core
-from config import BASEBALL, SOFTBALL
+import core, pitchers
+from config import BASEBALL, DATA, PRIOR_SEASON, SOFTBALL
 from bracket_rules import DRAW, DRAW16, Rules, place, towns, win_prob
 
 FIELD = {"5A": 32, "4A": 32, "3A": 32} if SOFTBALL else {"5A": 32, "4A": 32, "3A": 32, "2A": 32, "1A": 16}
@@ -28,6 +29,7 @@ MIN_GAMES = {"5A": 19, "4A": 19, "3A": 17} if SOFTBALL else {"5A": 17, "4A": 17,
 SELECTION = {} if SOFTBALL else {"1A": "2027-05-05", "*": "2027-05-19"}
 FULL = 21              # games in a normal regular season
 MOV_CAP, SLACK, MIN_LEAGUE = 10, 3, 5
+STAFF_GAMES = 8        # game dates with pitching stats before a team's own season replaces last season's staff
 OUT = os.environ.get("COPOM_BRACKET_OUT") or os.path.join(core.OUT, "tourney.json")
 
 
@@ -51,10 +53,38 @@ def head_to_head(field, beat):
     return out
 
 
+def starters(teams, games):
+    """{team id: [edge of its No. 1, 2, 3 starter]}, plus the usual edges under None for a team without three.
+    Edges are pitchers.py's: how far a pitcher moves the opponent's score. The three most-used pitchers, best first.
+    Until a team has STAFF_GAMES games of its own pitching stats, last season's staff without its seniors is used
+    (rated against each other, because the starting ratings already leave the seniors out)."""
+    def read(path):
+        return json.load(open(path)) if os.path.exists(path) else {}
+    last, site = os.path.join(DATA, PRIOR_SEASON), os.path.join(core.OUT, PRIOR_SEASON)
+    grade = read(os.path.join(last, "rosters.json"))
+    old = {g: {s: {a: r for a, r in staff.items() if grade.get(s, {}).get(a, 12) < 12} for s, staff in v.items()}
+           for g, v in read(os.path.join(last, f"pitching_{PRIOR_SEASON}.json")).items()}
+    staffs = pitchers.build(teams, read(os.path.join(last, f"games_{PRIOR_SEASON}.json")) or [], old,
+                            read(os.path.join(site, "data.json")).get("meta", {}).get("O", {}))
+    for t, v in read(os.path.join(core.OUT, "pitchers.json")).items():
+        if len({o[0] for q in v for o in q["o"]}) >= STAFF_GAMES:
+            staffs[t] = v
+    out = {t: sorted((q["e"] for q in v[:3]), reverse=True) for t, v in staffs.items() if len(v) >= 3}      # v: most innings first
+    out[None] = [float(np.mean([e[k] for e in out.values()])) for k in range(3)] if out else [0.0] * 3
+    return out
+
+
+def best_of_3(p):
+    """(series win chance, chance of a third game) from one team's chance in each game."""
+    split = p[0] * (1 - p[1]) + (1 - p[0]) * p[1]
+    return p[0] * p[1] + split * p[2], split
+
+
 def double_elim(s8, game, num, cross, series):
     """Eight-team double elimination in two halves (seeds 1-8-4-5 and 2-7-3-6), favorites winning.
     2A (cross): each second-round loser drops into the other half; one championship game.
-    3A-5A (series): the halves never cross; best-of-three championship.
+    3A-5A (series = function (a, b) -> [(a's win chance, [a's runs, b's runs])] for Games 1-3): the halves
+    never cross; best-of-three championship.
     The unbeaten team in a semifinal has to lose twice to go out. Scores are always for one game."""
     def play(a, b, best=lambda p: p):
         a, b = sorted((a, b), key=lambda t: num[t])
@@ -76,11 +106,18 @@ def double_elim(s8, game, num, cross, series):
         h["win"] = h["w"] if adv >= 0.5 else h["e2"]
         h["semi"] = [num[x], num[y], num[h["win"]], round(max(adv, 1 - adv), 3)] + s
         h["unbeaten"] = num[h["w"]]
-    champ, _, final = play(halves[0]["win"], halves[1]["win"], (lambda p: p * p * (3 - 2 * p)) if series else (lambda p: p))
-    p = game(*sorted((halves[0]["win"], halves[1]["win"]), key=lambda t: num[t]))[1]      # favorite's chance in one game
+    a, b = sorted((halves[0]["win"], halves[1]["win"]), key=lambda t: num[t])
+    extra = {}
+    if series:
+        gs = series(a, b)
+        p, g3 = best_of_3([x[0] for x in gs])
+        champ = a if p >= 0.5 else b
+        final = [num[a], num[b], num[champ], round(max(p, 1 - p), 3)] + gs[0][1]
+        extra = {"games": [x[1] for x in gs], "g3": round(g3, 3)}      # projected scores; chance of a third game
+    else:
+        champ, _, final = play(a, b)
     keep = ("first", "second", "elim1", "elim2", "semi", "unbeaten")
-    return champ, {"cross": cross, "series": series, "halves": [{k: h[k] for k in keep} for h in halves], "final": final,
-                   **({"g3": round(2 * p * (1 - p), 3)} if series else {})}      # chance the series needs a third game
+    return champ, {"cross": cross, "series": bool(series), "halves": [{k: h[k] for k in keep} for h in halves], "final": final, **extra}
 
 
 def main():
@@ -149,6 +186,25 @@ def main():
     G = np.zeros((len(H), N)); r_ = np.arange(len(H))
     G[r_, H] = 1; G[r_, A] = -1
     score = np.linalg.solve(G.T @ G + np.diag(fill), G.T @ np.array(M) + fill * level)
+
+    arms = {} if SOFTBALL else starters(teams, games)
+
+    def series(i, j):
+        """Games 1-3 on a neutral field, each team's No. 1, 2 and 3 starter in turn: [(i's win chance, [runs, runs])]."""
+        hp, ap = (float(x) for x in R.predict(f, i, j, 1))
+        res = []
+        for ei, ej in zip(*(arms.get(R.co_ids[t], arms[None]) for t in (i, j))):
+            x, y = hp - ej, ap - ei
+            r = [float(core.to_runs(f, x)), float(core.to_runs(f, y))]
+            s = [round(v) for v in r]
+            if s[0] == s[1]:                                   # no ties: the closer of one more run for the favorite or one fewer for the other
+                w = 0 if x >= y else 1
+                if s[w] + 0.5 - r[w] <= r[1 - w] - s[1 - w] + 0.5:
+                    s[w] += 1
+                else:
+                    s[1 - w] -= 1
+            res.append((win_prob(x - y, sigma), s))
+        return res
 
     out = {"asof": today.isoformat(), "diamond": True, "classes": {}}
     for c, F in FIELD.items():
@@ -231,7 +287,7 @@ def main():
             st, form = [(s8[s - 1], s) for s in (1, 8, 4, 5, 2, 7, 3, 6)], "double"
         num = dict(st); cur = [t for t, _ in st]; srounds = []; de = None
         if form == "double":
-            champ, de = double_elim(s8, game, num, cross=c == "2A", series=c != "2A")
+            champ, de = double_elim(s8, game, num, cross=c == "2A", series=None if c == "2A" else series)
             srounds = [[g for h in de["halves"] for g in h["first"]], [h["second"] for h in de["halves"]], [de["final"]]]
             cur = [champ]
         while len(cur) > 1:
