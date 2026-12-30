@@ -256,3 +256,44 @@ a.rl { color: inherit; border-bottom: 1px dotted var(--ink3); }
   .pvr th, .pvr td { padding: 9px 6px; font-size: 14px; }
   .pvr th { font-size: 12.5px; }
 }
+
+/* projected bracket */
+.tn-tabs { display: flex; gap: 6px; margin: 0 0 12px; }
+.tn-tabs a { padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px; background: #fff; font-weight: 700; font-size: 14px; color: var(--ink2); }
+.tn-tabs a:hover { text-decoration: none; background: var(--tint); }
+.tn-tabs a.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.bk-wrap { overflow-x: auto; padding: 12px; -webkit-overflow-scrolling: touch; }
+.bk { display: flex; width: max-content; }
+.bk-c { width: 216px; display: flex; flex-direction: column; flex-shrink: 0; }
+.bk-c.ch { width: 170px; }
+.bk-c h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink3); margin: 0 0 8px; }
+.bk-l { flex: 1; display: flex; flex-direction: column; }
+.bk-s { flex: 1 1 0; min-height: 86px; display: flex; align-items: center; position: relative; padding-right: 22px; }
+.bk-g { width: 100%; border: 1px solid var(--line); border-radius: 8px; background: #fff; position: relative; }
+.bk-g .cap { position: absolute; left: 0; bottom: 100%; font-size: 11px; font-weight: 600; color: var(--accent2); white-space: nowrap; line-height: 1.2; padding-bottom: 1px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+.bk-t { display: flex; align-items: center; gap: 5px; height: 31px; padding: 0 6px 0 4px; font-size: 13px; }
+.bk-t + .bk-t { border-top: 1px solid var(--line); }
+.bk-t .sd { width: 18px; text-align: right; color: var(--ink3); font-size: 12px; font-variant-numeric: tabular-nums; flex-shrink: 0; }
+.bk-t .nm { flex: 1; min-width: 0; line-height: 1.1; max-height: 2.2em; overflow: hidden; }
+.bk-t .nm a { color: var(--ink2); }
+.bk-t.w .nm a { color: var(--ink); font-weight: 700; font-size: 12.5px; letter-spacing: -.01em; }
+.bk-t .logo { width: 20px; height: 20px; }
+.bk-t .nm.long a { font-size: 10.5px !important; }
+.bk-t .au { color: #a87900; font-size: 11px; }
+.bk-t .pr { font-size: 12px; color: var(--ink3); font-variant-numeric: tabular-nums; }
+/* connectors: a stub out of each game, and a vertical joining each pair */
+.bk-c:not(.ch):not(.pi):not(.end) .bk-s::after { content: ""; position: absolute; right: 11px; width: 11px; top: 50%; border-top: 1px solid #c3ccd8; }
+.bk-c:not(.ch):not(.pi):not(.last):not(.end) .bk-s::before { content: ""; position: absolute; right: 11px; border-right: 1px solid #c3ccd8; height: 50%; }
+.bk-c:not(.pi) .bk-s:nth-child(odd)::before { top: 50%; }
+.bk-c:not(.pi) .bk-s:nth-child(even)::before { bottom: 50%; }
+.bk-w { display: flex; align-items: center; gap: 8px; padding: 12px; border: 2px solid var(--accent); border-radius: 10px; background: var(--tint); }
+.bk-n { padding-left: 20px; margin: 6px 0; } .bk-n li { margin: 4px 0; }
+@media (min-width: 1180px) { .bk-card { width: min(100vw - 48px, 1420px); margin-left: 50%; transform: translateX(-50%); } .bk-c { width: 242px; } .big .bk-c { width: 212px; } .big .bk-c.ch, .bk-c.ch { width: 170px; } }
+@media (max-width: 640px) { .bk-c { width: 208px; } .bk-wrap { padding: 10px; } }
+/* baseball and softball: a card per regional, then the state tournament */
+.bk-h { margin: 16px 14px 4px; } .bk-h span { font-size: 13px; font-weight: 500; color: var(--ink3); letter-spacing: 0; }
+.bk-pods { display: grid; grid-template-columns: 1fr; }
+@media (min-width: 1100px) { .bk-pods { grid-template-columns: 1fr 1fr; } }
+.bk-pod { min-width: 0; padding: 6px 2px 0; }
+.bk-pod > h3 { margin: 6px 12px 0; font-size: 14px; } .bk-pod > h3 span { font-weight: 500; color: var(--ink3); }
+.bk-pod .bk-wrap { padding: 6px 12px; }

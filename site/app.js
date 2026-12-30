@@ -974,6 +974,13 @@
       "<h2>How accurate it is</h2>" +
       "<p>Each " + esc(season()) + " projection was made using only games played before that day." + (m.gradedAll ? " Across all " + m.gradedAll + " projected games the favorite won <b>" + pct(m.correctAll / m.gradedAll) + "</b>. When both teams had " + m.minGames + "+ rated games, it won " + pct(m.correct / m.graded) + " of " + m.graded + "." : "") + "</p>" +
       (t && SHOWN === LIVE ? "<p>The settings started from the ones that predicted 2022, 2023, 2025 and 2026 best. Every Monday, once enough games are in, the model replays this season day by day and switches only if other settings would have predicted clearly better.</p>" : t ? "<p>The model’s settings were chosen by replaying the season day by day and keeping what predicted best. Because they were picked on this same season, expect next season’s accuracy to be a little lower.</p>" : "") +
+      (PAST ? "" : '<h2 id="bracket">Projected bracket</h2>' +
+      "<p>The projected bracket is one likely version of the state bracket. Seeds come from an estimate of the final CHSAA Rankings: each team’s margins over its full schedule, capped at 10 runs a game and adjusted for opponents, with games still to play filled in from the ratings.</p>" +
+      "<p>" + (SB ? "All three classes" : "2A–5A") + " take 32 teams. The likeliest champion of each league with five or more teams gets in automatically, and the best seeds fill the rest. Seeds 1–8 host four-team regionals. " +
+      (SB ? "The top two teams from each regional go to a 16-team, single-elimination state bracket, and are seeded again." : "The eight winners are seeded again for a double-elimination state tournament.") + "</p>" +
+      (SB ? "" : "<p>1A takes 16 teams: two from each district, or one if it has fewer than five teams, then the best of the rest. District champions get the top seeds, and the top four host.</p>") +
+      "<p>Teams then move the way CHSAA’s committee moves them. " + (SB ? "If two teams are seeded back to back and the lower one won their head-to-head, they trade places. " : "") + "A team facing a league opponent in the first round swaps one spot with its closest-rated neighbor. The bottom eight seeds can also swap one spot to cut travel. CHSAA gives no formula for that, so the site makes the swap when it saves at least 275 miles of driving each way, based on the swaps the committee has made and passed on.</p>" +
+      (SB ? "" : "<p>The format is from the 2026 bulletin and will be checked when CHSAA posts the one for 2027. Tested on the 2026 season with games through May 12, it picked 118 of the 128 teams CHSAA chose in 2A–5A and 25 of the 32 hosts.</p>")) +
       "<h2>Data</h2>" +
       "<p>Schedules, scores, classes and leagues come from public MaxPreps pages. Missing or wrong scores should be fixed on MaxPreps by the school.</p></div>";
   }
@@ -1004,14 +1011,18 @@
       '<h2 id="tourney">State tournament outlook</h2>' +
       "<p>The State Tournament tab simulates the rest of the regular season and the CHSAA bracket thousands of times from the current ratings. Each remaining game is played out using its projected margin, plus a random error in each team’s rating for that simulation and game-to-game randomness. Together these match how far real results land from projections.</p>" +
       "<p>After each simulated season, outright league champions of leagues with five or more teams get an automatic berth, per the CHSAA basketball bulletin. The rest of each field is filled and seeded by an approximation of the <b>CHSAA Rankings</b>, which CHSAA uses to select and seed brackets starting this season. Those rankings run on the MaxPreps engine with margin of victory capped at 20, so the approximation is a schedule-adjusted margin rating over the full simulated season with margins capped at 20. Against the published CHSAA ratings it correlates at about 0.9.</p>" +
-      "<p>Brackets follow CHSAA’s most recent published format. 6A and 5A have 40 teams: seeds 25–40 play in, and the higher seed hosts until the Great 8. 4A–1A have 32 teams in eight four-team regionals hosted by seeds 1–8. The Great 8 and later rounds are on neutral floors. CHSAA’s small seeding adjustments to avoid first-round league rematches are not modeled. Once the real brackets are released, the odds should be read against them.</p>" +
+      "<p>Brackets follow CHSAA’s most recent published format. 6A and 5A have 40 teams: seeds 25–40 play in, and the higher seed hosts until the Great 8. 4A–1A have 32 teams in eight four-team regionals hosted by seeds 1–8. The Great 8 and later rounds are on neutral floors. A team with fewer than 15 games on its schedule is left out, since the bulletin requires 18 to qualify. The odds do not include CHSAA’s small seeding moves to avoid first-round league matchups; the projected bracket does. Once the real brackets are released, the odds should be read against them.</p>" +
+      '<h2 id="bracket">Projected bracket</h2>' +
+      "<p>The projected bracket is one likely version of each class’s bracket. Automatic berths go to the likeliest outright champion of each league with five or more teams. The remaining spots go to the teams with the best average CHSAA Rankings approximation across the simulated seasons, and the same number sets the seeds.</p>" +
+      "<p>Teams are then moved by the rules in CHSAA’s 2026–27 bulletin so league opponents don’t meet in the first round. A conflicted team swaps with the seed above or below it that has the closest rating, then the next closest. In 1A–4A, seeds 1–8 stay put, seeds 9–16 can move one spot and seeds 17–32 can move two. In 5A and 6A, only seeds 25–40 can move, by one spot. If no allowed swap works, the matchup stays.</p>" +
+      "<p>The committee can also move 1A–4A seeds 17–32 to cut travel. CHSAA gives no formula, so the site copies what the committee has done: it made a swap of neighboring seeds that saved about 340 miles, and passed on ones that saved about 260 or less. The projection makes a one-spot swap when it saves at least 275 miles of driving each way, and a two-spot swap at 500. Distances are estimated from town to town. After the first round, the bracket advances the favorite in every game, which makes it the likeliest path and not a prediction that no upsets happen.</p>" +
       '<h2 id="compare">How COPom compares</h2>' +
       "<p>Starting December 15, 2026, every game between two Colorado teams is also predicted by the <a href=\"https://packardpowerrankings.com/\" target=\"_blank\" rel=\"noopener\">Packard Power Rankings</a>, a long-running Colorado computer ranking. Packard’s prediction is saved on game day before tip-off; COPom’s is its last projection before game day. Both are scored on the same finished games. (Massey Ratings can’t be collected automatically, so it isn’t included.)</p>" +
       '<div id="cmp"><p class="meta">Loading…</p></div>' +
       "<h2>Data</h2>" +
       "<p>Schedules, scores and CHSAA class and league assignments come from public MaxPreps scoreboards and standings. Games with no reported score are skipped. Missing or wrong scores should be fixed on MaxPreps by the school; corrections flow through on the next update.</p></div>";
     if (PAST) {                              // no bracket odds or Packard tracking for archived seasons
-      ["tourney", "compare"].forEach(function (id) {
+      ["tourney", "bracket", "compare"].forEach(function (id) {
         var el = document.getElementById(id);
         while (el) { var nx = el.nextElementSibling; el.remove(); el = nx && nx.tagName !== "H2" ? nx : null; }
       });
@@ -1064,12 +1075,14 @@
     }
     var p = q();
     if (p.get("class") && TN.classes[p.get("class")]) TS.cls = p.get("class");
+    if (BB || (p.get("show") === "bracket" && TN.classes[TS.cls].bracket)) { viewBracket(); return; }      // baseball and softball have a bracket, not odds
     main.innerHTML =
       '<p class="kicker">' + LABEL + ' · ' + esc(season()) + "</p>" +
       "<h1>State Tournament</h1>" +
       '<p class="sub">Each team’s path to a state title before the brackets are drawn.</p>' +
       '<div class="note"><b>Pre-draw outlook.</b> Ratings through ' + fmtDate(TN.asof, true) + ". " + TN.sims.toLocaleString() +
       " simulations of the rest of the regular season and the CHSAA bracket. Updated with every ratings refresh. <a href=\"" + P + "/?view=method#tourney\">How these odds are calculated</a></div>" +
+      tnTabs("odds") +
       '<div class="card"><div class="controls">' +
       '<div class="seg" id="tnSeg">' + CLASSES.map(function (c) { return '<button data-c="' + c + '">' + c + "</button>"; }).join("") + "</div>" +
       '<input type="search" id="tnq" placeholder="Find a team" aria-label="Find a team">' +
@@ -1082,6 +1095,7 @@
     document.getElementById("tnSeg").addEventListener("click", function (e) {
       var b = e.target.closest("button"); if (!b) return; TS.cls = b.dataset.c;
       history.replaceState(null, "", P + "/?view=tournament&class=" + TS.cls); draw();
+      var lk = document.getElementById("tnBr"); if (lk) lk.href = P + "/?view=tournament&show=bracket&class=" + TS.cls;
     });
     document.getElementById("tnq").addEventListener("input", function (e) { TS.qs = e.target.value; draw(); });
     document.getElementById("tnAll").addEventListener("change", function (e) { TS.all = e.target.checked; draw(); });
@@ -1125,13 +1139,93 @@
     draw();
   }
 
+  function tnTabs(on) {
+    if (!TN.classes[TS.cls].bracket) return "";
+    return '<div class="tn-tabs"><a href="' + P + "/?view=tournament&class=" + TS.cls + '"' + (on === "odds" ? ' class="on" aria-current="page"' : "") + ">Odds</a>" +
+      '<a id="tnBr" href="' + P + "/?view=tournament&show=bracket&class=" + TS.cls + '"' + (on === "bracket" ? ' class="on" aria-current="page"' : "") + ">Projected bracket</a></div>";
+  }
+  // One projected bracket per class, drawn top to bottom like CHSAA's. Basketball's comes from scripts/tourney.py;
+  // baseball and softball (scripts/bracket.py) split into regionals and a separate state tournament.
+  function viewBracket() {
+    var C = TN.classes[TS.cls], B = C && C.bracket;
+    setTitle("Projected " + TS.cls + " Bracket");
+    var seg = '<div class="seg" id="bkSeg">' + CLASSES.map(function (c) { return '<button data-c="' + c + '"' + (c === TS.cls ? ' class="on"' : "") + ">" + c + "</button>"; }).join("") + "</div>";
+    function wire() {
+      document.getElementById("bkSeg").addEventListener("click", function (e) {
+        var b = e.target.closest("button"); if (!b) return; TS.cls = b.dataset.c;
+        history.replaceState(null, "", P + "/?view=tournament&show=bracket&class=" + TS.cls); genderLinks(); viewBracket();
+      });
+    }
+    var head = '<p class="kicker">' + LABEL + " · " + esc(season()) + "</p><h1>Projected " + TS.cls + " Bracket</h1>";
+    if (!B) {
+      main.innerHTML = head + '<div class="card"><div class="controls">' + seg + '</div><p class="empty">The ' + TS.cls + " projection is off because CHSAA has set the real bracket.</p></div>"; wire(); return;
+    }
+    var big = C.field === 40, autos = {}, one = BB && C.field === 16;
+    B.auto.forEach(function (id) { autos[id] = 1; });
+    function nm(id) { return T[id] ? teamLink(id) : "Unknown"; }
+    function main_(seed) { return B.line[seed - 1]; }
+    function side(g, seed, idOf) {                            // one team's line in a game; the favorite is bold with its chance
+      var id = idOf(seed), t = T[id], win = g[2] === seed;
+      return '<div class="bk-t' + (win ? " w" : "") + '"><span class="sd">' + seed + "</span>" + (t ? logo(t) : "") + '<span class="nm' + (t && t.name.length > 24 ? " long" : "") + '">' + nm(id) + "</span>" +
+        (autos[id] ? '<span class="au" title="Projected ' + (one ? "district" : "league") + ' champion">★</span>' : "") + (win ? '<span class="pr">' + Math.min(99, Math.round(100 * g[3])) + "%</span>" : "") + "</div>";
+    }
+    function box(g, idOf, cap) { return '<div class="bk-g">' + (cap ? '<div class="cap">' + cap + "</div>" : "") + side(g, g[0], idOf) + side(g, g[1], idOf) + "</div>"; }
+    function tree(rounds, names, idOf, cap, champ) {          // columns left to right; champ = heading of a last column with the winner
+      return rounds.map(function (gs, k) {
+        return '<div class="bk-c' + (k === rounds.length - 1 ? champ ? " last" : " end" : "") + '"><h3>' + names[k] + '</h3><div class="bk-l">' + gs.map(function (g, j) {
+          return '<div class="bk-s">' + box(g, idOf, cap ? cap(k, j, g) : "") + "</div>"; }).join("") + "</div></div>";
+      }).join("") + (champ ? (function () {
+        var id = idOf(rounds[rounds.length - 1][0][2]);
+        return '<div class="bk-c ch"><h3>' + champ + '</h3><div class="bk-l"><div class="bk-s"><div class="bk-w">' + (T[id] ? logo(T[id]) : "") + "<b>" + nm(id) + "</b></div></div></div></div>";
+      })() : "");
+    }
+    function wrap(inner, label, cls) { return '<div class="bk-wrap" tabindex="0" role="region" aria-label="' + label + '"><div class="bk' + (cls || "") + '">' + inner + "</div></div>"; }
+    function name(id) { return T[id] ? esc(T[id].name) : ""; }
+    var body = "";
+    if (BB) {
+      var pods = B.rounds[1].map(function (f, k) { return { f: f, gs: [B.rounds[0][2 * k], B.rounds[0][2 * k + 1]], host: B.rounds[0][2 * k][0] }; });
+      pods.sort(function (a, b) { return a.host - b.host; });
+      body = '<h2 class="bk-h">Regionals</h2><div class="bk-pods">' + pods.map(function (x) {
+        return '<div class="bk-pod"><h3>Region ' + x.host + ' <span>at ' + name(main_(x.host)) + "</span></h3>" + wrap(tree([x.gs, [x.f]], ["First round", "Regional final"], main_), "Region " + x.host) + "</div>"; }).join("") + "</div>";
+      var S = B.state, dbl = S.form === "double", nR = S.rounds.length;
+      body += '<h2 class="bk-h">State tournament <span>' + (dbl ? "8 teams, double elimination. Only the winners’ side is shown." : one ? "the four regional winners" : "16 teams, two from each regional") + "</span></h2>" +
+        wrap(tree(S.rounds, dbl ? ["First round", "Second round", "Winners’ final"] : ["First round", "Quarterfinals", "Semifinals", "Final"].slice(4 - nR), function (n) { return S.line[n]; }, null, "Favorite"), "Projected state tournament");
+    } else {
+      var names = big ? ["Second round", "Sweet 16", "Great 8", "Final 4", "Final"] : ["Regional first round", "Regional final", "Great 8", "Final 4", "Final"], cols = "";
+      if (big) {                                              // play-in games line up with the seed they feed (1-8)
+        var by = {}; B.playin.forEach(function (g) { by[g[2]] = g; });
+        cols = '<div class="bk-c pi"><h3>First round</h3><div class="bk-l">' + B.rounds[0].map(function (g) {
+          return '<div class="bk-s">' + (by[g[1]] ? box(by[g[1]], main_) : "") + "</div>"; }).join("") + "</div></div>";
+      }
+      body = wrap(cols + tree(B.rounds, names, main_, function (k, j, g) { return !big && k === 0 && j % 2 === 0 ? "At " + name(main_(g[0])) : ""; }, "Champion"), "Projected bracket", big ? " big" : "");
+    }
+    function sw(m, why) { return "<li>" + nm(m[0]) + " moved from the " + m[1] + " seed to the " + m[2] + " seed, trading places with " + nm(m[3]) + ", " + why + "</li>"; }
+    var notes = (B.h2h || []).map(function (m) { return sw(m, "because it won their head-to-head."); })
+      .concat(B.moves.map(function (m) { return sw(m, "to avoid playing " + (one ? "district" : "league") + " opponent " + nm(m[4]) + " in the first round."); }))
+      .concat((B.travel || []).map(function (m) { return sw(m, "for travel. It saves about " + m[4] + " miles of driving each way."); }));
+    (B.left || []).forEach(function (x) {
+      notes.push("<li>" + nm(main_(x[0])) + " and " + nm(main_(x[1])) + " are in the same " + (one ? "district" : "league") + ", but no swap the rules allow would separate them.</li>"); });
+    B.short.forEach(function (x) { notes.push("<li>" + nm(x[0]) + " has only " + x[1] + " games on its MaxPreps schedule. Teams need " + (B.need || TN.minGames) + " to qualify.</li>"); });
+    var R = TN.replay;
+    main.innerHTML = head +
+      '<p class="sub">' + (R ? "How the bracket looked to COPom right before CHSAA released the real one." : "How the " + C.field + "-team state bracket could look when the regular season ends.") + "</p>" +
+      '<div class="note">' + (R ? "<b>This season is over, so this is a look back.</b> It uses only games through " + fmtDate(TN.asof, true) + ". CHSAA’s real brackets had " + R.field[0] + " of these " + R.field[1] + " teams, and " + R.hosts[0] + " of these " + R.hosts[1] + " regional hosts. A live projection starts with next season."
+        : "<b>Projection, not an official bracket.</b> Ratings through " + fmtDate(TN.asof, true) + ". Updated with every ratings refresh." + (B.posted === false ? " Many schools haven’t posted full schedules yet, so expect this to move a lot." : "")) +
+      ' <a href="' + P + '/?view=method#bracket">How it is built</a></div>' +
+      (BB ? "" : tnTabs("bracket")) +
+      '<div class="card bk-card"><div class="controls">' + seg + '<span class="spacer"></span><span class="count">★ projected ' + (one ? "district" : "league") + " champion · % = chance the favorite wins</span></div>" + body + "</div>" +
+      (notes.length ? "<h2>Seeding notes</h2><ul class='bk-n'>" + notes.join("") + "</ul>" : "") +
+      (B.out.length ? "<h2>First teams out</h2><p>" + B.out.map(nm).join(", ") + "</p>" : "");
+    wire();
+  }
+
   // Sport tabs + nav links point at this section; the switch keeps the current view
   (function () {
     Array.prototype.forEach.call(document.querySelectorAll(".nav a, .brand, .foot a"), function (a) {
       a.setAttribute("href", P + a.getAttribute("href"));
     });
     var fg = document.getElementById("footGender"); if (fg) fg.textContent = LABEL.toLowerCase();
-    var tl = document.querySelector('.nav a[data-view="tournament"]'); if ((BB || PAST) && tl) tl.remove();   // no bracket odds for baseball, softball or past seasons
+    var tl = document.querySelector('.nav a[data-view="tournament"]'); if (tl && (PAST || SHOWN === "2025-26")) tl.remove();   // past seasons have no bracket
     var pn = document.querySelector('.nav a[data-view="players"]'); if (!BB && pn) pn.remove();
     var sel = document.getElementById("season");
     if (sel && SEASONS[SECT].length > 1) {
@@ -1150,11 +1244,11 @@
     var p = q();
     function qs(g) {                        // dates only carry between boys and girls (same season); classes only where that sport has them
       var keep = new URLSearchParams(), hoops = g === "boys" || g === "girls", cl = g === "softball" ? ["5A", "4A", "3A"] : g === "baseball" ? ["5A", "4A", "3A", "2A", "1A"] : null;
-      ["view", "class", "rank", "date"].forEach(function (k) {
+      ["view", "show", "class", "rank", "date"].forEach(function (k) {
         var v = p.get(k); if (!v) return;
         if (k === "date" && (BB || !hoops)) return;
         if (k === "class" && cl && cl.indexOf(v) < 0) return;
-        if (k === "view" && v === (hoops ? "players" : "tournament")) return;
+        if (k === "view" && hoops && v === "players") return;
         keep.set(k, v);
       });
       return keep.toString() ? "?" + keep.toString() : "";
@@ -1174,7 +1268,7 @@
     else if (v === "matchups") viewMatchups();
     else if (v === "method") viewMethod();
     else if (v === "players" && BB) viewPlayers();
-    else if (v === "tournament" && !BB && !PAST) viewTournament();
+    else if (v === "tournament" && !PAST) viewTournament();
     else viewRankings();
     if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
   }
