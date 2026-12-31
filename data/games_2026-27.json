@@ -31071,17 +31071,17 @@
   "id": "474f2146-32c9-49d9-9dbb-a9be35d0c95c",
   "date": "2027-01-12",
   "state": "pregame",
-  "details": "6p",
+  "details": "7:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/cripple-creek-victor-vs-custer-county-westcliffe/1-12-2027/?c=474f2146-32c9-49d9-9dbb-a9be35d0c95c",
   "interstate": false,
   "away": {
-   "sid": "7ba35fec-9e5b-4e8e-839f-015b1028322b",
-   "name": "Custer County",
+   "sid": "28326ec5-1ee1-4e11-b7af-5f8aa0669ff9",
+   "name": "Cripple Creek-Victor",
    "score": null
   },
   "home": {
-   "sid": "28326ec5-1ee1-4e11-b7af-5f8aa0669ff9",
-   "name": "Cripple Creek-Victor",
+   "sid": "7ba35fec-9e5b-4e8e-839f-015b1028322b",
+   "name": "Custer County",
    "score": null
   }
  },
@@ -34369,13 +34369,13 @@
   "url": "https://www.maxpreps.com/co/basketball/game/bennett-vs-weld-central-keenesburg/1-15-2027/?c=049b00ad-a1e5-4253-a046-10ee3ccd411f",
   "interstate": false,
   "away": {
-   "sid": "0fbcf7fe-0f63-4a16-adf4-7a31ca35d1da",
-   "name": "Bennett",
+   "sid": "f05f1b10-f0fd-4470-8dd6-dd8e02438a68",
+   "name": "Weld Central",
    "score": null
   },
   "home": {
-   "sid": "f05f1b10-f0fd-4470-8dd6-dd8e02438a68",
-   "name": "Weld Central",
+   "sid": "0fbcf7fe-0f63-4a16-adf4-7a31ca35d1da",
+   "name": "Bennett",
    "score": null
   }
  },

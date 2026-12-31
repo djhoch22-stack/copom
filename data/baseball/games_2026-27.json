@@ -3420,6 +3420,24 @@
   }
  },
  {
+  "id": "a8d70454-fb00-4995-bf6c-71083365bf87",
+  "date": "2027-03-17",
+  "state": "pregame",
+  "details": "2p",
+  "url": "https://www.maxpreps.com/co/baseball/game/mountain-view-loveland-vs-rifle/3-17-2027/?c=a8d70454-fb00-4995-bf6c-71083365bf87",
+  "interstate": false,
+  "away": {
+   "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
+   "name": "Mountain View",
+   "score": null
+  },
+  "home": {
+   "sid": "3c9f3dc3-cfb1-45b3-8b58-62d710a8e52b",
+   "name": "Rifle",
+   "score": null
+  }
+ },
+ {
   "id": "c4276f7e-342f-4cd5-82f4-0ceda9935c92",
   "date": "2027-03-17",
   "state": "pregame",
@@ -5868,6 +5886,24 @@
   }
  },
  {
+  "id": "cf2d8c90-d4f0-49b0-89a7-a6071a680046",
+  "date": "2027-03-25",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/mountain-view-loveland-vs-skyline-longmont/3-25-2027/?c=cf2d8c90-d4f0-49b0-89a7-a6071a680046",
+  "interstate": false,
+  "away": {
+   "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
+   "name": "Mountain View",
+   "score": null
+  },
+  "home": {
+   "sid": "37703556-8ce1-4ad9-838c-30227d9bb15c",
+   "name": "Skyline",
+   "score": null
+  }
+ },
+ {
   "id": "f46e484a-3b7c-4ff3-bfb8-69b14cf9fa71",
   "date": "2027-03-25",
   "state": "pregame",
@@ -6228,24 +6264,6 @@
   }
  },
  {
-  "id": "42067761-f8e5-42d4-8c6f-c14fd49d056a",
-  "date": "2027-03-27",
-  "state": "pregame",
-  "details": "10a",
-  "url": "https://www.maxpreps.com/co/baseball/game/denver-west-vs-rangeview-aurora/3-27-2027/?c=42067761-f8e5-42d4-8c6f-c14fd49d056a",
-  "interstate": false,
-  "away": {
-   "sid": "79d34174-313c-4a67-9f9a-0169e998c448",
-   "name": "Rangeview",
-   "score": null
-  },
-  "home": {
-   "sid": "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed",
-   "name": "Denver West",
-   "score": null
-  }
- },
- {
   "id": "4a93ca63-ff28-4edc-9613-7dd475bd9920",
   "date": "2027-03-27",
   "state": "pregame",
@@ -6282,24 +6300,6 @@
   }
  },
  {
-  "id": "544c661e-6537-4172-b00f-6be44366bcf3",
-  "date": "2027-03-27",
-  "state": "pregame",
-  "details": "12:30p",
-  "url": "https://www.maxpreps.com/co/baseball/game/denver-west-vs-rangeview-aurora/3-27-2027/?c=544c661e-6537-4172-b00f-6be44366bcf3",
-  "interstate": false,
-  "away": {
-   "sid": "79d34174-313c-4a67-9f9a-0169e998c448",
-   "name": "Rangeview",
-   "score": null
-  },
-  "home": {
-   "sid": "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed",
-   "name": "Denver West",
-   "score": null
-  }
- },
- {
   "id": "56ce035f-7af1-4bf2-b11d-2a0a3d241f46",
   "date": "2027-03-27",
   "state": "pregame",
@@ -6314,6 +6314,24 @@
   "home": {
    "sid": "7dc3bb19-ddc9-427d-ace5-252b59985941",
    "name": "Eagle Valley",
+   "score": null
+  }
+ },
+ {
+  "id": "653fa676-d3c4-40cb-984b-0141a1c59039",
+  "date": "2027-03-27",
+  "state": "pregame",
+  "details": "12p",
+  "url": "https://www.maxpreps.com/co/baseball/game/berthoud-vs-mountain-view-loveland/3-27-2027/?c=653fa676-d3c4-40cb-984b-0141a1c59039",
+  "interstate": false,
+  "away": {
+   "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
+   "name": "Mountain View",
+   "score": null
+  },
+  "home": {
+   "sid": "120cb071-7331-47df-bd7f-5b01705dff32",
+   "name": "Berthoud",
    "score": null
   }
  },
@@ -8100,6 +8118,24 @@
   }
  },
  {
+  "id": "f6552b5e-fab0-461a-b923-bc5dc3c5b85d",
+  "date": "2027-04-01",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/bear-creek-lakewood-vs-mountain-view-loveland/4-1-2027/?c=f6552b5e-fab0-461a-b923-bc5dc3c5b85d",
+  "interstate": false,
+  "away": {
+   "sid": "b1243bb8-19b0-44dd-b02b-13dd58eee073",
+   "name": "Bear Creek",
+   "score": null
+  },
+  "home": {
+   "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
+   "name": "Mountain View",
+   "score": null
+  }
+ },
+ {
   "id": "fb66ea24-8099-4720-a29e-6d793bbf75d0",
   "date": "2027-04-01",
   "state": "pregame",
@@ -8564,6 +8600,24 @@
   "home": {
    "sid": "661376da-185b-4f38-91c0-e159277b146d",
    "name": "Peyton",
+   "score": null
+  }
+ },
+ {
+  "id": "5acb1d69-8e39-4968-820c-d290167a96f0",
+  "date": "2027-04-03",
+  "state": "pregame",
+  "details": "12p",
+  "url": "https://www.maxpreps.com/co/baseball/game/mountain-view-loveland-vs-thompson-valley-loveland/4-3-2027/?c=5acb1d69-8e39-4968-820c-d290167a96f0",
+  "interstate": false,
+  "away": {
+   "sid": "ecc8f3e5-0ffa-4bbb-be06-b20da6c5fa45",
+   "name": "Thompson Valley",
+   "score": null
+  },
+  "home": {
+   "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
+   "name": "Mountain View",
    "score": null
   }
  },
@@ -9896,6 +9950,24 @@
   "home": {
    "sid": "dc75169e-8bdf-440f-9401-b16f51719e21",
    "name": "Peak to Peak",
+   "score": null
+  }
+ },
+ {
+  "id": "a00d2662-7069-4a67-b4f8-f590925acfb1",
+  "date": "2027-04-06",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/mountain-view-loveland-vs-thompson-valley-loveland/4-6-2027/?c=a00d2662-7069-4a67-b4f8-f590925acfb1",
+  "interstate": false,
+  "away": {
+   "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
+   "name": "Mountain View",
+   "score": null
+  },
+  "home": {
+   "sid": "ecc8f3e5-0ffa-4bbb-be06-b20da6c5fa45",
+   "name": "Thompson Valley",
    "score": null
   }
  },
@@ -11952,6 +12024,24 @@
   }
  },
  {
+  "id": "b609c17c-2c1a-4802-923a-0f7aa83dac52",
+  "date": "2027-04-10",
+  "state": "pregame",
+  "details": "11a",
+  "url": "https://www.maxpreps.com/co/baseball/game/mountain-range-westminster-vs-wheat-ridge/4-10-2027/?c=b609c17c-2c1a-4802-923a-0f7aa83dac52",
+  "interstate": false,
+  "away": {
+   "sid": "28c9d755-4f48-483d-8eb3-aa44defe38a3",
+   "name": "Wheat Ridge",
+   "score": null
+  },
+  "home": {
+   "sid": "6a940f6e-3870-4e39-b541-19d3c8021e98",
+   "name": "Mountain Range",
+   "score": null
+  }
+ },
+ {
   "id": "c0181e14-6212-414f-9a0d-761c75746db9",
   "date": "2027-04-10",
   "state": "pregame",
@@ -13032,6 +13122,24 @@
   }
  },
  {
+  "id": "9a9653b2-310e-4a04-8c32-c3b501cd63f0",
+  "date": "2027-04-13",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/mountain-view-loveland-vs-windsor/4-13-2027/?c=9a9653b2-310e-4a04-8c32-c3b501cd63f0",
+  "interstate": false,
+  "away": {
+   "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
+   "name": "Mountain View",
+   "score": null
+  },
+  "home": {
+   "sid": "abc06c1a-757c-4e63-8271-7f6698536ebd",
+   "name": "Windsor",
+   "score": null
+  }
+ },
+ {
   "id": "9d574b13-dd55-4844-9a24-21e01f17e778",
   "date": "2027-04-13",
   "state": "pregame",
@@ -13932,6 +14040,24 @@
   }
  },
  {
+  "id": "7bffbee4-a125-4973-acb3-e1ce88d2efd3",
+  "date": "2027-04-15",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/mountain-view-loveland-vs-poudre-fort-collins/4-15-2027/?c=7bffbee4-a125-4973-acb3-e1ce88d2efd3",
+  "interstate": false,
+  "away": {
+   "sid": "2d4e9019-1354-41c6-a2d9-8d7915d296fd",
+   "name": "Poudre",
+   "score": null
+  },
+  "home": {
+   "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
+   "name": "Mountain View",
+   "score": null
+  }
+ },
+ {
   "id": "7c9cb7ea-5bb0-4b8c-b42c-1ec540759e20",
   "date": "2027-04-15",
   "state": "pregame",
@@ -14306,6 +14432,24 @@
   "home": {
    "sid": "8c11b87c-d7e2-41da-9d18-dda7d955874b",
    "name": "Stratton",
+   "score": null
+  }
+ },
+ {
+  "id": "de9595f3-1401-403c-ba32-6073cda27871",
+  "date": "2027-04-15",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/longmont-vs-niwot/4-15-2027/?c=de9595f3-1401-403c-ba32-6073cda27871",
+  "interstate": false,
+  "away": {
+   "sid": "64cfb957-0139-45b5-a4ad-ef6c601e7482",
+   "name": "Longmont",
+   "score": null
+  },
+  "home": {
+   "sid": "02c69be8-79f3-4104-9e4a-cfb255ede34f",
+   "name": "Niwot",
    "score": null
   }
  },
@@ -15134,6 +15278,24 @@
   "home": {
    "sid": "b7eca574-0466-4db9-9ecd-424a2ce9fa6a",
    "name": "Lamar",
+   "score": null
+  }
+ },
+ {
+  "id": "470506a0-174c-46b3-bb04-e12cf095528d",
+  "date": "2027-04-17",
+  "state": "pregame",
+  "details": "12p",
+  "url": "https://www.maxpreps.com/co/baseball/game/horizon-thornton-vs-mountain-view-loveland/4-17-2027/?c=470506a0-174c-46b3-bb04-e12cf095528d",
+  "interstate": false,
+  "away": {
+   "sid": "64e2299c-9afb-442d-a9b6-89c968861d16",
+   "name": "Horizon",
+   "score": null
+  },
+  "home": {
+   "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
+   "name": "Mountain View",
    "score": null
   }
  },
@@ -17874,6 +18036,24 @@
   }
  },
  {
+  "id": "c962ba91-8381-43b3-af3f-b932578c323e",
+  "date": "2027-04-22",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/niwot-vs-silver-creek-longmont/4-22-2027/?c=c962ba91-8381-43b3-af3f-b932578c323e",
+  "interstate": false,
+  "away": {
+   "sid": "02c69be8-79f3-4104-9e4a-cfb255ede34f",
+   "name": "Niwot",
+   "score": null
+  },
+  "home": {
+   "sid": "58d3f76e-6759-44d4-81b6-618acf95086c",
+   "name": "Silver Creek",
+   "score": null
+  }
+ },
+ {
   "id": "d2a55ca7-9df4-4168-b54d-d99ef4763d0f",
   "date": "2027-04-22",
   "state": "pregame",
@@ -19526,6 +19706,24 @@
   "home": {
    "sid": "b8645bc1-d4d9-46d3-bffc-83efa91ecbd4",
    "name": "Kennedy",
+   "score": null
+  }
+ },
+ {
+  "id": "52ee831f-1324-4213-8073-642dd82761e7",
+  "date": "2027-04-27",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/mountain-range-westminster-vs-prairie-view-henderson/4-27-2027/?c=52ee831f-1324-4213-8073-642dd82761e7",
+  "interstate": false,
+  "away": {
+   "sid": "b4dfd3de-45e6-4074-97fd-d65bfff1e6e5",
+   "name": "Prairie View",
+   "score": null
+  },
+  "home": {
+   "sid": "6a940f6e-3870-4e39-b541-19d3c8021e98",
+   "name": "Mountain Range",
    "score": null
   }
  },
@@ -21481,13 +21679,13 @@
   "url": "https://www.maxpreps.com/co/baseball/game/denver-west-vs-dsst-montview-denver/4-30-2027/?c=a4861df4-c9e3-4fa2-a983-5c2622cf3627",
   "interstate": false,
   "away": {
-   "sid": "a90d79b3-1aa1-4e61-8602-15f16d3dd2ca",
-   "name": "DSST: Montview",
+   "sid": "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed",
+   "name": "Denver West",
    "score": null
   },
   "home": {
-   "sid": "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed",
-   "name": "Denver West",
+   "sid": "a90d79b3-1aa1-4e61-8602-15f16d3dd2ca",
+   "name": "DSST: Montview",
    "score": null
   }
  },
@@ -23202,6 +23400,24 @@
   }
  },
  {
+  "id": "876db567-138a-49b7-91a5-e146695d6ba9",
+  "date": "2027-05-04",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/mountain-view-loveland-vs-roosevelt-johnstown/5-4-2027/?c=876db567-138a-49b7-91a5-e146695d6ba9",
+  "interstate": false,
+  "away": {
+   "sid": "71023e82-34bd-4184-b587-fbebfe64ed2f",
+   "name": "Roosevelt",
+   "score": null
+  },
+  "home": {
+   "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
+   "name": "Mountain View",
+   "score": null
+  }
+ },
+ {
   "id": "8e8704f8-bb20-47a9-985d-5096262ce9f3",
   "date": "2027-05-04",
   "state": "pregame",
@@ -23900,6 +24116,24 @@
   "home": {
    "sid": "c74faed9-428d-42ef-ba10-5b1586e37620",
    "name": "Falcon",
+   "score": null
+  }
+ },
+ {
+  "id": "09bb8673-bacd-412e-a43c-bfed25a75941",
+  "date": "2027-05-06",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/mountain-view-loveland-vs-severance/5-6-2027/?c=09bb8673-bacd-412e-a43c-bfed25a75941",
+  "interstate": false,
+  "away": {
+   "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
+   "name": "Mountain View",
+   "score": null
+  },
+  "home": {
+   "sid": "7c49b7e0-0e59-47db-ba29-127d1676aa25",
+   "name": "Severance",
    "score": null
   }
  },
@@ -25762,11 +25996,11 @@
   "date": "2027-05-10",
   "state": "pregame",
   "details": "4:15p",
-  "url": "https://www.maxpreps.com/co/baseball/game/bruce-randolph-denver-vs-rangeview-aurora/5-10-2027/?c=80ca243f-6e8f-4af4-8ab9-5035b70257e7",
+  "url": "https://www.maxpreps.com/co/baseball/game/denver-west-vs-rangeview-aurora/5-10-2027/?c=80ca243f-6e8f-4af4-8ab9-5035b70257e7",
   "interstate": false,
   "away": {
-   "sid": "e7f1f792-3649-489e-9f81-62000a6a4d64",
-   "name": "Bruce Randolph",
+   "sid": "7eaa1d9d-21b1-4f6f-9c34-382266dfb9ed",
+   "name": "Denver West",
    "score": null
   },
   "home": {
@@ -26060,6 +26294,24 @@
   "home": {
    "sid": "0efc3aac-4b5a-49c4-a219-c7aa78250d14",
    "name": "D'Evelyn",
+   "score": null
+  }
+ },
+ {
+  "id": "314ddb51-1af3-4170-b1a3-de4e68c6cb5b",
+  "date": "2027-05-11",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/greeley-central-vs-mountain-view-loveland/5-11-2027/?c=314ddb51-1af3-4170-b1a3-de4e68c6cb5b",
+  "interstate": false,
+  "away": {
+   "sid": "6d10ed9a-1460-4bba-9114-812cc61709d2",
+   "name": "Greeley Central",
+   "score": null
+  },
+  "home": {
+   "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
+   "name": "Mountain View",
    "score": null
   }
  },
@@ -26982,6 +27234,24 @@
   }
  },
  {
+  "id": "8047cd0d-63a8-4ba5-9e14-4b9a546154ee",
+  "date": "2027-05-13",
+  "state": "pregame",
+  "details": "6:30p",
+  "url": "https://www.maxpreps.com/co/baseball/game/fort-morgan-vs-mountain-view-loveland/5-13-2027/?c=8047cd0d-63a8-4ba5-9e14-4b9a546154ee",
+  "interstate": false,
+  "away": {
+   "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
+   "name": "Mountain View",
+   "score": null
+  },
+  "home": {
+   "sid": "9edce627-8361-4768-9a95-62a04a6aa819",
+   "name": "Fort Morgan",
+   "score": null
+  }
+ },
+ {
   "id": "81b8e45b-7de2-40f2-8ccd-1ab6484c1da4",
   "date": "2027-05-13",
   "state": "pregame",
@@ -27824,6 +28094,24 @@
   "home": {
    "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
    "name": "La Junta",
+   "score": null
+  }
+ },
+ {
+  "id": "d41867f2-2208-485f-92cd-2af8909aa8c0",
+  "date": "2027-05-15",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/mountain-view-loveland-vs-silver-creek-longmont/5-15-2027/?c=d41867f2-2208-485f-92cd-2af8909aa8c0",
+  "interstate": false,
+  "away": {
+   "sid": "58d3f76e-6759-44d4-81b6-618acf95086c",
+   "name": "Silver Creek",
+   "score": null
+  },
+  "home": {
+   "sid": "86d0b4e6-d370-4123-9efe-7f3acac8425d",
+   "name": "Mountain View",
    "score": null
   }
  },

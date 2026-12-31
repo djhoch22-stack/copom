@@ -28821,17 +28821,17 @@
   "id": "1e382031-37f8-4621-80ea-ac1a3a9f55d6",
   "date": "2027-01-12",
   "state": "pregame",
-  "details": "4:30p",
+  "details": "6p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/cripple-creek-victor-vs-custer-county-westcliffe/1-12-2027/?c=1e382031-37f8-4621-80ea-ac1a3a9f55d6",
   "interstate": false,
   "away": {
-   "sid": "7ba35fec-9e5b-4e8e-839f-015b1028322b",
-   "name": "Custer County",
+   "sid": "28326ec5-1ee1-4e11-b7af-5f8aa0669ff9",
+   "name": "Cripple Creek-Victor",
    "score": null
   },
   "home": {
-   "sid": "28326ec5-1ee1-4e11-b7af-5f8aa0669ff9",
-   "name": "Cripple Creek-Victor",
+   "sid": "7ba35fec-9e5b-4e8e-839f-015b1028322b",
+   "name": "Custer County",
    "score": null
   }
  },
@@ -49910,24 +49910,6 @@
   "home": {
    "sid": "9af00783-fde1-433e-9262-edc853c820f5",
    "name": "Walsh",
-   "score": null
-  }
- },
- {
-  "id": "26a48d28-60a9-453f-bcef-a3f05622455d",
-  "date": "2027-02-04",
-  "state": "pregame",
-  "details": "5:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/elizabeth-vs-fort-lupton/2-4-2027/?c=26a48d28-60a9-453f-bcef-a3f05622455d",
-  "interstate": false,
-  "away": {
-   "sid": "214c93ce-c79b-495e-be95-f3e97c550794",
-   "name": "Elizabeth",
-   "score": null
-  },
-  "home": {
-   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
-   "name": "Fort Lupton",
    "score": null
   }
  },
