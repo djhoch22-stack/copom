@@ -23090,7 +23090,7 @@
   "home": {
    "sid": "1c92b4b4-e4f6-4eb4-94f6-f81008af4f9e",
    "name": "Cedaredge",
-   "score": 58
+   "score": 59
   }
  },
  {
@@ -24620,24 +24620,6 @@
   "home": {
    "sid": "a90d79b3-1aa1-4e61-8602-15f16d3dd2ca",
    "name": "DSST: Montview",
-   "score": null
-  }
- },
- {
-  "id": "50c747b1-6c2d-4528-8409-c5b6f6855ac6",
-  "date": "2027-01-05",
-  "state": "pregame",
-  "details": "7p",
-  "url": "https://www.maxpreps.com/co/basketball/game/fort-lupton-vs-university-greeley/1-5-2027/?c=50c747b1-6c2d-4528-8409-c5b6f6855ac6",
-  "interstate": false,
-  "away": {
-   "sid": "58070c0a-5c1d-4ba2-b64f-24a97dab3e4b",
-   "name": "University",
-   "score": null
-  },
-  "home": {
-   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
-   "name": "Fort Lupton",
    "score": null
   }
  },
@@ -26715,7 +26697,7 @@
   "id": "ae63ae94-4717-4dcb-bd0d-fc5bf1a0e3c6",
   "date": "2027-01-07",
   "state": "pregame",
-  "details": "",
+  "details": "7:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/brush-vs-skyview-academy-highlands-ranch/1-7-2027/?c=ae63ae94-4717-4dcb-bd0d-fc5bf1a0e3c6",
   "interstate": false,
   "away": {
@@ -27907,13 +27889,13 @@
   "url": "https://www.maxpreps.com/co/basketball/game/brush-vs-la-junta/1-8-2027/?c=786e46e8-66b0-420c-8796-40565975a0a6",
   "interstate": false,
   "away": {
-   "sid": "ff305552-aa76-46d0-b745-77bd214d5326",
-   "name": "Brush",
+   "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
+   "name": "La Junta",
    "score": null
   },
   "home": {
-   "sid": "53f48294-7796-42d2-a335-9d9f1e12b06e",
-   "name": "La Junta",
+   "sid": "ff305552-aa76-46d0-b745-77bd214d5326",
+   "name": "Brush",
    "score": null
   }
  },
@@ -28004,6 +27986,24 @@
   "home": {
    "sid": "c5bb987d-1071-4d10-9a67-e4d445c28724",
    "name": "Heritage Christian",
+   "score": null
+  }
+ },
+ {
+  "id": "97efd0ea-30ab-4585-be4c-928865acaed0",
+  "date": "2027-01-08",
+  "state": "pregame",
+  "details": "7p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/game/aztec-nm-vs-ignacio-co/1-8-2027/?c=97efd0ea-30ab-4585-be4c-928865acaed0",
+  "interstate": true,
+  "away": {
+   "sid": "f480e4b9-2895-4df8-b501-685f169ee4f9",
+   "name": "Aztec",
+   "score": null
+  },
+  "home": {
+   "sid": "44e8069c-0172-443c-ad3c-5fd94371116f",
+   "name": "Ignacio",
    "score": null
   }
  },
@@ -29793,7 +29793,7 @@
   "id": "c30ecebd-3639-45a1-90e3-cf85011bb275",
   "date": "2027-01-09",
   "state": "pregame",
-  "details": "",
+  "details": "4:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/brush-vs-frontier-academy-greeley/1-9-2027/?c=c30ecebd-3639-45a1-90e3-cf85011bb275",
   "interstate": false,
   "away": {
@@ -31208,6 +31208,24 @@
   "home": {
    "sid": "b81d07ca-6ba0-4645-a88c-c389e6b39dc7",
    "name": "Vail Christian",
+   "score": null
+  }
+ },
+ {
+  "id": "65aa8c19-d093-448e-85ca-e517893e8fac",
+  "date": "2027-01-12",
+  "state": "pregame",
+  "details": "5:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/las-animas-vs-walsenburg/1-12-2027/?c=65aa8c19-d093-448e-85ca-e517893e8fac",
+  "interstate": false,
+  "away": {
+   "sid": "9de9e915-42f9-47f7-a4a9-4a0cab5adafe",
+   "name": "Las Animas",
+   "score": null
+  },
+  "home": {
+   "sid": "54b95dd8-c2a0-4f0c-92c6-1defa9958b3a",
+   "name": "Walsenburg",
    "score": null
   }
  },
@@ -70556,24 +70574,6 @@
   "home": {
    "sid": "dad61692-28b6-4d09-b34b-47b658d7befb",
    "name": "North Fork",
-   "score": null
-  }
- },
- {
-  "id": "0daea83c-f037-4514-94d8-8c667390f451",
-  "date": "2027-02-27",
-  "state": "pregame",
-  "details": "3:30p",
-  "url": "https://www.maxpreps.com/co/basketball/game/battle-mountain-edwards-vs-rifle/2-27-2027/?c=0daea83c-f037-4514-94d8-8c667390f451",
-  "interstate": false,
-  "away": {
-   "sid": "f0056773-b1d6-4745-b718-d95bf93e79c0",
-   "name": "Battle Mountain",
-   "score": null
-  },
-  "home": {
-   "sid": "3c9f3dc3-cfb1-45b3-8b58-62d710a8e52b",
-   "name": "Rifle",
    "score": null
   }
  },

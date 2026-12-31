@@ -15615,12 +15615,12 @@
   "away": {
    "sid": "e60114a8-dadb-4ba9-b3ee-c2bf4c8b6e30",
    "name": "Briggsdale",
-   "score": 72
+   "score": 76
   },
   "home": {
    "sid": "ac03cf7a-8c47-4b33-8cbf-51057049c72f",
    "name": "Front Range Baptist",
-   "score": 24
+   "score": 28
   }
  },
  {
@@ -22263,6 +22263,24 @@
    "sid": "240db584-e76c-4398-85bd-6b3301ce194e",
    "name": "Lutheran",
    "score": 54
+  }
+ },
+ {
+  "id": "2db1aef5-747c-472b-a5cf-3b375426b953",
+  "date": "2027-01-02",
+  "state": "pregame",
+  "details": "8p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/centennial-corona-ca-vs-regis-jesuit-aurora-co/1-2-2027/?c=2db1aef5-747c-472b-a5cf-3b375426b953",
+  "interstate": true,
+  "away": {
+   "sid": "b700374b-e564-4aee-a01b-f5d363d642b9",
+   "name": "Centennial",
+   "score": null
+  },
+  "home": {
+   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
+   "name": "Regis Jesuit",
+   "score": null
   }
  },
  {
@@ -29372,6 +29390,24 @@
   "home": {
    "sid": "495b3419-9841-4502-ba6b-1aaa35b0030b",
    "name": "Steamboat Springs",
+   "score": null
+  }
+ },
+ {
+  "id": "75dc5d01-a3f3-4c69-a5b8-2a6ca0d1fea0",
+  "date": "2027-01-12",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/las-animas-vs-walsenburg/1-12-2027/?c=75dc5d01-a3f3-4c69-a5b8-2a6ca0d1fea0",
+  "interstate": false,
+  "away": {
+   "sid": "9de9e915-42f9-47f7-a4a9-4a0cab5adafe",
+   "name": "Las Animas",
+   "score": null
+  },
+  "home": {
+   "sid": "54b95dd8-c2a0-4f0c-92c6-1defa9958b3a",
+   "name": "Walsenburg",
    "score": null
   }
  },
