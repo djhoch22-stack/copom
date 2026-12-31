@@ -23011,13 +23011,13 @@
   "url": "https://www.maxpreps.com/co/basketball/girls/game/lotus-school-for-excellence-aurora-vs-manual-denver/1-5-2027/?c=75a88347-ef18-4715-96b3-4b0111e46135",
   "interstate": false,
   "away": {
-   "sid": "4b2d450f-5481-4ec7-9b07-50137f36aa89",
-   "name": "Manual",
+   "sid": "0b84427a-f5a6-4f16-a2b9-6b25336becd5",
+   "name": "Lotus School For Excellence",
    "score": null
   },
   "home": {
-   "sid": "0b84427a-f5a6-4f16-a2b9-6b25336becd5",
-   "name": "Lotus School For Excellence",
+   "sid": "4b2d450f-5481-4ec7-9b07-50137f36aa89",
+   "name": "Manual",
    "score": null
   }
  },
@@ -23706,6 +23706,24 @@
   }
  },
  {
+  "id": "17b3068c-cd6f-4395-b34e-8da1740116b1",
+  "date": "2027-01-06",
+  "state": "pregame",
+  "details": "5:30p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/clear-creek-evergreen-vs-lotus-school-for-excellence-aurora/1-6-2027/?c=17b3068c-cd6f-4395-b34e-8da1740116b1",
+  "interstate": false,
+  "away": {
+   "sid": "0b84427a-f5a6-4f16-a2b9-6b25336becd5",
+   "name": "Lotus School For Excellence",
+   "score": null
+  },
+  "home": {
+   "sid": "c748b2c8-0d27-465b-b179-7345bb8f4477",
+   "name": "Clear Creek",
+   "score": null
+  }
+ },
+ {
   "id": "20509e42-f7c7-4e3c-8ddf-501cf5e5f3b2",
   "date": "2027-01-06",
   "state": "pregame",
@@ -24278,24 +24296,6 @@
   "home": {
    "sid": "878bc1cc-004f-4ed9-9567-5bb085757c5a",
    "name": "Denver East",
-   "score": null
-  }
- },
- {
-  "id": "06e640f5-4f3a-4f12-b44d-f0f8ebc30478",
-  "date": "2027-01-07",
-  "state": "pregame",
-  "details": "6p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/pomona-arvada-vs-the-pinnacle-federal-heights/1-7-2027/?c=06e640f5-4f3a-4f12-b44d-f0f8ebc30478",
-  "interstate": false,
-  "away": {
-   "sid": "4005c12f-c995-4b7d-b0e4-8176c750e898",
-   "name": "Pomona",
-   "score": null
-  },
-  "home": {
-   "sid": "0912615e-bbf7-4a1b-9d7a-10d8a0ff6075",
-   "name": "The Pinnacle",
    "score": null
   }
  },
@@ -26751,7 +26751,7 @@
   "id": "dff59a17-bb08-4fd1-a532-40c2a7104207",
   "date": "2027-01-08",
   "state": "pregame",
-  "details": "5:50p",
+  "details": "5:30p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/antonito-vs-south-park-fairplay/1-8-2027/?c=dff59a17-bb08-4fd1-a532-40c2a7104207",
   "interstate": false,
   "away": {
@@ -29865,7 +29865,7 @@
   "id": "b2cf8cc2-95e6-4613-84d0-e801ca16e7b4",
   "date": "2027-01-12",
   "state": "pregame",
-  "details": "",
+  "details": "6p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/mountain-range-westminster-vs-westminster/1-12-2027/?c=b2cf8cc2-95e6-4613-84d0-e801ca16e7b4",
   "interstate": false,
   "away": {
@@ -30344,6 +30344,24 @@
   "home": {
    "sid": "d2f9099d-71dc-4d11-a6f9-51ae89924180",
    "name": "Forge Christian",
+   "score": null
+  }
+ },
+ {
+  "id": "07cf192d-34e0-40d8-b5db-f7c07c22a06c",
+  "date": "2027-01-13",
+  "state": "pregame",
+  "details": "1:30p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/vail-christian-edwards-vs-vail-mountain/1-13-2027/?c=07cf192d-34e0-40d8-b5db-f7c07c22a06c",
+  "interstate": false,
+  "away": {
+   "sid": "b81d07ca-6ba0-4645-a88c-c389e6b39dc7",
+   "name": "Vail Christian",
+   "score": null
+  },
+  "home": {
+   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
+   "name": "Vail Mountain",
    "score": null
   }
  },
@@ -32036,24 +32054,6 @@
   "home": {
    "sid": "1f20d8b0-d95d-4849-a162-486747a00231",
    "name": "Gunnison",
-   "score": null
-  }
- },
- {
-  "id": "07cf192d-34e0-40d8-b5db-f7c07c22a06c",
-  "date": "2027-01-15",
-  "state": "pregame",
-  "details": "4p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/vail-christian-edwards-vs-vail-mountain/1-15-2027/?c=07cf192d-34e0-40d8-b5db-f7c07c22a06c",
-  "interstate": false,
-  "away": {
-   "sid": "b81d07ca-6ba0-4645-a88c-c389e6b39dc7",
-   "name": "Vail Christian",
-   "score": null
-  },
-  "home": {
-   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
-   "name": "Vail Mountain",
    "score": null
   }
  },
@@ -53247,17 +53247,17 @@
   "id": "d32b6776-3f2c-4f65-a2ba-edc16f8f2c0d",
   "date": "2027-02-06",
   "state": "pregame",
-  "details": "1:30p",
+  "details": "1p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/fowler-vs-mcclave/2-6-2027/?c=d32b6776-3f2c-4f65-a2ba-edc16f8f2c0d",
   "interstate": false,
   "away": {
-   "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
-   "name": "McClave",
+   "sid": "cb82cd23-cad0-4354-889a-300a7f07d0ec",
+   "name": "Fowler",
    "score": null
   },
   "home": {
-   "sid": "cb82cd23-cad0-4354-889a-300a7f07d0ec",
-   "name": "Fowler",
+   "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
+   "name": "McClave",
    "score": null
   }
  },
@@ -54849,7 +54849,7 @@
   "id": "9c78728c-afc2-411d-8fcd-019bd4bd753e",
   "date": "2027-02-09",
   "state": "pregame",
-  "details": "",
+  "details": "6p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/brush-vs-roosevelt-johnstown/2-9-2027/?c=9c78728c-afc2-411d-8fcd-019bd4bd753e",
   "interstate": false,
   "away": {
@@ -55335,7 +55335,7 @@
   "id": "d9df5d56-c076-4ed0-bb8e-d6c357c997f8",
   "date": "2027-02-09",
   "state": "pregame",
-  "details": "",
+  "details": "6p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/boulder-vs-mountain-range-westminster/2-9-2027/?c=d9df5d56-c076-4ed0-bb8e-d6c357c997f8",
   "interstate": false,
   "away": {

@@ -19393,14 +19393,14 @@
   "url": "https://www.maxpreps.com/co/basketball/game/cedaredge-vs-crowley-county-ordway/12-17-2026/?c=98087191-4917-40df-bced-7b1b92d9b003",
   "interstate": false,
   "away": {
-   "sid": "1c92b4b4-e4f6-4eb4-94f6-f81008af4f9e",
-   "name": "Cedaredge",
-   "score": 33
-  },
-  "home": {
    "sid": "e4554552-3a57-43cd-ba07-809c58d05e3f",
    "name": "Crowley County",
    "score": 70
+  },
+  "home": {
+   "sid": "1c92b4b4-e4f6-4eb4-94f6-f81008af4f9e",
+   "name": "Cedaredge",
+   "score": 33
   }
  },
  {
@@ -24285,7 +24285,7 @@
   "id": "0bf3d3ea-47b7-4c39-9915-83cf13265fa6",
   "date": "2027-01-05",
   "state": "pregame",
-  "details": "7:30p",
+  "details": "7p",
   "url": "https://www.maxpreps.com/co/basketball/game/northridge-greeley-vs-windsor/1-5-2027/?c=0bf3d3ea-47b7-4c39-9915-83cf13265fa6",
   "interstate": false,
   "away": {
@@ -26985,7 +26985,7 @@
   "id": "06378f94-3a51-479c-bd67-56b3708e0613",
   "date": "2027-01-08",
   "state": "pregame",
-  "details": "6:30p",
+  "details": "7p",
   "url": "https://www.maxpreps.com/co/basketball/game/antonito-vs-south-park-fairplay/1-8-2027/?c=06378f94-3a51-479c-bd67-56b3708e0613",
   "interstate": false,
   "away": {
@@ -27003,7 +27003,7 @@
   "id": "0b636276-9e07-4b9e-8a24-9525b9337193",
   "date": "2027-01-08",
   "state": "pregame",
-  "details": "2p",
+  "details": "1p",
   "url": "https://www.maxpreps.com/co/basketball/game/kim-branson-vs-manzanola/1-8-2027/?c=0b636276-9e07-4b9e-8a24-9525b9337193",
   "interstate": false,
   "away": {
@@ -29174,6 +29174,24 @@
   "home": {
    "sid": "aab08346-2648-403c-8a98-4e43fece39a5",
    "name": "Eads",
+   "score": null
+  }
+ },
+ {
+  "id": "3d4ec053-4030-4838-ae4c-ce679f938754",
+  "date": "2027-01-09",
+  "state": "pregame",
+  "details": "3:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/center-vs-sargent-monte-vista/1-9-2027/?c=3d4ec053-4030-4838-ae4c-ce679f938754",
+  "interstate": false,
+  "away": {
+   "sid": "f4169033-cb3b-4de3-89d6-ccb65f28cbcc",
+   "name": "Center",
+   "score": null
+  },
+  "home": {
+   "sid": "301d0984-c8bd-4040-834a-970a8978651f",
+   "name": "Sargent",
    "score": null
   }
  },
@@ -49320,6 +49338,24 @@
   }
  },
  {
+  "id": "fb85afba-7d04-470b-8c8f-0809325c3eff",
+  "date": "2027-01-29",
+  "state": "pregame",
+  "details": "7:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/center-vs-sanford/1-29-2027/?c=fb85afba-7d04-470b-8c8f-0809325c3eff",
+  "interstate": false,
+  "away": {
+   "sid": "f4169033-cb3b-4de3-89d6-ccb65f28cbcc",
+   "name": "Center",
+   "score": null
+  },
+  "home": {
+   "sid": "3bfdca67-f23c-44c3-96f6-5726e6aef8bd",
+   "name": "Sanford",
+   "score": null
+  }
+ },
+ {
   "id": "fc3b87d0-bc17-49c8-b65a-9f7c5cb43dcf",
   "date": "2027-01-29",
   "state": "pregame",
@@ -53931,7 +53967,7 @@
   "id": "b2c5563f-862c-41c4-8b7f-e41a70e86c5a",
   "date": "2027-02-04",
   "state": "pregame",
-  "details": "5p",
+  "details": "6:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/antonito-vs-sierra-grande-blanca/2-4-2027/?c=b2c5563f-862c-41c4-8b7f-e41a70e86c5a",
   "interstate": false,
   "away": {
@@ -55191,7 +55227,7 @@
   "id": "80808933-d474-4622-ac4d-d328008438e6",
   "date": "2027-02-05",
   "state": "pregame",
-  "details": "1p",
+  "details": "2:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/antonito-vs-manzanola/2-5-2027/?c=80808933-d474-4622-ac4d-d328008438e6",
   "interstate": false,
   "away": {
@@ -56394,24 +56430,6 @@
   }
  },
  {
-  "id": "3d4ec053-4030-4838-ae4c-ce679f938754",
-  "date": "2027-02-06",
-  "state": "pregame",
-  "details": "3:30p",
-  "url": "https://www.maxpreps.com/co/basketball/game/center-vs-sargent-monte-vista/2-6-2027/?c=3d4ec053-4030-4838-ae4c-ce679f938754",
-  "interstate": false,
-  "away": {
-   "sid": "f4169033-cb3b-4de3-89d6-ccb65f28cbcc",
-   "name": "Center",
-   "score": null
-  },
-  "home": {
-   "sid": "301d0984-c8bd-4040-834a-970a8978651f",
-   "name": "Sargent",
-   "score": null
-  }
- },
- {
   "id": "433d2dbc-c251-4b51-b43e-17dbe283020e",
   "date": "2027-02-06",
   "state": "pregame",
@@ -57189,17 +57207,17 @@
   "id": "f815f997-8c04-4f2a-9b87-99f3a31172a7",
   "date": "2027-02-06",
   "state": "pregame",
-  "details": "3p",
+  "details": "2:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/fowler-vs-mcclave/2-6-2027/?c=f815f997-8c04-4f2a-9b87-99f3a31172a7",
   "interstate": false,
   "away": {
-   "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
-   "name": "McClave",
+   "sid": "cb82cd23-cad0-4354-889a-300a7f07d0ec",
+   "name": "Fowler",
    "score": null
   },
   "home": {
-   "sid": "cb82cd23-cad0-4354-889a-300a7f07d0ec",
-   "name": "Fowler",
+   "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
+   "name": "McClave",
    "score": null
   }
  },
@@ -61797,7 +61815,7 @@
   "id": "68ff8654-cc5d-4fc9-b728-657130f819e3",
   "date": "2027-02-12",
   "state": "pregame",
-  "details": "7:30p",
+  "details": "7p",
   "url": "https://www.maxpreps.com/co/basketball/game/pagosa-springs-vs-sanford/2-12-2027/?c=68ff8654-cc5d-4fc9-b728-657130f819e3",
   "interstate": false,
   "away": {
@@ -63003,7 +63021,7 @@
   "id": "4b5a24a5-d349-4c95-aa9d-e98b9bc0c8b5",
   "date": "2027-02-13",
   "state": "pregame",
-  "details": "2p",
+  "details": "3:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/antonito-vs-sangre-de-cristo-mosca/2-13-2027/?c=4b5a24a5-d349-4c95-aa9d-e98b9bc0c8b5",
   "interstate": false,
   "away": {
@@ -68558,6 +68576,24 @@
   "home": {
    "sid": "fe288624-de4e-4378-96d2-7dec49472efa",
    "name": "Lyons",
+   "score": null
+  }
+ },
+ {
+  "id": "d4308da2-64d2-4382-9b6f-7fbb498eca28",
+  "date": "2027-02-20",
+  "state": "pregame",
+  "details": "2:30p",
+  "url": "https://www.maxpreps.com/co/basketball/game/centauri-la-jara-vs-sargent-monte-vista/2-20-2027/?c=d4308da2-64d2-4382-9b6f-7fbb498eca28",
+  "interstate": false,
+  "away": {
+   "sid": "301d0984-c8bd-4040-834a-970a8978651f",
+   "name": "Sargent",
+   "score": null
+  },
+  "home": {
+   "sid": "02a93e15-75ea-44a1-b17c-c8108d19497a",
+   "name": "Centauri",
    "score": null
   }
  },
