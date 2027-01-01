@@ -22273,13 +22273,13 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/centennial-corona-ca-vs-regis-jesuit-aurora-co/1-2-2027/?c=2db1aef5-747c-472b-a5cf-3b375426b953",
   "interstate": true,
   "away": {
-   "sid": "b700374b-e564-4aee-a01b-f5d363d642b9",
-   "name": "Centennial",
+   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
+   "name": "Regis Jesuit",
    "score": null
   },
   "home": {
-   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
-   "name": "Regis Jesuit",
+   "sid": "b700374b-e564-4aee-a01b-f5d363d642b9",
+   "name": "Centennial",
    "score": null
   }
  },
@@ -30546,6 +30546,24 @@
   }
  },
  {
+  "id": "67d7f3de-7a91-4439-b0ee-5d3aad1a94b4",
+  "date": "2027-01-13",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/douglas-county-castle-rock-vs-lakewood/1-13-2027/?c=67d7f3de-7a91-4439-b0ee-5d3aad1a94b4",
+  "interstate": false,
+  "away": {
+   "sid": "b6de05c7-7213-4ae0-85c8-a021192bd3c0",
+   "name": "Douglas County",
+   "score": null
+  },
+  "home": {
+   "sid": "2a6a942e-1eb4-438a-89f7-959f555cca5c",
+   "name": "Lakewood",
+   "score": null
+  }
+ },
+ {
   "id": "6e0653cc-2243-4f03-8ea2-e0b4b6ce4d37",
   "date": "2027-01-13",
   "state": "pregame",
@@ -31334,24 +31352,6 @@
   "home": {
    "sid": "22b20741-743a-4d97-8171-747f162ef9da",
    "name": "Dolores",
-   "score": null
-  }
- },
- {
-  "id": "67d7f3de-7a91-4439-b0ee-5d3aad1a94b4",
-  "date": "2027-01-14",
-  "state": "pregame",
-  "details": "6p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/douglas-county-castle-rock-vs-lakewood/1-14-2027/?c=67d7f3de-7a91-4439-b0ee-5d3aad1a94b4",
-  "interstate": false,
-  "away": {
-   "sid": "b6de05c7-7213-4ae0-85c8-a021192bd3c0",
-   "name": "Douglas County",
-   "score": null
-  },
-  "home": {
-   "sid": "2a6a942e-1eb4-438a-89f7-959f555cca5c",
-   "name": "Lakewood",
    "score": null
   }
  },

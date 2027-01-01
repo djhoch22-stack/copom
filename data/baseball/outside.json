@@ -21,20 +21,6 @@
 "st": "al",
 "season": "last"
 },
-"736c08de-8f87-4a10-a526-04899584b0f0": {
-"rating": 12.55,
-"name": "Lake Havasu",
-"record": "19-9-0",
-"st": "az",
-"season": "last"
-},
-"bf733f50-1346-49aa-989f-0ab2fa06694c": {
-"rating": 9.86,
-"name": "Centennial",
-"record": "13-13-2",
-"st": "az",
-"season": "last"
-},
 "08641db6-a56e-49e9-992d-8b41fd17fc5a": {
 "rating": 21.67,
 "name": "Saguaro",
@@ -42,10 +28,10 @@
 "st": "az",
 "season": "last"
 },
-"e6db1bc3-d49a-4c73-9bf8-67ad4dcbb916": {
-"rating": 15.72,
-"name": "Sunnyslope",
-"record": "13-14-0",
+"736c08de-8f87-4a10-a526-04899584b0f0": {
+"rating": 12.55,
+"name": "Lake Havasu",
+"record": "19-9-0",
 "st": "az",
 "season": "last"
 },
@@ -56,17 +42,24 @@
 "st": "az",
 "season": "last"
 },
-"b4e3bb27-2f5d-4b28-9640-65fee3e69d8f": {
-"rating": 17.07,
-"name": "Sunrise Mountain",
-"record": "20-10-0",
-"st": "az",
-"season": "last"
-},
 "adeb03a3-95a9-4c42-8dfb-d4acbed42a74": {
 "rating": 31.79,
 "name": "Queen Creek",
 "record": "28-5-0",
+"st": "az",
+"season": "last"
+},
+"bf733f50-1346-49aa-989f-0ab2fa06694c": {
+"rating": 9.86,
+"name": "Centennial",
+"record": "13-13-2",
+"st": "az",
+"season": "last"
+},
+"2ae4a059-2929-4914-96c8-e4bba82e2098": {
+"rating": 15.98,
+"name": "Cactus Shadows",
+"record": "20-7-0",
 "st": "az",
 "season": "last"
 },
@@ -84,10 +77,17 @@
 "st": "az",
 "season": "last"
 },
-"2ae4a059-2929-4914-96c8-e4bba82e2098": {
-"rating": 15.98,
-"name": "Cactus Shadows",
-"record": "20-7-0",
+"e6db1bc3-d49a-4c73-9bf8-67ad4dcbb916": {
+"rating": 15.72,
+"name": "Sunnyslope",
+"record": "13-14-0",
+"st": "az",
+"season": "last"
+},
+"b4e3bb27-2f5d-4b28-9640-65fee3e69d8f": {
+"rating": 17.07,
+"name": "Sunrise Mountain",
+"record": "20-10-0",
 "st": "az",
 "season": "last"
 },
@@ -154,17 +154,17 @@
 "st": "ne",
 "season": "last"
 },
-"2c7608b4-5f7c-4cc4-be16-3e8ccf554363": {
-"rating": 10.45,
-"name": "McAlester",
-"record": "26-20-0",
-"st": "ok",
-"season": "last"
-},
 "6f92c2a5-54ed-420c-8985-e50bcc730a0c": {
 "rating": 15.51,
 "name": "Silo",
 "record": "27-7-0",
+"st": "ok",
+"season": "last"
+},
+"2c7608b4-5f7c-4cc4-be16-3e8ccf554363": {
+"rating": 10.45,
+"name": "McAlester",
+"record": "26-20-0",
 "st": "ok",
 "season": "last"
 },

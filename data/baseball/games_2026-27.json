@@ -1,5 +1,23 @@
 [
  {
+  "id": "02ade803-e498-4e58-b3fb-808152971539",
+  "date": "2027-03-06",
+  "state": "pregame",
+  "details": "11a",
+  "url": "https://www.maxpreps.com/co/baseball/game/northglenn-vs-overland-aurora/3-6-2027/?c=02ade803-e498-4e58-b3fb-808152971539",
+  "interstate": false,
+  "away": {
+   "sid": "eaaa5e10-049b-498f-bcbf-4d69d988928d",
+   "name": "Overland",
+   "score": null
+  },
+  "home": {
+   "sid": "b9758cb8-26af-464c-a57a-42b874a4ec4f",
+   "name": "Northglenn",
+   "score": null
+  }
+ },
+ {
   "id": "1ac448c9-438d-48f6-a658-40fcff36f542",
   "date": "2027-03-06",
   "state": "pregame",
@@ -450,6 +468,24 @@
   }
  },
  {
+  "id": "e78a2620-10e1-4a1a-9a77-d628e2b4c891",
+  "date": "2027-03-08",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/legacy-broomfield-vs-pine-creek-colorado-springs/3-8-2027/?c=e78a2620-10e1-4a1a-9a77-d628e2b4c891",
+  "interstate": false,
+  "away": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
+   "score": null
+  },
+  "home": {
+   "sid": "49540692-4da9-4a2e-8d54-d80628ac50c5",
+   "name": "Legacy",
+   "score": null
+  }
+ },
+ {
   "id": "130f67ec-8437-4662-a306-07d243af2b95",
   "date": "2027-03-09",
   "state": "pregame",
@@ -518,6 +554,24 @@
   "home": {
    "sid": "a786fcd0-34de-424c-89d8-52c3f4b3356d",
    "name": "Grand Valley",
+   "score": null
+  }
+ },
+ {
+  "id": "3acb7388-fc07-4c60-8d20-2e3ba592068f",
+  "date": "2027-03-09",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/fort-lupton-vs-thornton/3-9-2027/?c=3acb7388-fc07-4c60-8d20-2e3ba592068f",
+  "interstate": false,
+  "away": {
+   "sid": "de0c0cd6-d503-4120-8840-a79993c4ac89",
+   "name": "Thornton",
+   "score": null
+  },
+  "home": {
+   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
+   "name": "Fort Lupton",
    "score": null
   }
  },
@@ -1940,6 +1994,24 @@
   "home": {
    "sid": "da845d5b-320e-4978-8b3c-328564747420",
    "name": "Lewis-Palmer",
+   "score": null
+  }
+ },
+ {
+  "id": "25d86d12-4017-4638-bd87-1f13272f6ca6",
+  "date": "2027-03-13",
+  "state": "pregame",
+  "details": "10a",
+  "url": "https://www.maxpreps.com/co/baseball/game/mullen-denver-vs-pine-creek-colorado-springs/3-13-2027/?c=25d86d12-4017-4638-bd87-1f13272f6ca6",
+  "interstate": false,
+  "away": {
+   "sid": "25bae5ad-9d5c-4263-b771-3159c5eb79c3",
+   "name": "Mullen",
+   "score": null
+  },
+  "home": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
    "score": null
   }
  },
@@ -4266,6 +4338,24 @@
   }
  },
  {
+  "id": "e6c68104-2c4c-4689-9aaa-d1e6c89a9743",
+  "date": "2027-03-19",
+  "state": "pregame",
+  "details": "5:30p",
+  "url": "https://www.maxpreps.com/co/baseball/game/akron-vs-flatirons-academy-bulldogs-westminster/3-19-2027/?c=e6c68104-2c4c-4689-9aaa-d1e6c89a9743",
+  "interstate": false,
+  "away": {
+   "sid": "0cd0a830-fa27-4319-a234-f044e298526e",
+   "name": "Akron",
+   "score": null
+  },
+  "home": {
+   "sid": "50bf4dd3-23fd-4224-a5d2-0f210e872884",
+   "name": "Flatirons Academy",
+   "score": null
+  }
+ },
+ {
   "id": "f7f88d71-758e-48ff-b103-ac088684a859",
   "date": "2027-03-19",
   "state": "pregame",
@@ -4442,6 +4532,24 @@
   "home": {
    "sid": "121b539c-2bfb-4f56-8037-a9676862edf6",
    "name": "Northridge",
+   "score": null
+  }
+ },
+ {
+  "id": "56d8236c-399a-493f-9ca3-b30dd86b5be9",
+  "date": "2027-03-20",
+  "state": "pregame",
+  "details": "11a",
+  "url": "https://www.maxpreps.com/co/baseball/game/cedaredge-vs-flatirons-academy-bulldogs-westminster/3-20-2027/?c=56d8236c-399a-493f-9ca3-b30dd86b5be9",
+  "interstate": false,
+  "away": {
+   "sid": "1c92b4b4-e4f6-4eb4-94f6-f81008af4f9e",
+   "name": "Cedaredge",
+   "score": null
+  },
+  "home": {
+   "sid": "50bf4dd3-23fd-4224-a5d2-0f210e872884",
+   "name": "Flatirons Academy",
    "score": null
   }
  },
@@ -4712,6 +4820,24 @@
   "home": {
    "sid": "8e944855-07c8-41bf-96b0-e836232e3f21",
    "name": "Regis Groff",
+   "score": null
+  }
+ },
+ {
+  "id": "eeb64bcf-5223-4eec-9a04-7cb2ec6a4b73",
+  "date": "2027-03-20",
+  "state": "pregame",
+  "details": "1:30p",
+  "url": "https://www.maxpreps.com/co/baseball/game/akron-vs-simla/3-20-2027/?c=eeb64bcf-5223-4eec-9a04-7cb2ec6a4b73",
+  "interstate": false,
+  "away": {
+   "sid": "0cd0a830-fa27-4319-a234-f044e298526e",
+   "name": "Akron",
+   "score": null
+  },
+  "home": {
+   "sid": "fc61d1ec-fc03-4746-bf15-5ee97266f252",
+   "name": "Simla",
    "score": null
   }
  },
@@ -5234,6 +5360,24 @@
   "home": {
    "sid": "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d",
    "name": "Alameda",
+   "score": null
+  }
+ },
+ {
+  "id": "bc8e0d9e-0c2e-4558-866a-2f9af86c99a4",
+  "date": "2027-03-23",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/estes-park-vs-fort-lupton/3-23-2027/?c=bc8e0d9e-0c2e-4558-866a-2f9af86c99a4",
+  "interstate": false,
+  "away": {
+   "sid": "1181bc80-fd66-40e1-813e-5ee0ea8e9e07",
+   "name": "Estes Park",
+   "score": null
+  },
+  "home": {
+   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
+   "name": "Fort Lupton",
    "score": null
   }
  },
@@ -7160,6 +7304,24 @@
   "home": {
    "sid": "64e2299c-9afb-442d-a9b6-89c968861d16",
    "name": "Horizon",
+   "score": null
+  }
+ },
+ {
+  "id": "95f5bb31-d0d6-4457-8459-9b5630ea195d",
+  "date": "2027-03-30",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/fort-lupton-vs-fort-morgan/3-30-2027/?c=95f5bb31-d0d6-4457-8459-9b5630ea195d",
+  "interstate": false,
+  "away": {
+   "sid": "9edce627-8361-4768-9a95-62a04a6aa819",
+   "name": "Fort Morgan",
+   "score": null
+  },
+  "home": {
+   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
+   "name": "Fort Lupton",
    "score": null
   }
  },
@@ -9702,6 +9864,24 @@
   }
  },
  {
+  "id": "51982814-1779-4e5b-b04c-8be3c6937956",
+  "date": "2027-04-06",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/pine-creek-colorado-springs-vs-pueblo-west/4-6-2027/?c=51982814-1779-4e5b-b04c-8be3c6937956",
+  "interstate": false,
+  "away": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
+   "score": null
+  },
+  "home": {
+   "sid": "4123e113-ddda-4002-ac1f-9d57222ea09e",
+   "name": "Pueblo West",
+   "score": null
+  }
+ },
+ {
   "id": "572e5686-ea41-4484-9a99-03c6f379586a",
   "date": "2027-04-06",
   "state": "pregame",
@@ -10404,6 +10584,24 @@
   }
  },
  {
+  "id": "d84cb205-6fce-4cb3-adc6-eb3a03dfa58f",
+  "date": "2027-04-07",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/baseball/game/alameda-lakewood-vs-fort-lupton/4-7-2027/?c=d84cb205-6fce-4cb3-adc6-eb3a03dfa58f",
+  "interstate": false,
+  "away": {
+   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
+   "name": "Fort Lupton",
+   "score": null
+  },
+  "home": {
+   "sid": "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d",
+   "name": "Alameda",
+   "score": null
+  }
+ },
+ {
   "id": "09103f67-3a69-45bf-99ff-99cfc757bdf8",
   "date": "2027-04-08",
   "state": "pregame",
@@ -10850,6 +11048,24 @@
   "home": {
    "sid": "39d045c4-e9d3-4481-9dcb-de5bf3e30eb1",
    "name": "Colorado Academy",
+   "score": null
+  }
+ },
+ {
+  "id": "a5c0b13b-bccc-438d-9a0c-c93bb2c6a235",
+  "date": "2027-04-08",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/pine-creek-colorado-springs-vs-pueblo-west/4-8-2027/?c=a5c0b13b-bccc-438d-9a0c-c93bb2c6a235",
+  "interstate": false,
+  "away": {
+   "sid": "4123e113-ddda-4002-ac1f-9d57222ea09e",
+   "name": "Pueblo West",
+   "score": null
+  },
+  "home": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
    "score": null
   }
  },
@@ -11667,7 +11883,7 @@
   "id": "305d0f98-0b78-4828-bde1-cab6ebf4a5a1",
   "date": "2027-04-10",
   "state": "pregame",
-  "details": "11a",
+  "details": "4:15p",
   "url": "https://www.maxpreps.com/co/baseball/game/grandview-aurora-vs-mullen-denver/4-10-2027/?c=305d0f98-0b78-4828-bde1-cab6ebf4a5a1",
   "interstate": false,
   "away": {
@@ -11732,6 +11948,24 @@
   "home": {
    "sid": "9f3f1334-5695-4e1c-af1e-03126b42803f",
    "name": "Cherokee Trail",
+   "score": null
+  }
+ },
+ {
+  "id": "47dcb08f-eba1-4770-98fb-45470c008de0",
+  "date": "2027-04-10",
+  "state": "pregame",
+  "details": "10a",
+  "url": "https://www.maxpreps.com/co/baseball/game/flatirons-academy-bulldogs-westminster-vs-simla/4-10-2027/?c=47dcb08f-eba1-4770-98fb-45470c008de0",
+  "interstate": false,
+  "away": {
+   "sid": "fc61d1ec-fc03-4746-bf15-5ee97266f252",
+   "name": "Simla",
+   "score": null
+  },
+  "home": {
+   "sid": "50bf4dd3-23fd-4224-a5d2-0f210e872884",
+   "name": "Flatirons Academy",
    "score": null
   }
  },
@@ -11948,6 +12182,24 @@
   "home": {
    "sid": "609a6fa4-9a46-44fc-81e4-cec788948b22",
    "name": "Pueblo East",
+   "score": null
+  }
+ },
+ {
+  "id": "849a31d4-815d-4e7d-a778-9e688b9d15de",
+  "date": "2027-04-10",
+  "state": "pregame",
+  "details": "12:30p",
+  "url": "https://www.maxpreps.com/co/baseball/game/flatirons-academy-bulldogs-westminster-vs-simla/4-10-2027/?c=849a31d4-815d-4e7d-a778-9e688b9d15de",
+  "interstate": false,
+  "away": {
+   "sid": "fc61d1ec-fc03-4746-bf15-5ee97266f252",
+   "name": "Simla",
+   "score": null
+  },
+  "home": {
+   "sid": "50bf4dd3-23fd-4224-a5d2-0f210e872884",
+   "name": "Flatirons Academy",
    "score": null
   }
  },
@@ -12384,6 +12636,24 @@
   }
  },
  {
+  "id": "41d47912-225b-41b0-be26-4de1b14d1103",
+  "date": "2027-04-12",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/baseball/game/arrupe-jesuit-denver-vs-bennett/4-12-2027/?c=41d47912-225b-41b0-be26-4de1b14d1103",
+  "interstate": false,
+  "away": {
+   "sid": "0fbcf7fe-0f63-4a16-adf4-7a31ca35d1da",
+   "name": "Bennett",
+   "score": null
+  },
+  "home": {
+   "sid": "9f2ff6e4-d88c-47d3-8a85-c34261c6c967",
+   "name": "Arrupe Jesuit",
+   "score": null
+  }
+ },
+ {
   "id": "75f52052-389e-4a45-a022-aaee7912500c",
   "date": "2027-04-12",
   "state": "pregame",
@@ -12657,7 +12927,7 @@
   "id": "445ddba9-c1c6-4a99-928f-f728fa0ab398",
   "date": "2027-04-13",
   "state": "pregame",
-  "details": "4:15p",
+  "details": "7p",
   "url": "https://www.maxpreps.com/co/baseball/game/grandview-aurora-vs-mullen-denver/4-13-2027/?c=445ddba9-c1c6-4a99-928f-f728fa0ab398",
   "interstate": false,
   "away": {
@@ -13694,6 +13964,24 @@
   "home": {
    "sid": "f593737a-134a-4c94-8360-78b59e9915e4",
    "name": "Mountain Vista",
+   "score": null
+  }
+ },
+ {
+  "id": "a01c1301-fee0-4494-ac50-35d9caaac47f",
+  "date": "2027-04-14",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/bennett-vs-fort-lupton/4-14-2027/?c=a01c1301-fee0-4494-ac50-35d9caaac47f",
+  "interstate": false,
+  "away": {
+   "sid": "0fbcf7fe-0f63-4a16-adf4-7a31ca35d1da",
+   "name": "Bennett",
+   "score": null
+  },
+  "home": {
+   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
+   "name": "Fort Lupton",
    "score": null
   }
  },
@@ -16668,6 +16956,24 @@
   }
  },
  {
+  "id": "99c3b190-998d-45dd-acba-10b390b7d606",
+  "date": "2027-04-20",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/pine-creek-colorado-springs-vs-vista-ridge-colorado-springs/4-20-2027/?c=99c3b190-998d-45dd-acba-10b390b7d606",
+  "interstate": false,
+  "away": {
+   "sid": "505c4d42-803d-482e-a4ad-f1cb519d3dac",
+   "name": "Vista Ridge",
+   "score": null
+  },
+  "home": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
+   "score": null
+  }
+ },
+ {
   "id": "9d0d55de-d94b-455f-9004-8958fb948bd6",
   "date": "2027-04-20",
   "state": "pregame",
@@ -17244,6 +17550,24 @@
   }
  },
  {
+  "id": "882ceaf0-82c6-402a-b15f-217a696f14cc",
+  "date": "2027-04-21",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/baseball/game/alameda-lakewood-vs-bennett/4-21-2027/?c=882ceaf0-82c6-402a-b15f-217a696f14cc",
+  "interstate": false,
+  "away": {
+   "sid": "0fbcf7fe-0f63-4a16-adf4-7a31ca35d1da",
+   "name": "Bennett",
+   "score": null
+  },
+  "home": {
+   "sid": "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d",
+   "name": "Alameda",
+   "score": null
+  }
+ },
+ {
   "id": "8bfb237a-ec50-46e4-8182-432a1c069653",
   "date": "2027-04-21",
   "state": "pregame",
@@ -17294,6 +17618,24 @@
   "home": {
    "sid": "c13e9385-38a9-4d2d-b1df-c5421e0e6f5d",
    "name": "Alameda",
+   "score": null
+  }
+ },
+ {
+  "id": "c768ee64-b42c-4d8e-9ebb-8d3c410ee7db",
+  "date": "2027-04-21",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/arvada-vs-fort-lupton/4-21-2027/?c=c768ee64-b42c-4d8e-9ebb-8d3c410ee7db",
+  "interstate": false,
+  "away": {
+   "sid": "9226a496-2bd0-40ec-bf36-ce78a7d8401d",
+   "name": "Arvada",
+   "score": null
+  },
+  "home": {
+   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
+   "name": "Fort Lupton",
    "score": null
   }
  },
@@ -18018,6 +18360,24 @@
   }
  },
  {
+  "id": "bcd0c48b-a9d1-47a0-acc2-e0b4454c7473",
+  "date": "2027-04-22",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/pine-creek-colorado-springs-vs-vista-ridge-colorado-springs/4-22-2027/?c=bcd0c48b-a9d1-47a0-acc2-e0b4454c7473",
+  "interstate": false,
+  "away": {
+   "sid": "505c4d42-803d-482e-a4ad-f1cb519d3dac",
+   "name": "Vista Ridge",
+   "score": null
+  },
+  "home": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
+   "score": null
+  }
+ },
+ {
   "id": "c1c35639-0dbd-4368-ba3c-b3be5310027e",
   "date": "2027-04-22",
   "state": "pregame",
@@ -18266,6 +18626,24 @@
   "home": {
    "sid": "7dc6b963-65d2-44a8-aab7-ae6030bbd594",
    "name": "McClave",
+   "score": null
+  }
+ },
+ {
+  "id": "3f288a06-98d3-44de-8631-d03e523a0928",
+  "date": "2027-04-23",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/fort-lupton-vs-thompson-valley-loveland/4-23-2027/?c=3f288a06-98d3-44de-8631-d03e523a0928",
+  "interstate": false,
+  "away": {
+   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
+   "name": "Fort Lupton",
+   "score": null
+  },
+  "home": {
+   "sid": "ecc8f3e5-0ffa-4bbb-be06-b20da6c5fa45",
+   "name": "Thompson Valley",
    "score": null
   }
  },
@@ -19800,6 +20178,24 @@
   }
  },
  {
+  "id": "6825b700-264b-4c22-b19e-c3f9f514a241",
+  "date": "2027-04-27",
+  "state": "pregame",
+  "details": "6:30p",
+  "url": "https://www.maxpreps.com/co/baseball/game/byers-vs-strasburg/4-27-2027/?c=6825b700-264b-4c22-b19e-c3f9f514a241",
+  "interstate": false,
+  "away": {
+   "sid": "fd710ff8-2aa5-458a-bddd-26d93a12fcd6",
+   "name": "Byers",
+   "score": null
+  },
+  "home": {
+   "sid": "1ee87b1e-5f95-4c75-93b2-bf2d4da1123b",
+   "name": "Strasburg",
+   "score": null
+  }
+ },
+ {
   "id": "74455dfa-ee82-4889-b6bd-728b92431c8e",
   "date": "2027-04-27",
   "state": "pregame",
@@ -20048,6 +20444,24 @@
   "home": {
    "sid": "f0a7d8d9-ed57-4fb9-8225-d75a7c25768f",
    "name": "Smoky Hill",
+   "score": null
+  }
+ },
+ {
+  "id": "a239b300-be9e-4576-ad41-f3fedc15a00b",
+  "date": "2027-04-27",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/liberty-colorado-springs-vs-pine-creek-colorado-springs/4-27-2027/?c=a239b300-be9e-4576-ad41-f3fedc15a00b",
+  "interstate": false,
+  "away": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
+   "score": null
+  },
+  "home": {
+   "sid": "6566b8e2-b6b3-40fe-a846-dfc683df16c5",
+   "name": "Liberty",
    "score": null
   }
  },
@@ -20628,6 +21042,24 @@
   }
  },
  {
+  "id": "c3da15ce-49f4-4843-b7aa-fd86ee36fedd",
+  "date": "2027-04-28",
+  "state": "pregame",
+  "details": "6p",
+  "url": "https://www.maxpreps.com/co/baseball/game/arrupe-jesuit-denver-vs-fort-lupton/4-28-2027/?c=c3da15ce-49f4-4843-b7aa-fd86ee36fedd",
+  "interstate": false,
+  "away": {
+   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
+   "name": "Fort Lupton",
+   "score": null
+  },
+  "home": {
+   "sid": "9f2ff6e4-d88c-47d3-8a85-c34261c6c967",
+   "name": "Arrupe Jesuit",
+   "score": null
+  }
+ },
+ {
   "id": "e335a03f-4051-4aff-8448-3890ccb47307",
   "date": "2027-04-28",
   "state": "pregame",
@@ -20786,6 +21218,24 @@
   "home": {
    "sid": "f65a891f-44c2-4e99-9cbe-38ba58674134",
    "name": "Limon",
+   "score": null
+  }
+ },
+ {
+  "id": "1f83f741-c717-471d-8ad9-cdd8d5099c88",
+  "date": "2027-04-29",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/liberty-colorado-springs-vs-pine-creek-colorado-springs/4-29-2027/?c=1f83f741-c717-471d-8ad9-cdd8d5099c88",
+  "interstate": false,
+  "away": {
+   "sid": "6566b8e2-b6b3-40fe-a846-dfc683df16c5",
+   "name": "Liberty",
+   "score": null
+  },
+  "home": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
    "score": null
   }
  },
@@ -21330,6 +21780,24 @@
   }
  },
  {
+  "id": "ea0f0277-ce2a-4769-998e-0766f47968ca",
+  "date": "2027-04-29",
+  "state": "pregame",
+  "details": "4:15p",
+  "url": "https://www.maxpreps.com/co/baseball/game/mullen-denver-vs-smoky-hill-aurora/4-29-2027/?c=ea0f0277-ce2a-4769-998e-0766f47968ca",
+  "interstate": false,
+  "away": {
+   "sid": "f0a7d8d9-ed57-4fb9-8225-d75a7c25768f",
+   "name": "Smoky Hill",
+   "score": null
+  },
+  "home": {
+   "sid": "25bae5ad-9d5c-4263-b771-3159c5eb79c3",
+   "name": "Mullen",
+   "score": null
+  }
+ },
+ {
   "id": "eff78cc8-97cb-460d-9a60-c3e670941e06",
   "date": "2027-04-29",
   "state": "pregame",
@@ -21729,7 +22197,7 @@
   "id": "e9bc6e0e-0359-418c-8b42-27f3ed51dd9f",
   "date": "2027-04-30",
   "state": "pregame",
-  "details": "5p",
+  "details": "5:30p",
   "url": "https://www.maxpreps.com/co/baseball/game/byers-vs-wray/4-30-2027/?c=e9bc6e0e-0359-418c-8b42-27f3ed51dd9f",
   "interstate": false,
   "away": {
@@ -22554,24 +23022,6 @@
   }
  },
  {
-  "id": "ea0f0277-ce2a-4769-998e-0766f47968ca",
-  "date": "2027-05-01",
-  "state": "pregame",
-  "details": "11a",
-  "url": "https://www.maxpreps.com/co/baseball/game/mullen-denver-vs-smoky-hill-aurora/5-1-2027/?c=ea0f0277-ce2a-4769-998e-0766f47968ca",
-  "interstate": false,
-  "away": {
-   "sid": "f0a7d8d9-ed57-4fb9-8225-d75a7c25768f",
-   "name": "Smoky Hill",
-   "score": null
-  },
-  "home": {
-   "sid": "25bae5ad-9d5c-4263-b771-3159c5eb79c3",
-   "name": "Mullen",
-   "score": null
-  }
- },
- {
   "id": "ec7fe4ba-2e41-46d7-9059-c789c2afe671",
   "date": "2027-05-01",
   "state": "pregame",
@@ -22910,6 +23360,24 @@
   "home": {
    "sid": "26836240-7aaa-4b29-9547-7aa9f546e388",
    "name": "Monarch",
+   "score": null
+  }
+ },
+ {
+  "id": "22c5487e-5cb5-4d8d-a043-69b39a45ed5e",
+  "date": "2027-05-04",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/fountain-fort-carson-vs-pine-creek-colorado-springs/5-4-2027/?c=22c5487e-5cb5-4d8d-a043-69b39a45ed5e",
+  "interstate": false,
+  "away": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
+   "score": null
+  },
+  "home": {
+   "sid": "0490a0f1-bdf3-4fc5-b76d-c3efe98096e1",
+   "name": "Fountain-Fort Carson",
    "score": null
   }
  },
@@ -24750,6 +25218,24 @@
   }
  },
  {
+  "id": "e23ed0fc-1f67-488b-afe8-f31db7ab124d",
+  "date": "2027-05-06",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/fountain-fort-carson-vs-pine-creek-colorado-springs/5-6-2027/?c=e23ed0fc-1f67-488b-afe8-f31db7ab124d",
+  "interstate": false,
+  "away": {
+   "sid": "0490a0f1-bdf3-4fc5-b76d-c3efe98096e1",
+   "name": "Fountain-Fort Carson",
+   "score": null
+  },
+  "home": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
+   "score": null
+  }
+ },
+ {
   "id": "e49d2df1-8743-43d1-af86-fcbe480e4db4",
   "date": "2027-05-06",
   "state": "pregame",
@@ -26532,6 +27018,24 @@
   }
  },
  {
+  "id": "a274563c-4247-49ba-8d68-977153fc157f",
+  "date": "2027-05-11",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/pine-creek-colorado-springs-vs-rampart-colorado-springs/5-11-2027/?c=a274563c-4247-49ba-8d68-977153fc157f",
+  "interstate": false,
+  "away": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
+   "score": null
+  },
+  "home": {
+   "sid": "afa48f27-67fe-4db3-a779-05ee8c6f667e",
+   "name": "Rampart",
+   "score": null
+  }
+ },
+ {
   "id": "a93873c3-c5bd-4b51-b758-cfa80711e3ec",
   "date": "2027-05-11",
   "state": "pregame",
@@ -27270,6 +27774,24 @@
   }
  },
  {
+  "id": "85ee6312-2b2c-4792-9fb4-e563b8f6071c",
+  "date": "2027-05-13",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/elizabeth-vs-fort-lupton/5-13-2027/?c=85ee6312-2b2c-4792-9fb4-e563b8f6071c",
+  "interstate": false,
+  "away": {
+   "sid": "214c93ce-c79b-495e-be95-f3e97c550794",
+   "name": "Elizabeth",
+   "score": null
+  },
+  "home": {
+   "sid": "73a1f4d3-cb47-4c9e-b0d0-b8b06d0730e5",
+   "name": "Fort Lupton",
+   "score": null
+  }
+ },
+ {
   "id": "98136d8e-121f-471b-895f-ad895f4e94e7",
   "date": "2027-05-13",
   "state": "pregame",
@@ -27482,6 +28004,24 @@
   "home": {
    "sid": "e9a1a770-a960-4dc8-a602-30a6844b9e19",
    "name": "Arvada West",
+   "score": null
+  }
+ },
+ {
+  "id": "ef2ac45d-c07a-4be1-a5e1-58fa1e303b2f",
+  "date": "2027-05-13",
+  "state": "pregame",
+  "details": "4p",
+  "url": "https://www.maxpreps.com/co/baseball/game/pine-creek-colorado-springs-vs-rampart-colorado-springs/5-13-2027/?c=ef2ac45d-c07a-4be1-a5e1-58fa1e303b2f",
+  "interstate": false,
+  "away": {
+   "sid": "afa48f27-67fe-4db3-a779-05ee8c6f667e",
+   "name": "Rampart",
+   "score": null
+  },
+  "home": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
    "score": null
   }
  },
@@ -28022,6 +28562,24 @@
   "home": {
    "sid": "26836240-7aaa-4b29-9547-7aa9f546e388",
    "name": "Monarch",
+   "score": null
+  }
+ },
+ {
+  "id": "b2db360f-1ac8-4038-ba36-ba27e6c3564d",
+  "date": "2027-05-15",
+  "state": "pregame",
+  "details": "11a",
+  "url": "https://www.maxpreps.com/co/baseball/game/pine-creek-colorado-springs-vs-regis-jesuit-aurora/5-15-2027/?c=b2db360f-1ac8-4038-ba36-ba27e6c3564d",
+  "interstate": false,
+  "away": {
+   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
+   "name": "Regis Jesuit",
+   "score": null
+  },
+  "home": {
+   "sid": "b3fb649f-94af-446b-8c4b-07d010bce7f9",
+   "name": "Pine Creek",
    "score": null
   }
  },

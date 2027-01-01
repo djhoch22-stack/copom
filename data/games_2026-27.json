@@ -3272,7 +3272,7 @@
   "home": {
    "sid": "b81d07ca-6ba0-4645-a88c-c389e6b39dc7",
    "name": "Vail Christian",
-   "score": 58
+   "score": 59
   }
  },
  {
@@ -22338,6 +22338,24 @@
   }
  },
  {
+  "id": "35401628-1718-455f-b3e5-19689ae97797",
+  "date": "2026-12-19",
+  "state": "score-not-reported",
+  "details": "Missing score",
+  "url": "https://www.maxpreps.com/co/basketball/game/lake-county-leadville-vs-vail-mountain/12-19-2026/?c=35401628-1718-455f-b3e5-19689ae97797",
+  "interstate": false,
+  "away": {
+   "sid": "ca2b0694-aa0c-4f61-8f71-2573b3632495",
+   "name": "Vail Mountain",
+   "score": null
+  },
+  "home": {
+   "sid": "bdba454a-b153-4374-91d5-34301739927c",
+   "name": "Lake County",
+   "score": null
+  }
+ },
+ {
   "id": "3582aa58-a191-4e8f-aa31-99d13ae36fbe",
   "date": "2026-12-19",
   "state": "boxscore",
@@ -24069,7 +24087,7 @@
   "id": "20a5eb6e-408e-4deb-a26a-1df8c4378ec2",
   "date": "2027-01-02",
   "state": "pregame",
-  "details": "2p",
+  "details": "12:30p",
   "url": "https://www.maxpreps.com/co/basketball/game/chaparral-parker-vs-horizon-thornton/1-2-2027/?c=20a5eb6e-408e-4deb-a26a-1df8c4378ec2",
   "interstate": false,
   "away": {
@@ -24429,7 +24447,7 @@
   "id": "25035e59-bc9a-41bf-b877-16652ba75943",
   "date": "2027-01-05",
   "state": "pregame",
-  "details": "6p",
+  "details": "5p",
   "url": "https://www.maxpreps.com/co/basketball/game/cripple-creek-victor-vs-fountain-valley-colorado-springs/1-5-2027/?c=25035e59-bc9a-41bf-b877-16652ba75943",
   "interstate": false,
   "away": {
@@ -25304,6 +25322,24 @@
   "home": {
    "sid": "a9fc7c55-1200-4b8d-a37f-d3f79533e7b6",
    "name": "Calhan",
+   "score": null
+  }
+ },
+ {
+  "id": "fb00a64c-8b41-41f3-93cd-abfa83b90ace",
+  "date": "2027-01-05",
+  "state": "pregame",
+  "details": "7p",
+  "url": "https://www.maxpreps.com/co/basketball/game/clear-creek-evergreen-vs-south-park-fairplay/1-5-2027/?c=fb00a64c-8b41-41f3-93cd-abfa83b90ace",
+  "interstate": false,
+  "away": {
+   "sid": "c748b2c8-0d27-465b-b179-7345bb8f4477",
+   "name": "Clear Creek",
+   "score": null
+  },
+  "home": {
+   "sid": "01caee00-bc2d-49b4-9dba-0d0346049493",
+   "name": "South Park",
    "score": null
   }
  },
