@@ -28173,8 +28173,8 @@
   "id": "f3a68e76-6aef-40ef-bd5b-f66f7655aea9",
   "date": "2027-01-09",
   "state": "pregame",
-  "details": "3p",
-  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/berthoud-co-vs-east-cheyenne-wy/1-9-2027/?c=f3a68e76-6aef-40ef-bd5b-f66f7655aea9",
+  "details": "1:30p",
+  "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/berthoud-co-vs-pine-bluffs-wy/1-9-2027/?c=f3a68e76-6aef-40ef-bd5b-f66f7655aea9",
   "interstate": true,
   "away": {
    "sid": "120cb071-7331-47df-bd7f-5b01705dff32",
@@ -28182,8 +28182,8 @@
    "score": null
   },
   "home": {
-   "sid": "555f0542-ddab-4bc1-a44d-3fc0020f01b4",
-   "name": "East",
+   "sid": "73729b0e-a519-4784-90f2-37e2d37ae265",
+   "name": "Pine Bluffs",
    "score": null
   }
  },
@@ -47538,6 +47538,24 @@
   }
  },
  {
+  "id": "046f3b48-781e-4765-9ea1-ac6636f39eae",
+  "date": "2027-02-02",
+  "state": "pregame",
+  "details": "7p",
+  "url": "https://www.maxpreps.com/co/basketball/girls/game/chaparral-parker-vs-mountain-vista-highlands-ranch/2-2-2027/?c=046f3b48-781e-4765-9ea1-ac6636f39eae",
+  "interstate": false,
+  "away": {
+   "sid": "5e89b8d7-695a-48de-9914-1f5de4af3f2f",
+   "name": "Chaparral",
+   "score": null
+  },
+  "home": {
+   "sid": "f593737a-134a-4c94-8360-78b59e9915e4",
+   "name": "Mountain Vista",
+   "score": null
+  }
+ },
+ {
   "id": "093cb4a5-dd4c-46cd-add9-edc89f418052",
   "date": "2027-02-02",
   "state": "pregame",
@@ -49190,24 +49208,6 @@
   "home": {
    "sid": "d9e79a8a-dd81-4702-9546-9fa11f9122ce",
    "name": "ACANC",
-   "score": null
-  }
- },
- {
-  "id": "046f3b48-781e-4765-9ea1-ac6636f39eae",
-  "date": "2027-02-03",
-  "state": "pregame",
-  "details": "7:30p",
-  "url": "https://www.maxpreps.com/co/basketball/girls/game/chaparral-parker-vs-mountain-vista-highlands-ranch/2-3-2027/?c=046f3b48-781e-4765-9ea1-ac6636f39eae",
-  "interstate": false,
-  "away": {
-   "sid": "5e89b8d7-695a-48de-9914-1f5de4af3f2f",
-   "name": "Chaparral",
-   "score": null
-  },
-  "home": {
-   "sid": "f593737a-134a-4c94-8360-78b59e9915e4",
-   "name": "Mountain Vista",
    "score": null
   }
  },
