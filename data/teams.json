@@ -319,6 +319,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/b/7/f/b7f5ed8b-6694-4da9-a67c-e284792d865b.gif",
   "link": "https://www.maxpreps.com/co/kit-carson/kit-carson-wildcats/basketball/"
  },
+ "70639266-8986-4730-9981-f4d9fcf54fa0": {
+  "id": "70639266-8986-4730-9981-f4d9fcf54fa0",
+  "name": "La Veta",
+  "cls": "1A",
+  "league": "1A Fishers Peak",
+  "mascot": "https://image.maxpreps.io/school-mascot/7/0/6/70639266-8986-4730-9981-f4d9fcf54fa0.gif",
+  "link": "https://www.maxpreps.com/co/la-veta/la-veta-redhawks/basketball/"
+ },
  "45ad47ae-aae5-4420-86a2-9e0d827c9315": {
   "id": "45ad47ae-aae5-4420-86a2-9e0d827c9315",
   "name": "Bethune",
@@ -366,14 +374,6 @@
   "league": "1A Black Forest",
   "mascot": "https://image.maxpreps.io/school-mascot/0/8/2/082a8433-9bb4-44f0-aebc-2405d777946b.gif",
   "link": "https://www.maxpreps.com/co/kiowa/kiowa-indians/basketball/"
- },
- "70639266-8986-4730-9981-f4d9fcf54fa0": {
-  "id": "70639266-8986-4730-9981-f4d9fcf54fa0",
-  "name": "La Veta",
-  "cls": "1A",
-  "league": "1A Fishers Peak",
-  "mascot": "https://image.maxpreps.io/school-mascot/7/0/6/70639266-8986-4730-9981-f4d9fcf54fa0.gif",
-  "link": "https://www.maxpreps.com/co/la-veta/la-veta-redhawks/basketball/"
  },
  "7071fa44-7ae6-48cd-a82c-fd17d8ffc042": {
   "id": "7071fa44-7ae6-48cd-a82c-fd17d8ffc042",

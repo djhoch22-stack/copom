@@ -383,14 +383,6 @@
   "mascot": "https://image.maxpreps.io/school-mascot/2/7/8/27827a76-199c-4976-b845-62a848635f24.gif",
   "link": "https://www.maxpreps.com/co/colorado-springs/pikes-peak-christian-eagles/basketball/girls/"
  },
- "70639266-8986-4730-9981-f4d9fcf54fa0": {
-  "id": "70639266-8986-4730-9981-f4d9fcf54fa0",
-  "name": "La Veta",
-  "cls": "1A",
-  "league": "1A Fishers Peak",
-  "mascot": "https://image.maxpreps.io/school-mascot/7/0/6/70639266-8986-4730-9981-f4d9fcf54fa0.gif",
-  "link": "https://www.maxpreps.com/co/la-veta/la-veta-redhawks/basketball/girls/"
- },
  "687c9cec-c338-448c-8f07-96901152d592": {
   "id": "687c9cec-c338-448c-8f07-96901152d592",
   "name": "Wiley",
@@ -414,6 +406,14 @@
   "league": "1A Arkansas Valley",
   "mascot": "https://image.maxpreps.io/school-mascot/9/a/f/9af00783-fde1-433e-9262-edc853c820f5.gif",
   "link": "https://www.maxpreps.com/co/walsh/walsh-eagles/basketball/girls/"
+ },
+ "70639266-8986-4730-9981-f4d9fcf54fa0": {
+  "id": "70639266-8986-4730-9981-f4d9fcf54fa0",
+  "name": "La Veta",
+  "cls": "1A",
+  "league": "1A Fishers Peak",
+  "mascot": "https://image.maxpreps.io/school-mascot/7/0/6/70639266-8986-4730-9981-f4d9fcf54fa0.gif",
+  "link": "https://www.maxpreps.com/co/la-veta/la-veta-redhawks/basketball/girls/"
  },
  "da3a3935-f5c8-4a21-b746-52705707a946": {
   "id": "da3a3935-f5c8-4a21-b746-52705707a946",
@@ -671,6 +671,14 @@
   "mascot": "https://image.maxpreps.io/school-mascot/2/b/6/2b6eca49-8ad2-4455-b995-cd1e6e3a3626.gif",
   "link": "https://www.maxpreps.com/co/bailey/platte-canyon-huskies/basketball/girls/"
  },
+ "3e90f7f4-1c88-433c-b728-7ac73a6370bd": {
+  "id": "3e90f7f4-1c88-433c-b728-7ac73a6370bd",
+  "name": "Miami-Yoder",
+  "cls": "2A",
+  "league": "2A Black Forest",
+  "mascot": "https://image.maxpreps.io/school-mascot/3/e/9/3e90f7f4-1c88-433c-b728-7ac73a6370bd.gif",
+  "link": "https://www.maxpreps.com/co/rush/miami-yoder-buffaloes/basketball/girls/"
+ },
  "18edffff-550c-4764-b1fa-7d36cca9bfaf": {
   "id": "18edffff-550c-4764-b1fa-7d36cca9bfaf",
   "name": "Rye",
@@ -726,14 +734,6 @@
   "league": "3A/2A/1A Mile High",
   "mascot": "https://image.maxpreps.io/school-mascot/5/0/b/50bf4dd3-23fd-4224-a5d2-0f210e872884.gif",
   "link": "https://www.maxpreps.com/co/westminster/flatirons-academy-bulldogs/basketball/girls/"
- },
- "3e90f7f4-1c88-433c-b728-7ac73a6370bd": {
-  "id": "3e90f7f4-1c88-433c-b728-7ac73a6370bd",
-  "name": "Miami-Yoder",
-  "cls": "2A",
-  "league": "2A Black Forest",
-  "mascot": "https://image.maxpreps.io/school-mascot/3/e/9/3e90f7f4-1c88-433c-b728-7ac73a6370bd.gif",
-  "link": "https://www.maxpreps.com/co/rush/miami-yoder-buffaloes/basketball/girls/"
  },
  "d9e79a8a-dd81-4702-9546-9fa11f9122ce": {
   "id": "d9e79a8a-dd81-4702-9546-9fa11f9122ce",

@@ -20702,19 +20702,19 @@
  {
   "id": "4431eb4b-2075-4741-8283-ce193b42d708",
   "date": "2026-12-19",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/la-veta-vs-miami-yoder-rush/12-19-2026/?c=4431eb4b-2075-4741-8283-ce193b42d708",
   "interstate": false,
   "away": {
    "sid": "3e90f7f4-1c88-433c-b728-7ac73a6370bd",
    "name": "Miami-Yoder",
-   "score": null
+   "score": 59
   },
   "home": {
    "sid": "70639266-8986-4730-9981-f4d9fcf54fa0",
    "name": "La Veta",
-   "score": null
+   "score": 36
   }
  },
  {
@@ -22291,13 +22291,13 @@
   "url": "https://www.maxpreps.com/inter-state/basketball/girls/game/centennial-corona-ca-vs-regis-jesuit-aurora-co/1-2-2027/?c=2db1aef5-747c-472b-a5cf-3b375426b953",
   "interstate": true,
   "away": {
-   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
-   "name": "Regis Jesuit",
+   "sid": "b700374b-e564-4aee-a01b-f5d363d642b9",
+   "name": "Centennial",
    "score": null
   },
   "home": {
-   "sid": "b700374b-e564-4aee-a01b-f5d363d642b9",
-   "name": "Centennial",
+   "sid": "b45846c2-dd22-46b4-b1d9-0d30642bb469",
+   "name": "Regis Jesuit",
    "score": null
   }
  },
@@ -22413,7 +22413,7 @@
   "id": "d9a0ef7a-01ed-4fce-bd52-a40e65505679",
   "date": "2027-01-04",
   "state": "pregame",
-  "details": "7p",
+  "details": "5:30p",
   "url": "https://www.maxpreps.com/co/basketball/girls/game/arvada-west-vs-cherry-creek-greenwood-village/1-4-2027/?c=d9a0ef7a-01ed-4fce-bd52-a40e65505679",
   "interstate": false,
   "away": {

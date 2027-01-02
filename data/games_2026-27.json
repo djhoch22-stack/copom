@@ -21818,19 +21818,19 @@
  {
   "id": "f2a9c589-061f-4323-beec-c508ce1d593e",
   "date": "2026-12-18",
-  "state": "score-not-reported",
-  "details": "Missing score",
+  "state": "boxscore",
+  "details": "Final",
   "url": "https://www.maxpreps.com/co/basketball/game/antonito-vs-la-veta/12-18-2026/?c=f2a9c589-061f-4323-beec-c508ce1d593e",
   "interstate": false,
   "away": {
    "sid": "b37259e1-6857-4566-a3d4-887bd2ef28b6",
    "name": "Antonito",
-   "score": null
+   "score": 38
   },
   "home": {
    "sid": "70639266-8986-4730-9981-f4d9fcf54fa0",
    "name": "La Veta",
-   "score": null
+   "score": 44
   }
  },
  {
